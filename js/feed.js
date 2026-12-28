@@ -2,10 +2,12 @@
 import { backupWaereGut } from './backup.js';
 import { baue, symbol } from './dom.js';
 import { einstellungen, setze } from './einstellungen.js';
+import { holeFakt, urteilZu, waehleFakten } from './fakten.js';
+import { baueFaktenstapel } from './faktenstapel.js';
 import { baueFragenkarte } from './fragenkarte.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
-import { UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu, merkeZurKarte } from './nutzerdaten.js';
@@ -23,7 +25,7 @@ const fortschritt = document.querySelector('#fortschritt');
 
 // Die laufende Runde wird gespeichert. Schließt iOS die App, geht es an derselben Stelle
 // weiter, statt dass heimlich eine neue Runde beginnt.
-// Felder: plaetze ([{ typ: "karte" oder "frage", id, anlass }]), position, gezeigt (ids), fertig
+// Felder: plaetze ([{ typ: "karte", "frage" oder "fakten", id, anlass, ids }]), position, gezeigt (ids), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -62,7 +64,8 @@ async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
 }
 
-const gibtEs = ({ typ, id }) => {
+const gibtEs = ({ typ, id, ids }) => {
+  if (typ === 'fakten') return ids.some(holeFakt);
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
@@ -92,6 +95,13 @@ async function neueRunde() {
   const frage = einstellungen.wiederholungen && dranSeiend().find(({ id }) => gibtEs({ typ: 'frage', id }));
   if (frage) plaetze.splice(Math.ceil(plaetze.length / 2), 0, { typ: 'frage', id: frage.id });
 
+  // Ein kleiner Stapel Fakten als Abwechslung, nach der dritten Karte.
+  if (einstellungen.fakten) {
+    const profil = berechneProfil([...nachId.values()]);
+    const ids = waehleFakten(FAKTEN_PRO_RUNDE, (thema) => profil.get(thema)?.gewicht ?? 1);
+    if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
+  }
+
   sichere(setze({ rundenNr }));
   runde = { name: 'runde', plaetze, position: 0, gezeigt: [], fertig: false };
   zeigeRunde();
@@ -101,7 +111,14 @@ function zeigeRunde() {
   zeigeSeiten([...runde.plaetze.map((platz) => bauePlatz(platz)), baueRuheseite(false)]);
 }
 
-function bauePlatz({ typ, id, anlass }, umgedreht = false) {
+function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
+  if (typ === 'fakten') {
+    // Ist der Stapel leer, geht es kurz danach von selbst weiter, außer du bist schon woanders.
+    const seite = baueFaktenstapel(ids, () => setTimeout(() => {
+      if (seite.classList.contains('aktiv') && ids.every(urteilZu)) weiter();
+    }, 1100));
+    return seite;
+  }
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
     return baueFragenkarte(frage, nachId.get(frage.karte), () => setTimeout(weiter, 500));
@@ -118,7 +135,7 @@ function bauePlatz({ typ, id, anlass }, umgedreht = false) {
 function zeichneNeu() {
   if (istPause()) return;
   runde.plaetze.forEach((platz, i) => {
-    if (platz.typ === 'frage') return;
+    if (platz.typ !== 'karte') return;
     const alt = feed.children[i];
     const neu = bauePlatz(platz, alt.querySelector('.dreher').classList.contains('umgedreht'));
     neu.classList.toggle('aktiv', alt.classList.contains('aktiv'));

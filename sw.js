@@ -1,6 +1,6 @@
 // Service Worker: hält alle Dateien der App auf dem Gerät bereit.
 // VERSION und DATEIEN schreibt "node werkzeuge/version.mjs". Bitte nicht von Hand ändern.
-const VERSION = 'dac3008142';
+const VERSION = 'a508474d8d';
 const DATEIEN = [
   './',
   'manifest.webmanifest',
@@ -14,14 +14,18 @@ const DATEIEN = [
   'icons/icon-512.png',
   'js/app.js',
   'js/backup.js',
+  'js/bibliothek.js',
   'js/blatt.js',
   'js/dom.js',
   'js/einstellungen.js',
+  'js/fakten.js',
+  'js/faktenstapel.js',
   'js/feed.js',
   'js/fragenkarte.js',
   'js/gesammelt.js',
   'js/karte.js',
   'js/karten.js',
+  'js/kartenliste.js',
   'js/kartenpruefung.js',
   'js/konfiguration.js',
   'js/leseansicht.js',
@@ -34,11 +38,13 @@ const DATEIEN = [
   'js/offline.js',
   'js/original.js',
   'js/profil.js',
+  'js/rueckblick.js',
   'js/runde.js',
   'js/sammlung.js',
   'js/speicher.js',
   'js/sprache.js',
   'js/statusleiste.js',
+  'js/sterne.js',
   'js/themen.js',
   'js/wiederholungen.js',
   'js/wissen.js',

@@ -44,7 +44,7 @@ function baueVorderseite(karte, texte, anlass) {
     baue('div', { class: 'bild' }, motivFuer(karte)),
     baue('header', { class: 'kopf' },
       baue('p', {}, baue('strong', {}, karte.topic), karte.subtopic && ` · ${karte.subtopic}`),
-      hatEnglisch(karte) && baueSprachknopf(texte.sprache)),
+      hatEnglisch(karte) && baueSprachknopf(karte)),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       anlass && baue('p', { class: 'anlass', lang: 'de' }, anlass),
       baue('p', { class: 'art' }, texte.typeLabel, karte.source && ` · ${karte.source.publication}`),

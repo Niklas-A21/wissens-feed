@@ -12,6 +12,8 @@ export const THEMEN = {
   Philosophie: { farbe: '#1f2f6b', tief: ['#0d1640', '#33184f'], akzent: '#f4c653', hell: '#c0ccff', motive: ['treppe', 'schichten', 'umlauf'] },
   Wissenschaft: { farbe: '#1c69b8', tief: ['#0a305c', '#221c6b'], akzent: '#ff7a63', hell: '#bfe3ff', motive: ['umlauf', 'formen'] },
   Geschichte: { farbe: '#7a4a2b', tief: ['#3a2011', '#39401d'], akzent: '#f2b750', hell: '#f3dfc6', motive: ['bogen', 'treppe'] },
+  Natur: { farbe: '#4d7a1e', tief: ['#20380d', '#0f3b33'], akzent: '#ffc94d', hell: '#dcecb8', motive: ['blaetter', 'umlauf'] },
+  Alltag: { farbe: '#a32a68', tief: ['#520f34', '#3a1550'], akzent: '#ffb14e', hell: '#ffd0e2', motive: ['formen', 'schichten'] },
 };
 
 // Für Themen, die oben noch nicht stehen.
@@ -32,6 +34,9 @@ export const HOECHSTENS_TAGE = 30;
 // Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
 export const UEBERRASCHUNG_JEDE = 3;
 
+// So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
+export const FAKTEN_PRO_RUNDE = 5;
+
 // Abstände in Tagen für „Weißt du noch?“ (Leitner-Prinzip).
 export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
 
@@ -49,4 +54,8 @@ export const PUNKTE = {
   originalGelesen: 4,
   mehr: 4,
   weniger: -4,
+  // Sterne: 2,5 ist neutral, jeder Stern darüber oder darunter zählt so viel.
+  stern: 2,
+  faktInteressant: 1,
+  faktWeiter: -0.5,
 };

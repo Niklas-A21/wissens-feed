@@ -3,9 +3,10 @@ import { lies, speichere } from './speicher.js';
 
 export const einstellungen = {
   name: 'app',
-  sprache: 'de', // Texte zu englischen Artikeln: "de" oder "en"
   rundengroesse: 8,
   wiederholungen: true, // „Weißt du noch?“ im Feed
+  fakten: true, // Faktenstapel im Feed
+  sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
   rundenNr: 0,
   backupAm: null,
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist

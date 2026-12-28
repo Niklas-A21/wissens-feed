@@ -101,6 +101,7 @@
 .sprachknopf span:first-child { border-right: 0; border-radius: 16px 0 0 16px; padding-left: 12px; }
 .sprachknopf span:last-child { border-left: 0; border-radius: 0 16px 16px 0; padding-right: 12px; }
 .sprachknopf .an { background: #fff; color: var(--tief); }
+.sprachknopf b { font-weight: 750; }
 
 .karte-text { flex: 0 1 auto; min-height: 0; overflow: hidden; padding: 20px 24px 0; }
 .karte-text.scrollt { overflow-y: auto; }
@@ -275,4 +276,74 @@
   .umgedreht .hinten { opacity: 1; }
   .platz .motiv { transform: none; transition: none; }
   .lese, .blatt, .blatt-grund { animation: none !important; }
+}
+
+/* Faktenstapel: Karten zum Wischen nach links und rechts. */
+.fakten { display: flex; flex-direction: column; background: var(--tief); color: #fff; perspective: none; transition: background 0.3s; }
+.fakten-kopf {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  margin: calc(var(--rand-oben) + 20px) 22px 0;
+  font-size: 15px;
+}
+.fakten-kopf p { margin: 0; }
+.fakten-kopf .textknopf { color: #fff; }
+.stapel { position: relative; flex: 1; min-height: 0; margin: 8px 18px 4px; }
+.faktkarte {
+  position: absolute;
+  inset: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--thema);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.3);
+  cursor: grab;
+  touch-action: pan-y; /* Hoch und runter gehört dem Feed, seitlich dem Stapel. */
+  -webkit-user-select: none;
+  user-select: none;
+  transition: transform 0.28s ease-out;
+}
+.faktkarte:not(:last-child) { transform: translateY(14px) scale(0.94); transform-origin: bottom; filter: brightness(0.72); }
+.faktkarte.gezogen { transition: none; cursor: grabbing; }
+.faktkarte .bild { flex: 1 1 0; min-height: 60px; background: color-mix(in oklab, var(--tief), var(--thema) 25%); }
+.platz .faktkarte .motiv { top: 0; height: 100%; -webkit-mask-image: none; mask-image: none; transform: none; }
+.fakt-text { padding: 20px 22px 14px; }
+.fakt-text p { margin: 10px 0 0; font-size: 17px; line-height: 1.45; }
+.fakt-text h2 { margin-top: 5px; font-size: clamp(22px, min(7.2vw, 3.7dvh), 32px); line-height: 1.12; hyphens: auto; }
+.fakt-text .fakt-thema { margin: 0; font-size: 14px; font-weight: 600; }
+.fakt-quelle { display: flex; align-items: center; min-height: 44px; margin-top: 4px; color: #fff; font-size: 14px; text-underline-offset: 3px; }
+.stempel {
+  position: absolute;
+  top: 22px;
+  padding: 6px 16px;
+  border-radius: 20px;
+  background: #fff;
+  color: var(--tief);
+  font-weight: 700;
+  opacity: 0;
+  pointer-events: none;
+}
+.stempel-interessant { left: 20px; background: var(--akzent); }
+.stempel-weiter { right: 20px; }
+.stempel-gewusst { left: 50%; transform: translateX(-50%); }
+.fakten .fuss { padding-top: 4px; }
+.fakten .fuss.unsichtbar { visibility: hidden; }
+.fakten .klein { min-width: 92px; min-height: 64px; font-size: 13px; }
+.fakten .klein .symbol { box-sizing: content-box; width: 24px; height: 24px; padding: 8px; border: 1.5px solid rgb(255 255 255 / 0.45); }
+.fakten .wahl-interessant .symbol { border-color: var(--akzent); background: var(--akzent); color: var(--tief); }
+.stapel-ende { display: grid; align-content: center; gap: 10px; height: 100%; text-align: center; }
+.stapel-ende h2 { font-size: 34px; }
+.stapel-ende p { margin: 0; }
+@media (prefers-reduced-motion: reduce) { .faktkarte { transition: opacity 0.25s; } .faktkarte.fliegt { opacity: 0; } }
+@media (min-width: 700px) { .fakten .fuss { max-width: 480px; width: 100%; margin: 0 auto; padding-inline: 0 !important; } }
+/* Sehr kleine Bildschirme: Der Text geht vor, das Bild wird schmal. */
+@media (max-height: 620px) {
+  .faktkarte .bild { min-height: 0; }
+  .fakt-text { flex: 0 1 auto; overflow-y: auto; padding: 14px 18px 4px; }
+  .fakt-text p { margin-top: 7px; font-size: 15px; line-height: 1.35; }
 }

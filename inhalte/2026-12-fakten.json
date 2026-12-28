@@ -1,0 +1,456 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "facts": [
+    {
+      "id": "fakt-72er-regel",
+      "topic": "Alltag",
+      "title": "Mit der Zahl 72 rechnest du aus, wann sich Geld verdoppelt",
+      "text": "Teile 72 durch den Zinssatz. Bei 4 Prozent dauert es ungefähr 18 Jahre, bei 2 Prozent schon 36. Das klappt genauso bei Preisen und Inflation.",
+      "source": {
+        "title": "Wikipedia: 72er-Regel",
+        "url": "https://de.wikipedia.org/wiki/72er-Regel"
+      },
+      "art": "treppe"
+    },
+    {
+      "id": "fakt-ethen",
+      "topic": "Alltag",
+      "title": "Reifes Obst macht anderes Obst reif",
+      "text": "Viele Früchte geben beim Reifen das Gas Ethen ab, und das wirkt auf ihre Nachbarn wie ein Startsignal. Obst, das länger halten soll, liegt deshalb besser für sich.",
+      "source": {
+        "title": "Wikipedia: Ethen",
+        "url": "https://de.wikipedia.org/wiki/Ethen"
+      },
+      "art": "schale"
+    },
+    {
+      "id": "fakt-honig-babys",
+      "topic": "Alltag",
+      "title": "Kein Honig für Babys unter einem Jahr",
+      "text": "Er kann Sporen eines Bakteriums enthalten, das im Darm von Säuglingen Gift bildet. Das ist sehr selten, aber gefährlich. Größeren Kindern und Erwachsenen macht es nichts aus.",
+      "source": {
+        "title": "Wikipedia: Botulismus",
+        "url": "https://de.wikipedia.org/wiki/Botulismus"
+      }
+    },
+    {
+      "id": "fakt-notruf-112",
+      "topic": "Alltag",
+      "title": "Die 112 funktioniert in der ganzen EU",
+      "text": "Überall dieselbe Nummer, kostenlos und auch vom Handy. Bei einer Umfrage 2013 wussten das in Deutschland nur 17 Prozent.",
+      "source": {
+        "title": "Wikipedia: Euronotruf",
+        "url": "https://de.wikipedia.org/wiki/Euronotruf"
+      }
+    },
+    {
+      "id": "fakt-gewitter",
+      "topic": "Alltag",
+      "title": "Drei Sekunden zwischen Blitz und Donner sind ungefähr ein Kilometer",
+      "text": "Also Sekunden zählen und durch drei teilen, denn das Licht ist sofort da und der Schall trödelt. Bei weniger als sechs Sekunden bist du schon in Gefahr.",
+      "source": {
+        "title": "Wikipedia: Gewitter",
+        "url": "https://de.wikipedia.org/wiki/Gewitter"
+      },
+      "art": "blitz"
+    },
+    {
+      "id": "fakt-mindesthaltbar",
+      "topic": "Alltag",
+      "title": "Mindestens haltbar heißt nicht: danach schlecht",
+      "text": "Bis zum Mindesthaltbarkeitsdatum garantiert der Hersteller Geschmack und Konsistenz. Anders beim Verbrauchsdatum, etwa auf Hackfleisch: Danach gehört es wirklich in den Müll.",
+      "source": {
+        "title": "Wikipedia: Mindesthaltbarkeitsdatum",
+        "url": "https://de.wikipedia.org/wiki/Mindesthaltbarkeitsdatum"
+      },
+      "art": "regal"
+    },
+    {
+      "id": "fakt-ikea-effekt",
+      "topic": "Alltag",
+      "title": "Was wir selbst zusammenbauen, ist uns mehr wert",
+      "text": "In einer Studie von 2011 wollten Leute für selbst aufgebaute Möbel 63 Prozent mehr zahlen als für fertig montierte. Forscher tauften das den IKEA-Effekt.",
+      "source": {
+        "title": "Wikipedia: IKEA effect",
+        "url": "https://en.wikipedia.org/wiki/IKEA_effect"
+      },
+      "art": "wuerfel"
+    },
+    {
+      "id": "fakt-testeffekt",
+      "topic": "Psychologie",
+      "title": "Sich selbst abfragen bringt mehr als nochmal lesen",
+      "text": "Beim Erinnern festigt sich das Wissen. Wiederlesen fühlt sich nur leichter an, weil der Text vertraut wirkt.",
+      "source": {
+        "title": "Wikipedia: Testing effect",
+        "url": "https://en.wikipedia.org/wiki/Testing_effect"
+      },
+      "art": "pendel"
+    },
+    {
+      "id": "fakt-verteilt-lernen",
+      "topic": "Psychologie",
+      "title": "Viermal kurz schlägt einmal lang",
+      "text": "Verteilst du das Lernen auf mehrere Tage, bleibt mehr hängen als bei gleich viel Zeit am Stück. Hermann Ebbinghaus beschrieb das schon 1885.",
+      "source": {
+        "title": "Wikipedia: Spacing effect",
+        "url": "https://en.wikipedia.org/wiki/Spacing_effect"
+      },
+      "art": "treppe"
+    },
+    {
+      "id": "fakt-baader-meinhof",
+      "topic": "Psychologie",
+      "title": "Kaum kennst du ein neues Wort, begegnet es dir überall",
+      "text": "Das ist die Häufigkeitsillusion. Das Wort kommt nicht öfter vor, du achtest nur plötzlich darauf. Auf Englisch heißt es kurioserweise auch „Baader-Meinhof phenomenon“.",
+      "source": {
+        "title": "Wikipedia: Frequency illusion",
+        "url": "https://en.wikipedia.org/wiki/Frequency_illusion"
+      },
+      "art": "worte"
+    },
+    {
+      "id": "fakt-cocktailparty",
+      "topic": "Psychologie",
+      "title": "Deinen Namen hörst du oft aus dem größten Stimmengewirr heraus",
+      "text": "Das Gehirn blendet Stimmengewirr aus, prüft es aber offenbar trotzdem auf Wichtiges. Das gehört zum Cocktailparty-Effekt, den Colin Cherry 1953 beschrieb.",
+      "source": {
+        "title": "Wikipedia: Cocktail party effect",
+        "url": "https://en.wikipedia.org/wiki/Cocktail_party_effect"
+      },
+      "art": "sprechblasen"
+    },
+    {
+      "id": "fakt-mere-exposure",
+      "topic": "Psychologie",
+      "title": "Was wir öfter sehen, mögen wir lieber",
+      "text": "Allein die Wiederholung reicht: Gesichter, Lieder und Wörter werden uns sympathischer, je vertrauter sie sind. Der Psychologe Robert Zajonc machte den Effekt bekannt.",
+      "source": {
+        "title": "Wikipedia: Mere-exposure effect",
+        "url": "https://en.wikipedia.org/wiki/Mere-exposure_effect"
+      },
+      "art": "menge"
+    },
+    {
+      "id": "fakt-peak-end",
+      "topic": "Psychologie",
+      "title": "An Erlebnisse erinnern wir uns vor allem nach ihrem Höhepunkt und ihrem Ende",
+      "text": "Wie lange etwas gedauert hat, zählt im Rückblick erstaunlich wenig. Ein schöner letzter Tag kann also einen ganzen Urlaub retten.",
+      "source": {
+        "title": "Wikipedia: Peak–end rule",
+        "url": "https://en.wikipedia.org/wiki/Peak%E2%80%93end_rule"
+      }
+    },
+    {
+      "id": "fakt-zehn-prozent",
+      "topic": "Psychologie",
+      "title": "Dass wir nur 10 Prozent unseres Gehirns nutzen, stimmt nicht",
+      "text": "Bildgebung zeigt Aktivität im ganzen Gehirn, sogar im Schlaf. Der Mythos hält sich wohl, weil er so schön nach ungenutzten Kräften klingt.",
+      "source": {
+        "title": "Wikipedia: Ten percent of the brain myth",
+        "url": "https://en.wikipedia.org/wiki/Ten_percent_of_the_brain_myth"
+      }
+    },
+    {
+      "id": "fakt-dunkelheit",
+      "topic": "Wissenschaft",
+      "title": "Erst nach einer halben Stunde sehen deine Augen im Dunkeln richtig gut",
+      "text": "So lange dauert es, bis die Stäbchen in der Netzhaut ihre volle Empfindlichkeit haben. Beim Sternegucken lohnt sich also Geduld, und das Handy bleibt besser aus.",
+      "source": {
+        "title": "Wikipedia: Adaptation (Auge)",
+        "url": "https://de.wikipedia.org/wiki/Adaptation_(Auge)"
+      },
+      "art": "auge"
+    },
+    {
+      "id": "fakt-venustag",
+      "topic": "Wissenschaft",
+      "title": "Auf der Venus dauert ein Tag länger als ein Jahr",
+      "text": "Für eine Drehung um sich selbst braucht sie 243 Erdentage, für einen Umlauf um die Sonne nur 225.",
+      "source": {
+        "title": "Wikipedia: Venus (Planet)",
+        "url": "https://de.wikipedia.org/wiki/Venus_(Planet)"
+      },
+      "art": "planet"
+    },
+    {
+      "id": "fakt-sonnenlicht",
+      "topic": "Wissenschaft",
+      "title": "Die Sonne, die du siehst, ist acht Minuten alt",
+      "text": "So lange ist ihr Licht zu uns unterwegs. Würde sie plötzlich erlöschen, würden wir es erst nach gut acht Minuten merken.",
+      "source": {
+        "title": "Wikipedia: Lichtjahr",
+        "url": "https://de.wikipedia.org/wiki/Lichtjahr"
+      },
+      "art": "planet"
+    },
+    {
+      "id": "fakt-eiffelturm",
+      "topic": "Wissenschaft",
+      "title": "Der Eiffelturm wird im Sommer ein paar Zentimeter größer",
+      "text": "Eisen dehnt sich bei Wärme aus. Im heißen Sommer 1976 waren es bis zu 18 Zentimeter.",
+      "source": {
+        "title": "Wikipedia: Eiffelturm",
+        "url": "https://de.wikipedia.org/wiki/Eiffelturm"
+      },
+      "art": "turm"
+    },
+    {
+      "id": "fakt-mauer-all",
+      "topic": "Wissenschaft",
+      "title": "Die Chinesische Mauer sieht man vom Mond aus nicht",
+      "text": "Bisher konnte sie noch kein Astronaut mit bloßem Auge erkennen. Sie ist zwar sehr lang, aber viel zu schmal.",
+      "source": {
+        "title": "Wikipedia: Chinesische Mauer",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Mauer"
+      },
+      "art": "mars"
+    },
+    {
+      "id": "fakt-kraken",
+      "topic": "Natur",
+      "title": "Kraken haben drei Herzen",
+      "text": "Zwei pumpen Blut durch die Kiemen, das dritte versorgt den übrigen Körper.",
+      "source": {
+        "title": "Wikipedia: Kraken",
+        "url": "https://de.wikipedia.org/wiki/Kraken"
+      },
+      "art": "krake"
+    },
+    {
+      "id": "fakt-beeren",
+      "topic": "Natur",
+      "title": "Bananen sind Beeren, Erdbeeren nicht",
+      "text": "So sieht es die Botanik. Die eigentlichen Früchte der Erdbeere sind die kleinen gelben Nüsschen außen drauf.",
+      "source": {
+        "title": "Wikipedia: Beere",
+        "url": "https://de.wikipedia.org/wiki/Beere"
+      }
+    },
+    {
+      "id": "fakt-wombat",
+      "topic": "Natur",
+      "title": "Wombats machen Würfel",
+      "text": "Ihr Kot ist tatsächlich ziemlich eckig. Wie das im Darm zustande kommt, haben Forscher untersucht und dafür 2019 den Ig-Nobelpreis bekommen.",
+      "source": {
+        "title": "Wikipedia: Wombat",
+        "url": "https://en.wikipedia.org/wiki/Wombat"
+      },
+      "art": "wuerfel"
+    },
+    {
+      "id": "fakt-baertierchen",
+      "topic": "Natur",
+      "title": "Bärtierchen haben einen Ausflug ins offene Weltall überlebt",
+      "text": "2007 flogen die winzigen Tiere mit einem Satelliten mit und waren Vakuum und Strahlung ausgesetzt. Ein Teil von ihnen lebte danach weiter.",
+      "source": {
+        "title": "Wikipedia: Bärtierchen",
+        "url": "https://de.wikipedia.org/wiki/B%C3%A4rtierchen"
+      }
+    },
+    {
+      "id": "fakt-haie-baeume",
+      "topic": "Natur",
+      "title": "Haie sind älter als Bäume",
+      "text": "Die ältesten bekannten Verwandten der Haie schwammen vor etwa 439 Millionen Jahren. Die ersten baumhohen Pflanzen kennt man erst aus der Zeit vor rund 385 Millionen Jahren.",
+      "source": {
+        "title": "Wikipedia: Shark",
+        "url": "https://en.wikipedia.org/wiki/Shark"
+      }
+    },
+    {
+      "id": "fakt-oxford-azteken",
+      "topic": "Geschichte",
+      "title": "Die Universität Oxford ist älter als das Aztekenreich",
+      "text": "In Oxford wurde spätestens 1096 unterrichtet. Die aztekische Hauptstadt Tenochtitlan wurde erst um 1325 gegründet.",
+      "source": {
+        "title": "Wikipedia: University of Oxford",
+        "url": "https://en.wikipedia.org/wiki/University_of_Oxford"
+      },
+      "art": "treppe"
+    },
+    {
+      "id": "fakt-kleopatra",
+      "topic": "Geschichte",
+      "title": "Kleopatra lebte näher an der Mondlandung als am Bau der großen Pyramide",
+      "text": "Die Cheops-Pyramide entstand um 2600 v. Chr., Kleopatra starb 30 v. Chr. Bis zur Mondlandung 1969 vergingen dann nur noch knapp 2.000 Jahre.",
+      "source": {
+        "title": "Wikipedia: Cleopatra",
+        "url": "https://en.wikipedia.org/wiki/Cleopatra"
+      },
+      "art": "pyramide"
+    },
+    {
+      "id": "fakt-kuerzester-krieg",
+      "topic": "Geschichte",
+      "title": "Der kürzeste Krieg der Geschichte war nach weniger als einer Stunde vorbei",
+      "text": "Am 27. August 1896 kämpfte Großbritannien gegen das Sultanat Sansibar. Je nach Quelle dauerte es 38 bis 45 Minuten.",
+      "source": {
+        "title": "Wikipedia: Anglo-Zanzibar War",
+        "url": "https://en.wikipedia.org/wiki/Anglo-Zanzibar_War"
+      }
+    },
+    {
+      "id": "fakt-mona-lisa",
+      "topic": "Geschichte",
+      "title": "Als die Mona Lisa 1911 verschwand, geriet auch Picasso unter Verdacht",
+      "text": "Gestohlen hatte sie der Handwerker Vincenzo Peruggia. Erst gut zwei Jahre später tauchte sie in Italien wieder auf.",
+      "source": {
+        "title": "Wikipedia: Mona Lisa",
+        "url": "https://de.wikipedia.org/wiki/Mona_Lisa"
+      },
+      "art": "rahmen"
+    },
+    {
+      "id": "fakt-nintendo",
+      "topic": "Geschichte",
+      "title": "Nintendo gibt es seit 1889",
+      "text": "Angefangen hat die Firma mit handgemachten japanischen Spielkarten, den Hanafuda.",
+      "source": {
+        "title": "Wikipedia: Nintendo",
+        "url": "https://de.wikipedia.org/wiki/Nintendo"
+      },
+      "art": "schichten"
+    },
+    {
+      "id": "fakt-barcode",
+      "topic": "Geschichte",
+      "title": "Das erste Produkt mit gescanntem Strichcode war eine Packung Kaugummi",
+      "text": "Am 26. Juni 1974 wurde in einem Supermarkt in Ohio eine Packung Wrigley’s Juicy Fruit gescannt.",
+      "source": {
+        "title": "Wikipedia: Barcode",
+        "url": "https://en.wikipedia.org/wiki/Barcode"
+      },
+      "art": "strichcode"
+    },
+    {
+      "id": "fakt-bluetooth",
+      "topic": "Sprache",
+      "title": "Bluetooth ist nach einem Wikingerkönig benannt",
+      "text": "Harald Blauzahn vereinte im 10. Jahrhundert Teile von Dänemark und Norwegen, so wie die Technik verschiedene Geräte verbindet. Das Logo besteht aus seinen Initialen in Runen.",
+      "source": {
+        "title": "Wikipedia: Bluetooth",
+        "url": "https://de.wikipedia.org/wiki/Bluetooth"
+      }
+    },
+    {
+      "id": "fakt-roboter",
+      "topic": "Sprache",
+      "title": "Das Wort Roboter kommt aus einem Theaterstück",
+      "text": "Karel Čapek brauchte 1920 einen Namen für künstliche Arbeiter. Er leitet sich vom tschechischen „robota“ ab, das Fronarbeit bedeutet.",
+      "source": {
+        "title": "Wikipedia: Roboter",
+        "url": "https://de.wikipedia.org/wiki/Roboter"
+      }
+    },
+    {
+      "id": "fakt-ok",
+      "topic": "Sprache",
+      "title": "OK war vermutlich ein Witz",
+      "text": "In Boston machten Zeitungen in den 1830er-Jahren gern absichtlich falsche Abkürzungen. „oll korrect“ für „all correct“ ist die wahrscheinlichste Erklärung, ganz sicher ist sie nicht.",
+      "source": {
+        "title": "Wikipedia: OK",
+        "url": "https://en.wikipedia.org/wiki/OK"
+      },
+      "art": "sprechblasen"
+    },
+    {
+      "id": "fakt-quarantaene",
+      "topic": "Sprache",
+      "title": "In Quarantäne steckt die Zahl vierzig",
+      "text": "Schiffe mussten früher bei Seuchengefahr vierzig Tage warten, bevor jemand an Land durfte.",
+      "source": {
+        "title": "Wikipedia: Quarantäne",
+        "url": "https://de.wikipedia.org/wiki/Quarant%C3%A4ne"
+      },
+      "art": "schiff"
+    },
+    {
+      "id": "fakt-baskisch",
+      "topic": "Sprache",
+      "title": "Baskisch ist mit keiner bekannten Sprache verwandt",
+      "text": "Es ist die einzige isolierte Sprache Europas. Woher sie kommt, weiß bis heute niemand genau.",
+      "source": {
+        "title": "Wikipedia: Baskische Sprache",
+        "url": "https://de.wikipedia.org/wiki/Baskische_Sprache"
+      }
+    },
+    {
+      "id": "fakt-el-silbo",
+      "topic": "Sprache",
+      "title": "Auf La Gomera kann man sich pfeifend unterhalten",
+      "text": "El Silbo überträgt Spanisch in Pfiffe, die über mehrere Kilometer und tiefe Schluchten hinweg zu hören sind.",
+      "source": {
+        "title": "Wikipedia: El Silbo",
+        "url": "https://de.wikipedia.org/wiki/El_Silbo"
+      },
+      "art": "nachricht"
+    },
+    {
+      "id": "fakt-sokrates",
+      "topic": "Philosophie",
+      "title": "Sokrates hat nichts Schriftliches hinterlassen",
+      "text": "Was wir über ihn wissen, stammt von anderen, vor allem von seinem Schüler Platon. Wie viel davon der echte Sokrates ist, lässt sich schwer sagen.",
+      "source": {
+        "title": "Wikipedia: Sokrates",
+        "url": "https://de.wikipedia.org/wiki/Sokrates"
+      },
+      "art": "sprechblasen"
+    },
+    {
+      "id": "fakt-trolley",
+      "topic": "Philosophie",
+      "title": "Das berühmte Straßenbahn-Problem ist von 1967",
+      "text": "Darfst du eine Weiche umstellen, um fünf Menschen zu retten, wenn dadurch ein anderer stirbt? Bekannt gemacht hat die Frage die Philosophin Philippa Foot.",
+      "source": {
+        "title": "Wikipedia: Trolley problem",
+        "url": "https://en.wikipedia.org/wiki/Trolley_problem"
+      },
+      "art": "weiche"
+    },
+    {
+      "id": "fakt-stoa",
+      "topic": "Philosophie",
+      "title": "Die Stoiker heißen nach einer Säulenhalle",
+      "text": "Zenon von Kition unterrichtete in Athen in der bunt bemalten „Stoa Poikile“, mitten im Trubel am Marktplatz.",
+      "source": {
+        "title": "Wikipedia: Stoa",
+        "url": "https://de.wikipedia.org/wiki/Stoa"
+      },
+      "art": "bogen"
+    },
+    {
+      "id": "fakt-theseus",
+      "topic": "Philosophie",
+      "title": "Wenn du an einem Schiff nach und nach jede Planke ersetzt: Ist es noch dasselbe Schiff?",
+      "text": "Über diese Frage stritten Philosophen schon in der Antike, überliefert hat sie Plutarch. Bei deinem Körper kannst du sie dir genauso stellen.",
+      "source": {
+        "title": "Wikipedia: Ship of Theseus",
+        "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+      },
+      "art": "schiff"
+    },
+    {
+      "id": "fakt-kant",
+      "topic": "Philosophie",
+      "title": "Kant wurde in Königsberg geboren und starb auch dort",
+      "text": "Er dachte über Weltbürger und ewigen Frieden nach und verbrachte doch fast sein ganzes Leben in derselben Gegend.",
+      "source": {
+        "title": "Wikipedia: Immanuel Kant",
+        "url": "https://de.wikipedia.org/wiki/Immanuel_Kant"
+      }
+    },
+    {
+      "id": "fakt-hashtag",
+      "topic": "Gesellschaft",
+      "title": "Den Hashtag auf Twitter schlug 2007 ein Nutzer vor, nicht die Firma",
+      "text": "Gruppen mit einem # zu markieren, war im August 2007 eine Idee von außen. Heute ist es überall normal.",
+      "source": {
+        "title": "Wikipedia: Hashtag",
+        "url": "https://de.wikipedia.org/wiki/Hashtag"
+      },
+      "art": "netz"
+    }
+  ]
+}

@@ -5,7 +5,6 @@ import { baue, melde } from './dom.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { alleKarten, uebernimmDatei } from './karten.js';
 import { berechneProfil, profilText } from './profil.js';
-import { setzeSprache } from './sprache.js';
 import { faerbe } from './themen.js';
 
 const bereich = document.querySelector('#bereich-mehr');
@@ -36,13 +35,13 @@ async function zeichne() {
       ladeprobleme.length > 0 && baue('ul', { class: 'probleme' }, ...ladeprobleme.map((text) => baue('li', {}, text))),
       baue('button', { type: 'button', class: 'gross', klick: oeffneImport }, 'Karten oder Backup einlesen')),
     abschnitt('Einstellungen',
-      baueWahl('Texte zu englischen Artikeln', { de: 'Deutsch', en: 'English' }, einstellungen.sprache, setzeSprache),
       baueWahl('Karten pro Runde', { 5: '5', 8: '8', 12: '12' }, String(einstellungen.rundengroesse), (wert) => setze({ rundengroesse: Number(wert) })),
+      baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('„Weißt du noch?“ im Feed', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
     abschnitt('Backup',
       baue('p', { class: 'leise' }, einstellungen.backupAm
         ? `Zuletzt gesichert am ${new Date(einstellungen.backupAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}.`
-        : 'Notizen und Markierungen liegen nur auf diesem Gerät. Löschst du die App vom Homescreen, sind sie ohne Backup weg.'),
+        : 'Notizen, Sterne und Markierungen liegen nur auf diesem Gerät. Löschst du die App vom Homescreen, sind sie ohne Backup weg.'),
       baue('button', { type: 'button', class: 'gross', klick: startBackup }, 'Backup sichern')));
 }
 
@@ -127,7 +126,10 @@ async function importiere(text) {
     setTimeout(() => location.reload(), 1200);
     return { meldung: 'Backup eingelesen', fehler: [] };
   }
-  const { karten, fehler } = await uebernimmDatei(daten);
-  const anzahl = karten.length === 1 ? '1 Karte' : `${karten.length} Karten`;
-  return { meldung: karten.length > 0 ? `${anzahl} übernommen` : 'Keine Karte übernommen', fehler };
+  const { karten, fakten, fehler } = await uebernimmDatei(daten);
+  const teile = [
+    karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
+    fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
+  ].filter(Boolean);
+  return { meldung: teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };
 }

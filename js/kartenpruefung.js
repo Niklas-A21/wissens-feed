@@ -1,31 +1,50 @@
-// Prüft Kartendateien. Fehlerhafte Karten werden übersprungen und gemeldet.
+// Prüft Dateien mit Karten und Fakten. Fehlerhafte Einträge werden übersprungen und gemeldet.
 //
 // Aus jeder Karte werden nur die bekannten Felder übernommen. So kann sich der Rest
 // der App darauf verlassen, dass alles da ist und den richtigen Typ hat.
 
 const ARTEN = ['artikel', 'wissen'];
 
-// Nimmt den Inhalt einer Datei, gibt { karten, fehler } zurück.
+// Nimmt den Inhalt einer Datei, gibt { karten, fakten, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
-    return { karten: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
+    return { karten: [], fakten: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
   }
   if (daten.version !== 1) {
-    return { karten: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
+    return { karten: [], fakten: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
   }
-  if (!Array.isArray(daten.cards)) {
-    return { karten: [], fehler: ['Die Kartenliste „cards“ fehlt.'] };
+  if (!Array.isArray(daten.cards) && !Array.isArray(daten.facts)) {
+    return { karten: [], fakten: [], fehler: ['Die Liste „cards“ oder „facts“ fehlt.'] };
   }
 
-  const karten = new Map();
   const fehler = [];
-  daten.cards.forEach((roh, i) => {
-    const { karte, probleme } = pruefeKarte(roh);
-    if (probleme.length === 0 && karten.has(karte.id)) probleme.push(`die id „${karte.id}“ gibt es doppelt`);
-    if (probleme.length === 0) karten.set(karte.id, karte);
-    else fehler.push(`Karte ${i + 1}${benenne(roh)} übersprungen: ${probleme.join(', ')}.`);
-  });
-  return { karten: [...karten.values()], fehler };
+  const sammle = (liste, name, pruefe) => {
+    const gute = new Map();
+    (Array.isArray(liste) ? liste : []).forEach((roh, i) => {
+      const { eintrag, probleme } = pruefe(roh);
+      if (probleme.length === 0 && gute.has(eintrag.id)) probleme.push(`die id „${eintrag.id}“ gibt es doppelt`);
+      if (probleme.length === 0) gute.set(eintrag.id, eintrag);
+      else fehler.push(`${name} ${i + 1}${benenne(roh)} übersprungen: ${probleme.join(', ')}.`);
+    });
+    return [...gute.values()];
+  };
+  return { karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt), fehler };
+}
+
+function pruefeFakt(roh) {
+  if (!istObjekt(roh)) return { probleme: ['kein gültiger Eintrag'] };
+  const probleme = [];
+  const text = (wert, feld) => {
+    if (typeof wert === 'string' && wert.trim()) return wert.trim();
+    probleme.push(`„${feld}“ fehlt oder ist kein Text`);
+  };
+  if (!istWebadresse(roh.source?.url)) probleme.push('„source.url“ ist keine gültige Webadresse');
+  const eintrag = {
+    id: text(roh.id, 'id'), topic: text(roh.topic, 'topic'), title: text(roh.title, 'title'), text: text(roh.text, 'text'),
+    source: { title: text(roh.source?.title, 'source.title'), url: roh.source?.url },
+    art: typeof roh.art === 'string' ? roh.art : '',
+  };
+  return { eintrag, probleme };
 }
 
 function pruefeKarte(roh) {
@@ -117,7 +136,7 @@ function pruefeKarte(roh) {
     art: typeof roh.art === 'string' ? roh.art : '', // Name eines Motivs, freiwillig
     en: istObjekt(roh.en) ? texte(roh.en, 'en.') : null, // Englische Fassung, freiwillig
   };
-  return { karte, probleme: [...new Set(probleme)] };
+  return { eintrag: karte, probleme: [...new Set(probleme)] };
 }
 
 function istObjekt(wert) {

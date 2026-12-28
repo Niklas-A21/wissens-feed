@@ -1,9 +1,11 @@
 // Interessenprofil: Was machst du mit den Karten, und welche Themen magst du deshalb?
+import { beurteilteFakten } from './fakten.js';
 import { PUNKTE } from './konfiguration.js';
 import { alleMarkierungen } from './markierungen.js';
 import { MOTIVNAMEN } from './motive.js';
 import { datenZu } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
+import { alsZahl } from './sterne.js';
 
 function punkteFuer(karte, markierte) {
   const daten = datenZu(karte.id);
@@ -11,6 +13,7 @@ function punkteFuer(karte, markierte) {
   for (const feld of ['umgedreht', 'originalGeoeffnet', 'spaeter', 'erklaerungGelesen', 'notiz', 'originalGelesen']) {
     if (daten[feld]) punkte += PUNKTE[feld];
   }
+  if (daten.sterne) punkte += (daten.sterne - 2.5) * PUNKTE.stern;
   return punkte + (markierte.has(karte.id) ? PUNKTE.markierung : 0);
 }
 
@@ -23,6 +26,12 @@ export function berechneProfil(karten) {
     stand.punkte += punkteFuer(karte, markierte);
     stand.gezeigt += datenZu(karte.id).zuletztGezeigt ? 1 : 0;
     themen.set(karte.topic, stand);
+  }
+  for (const { fakt, urteil } of beurteilteFakten()) {
+    const stand = themen.get(fakt.topic) ?? { punkte: 0, gezeigt: 0 };
+    stand.punkte += { interessant: PUNKTE.faktInteressant, weiter: PUNKTE.faktWeiter }[urteil] ?? 0;
+    stand.gezeigt += 0.25; // Ein Fakt sagt weniger aus als ein ganzer Artikel.
+    themen.set(fakt.topic, stand);
   }
   const summe = [...themen.values()].reduce((bisher, { punkte }) => bisher + Math.max(0, punkte), 0);
   for (const stand of themen.values()) {
@@ -42,11 +51,19 @@ const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antwor
 "source":{"title":"Originaltitel","publication":"…","platform":"…","url":"https://…","language":"en","minutes":12,"paywall":false},
 "bullets":["…","…","…"],"blurb":"Klappentext, höchstens 80 Wörter",
 "explanation":{"minutes":4,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"ul","items":["…"]},{"t":"ol","items":["…"]},{"t":"easy","text":"einfach erklärt"},{"t":"check","label":"Einordnung","text":"…"}]},
-"terms":["…"],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}]}
+"terms":["…"],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}],
+"facts":[{"id":"fakt-kurzer-name","topic":"Natur","title":"Der Fakt in einem kurzen Satz","text":"Ein bis zwei Sätze dazu.","source":{"title":"Wikipedia: …","url":"https://…"}}]}
 Dabei gilt:
-- Nur echte Artikel mit geprüftem Link, alles in eigenen Worten, unsichere Behauptungen einordnen.
+- Nur echte Artikel mit geprüftem Link, die ohne Anmeldung und ohne Bezahlung ganz lesbar sind. Lies sie vorher. Alles in eigenen Worten, unsichere Behauptungen einordnen.
+- Dazu etwa zehn Fakten mit frei lesbarer Quelle: Allgemeinwissen oder Nützliches für den Alltag, keine Legenden.
 - "art" ist das Bild der Karte, eins von: ${MOTIVNAMEN.join(', ')}.
 - Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;
+
+function besteListe(karten) {
+  const sterne = (karte) => datenZu(karte.id).sterne ?? 0;
+  return karten.filter((karte) => sterne(karte) >= 3.5).sort((a, b) => sterne(b) - sterne(a)).slice(0, 8)
+    .map((karte) => `„${texteVon(karte).titel}“ (${karte.topic}, ${alsZahl(sterne(karte))} von 5 Sternen)`).join(', ') || 'noch nichts';
+}
 
 // Der Text für „Profil für Claude kopieren“.
 export function profilText(karten) {
@@ -59,6 +76,7 @@ export function profilText(karten) {
     `Themen: ${anteile.join(', ') || 'noch keine Tendenz'}`,
     `Mehr davon: ${titel(bewertet('mehr'))}`,
     `Weniger davon: ${titel(bewertet('weniger'))}`,
+    `Am besten bewertet: ${besteListe(karten)}`,
     `Originalartikel gelesen: ${titel(nach('originalGelesen'))}`,
     `Erklärung gelesen: ${titel(nach('erklaerungGelesen'))}`,
     `Für später aufgehoben: ${titel(nach('spaeter'))}`,

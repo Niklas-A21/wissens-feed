@@ -1,5 +1,6 @@
 // Startpunkt der App: ruft die einzelnen Module auf.
 import { ladeEinstellungen } from './einstellungen.js';
+import { ladeFakten } from './fakten.js';
 import { starteFeed, uebernimmNeueKarten } from './feed.js';
 import { starteGesammelt } from './gesammelt.js';
 import { alleKarten, ladeKartenVonDerSeite } from './karten.js';
@@ -22,7 +23,7 @@ zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeMarkierungen(), ladeWiederholungen()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen()]);
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;

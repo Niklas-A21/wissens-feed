@@ -27,6 +27,10 @@ export function legeWiederholungenAn(karte) {
 // Quizfragen kommen nur wieder, wenn die Antwort falsch war.
 export const legeQuizfrageAn = (karte, nr) => legeAn(karte, 'quiz', nr);
 
+export function entferneWiederholungen(karte) {
+  for (const frage of sammlung.alle()) if (frage.karte === karte) sammlung.entferne(frage.id);
+}
+
 export function beantworte(id, gewusst) {
   const { stufe, dranAb } = sammlung.hole(id);
   // Beim freien Stöbern gewusst, obwohl sie noch gar nicht dran war: Der Plan bleibt.

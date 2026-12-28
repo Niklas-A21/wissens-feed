@@ -3,8 +3,9 @@ import { baue, melde, symbol } from './dom.js';
 import { oeffneBlatt } from './blatt.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { baueNotizfeld } from './notiz.js';
-import { datenZu, merkeZurKarte } from './nutzerdaten.js';
+import { datenZu, merkeLesung, merkeZurKarte } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
+import { baueBewertung } from './sterne.js';
 import { legeWiederholungenAn } from './wiederholungen.js';
 
 // Alle Stellen, die „Später lesen“ zeigen, hören auf dieses Ereignis.
@@ -27,9 +28,12 @@ function originalGeoeffnet(karte) {
 }
 
 export function frageNachOriginal(karte) {
-  const erledige = (neu, meldung) => () => {
-    merkeZurKarte(karte.id, neu);
-    if (neu.originalGelesen) legeWiederholungenAn(karte);
+  const erledige = (gelesen, meldung) => () => {
+    merkeZurKarte(karte.id, { spaeter: gelesen ? null : Date.now() });
+    if (gelesen) {
+      merkeLesung(karte.id, 'original');
+      legeWiederholungenAn(karte);
+    }
     meldeAenderung(karte.id);
     schliesse();
     melde(meldung);
@@ -38,9 +42,10 @@ export function frageNachOriginal(karte) {
     titel: 'Wieder da?',
     text: texteVon(karte).titel,
     inhalt: [
+      baueBewertung(karte.id),
       baueNotizfeld(karte.id),
-      baue('button', { type: 'button', class: 'gross voll', klick: erledige({ originalGelesen: Date.now(), spaeter: null }, 'Schön, dass du ihn gelesen hast.') }, 'Hab ihn gelesen'),
-      baue('button', { type: 'button', class: 'gross', klick: erledige({ spaeter: Date.now() }, 'Liegt unter „Gesammelt“ für dich bereit.') }, symbol('spaeter'), 'Später weiterlesen'),
+      baue('button', { type: 'button', class: 'gross voll', klick: erledige(true, 'Steht jetzt unter „Mein Wissen“.') }, 'Hab ihn gelesen'),
+      baue('button', { type: 'button', class: 'gross', klick: erledige(false, 'Liegt unter „Gesammelt“ für dich bereit.') }, symbol('spaeter'), 'Später weiterlesen'),
     ],
     beimSchliessen: () => setze({ offenesOriginal: null }),
   });

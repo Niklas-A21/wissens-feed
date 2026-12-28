@@ -1,36 +1,45 @@
 // Entscheidet, in welcher Sprache eine Karte gezeigt wird.
 //
-// Der Titel ist immer der Originaltitel, damit nichts durch Übersetzung verfälscht wird.
-// Alles andere gibt es auf Deutsch und, wenn die Karte es mitbringt, auf Englisch.
+// Jede Karte startet in der Sprache des Originalartikels. Oben lässt sie sich umschalten,
+// das gilt nur für diese Karte und nur bis zum nächsten Start der App.
 import { baue } from './dom.js';
-import { einstellungen, setze } from './einstellungen.js';
+
+const umgeschaltet = new Set(); // ids der Karten, die gerade in der Übersetzung zu sehen sind
 
 export const hatEnglisch = (karte) => karte.en != null;
 
-export function setzeSprache(sprache) {
-  setze({ sprache });
+const originalsprache = (karte) => (karte.source?.language === 'en' && hatEnglisch(karte) ? 'en' : 'de');
+const andere = (sprache) => (sprache === 'en' ? 'de' : 'en');
+const spracheVon = (karte) => (umgeschaltet.has(karte.id) && hatEnglisch(karte) ? andere(originalsprache(karte)) : originalsprache(karte));
+
+function wechsle(karte) {
+  if (!umgeschaltet.delete(karte.id)) umgeschaltet.add(karte.id);
   document.dispatchEvent(new Event('sprachwechsel')); // Feed und Leseansicht zeichnen sich neu.
 }
 
 // Gibt alle Texte einer Karte in der gewählten Sprache zurück.
 export function texteVon(karte) {
-  const englisch = einstellungen.sprache === 'en' && hatEnglisch(karte);
-  const { typeLabel, bullets, blurb, explanation, terms, quiz, review } = englisch ? karte.en : karte;
-  return { ...titelVon(karte, englisch), sprache: englisch ? 'en' : 'de', typeLabel, bullets, blurb, explanation, terms, quiz, review };
+  const sprache = spracheVon(karte);
+  const { typeLabel, bullets, blurb, explanation, terms, quiz, review } = sprache === 'en' ? karte.en : karte;
+  return { ...titelVon(karte, sprache === 'en'), sprache, typeLabel, bullets, blurb, explanation, terms, quiz, review };
 }
 
+// Groß steht immer der Originaltitel, damit nichts durch Übersetzung verfälscht wird.
 function titelVon(karte, englisch) {
   const fremd = karte.source?.language && karte.source.language !== 'de';
   if (!fremd) return { titel: karte.title, untertitel: '', titelSprache: 'de' };
   // „Titel: Untertitel“ wird geteilt, damit die Schrift groß bleiben kann.
   const [titel, ...rest] = karte.source.title.split(/:\s+/);
-  return { titel, untertitel: englisch ? rest.join(': ') : karte.title, titelSprache: karte.source.language };
+  return { titel, untertitel: englisch ? rest.join(': ').replace(/^./, (zeichen) => zeichen.toUpperCase()) : karte.title, titelSprache: karte.source.language };
 }
 
-export function baueSprachknopf(sprache) {
-  const teil = (kuerzel) => baue('span', { class: kuerzel === sprache ? 'an' : '' }, kuerzel.toUpperCase());
+// Links steht immer die Originalsprache, rechts die Übersetzung.
+export function baueSprachknopf(karte) {
+  const original = originalsprache(karte);
+  const aktuell = spracheVon(karte);
+  const teil = (sprache, ...text) => baue('span', { class: sprache === aktuell ? 'an' : '' }, ...text);
   return baue('button', {
-    type: 'button', class: 'sprachknopf', klick: () => setzeSprache(sprache === 'en' ? 'de' : 'en'),
-    'aria-label': sprache === 'en' ? 'Texte auf Deutsch zeigen' : 'Texte auf Englisch zeigen',
-  }, teil('de'), teil('en'));
+    type: 'button', class: 'sprachknopf', klick: () => wechsle(karte),
+    'aria-label': aktuell === original ? 'Übersetzung zeigen' : 'Zurück zur Originalsprache',
+  }, teil(original, baue('b', {}, original.toUpperCase()), ' Original'), teil(andere(original), andere(original).toUpperCase()));
 }

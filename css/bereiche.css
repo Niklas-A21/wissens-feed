@@ -22,7 +22,7 @@
 .notizzettel { width: 100%; padding: 14px 16px; border: 0; border-radius: 14px; background: var(--flaeche); text-align: left; white-space: pre-line; }
 
 /* Die Bühne liegt nicht ganz oben, deshalb braucht die Karte dort keinen Platz für die Uhrzeit. */
-.buehne { --rand-oben: 0px; }
+.buehne { --rand-oben: 0px; margin-top: 14px; }
 .buehne .platz { height: clamp(430px, 64vh, 640px); border-radius: 24px; }
 .buehne .textknopf { display: block; margin: 10px auto 0; }
 
@@ -40,3 +40,49 @@
 .einstellung { display: grid; gap: 7px; }
 .probleme { margin: 0; padding: 0; list-style: none; font-size: 15px; }
 .probleme li { margin-top: 10px; padding-left: 12px; border-left: 3px solid #c2410c; overflow-wrap: anywhere; }
+
+/* Gelesen */
+.sortierung { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 12px; font-size: 15px; }
+.sortierung select { min-height: 44px; max-width: 70%; padding: 0 8px; border: 0; background: none; color: var(--tinte); font: 600 16px var(--schrift-text); text-align: right; }
+.sortierung option { background: var(--papier); }
+.gruppe { margin: 24px 0 2px; font-size: 23px; }
+.zeile .klein-sterne { margin-top: 5px; }
+
+/* Rückblick */
+.kennzahlen { display: grid; grid-template-columns: repeat(3, auto); justify-content: space-between; gap: 12px; margin-top: 24px; }
+.kennzahlen p { margin: 0; }
+.kennzahlen strong { display: block; font-family: var(--schrift-titel); font-size: 46px; font-weight: 600; line-height: 1; }
+.kennzahlen span { color: var(--leise); font-size: 14px; }
+.rueckblick { margin-top: 36px; }
+.rueckblick h2 { font-size: 25px; }
+.rueckblick p { margin: 4px 0 0; }
+.rueckblick > .leise { font-size: 15px; }
+
+.regal { display: grid; gap: 14px; margin-top: 14px; }
+.brett { display: block; width: 100%; padding: 0; border: 0; background: none; text-align: left; }
+.brett:active { opacity: 0.7; }
+.buecher { display: flex; align-items: flex-end; gap: 2px; min-height: 60px; padding: 0 8px; border-bottom: 7px solid var(--linie); }
+.buch { position: relative; flex: 0 1 22px; min-width: 3px; border-radius: 3px 3px 0 0; background: light-dark(var(--thema), color-mix(in oklab, var(--thema), white 16%)); box-shadow: inset 0 0 0 1px rgb(255 255 255 / 0.18); }
+.buch::after { content: ""; position: absolute; inset: 9px 0 auto; height: 5px; background: var(--akzent); }
+.muster1::after { inset: auto 0 10px; height: 9px; background: var(--hell); }
+.muster2::after { box-shadow: 0 10px 0 var(--akzent); height: 3px; }
+.brett-name { display: flex; justify-content: space-between; padding: 6px 8px 0; font-size: 15px; }
+
+.saeulen { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; align-items: end; gap: 10px; margin: 14px 0 0; padding: 0; list-style: none; text-align: center; }
+.saeulen li { display: grid; justify-items: center; font-size: 14px; }
+.saeulen i { width: 100%; max-width: 40px; min-height: 2px; border-radius: 6px 6px 0 0; background: var(--tinte); }
+.saeulen b { min-height: 24px; font-size: 16px; }
+.saeulen span { width: 100%; margin-top: 0; padding-top: 6px; border-top: 1px solid var(--linie); color: var(--leise); }
+
+.lieblinge { display: grid; gap: 4px; margin: 10px 0 16px; padding: 0; list-style: none; }
+.lieblinge li { display: flex; align-items: center; gap: 12px; min-height: 38px; }
+.lieblinge li > :first-child { flex: 1; }
+.lieblinge b { min-width: 28px; text-align: right; }
+.rueckblick .lesetipp { width: 100%; border: 0; text-align: left; }
+
+/* Behaltene Fakten */
+.fakt h2 { margin: 3px 0 6px; font-size: 24px; }
+.fakt p { margin: 0; }
+.fakt .fakt-thema { color: var(--thema-text); font-size: 14px; font-weight: 600; }
+.fakt-fuss { display: flex; justify-content: space-between; align-items: center; }
+.fakt-fuss a { display: flex; align-items: center; }

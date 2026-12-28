@@ -1,22 +1,21 @@
-// Bereich „Gesammelt“: für später Aufgehobenes, Lieblingsstellen, Notizen und Gelesenes.
-import { oeffneBlatt } from './blatt.js';
+// Bereich „Gesammelt“: für später Aufgehobenes, Lieblingsstellen, Notizen und Fakten.
 import { baue } from './dom.js';
+import { beurteile, beurteilteFakten } from './fakten.js';
 import { alleKarten } from './karten.js';
-import { baueStelle, bearbeiteStelle, oeffneLeseansicht } from './leseansicht.js';
+import { baueZeile, oeffneKartenblatt, suchtext } from './kartenliste.js';
+import { baueStelle, bearbeiteStelle } from './leseansicht.js';
 import { alleMarkierungen } from './markierungen.js';
-import { motivFuer, varianteVon } from './motive.js';
 import { oeffneNotiz } from './notiz.js';
-import { datenZu, istGelesen } from './nutzerdaten.js';
-import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
+import { datenZu } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 
 const bereich = document.querySelector('#bereich-gesammelt');
-const FAECHER = { spaeter: 'Für später', stellen: 'Stellen & Notizen', gelesen: 'Gelesen' };
+const FAECHER = { spaeter: 'Für später', stellen: 'Stellen & Notizen', fakten: 'Fakten' };
 const LEER = {
   spaeter: 'Tippe bei einer Karte auf „Später lesen“, dann wartet der Originalartikel hier auf dich.',
   stellen: 'Markiere beim Lesen Sätze, die dir gefallen. Sie sammeln sich hier wie in einem Zitatebuch, zusammen mit deinen Notizen.',
-  gelesen: 'Hier findest du wieder, was du gelesen hast.',
+  fakten: 'Wische im Feed einen Fakt nach rechts, dann behältst du ihn hier.',
 };
 
 let fach = 'spaeter';
@@ -50,7 +49,6 @@ async function zeichne() {
   if (sichtbar.length === 0) liste.append(baue('p', { class: 'leer' }, eintraege.length === 0 ? LEER[fach] : 'Dazu habe ich nichts gefunden.'));
 }
 
-const suchtext = (karte) => [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms, datenZu(karte.id).notiz].join(' ');
 const neueste = (feld) => (a, b) => datenZu(b.id)[feld] - datenZu(a.id)[feld];
 
 // Jedes Fach liefert Einträge: { karte, text (für die Suche), baue() }
@@ -72,11 +70,9 @@ const FACHINHALT = {
     return [...stellen, ...notizen].sort((a, b) => b.zeit - a.zeit);
   },
 
-  gelesen: (karten) => {
-    const zeit = ({ id }) => Math.max(datenZu(id).erklaerungGelesen ?? 0, datenZu(id).originalGelesen ?? 0);
-    return karten.filter((karte) => istGelesen(datenZu(karte.id))).sort((a, b) => zeit(b) - zeit(a))
-      .map((karte) => ({ karte, text: suchtext(karte), baue: () => baueZeile(karte, [karte.topic, datenZu(karte.id).originalGelesen ? 'Original gelesen' : 'Erklärung gelesen']) }));
-  },
+  fakten: () => beurteilteFakten().filter(({ urteil }) => urteil === 'interessant').map(({ fakt }) => ({
+    karte: fakt, text: `${fakt.title} ${fakt.text} ${fakt.topic}`, baue: () => baueFakt(fakt),
+  })),
 };
 
 // Unter jeder Stelle und Notiz steht, aus welchem Artikel sie kommt.
@@ -87,24 +83,14 @@ function rahme(karte, inhalt) {
   return rahmen;
 }
 
-function baueZeile(karte, angaben) {
-  const texte = texteVon(karte);
-  const zeile = baue('button', { type: 'button', class: 'zeile', klick: () => oeffneKartenblatt(karte) },
-    baue('span', { class: 'bild' }, motivFuer(karte, 'YMid')),
-    baue('span', {}, baue('strong', { lang: texte.titelSprache }, texte.titel), baue('small', {}, angaben.filter(Boolean).join(' · '))));
-  faerbe(zeile, karte.topic, varianteVon(karte.id));
-  return zeile;
-}
-
-function oeffneKartenblatt(karte) {
-  const texte = texteVon(karte);
-  const schliesse = oeffneBlatt({
-    titel: texte.titel,
-    text: texte.blurb,
-    inhalt: [
-      karte.source && baueOriginalLink(karte, 'gross voll'),
-      baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneLeseansicht(karte); } }, 'Ausführlich erklärt'),
-      karte.source && baueSpaeterKnopf(karte, 'textknopf', { aus: 'Original später lesen', an: 'Von der Liste nehmen' }),
-    ],
-  });
+function baueFakt(fakt) {
+  const eintrag = baue('article', { class: 'fundstueck fakt' },
+    baue('p', { class: 'fakt-thema' }, fakt.topic),
+    baue('h2', {}, fakt.title),
+    baue('p', {}, fakt.text),
+    baue('p', { class: 'fakt-fuss' },
+      baue('a', { class: 'textknopf', href: fakt.source.url, target: '_blank', rel: 'noopener noreferrer' }, fakt.source.title),
+      baue('button', { type: 'button', class: 'textknopf', klick: async () => { await beurteile(fakt.id, 'entfernt'); zeichne(); } }, 'Entfernen')));
+  faerbe(eintrag, fakt.topic);
+  return eintrag;
 }

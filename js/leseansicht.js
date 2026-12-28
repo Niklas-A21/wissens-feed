@@ -4,9 +4,10 @@ import { baue, melde, symbol } from './dom.js';
 import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
-import { datenZu, merkeZurKarte } from './nutzerdaten.js';
+import { merkeLesung } from './nutzerdaten.js';
 import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
+import { baueBewertung } from './sterne.js';
 import { faerbe } from './themen.js';
 import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
 
@@ -41,7 +42,7 @@ export function oeffneLeseansicht(karte) {
     const texte = texteVon(karte);
     kopf.replaceChildren(
       baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
-      ...[hatEnglisch(karte) && baueSprachknopf(texte.sprache), karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
+      ...[hatEnglisch(karte) && baueSprachknopf(karte), karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
     zeichneInhalt(karte, texte, rolle);
   };
   zeichne();
@@ -67,7 +68,7 @@ function achteAufsEnde(karte, textende, rolle) {
   gelesenWache = new IntersectionObserver((eintraege) => {
     if (!eintraege.some((eintrag) => eintrag.isIntersecting)) return;
     gelesenWache.disconnect();
-    if (!datenZu(karte.id).erklaerungGelesen) merkeZurKarte(karte.id, { erklaerungGelesen: Date.now() });
+    merkeLesung(karte.id, 'erklaerung');
     legeWiederholungenAn(karte);
     // Der große Rand oben zählt auch, wenn man schnell über das Ende hinausscrollt.
   }, { root: rolle, rootMargin: '99999px 0px 0px 0px' });
@@ -88,6 +89,7 @@ function zeichneInhalt(karte, texte, rolle) {
       baue('p', { class: 'leise' }, karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
       text, textende,
       texte.terms.length > 0 && baue('ul', { class: 'begriffe', lang: texte.sprache, 'aria-label': 'Begriffe' }, ...texte.terms.map((begriff) => baue('li', {}, begriff))),
+      baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'), baueBewertung(karte.id)),
       karte.source && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
         baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
