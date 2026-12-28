@@ -1,23 +1,18 @@
 // Zuordnung von Themen zu Farben.
-import { THEMENFARBEN, STANDARDFARBE } from './konfiguration.js';
+import { STANDARDTHEMA, THEMEN } from './konfiguration.js';
 
-export function farbeFuer(thema) {
+export function themaVon(name) {
   // Object.hasOwn schützt vor Themennamen wie "constructor", die jedes Objekt kennt.
-  return Object.hasOwn(THEMENFARBEN, thema) ? THEMENFARBEN[thema] : STANDARDFARBE;
+  return Object.hasOwn(THEMEN, name) ? THEMEN[name] : STANDARDTHEMA;
 }
 
-// Gibt einem Element seine Themenfarbe. Das CSS liest sie als var(--thema).
-export function faerbe(element, thema) {
+// Gibt einem Element seine Themenfarben. Das CSS liest sie als var(--thema), var(--akzent) …
+// variante wählt einen der dunklen Töne, damit nicht alle Karten eines Themas gleich aussehen.
+export function faerbe(element, name, variante = 0) {
+  const thema = themaVon(name);
   element.classList.add('hat-thema');
-  element.style.setProperty('--thema', farbeFuer(thema));
-}
-
-export function zeigeThemenliste(liste) {
-  const zeilen = Object.keys(THEMENFARBEN).map((thema) => {
-    const zeile = document.createElement('li');
-    zeile.textContent = thema; // textContent statt innerHTML: Inhalte sind immer nur Text.
-    faerbe(zeile, thema);
-    return zeile;
-  });
-  liste.replaceChildren(...zeilen);
+  element.style.setProperty('--thema', thema.farbe);
+  element.style.setProperty('--tief', thema.tief[variante % thema.tief.length]);
+  element.style.setProperty('--akzent', thema.akzent);
+  element.style.setProperty('--hell', thema.hell);
 }

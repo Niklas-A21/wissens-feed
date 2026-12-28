@@ -12,9 +12,14 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" href="icons/icon-192.png">
 <meta name="apple-mobile-web-app-title" content="Wissens-Feed">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<!-- Die Karten reichen bis unter Uhrzeit und Akku, deren Schrift ist dann weiß. -->
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="stylesheet" href="css/grundlagen.css">
 <link rel="stylesheet" href="css/geruest.css">
 <link rel="stylesheet" href="css/karte.css">
+<link rel="stylesheet" href="css/lesen.css">
+<link rel="stylesheet" href="css/bereiche.css">
 <script type="module" src="js/app.js"></script>
 </head>
 <body>
@@ -22,26 +27,20 @@
 <!-- Die vier Bereiche. Immer genau einer ist sichtbar, die anderen sind "hidden". -->
 <main id="bereiche">
   <section class="bereich bereich-voll" id="bereich-entdecken" aria-label="Entdecken">
+    <div class="fortschritt" id="fortschritt" aria-hidden="true"></div>
     <div class="feed" id="feed" tabindex="0"></div>
   </section>
 
   <section class="bereich" id="bereich-wissen" aria-labelledby="titel-wissen" hidden>
     <h1 id="titel-wissen">Mein Wissen</h1>
-    <p class="leise">Hier kannst du später in Ruhe stöbern, was hängen geblieben ist.</p>
   </section>
 
   <section class="bereich" id="bereich-gesammelt" aria-labelledby="titel-gesammelt" hidden>
     <h1 id="titel-gesammelt">Gesammelt</h1>
-    <p class="leise">Hier landen gemerkte Karten, deine Lieblingsstellen und Notizen.</p>
   </section>
 
   <section class="bereich" id="bereich-mehr" aria-labelledby="titel-mehr" hidden>
     <h1 id="titel-mehr">Mehr</h1>
-    <h2>Karten</h2>
-    <p id="kartenstand" class="leise">Karten werden geladen …</p>
-    <ul id="kartenprobleme" class="probleme"></ul>
-    <h2>Themen</h2>
-    <ul class="themenliste" id="themenliste"></ul>
   </section>
 </main>
 

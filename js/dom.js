@@ -8,7 +8,7 @@ export function baue(name, eigenschaften = {}, ...kinder) {
     if (schluessel === 'klick') element.addEventListener('click', wert);
     else element.setAttribute(schluessel, wert);
   }
-  element.append(...kinder.filter((kind) => kind != null));
+  element.append(...kinder.filter((kind) => kind != null && kind !== false && kind !== ''));
   return element;
 }
 
@@ -16,7 +16,9 @@ const SYMBOLE = {
   drehen: 'M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5',
   mehr: 'M12 5v14M5 12h14',
   weniger: 'M5 12h14',
-  merken: 'M7 4h10a1.5 1.5 0 0 1 1.5 1.5V20L12 15.5 5.5 20V5.5A1.5 1.5 0 0 1 7 4z',
+  spaeter: 'M7 4h10a1.5 1.5 0 0 1 1.5 1.5V20L12 15.5 5.5 20V5.5A1.5 1.5 0 0 1 7 4z',
+  zu: 'M6 6l12 12M18 6 6 18',
+  zurueck: 'M14.5 5.5 8 12l6.5 6.5',
   notiz: 'M14.5 5.5l4 4M4 20l1-4.5L16 4.5a1.4 1.4 0 0 1 2 0l1.5 1.5a1.4 1.4 0 0 1 0 2L8.5 19z',
   extern: 'M8 16 18 6M10 6h8v8',
 };

@@ -17,7 +17,8 @@
         "platform": "Substack",
         "url": "https://ixcarus.substack.com/p/the-pleasure-of-potential-the-seduction",
         "minutes": 12,
-        "paywall": false
+        "paywall": false,
+        "language": "en"
       },
       "bullets": [
         "Warum sich Pläne oft besser anfühlen als Anfangen",
@@ -118,7 +119,107 @@
       "related": [
         "2026-12-wissen-und-worte"
       ],
-      "flags": []
+      "flags": [],
+      "art": "samen",
+      "en": {
+        "typeLabel": "Personal essay",
+        "bullets": [
+          "Why making plans often feels better than starting",
+          "Research: we often prefer “could be great” to “is already good”",
+          "How to get from imagining to doing"
+        ],
+        "blurb": "A piece for people with many interests who plan more than they begin. It asks why the idea of who we could become is so pleasant, and why that very pleasure often keeps us from starting. With studies from psychology, thoughts from Kierkegaard and Aristotle, and a practical approach at the end.",
+        "explanation": {
+          "minutes": 4,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "The basic problem"
+            },
+            {
+              "t": "p",
+              "text": "As long as something is only possible, it cannot go wrong. The version of you that will one day play guitar, write a book or speak fluent Spanish is perfect because it has never been tested. Once you start, you meet the real world: mistakes, limits, boredom. That is exactly why it is so tempting to keep planning."
+            },
+            {
+              "t": "h",
+              "text": "Three reasons potential is so seductive"
+            },
+            {
+              "t": "ol",
+              "items": [
+                "**Anticipation is a real reward.** Psychologists speak of anticipatory utility: just picturing a good future feels good. Making plans, watching tutorials or comparing gear therefore feels productive, even though the actual step is missing.",
+                "**What is never tested cannot fail.** If you never begin, you never have to find out that you are not yet as good as you hope. A related idea is self-handicapping: unconsciously holding back effort so that failure can be blamed on circumstances rather than on yourself.",
+                "**We overrate potential in general.** In experiments published in 2012, Tormala, Jia and Norton showed that people often find someone with potential more appealing than someone with equally good, already proven achievements. We are especially generous with ourselves: we judge ourselves by our best possibility and others by what they actually do."
+              ]
+            },
+            {
+              "t": "easy",
+              "text": "The thought “I could be really good at guitar” is pleasant. The first three weeks of sore fingers and crooked chords are not. The brain prefers the pleasant version and calls it “I’ll start soon”."
+            },
+            {
+              "t": "h",
+              "text": "What philosophers say"
+            },
+            {
+              "t": "p",
+              "text": "Aristotle distinguished between potentiality and actuality: a seed is potentially a tree, but only growing makes it one. Kierkegaard described how a person who keeps every option open and never chooses becomes no one in particular. Every real decision closes other doors, and that is uncomfortable. He called the anxiety behind it the “dizziness of freedom”."
+            },
+            {
+              "t": "h",
+              "text": "What helps"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Picture the path, not the goal.** Not the stage, but the daily practice. That prepares you better for acting.",
+                "**Mental contrasting (WOOP).** Psychologist Gabriele Oettingen recommends four steps: wish, outcome, inner obstacle, plan. For example: “When I get home from university, I’ll practise for 15 minutes before I reach for my phone.” If-then plans like this have been shown to make follow-through more likely.",
+                "**Start in order to find out.** Some possibilities only appear while doing. You discover what suits you and what you enjoy by trying, not by planning."
+              ]
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A personal essay, not a research article. The studies mentioned exist, but some findings are less clear-cut in the research than an essay can convey."
+            }
+          ]
+        },
+        "terms": [
+          "Anticipatory utility",
+          "Self-handicapping",
+          "Mental contrasting",
+          "If-then plan"
+        ],
+        "quiz": [
+          {
+            "q": "What does self-handicapping describe?",
+            "options": [
+              "Holding back effort so that failure can be blamed on circumstances",
+              "Taking on too many goals at once",
+              "Playing down your own successes"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is part of mental contrasting?",
+            "options": [
+              "Picturing the goal as often and vividly as possible",
+              "Naming the inner obstacle and making an if-then plan",
+              "Writing goals down and hanging them up"
+            ],
+            "answer": 1
+          }
+        ],
+        "review": [
+          {
+            "q": "What is behind “self-handicapping”?",
+            "a": "You hold back effort, often unconsciously. If things go wrong, you can blame the circumstances instead of your own ability. That protects your self-image."
+          },
+          {
+            "q": "Why does planning often feel so good?",
+            "a": "Because just imagining a good future is rewarding (anticipatory utility), and because what is never tested cannot fail."
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-wissen-und-worte",
@@ -135,7 +236,8 @@
         "platform": "Substack",
         "url": "https://eraysona.substack.com/p/how-to-say-exactly-what-you-think",
         "minutes": 22,
-        "paywall": false
+        "paywall": false,
+        "language": "en"
       },
       "bullets": [
         "Wörter kennen ist nicht dasselbe wie Wörter benutzen",
@@ -245,7 +347,116 @@
       "related": [
         "2026-12-reiz-des-potenzials"
       ],
-      "flags": []
+      "flags": [],
+      "art": "worte",
+      "en": {
+        "typeLabel": "Advice essay",
+        "bullets": [
+          "Knowing words is not the same as using them",
+          "Filler words show where a thought is still blurry",
+          "Exercises that train your active vocabulary"
+        ],
+        "blurb": "You know the answer, but it comes out shaky when you speak? The piece argues that this is rarely about a lack of intelligence and more about how quickly you can retrieve the right words. And that this is exactly what you can train. With many studies, before-and-after sentences and concrete exercises.",
+        "explanation": {
+          "minutes": 4,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Passive and active vocabulary"
+            },
+            {
+              "t": "p",
+              "text": "Everyone has two vocabularies: a passive one with all the words they understand, and an active one with the words they use themselves. The passive one is many times larger. Reading mostly fills the passive one. A word only enters the active one when you retrieve it and use it yourself. That is why you can be well read and still search for words when speaking."
+            },
+            {
+              "t": "h",
+              "text": "Why retrieval works so well"
+            },
+            {
+              "t": "p",
+              "text": "Two well-supported effects from learning research are behind this:"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**Retrieval practice:** In 2006, Roediger and Karpicke showed that material you actively pull from memory sticks better in the long run than material you simply reread.",
+                "**Generation effect:** Things you produce yourself, such as guessing a word or forming your own sentence, are remembered better than things you are given (Slamecka and Graf, 1978)."
+              ]
+            },
+            {
+              "t": "p",
+              "text": "This applies to words just as it does to university material."
+            },
+            {
+              "t": "h",
+              "text": "Filler words as a warning sign"
+            },
+            {
+              "t": "p",
+              "text": "Words like “somehow”, “like” or “stuff” often mark a gap: the right word, example or exact cause is missing at that moment. There is no need to demonise them, though. An “uh”, for instance, signals a short pause for thought to listeners. The goal is not zero filler words but less blur."
+            },
+            {
+              "t": "easy",
+              "text": "Before: “It’s like, somehow this thing with the brain and learning.” After: “If you retrieve knowledge instead of rereading it, you keep it longer.” The second sentence is more concrete and fits into one breath."
+            },
+            {
+              "t": "h",
+              "text": "Exercises"
+            },
+            {
+              "t": "ol",
+              "items": [
+                "**Retrieve first, then look it up:** Before you look up a word, guess its meaning.",
+                "**Use a new word right away:** in a sentence about your own day.",
+                "**One-breath test:** Can you say a thought in one breath? If not, it is not quite clear yet.",
+                "**Franklin’s method:** Benjamin Franklin broke good texts down into notes, later rewrote them from those notes and compared the result with the original.",
+                "**Name feelings precisely:** instead of “stressed”, try “overwhelmed”, “nervous” or “disappointed”. Research on affect labeling suggests that precise naming has a calming effect."
+              ]
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "The core idea, retrieving and putting things into your own words, is well supported. Be careful with dual n-back training, which the piece presents as a great help: reviews find hardly any effects beyond the trained task itself. And “precise” does not mean “complicated”: according to Oppenheimer (2006), needlessly complicated words even make you seem less intelligent."
+            }
+          ]
+        },
+        "terms": [
+          "Active and passive vocabulary",
+          "Retrieval practice",
+          "Generation effect",
+          "Affect labeling"
+        ],
+        "quiz": [
+          {
+            "q": "What trains your active vocabulary the most?",
+            "options": [
+              "Reading as much as possible",
+              "Retrieving words yourself and using them in your own sentences",
+              "Reading through word lists several times"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What did Oppenheimer (2006) find?",
+            "options": [
+              "Foreign words sound more competent",
+              "Long sentences are remembered better",
+              "Needlessly complicated words seem less intelligent"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What is the difference between passive and active vocabulary?",
+            "a": "Passive: words you understand. Active: words you use yourself. A word only becomes active when you retrieve it and use it."
+          },
+          {
+            "q": "What does retrieval practice say?",
+            "a": "Actively pulling knowledge from memory strengthens it more in the long run than rereading."
+          }
+        ]
+      }
     },
     {
       "id": "2026-12-niemand-will-denken",
@@ -262,7 +473,8 @@
         "platform": "Substack",
         "url": "https://notesfromundergroundd.substack.com/p/our-brains-are-gone",
         "minutes": 17,
-        "paywall": false
+        "paywall": false,
+        "language": "en"
       },
       "bullets": [
         "These: Gedankenlosigkeit als Systemproblem, nicht als persönliches",
@@ -373,7 +585,115 @@
       ],
       "flags": [
         "einseitig"
-      ]
+      ],
+      "art": "auge",
+      "en": {
+        "typeLabel": "Opinion essay, critical of capitalism",
+        "bullets": [
+          "Claim: thoughtlessness is a systemic problem, not a personal one",
+          "Attention as a commodity, politics as spectacle",
+          "AI and the outsourcing of thinking"
+        ],
+        "blurb": "A deliberately pointed essay from a Marxist perspective. It argues that passive consumption is not a character flaw of individuals but is encouraged by a profit-driven system: through platforms, media and the belief that technology solves everything. Stimulating, but one-sided and with some unsupported figures.",
+        "explanation": {
+          "minutes": 5,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "The core claim"
+            },
+            {
+              "t": "p",
+              "text": "The essay turns the usual criticism around: we have not become lazy, the system rewards not thinking. It shows this in three areas: consumption and entertainment, politics and media, technology and AI."
+            },
+            {
+              "t": "h",
+              "text": "Attention as a commodity"
+            },
+            {
+              "t": "p",
+              "text": "This part is on solid ground. Many platforms earn their money with advertising, which ultimately means with your time and attention. The idea of an attention economy goes back to the economist Herbert Simon: where there is a great deal of information, attention becomes scarce and therefore valuable. Feeds optimised to keep you there as long as possible follow directly from this business model."
+            },
+            {
+              "t": "h",
+              "text": "Huxley, not Orwell"
+            },
+            {
+              "t": "p",
+              "text": "The thought is older than the essay. In “Amusing Ourselves to Death” (1985), media critic Neil Postman wrote that the greater danger was not surveillance and oppression, as in Orwell, but distraction through entertainment, as in Huxley’s “Brave New World”. The essay continues this line up to streaming and TikTok."
+            },
+            {
+              "t": "h",
+              "text": "Politics as spectacle"
+            },
+            {
+              "t": "p",
+              "text": "Here it becomes mostly opinion. The essay’s position: politics and media rely on outrage and quick takes, and even emphatic neutrality (“both sides are extreme”) is a way of not thinking. Critics would object that balance is often precisely the result of thinking, and that not every political conflict can be reduced to a matter of class."
+            },
+            {
+              "t": "h",
+              "text": "Outsourcing thought"
+            },
+            {
+              "t": "p",
+              "text": "Researchers speak of cognitive offloading: we outsource memory and mental work to tools such as notes, sat nav, search engines or AI. That often makes sense, but it can mean we retain less ourselves. The essay refers to an MIT study in which people who wrote essays with ChatGPT showed weaker connectivity between brain regions in the EEG. Important here: the study was small (54 participants), first appeared as a preprint, and experts warn against reading too much into it."
+            },
+            {
+              "t": "easy",
+              "text": "If you always drive with sat nav, you arrive reliably but often know your own city less well. Tools take work off our hands, and sometimes it is exactly the work we would have learned from."
+            },
+            {
+              "t": "h",
+              "text": "The opposing view"
+            },
+            {
+              "t": "p",
+              "text": "Communication studies offers an important counterpoint: the uses and gratifications approach sees people not as passive victims of media but as users who choose media deliberately to meet needs such as relaxation, escape from everyday life or contact. Others stress personal responsibility or see technology mainly as an opportunity. Some figures in the essay are also unsupported or heavily simplified, for example that the average person reads less than one book a year. Surveys, such as those by Pew in the US, arrive at several books on average."
+            },
+            {
+              "t": "check",
+              "label": "What do I take away?",
+              "text": "Whatever you think of the political interpretation, the question “When do I think for myself, and when do I let something think for me?” is worth asking. A simple rule of thumb is to think first and then ask the tool."
+            }
+          ]
+        },
+        "terms": [
+          "Attention economy",
+          "Cognitive offloading",
+          "Uses and gratifications",
+          "Tech solutionism"
+        ],
+        "quiz": [
+          {
+            "q": "Whose vision of the future did Neil Postman consider the more fitting warning?",
+            "options": [
+              "Aldous Huxley, distraction through entertainment",
+              "George Orwell, surveillance and coercion",
+              "Karl Marx, exploitation of labour"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What is important to know about the MIT study on ChatGPT?",
+            "options": [
+              "It proves that ChatGPT makes you permanently dumber",
+              "It is small and preliminary, and experts warn against overinterpreting it",
+              "It was carried out with several thousand pupils"
+            ],
+            "answer": 1
+          }
+        ],
+        "review": [
+          {
+            "q": "What does cognitive offloading mean?",
+            "a": "Outsourcing memory and mental work to tools such as notes, sat nav or AI. Practical, but it can mean you retain less yourself."
+          },
+          {
+            "q": "What does the uses and gratifications approach say?",
+            "a": "People use media actively and deliberately to meet their own needs instead of being passively exposed to them."
+          }
+        ]
+      }
     }
   ]
 }

@@ -1,0 +1,73 @@
+// Service Worker: hält alle Dateien der App auf dem Gerät bereit.
+// VERSION und DATEIEN schreibt "node werkzeuge/version.mjs". Bitte nicht von Hand ändern.
+const VERSION = 'dac3008142';
+const DATEIEN = [
+  './',
+  'manifest.webmanifest',
+  'css/bereiche.css',
+  'css/geruest.css',
+  'css/grundlagen.css',
+  'css/karte.css',
+  'css/lesen.css',
+  'icons/icon-180.png',
+  'icons/icon-192.png',
+  'icons/icon-512.png',
+  'js/app.js',
+  'js/backup.js',
+  'js/blatt.js',
+  'js/dom.js',
+  'js/einstellungen.js',
+  'js/feed.js',
+  'js/fragenkarte.js',
+  'js/gesammelt.js',
+  'js/karte.js',
+  'js/karten.js',
+  'js/kartenpruefung.js',
+  'js/konfiguration.js',
+  'js/leseansicht.js',
+  'js/markierungen.js',
+  'js/mehr.js',
+  'js/motive.js',
+  'js/navigation.js',
+  'js/notiz.js',
+  'js/nutzerdaten.js',
+  'js/offline.js',
+  'js/original.js',
+  'js/profil.js',
+  'js/runde.js',
+  'js/sammlung.js',
+  'js/speicher.js',
+  'js/sprache.js',
+  'js/statusleiste.js',
+  'js/themen.js',
+  'js/wiederholungen.js',
+  'js/wissen.js',
+];
+
+const SPEICHER = `wissens-feed-${VERSION}`;
+
+self.addEventListener('install', (ereignis) => {
+  // "reload" umgeht den Zwischenspeicher des Browsers, damit wirklich die neue Version ankommt.
+  ereignis.waitUntil(
+    caches.open(SPEICHER)
+      .then((speicher) => speicher.addAll(DATEIEN.map((datei) => new Request(datei, { cache: 'reload' }))))
+      .then(() => self.skipWaiting()));
+});
+
+self.addEventListener('activate', (ereignis) => {
+  ereignis.waitUntil(
+    caches.keys()
+      .then((namen) => Promise.all(namen.filter((name) => name.startsWith('wissens-feed-') && name !== SPEICHER).map((name) => caches.delete(name))))
+      .then(() => self.clients.claim()));
+});
+
+self.addEventListener('fetch', (ereignis) => {
+  const { request } = ereignis;
+  const adresse = new URL(request.url);
+  // Karten (inhalte/) kommen immer frisch aus dem Netz, gespeichert sind sie in der Datenbank.
+  if (request.method !== 'GET' || adresse.origin !== location.origin || adresse.pathname.includes('/inhalte/')) return;
+  ereignis.respondWith(
+    caches.open(SPEICHER)
+      .then((speicher) => speicher.match(request.mode === 'navigate' ? './' : request, { ignoreSearch: true }))
+      .then((treffer) => treffer ?? fetch(request)));
+});

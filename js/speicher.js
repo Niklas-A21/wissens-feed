@@ -8,7 +8,7 @@ const VERSION = 1; // Erhöhen, wenn neue Lager dazukommen.
 
 const LAGER = {
   karten: 'id', // Inhalt der Karten, kommt aus den JSON-Dateien
-  nutzerdaten: 'id', // pro Karte: gesehen, gelesen, gemerkt, Bewertung, Notiz
+  nutzerdaten: 'id', // pro Karte: gesehen, gelesen, aufgehoben, Bewertung, Notiz
   markierungen: 'id', // Lieblingsstellen
   wiederholungen: 'id', // „Weißt du noch?“-Karten
   einstellungen: 'name',
@@ -64,14 +64,6 @@ export const loesche = (lager, schluessel) => mitLager(lager, 'readwrite', (l) =
 export const speichere = (lager, eintraege) =>
   mitLager(lager, 'readwrite', (l) => {
     for (const eintrag of eintraege) l.put(eintrag);
-  });
-
-// Liest einen Eintrag, ändert ihn und speichert ihn in einem einzigen Vorgang.
-// So gehen keine Daten verloren, wenn zwei Änderungen fast gleichzeitig kommen.
-export const aendere = (lager, schluessel, aenderung) =>
-  mitLager(lager, 'readwrite', (l) => {
-    const anfrage = l.get(schluessel);
-    anfrage.onsuccess = () => l.put(aenderung(anfrage.result));
   });
 
 // Bittet das iPhone, die Daten nicht von selbst zu löschen, wenn der Speicher knapp wird.

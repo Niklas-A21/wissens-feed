@@ -54,6 +54,7 @@ function pruefeKarte(roh) {
       publication: text(wert.publication, 'source.publication'),
       platform: typeof wert.platform === 'string' ? wert.platform.trim() : '',
       url: wert.url,
+      language: typeof wert.language === 'string' ? wert.language : '', // z. B. "en"
       minutes: minuten(wert.minutes),
       paywall: wert.paywall === true,
     };
@@ -87,6 +88,20 @@ function pruefeKarte(roh) {
   // Wissenskarten aus eigenen Notizen haben später keinen Originalartikel.
   const brauchtQuelle = roh.kind !== 'wissen' || roh.source != null;
 
+  // Die Texte einer Karte. "vor" steht in Fehlermeldungen, z. B. "en.blurb".
+  const texte = (wert, vor) => ({
+    typeLabel: text(wert.typeLabel, `${vor}typeLabel`),
+    bullets: liste(wert.bullets, `${vor}bullets`, text, 1),
+    blurb: text(wert.blurb, `${vor}blurb`),
+    explanation: {
+      minutes: minuten(wert.explanation?.minutes),
+      blocks: liste(wert.explanation?.blocks, `${vor}explanation.blocks`, baustein, 1),
+    },
+    terms: liste(wert.terms, `${vor}terms`, text),
+    quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),
+    review: liste(wert.review, `${vor}review`, (eintrag, feld) => ({ q: text(eintrag?.q, feld), a: text(eintrag?.a, feld) })),
+  });
+
   const karte = {
     id: text(roh.id, 'id'),
     kind: roh.kind,
@@ -94,20 +109,13 @@ function pruefeKarte(roh) {
     topic: text(roh.topic, 'topic'),
     subtopic: typeof roh.subtopic === 'string' ? roh.subtopic.trim() : '',
     type: typeof roh.type === 'string' ? roh.type : '',
-    typeLabel: text(roh.typeLabel, 'typeLabel'),
     title: text(roh.title, 'title'),
     source: brauchtQuelle ? quelle(roh.source) : null,
-    bullets: liste(roh.bullets, 'bullets', text, 1),
-    blurb: text(roh.blurb, 'blurb'),
-    explanation: {
-      minutes: minuten(roh.explanation?.minutes),
-      blocks: liste(roh.explanation?.blocks, 'explanation.blocks', baustein, 1),
-    },
-    terms: liste(roh.terms, 'terms', text),
-    quiz: liste(roh.quiz, 'quiz', quizfrage),
-    review: liste(roh.review, 'review', (wert, feld) => ({ q: text(wert?.q, feld), a: text(wert?.a, feld) })),
+    ...texte(roh, ''),
     related: liste(roh.related, 'related', text),
     flags: liste(roh.flags, 'flags', text),
+    art: typeof roh.art === 'string' ? roh.art : '', // Name eines Motivs, freiwillig
+    en: istObjekt(roh.en) ? texte(roh.en, 'en.') : null, // Englische Fassung, freiwillig
   };
   return { karte, probleme: [...new Set(probleme)] };
 }

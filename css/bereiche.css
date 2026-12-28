@@ -1,0 +1,42 @@
+/* Mein Wissen, Gesammelt und Mehr. */
+
+.reiter { display: flex; gap: 3px; padding: 3px; border-radius: 14px; background: var(--flaeche); }
+.reiter button { flex: 1 1 auto; min-height: 44px; padding: 0 10px; border: 0; border-radius: 11px; background: none; color: var(--leise); font-size: 15px; }
+.reiter button[aria-pressed="true"] { background: var(--tinte); color: var(--papier); font-weight: 600; }
+
+.suche { display: block; width: 100%; min-height: 48px; margin-top: 12px; padding: 0 15px; border: 1.5px solid var(--linie); border-radius: 14px; background: none; color: var(--tinte); font: 17px var(--schrift-text); -webkit-appearance: none; appearance: none; }
+.filter { display: flex; gap: 8px; margin: 12px -22px 0; padding: 0 22px; overflow-x: auto; scrollbar-width: none; }
+.filter button { flex: none; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--linie); border-radius: 22px; background: none; font-size: 15px; }
+.filter button[aria-pressed="true"] { border-color: var(--tinte); font-weight: 600; }
+
+.liste { margin-top: 14px; }
+.leer { margin: 26px 0 0; max-width: 34ch; color: var(--leise); }
+
+.zeile { display: flex; align-items: center; gap: 16px; width: 100%; padding: 12px 0; border: 0; border-bottom: 1px solid var(--linie); background: none; text-align: left; }
+.zeile .bild { flex: none; width: 76px; height: 76px; border-radius: 16px; }
+.zeile strong { display: block; font-family: var(--schrift-titel); font-size: 20px; font-weight: 600; line-height: 1.2; }
+.zeile small { display: block; margin-top: 5px; color: var(--leise); font-size: 14px; }
+
+.fundstueck { padding: 18px 0 8px; border-bottom: 1px solid var(--linie); }
+.fundstueck .textknopf { margin-top: 4px; font-size: 14px; }
+.notizzettel { width: 100%; padding: 14px 16px; border: 0; border-radius: 14px; background: var(--flaeche); text-align: left; white-space: pre-line; }
+
+/* Die Bühne liegt nicht ganz oben, deshalb braucht die Karte dort keinen Platz für die Uhrzeit. */
+.buehne { --rand-oben: 0px; }
+.buehne .platz { height: clamp(430px, 64vh, 640px); border-radius: 24px; }
+.buehne .textknopf { display: block; margin: 10px auto 0; }
+
+#bereich-mehr h2 { margin: 34px 0 10px; font-size: 25px; }
+#bereich-mehr section { display: grid; gap: 12px; }
+#bereich-mehr section > :is(p, h2) { margin-bottom: 0; }
+#bereich-mehr section > p { margin-top: 0; }
+#bereich-mehr .leise { font-size: 15px; }
+
+.themenliste { display: grid; gap: 14px; margin: 0; padding: 0 0 6px; list-style: none; }
+.themenliste li { display: grid; grid-template-columns: 1fr auto; gap: 6px; }
+.balken { grid-column: 1 / -1; height: 8px; border-radius: 4px; background: var(--flaeche); }
+.balken span { display: block; height: 100%; border-radius: 4px; background: var(--thema-text); }
+
+.einstellung { display: grid; gap: 7px; }
+.probleme { margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.probleme li { margin-top: 10px; padding-left: 12px; border-left: 3px solid #c2410c; overflow-wrap: anywhere; }

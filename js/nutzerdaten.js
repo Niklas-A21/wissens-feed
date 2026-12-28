@@ -1,20 +1,24 @@
-// Was du mit einer Karte gemacht hast: gezeigt, umgedreht, gelesen, gemerkt, bewertet.
+// Was du mit einer Karte gemacht hast.
 //
-// Felder pro Karte: id, zuletztGezeigt, anzahlGezeigt, umgedreht, gelesen, gemerkt,
-// bewertung ("mehr", "weniger" oder null)
-import { aendere, liesAlle } from './speicher.js';
+// Felder: zuletztGezeigt, anzahlGezeigt, umgedreht, bewertung ("mehr"/"weniger"), notiz.
+// Zeitpunkte (oder leer): erklaerungGelesen, originalGeoeffnet, originalGelesen,
+// spaeter (Original für später aufgehoben)
+import { baueSammlung } from './sammlung.js';
 
-// Kopie im Arbeitsspeicher, damit die Anzeige nicht auf die Datenbank warten muss.
-const daten = new Map();
+const sammlung = baueSammlung('nutzerdaten');
 
 export async function ladeNutzerdaten() {
-  for (const eintrag of await liesAlle('nutzerdaten')) daten.set(eintrag.id, eintrag);
+  await sammlung.lade();
+  // Frühere Versionen kannten nur „Merken“. Das heißt jetzt „Später lesen“.
+  for (const { id, gemerkt, spaeter } of sammlung.alle()) {
+    if (gemerkt && spaeter === undefined) await sammlung.aendere(id, { spaeter: Date.now(), gemerkt: undefined });
+  }
 }
 
-export const datenZu = (id) => daten.get(id);
+export const datenZu = (id) => sammlung.hole(id) ?? {};
+export const alleNutzerdaten = sammlung.alle;
 
-// Beispiel: merkeZurKarte(id, { gemerkt: true })
-export async function merkeZurKarte(id, neu) {
-  daten.set(id, { ...daten.get(id), ...neu, id });
-  await aendere('nutzerdaten', id, (alt) => ({ ...alt, ...neu, id }));
-}
+// Beispiel: merkeZurKarte(id, { umgedreht: true })
+export const merkeZurKarte = sammlung.aendere;
+
+export const istGelesen = (daten) => Boolean(daten.erklaerungGelesen || daten.originalGelesen);

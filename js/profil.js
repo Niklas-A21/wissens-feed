@@ -1,0 +1,71 @@
+// Interessenprofil: Was machst du mit den Karten, und welche Themen magst du deshalb?
+import { PUNKTE } from './konfiguration.js';
+import { alleMarkierungen } from './markierungen.js';
+import { MOTIVNAMEN } from './motive.js';
+import { datenZu } from './nutzerdaten.js';
+import { texteVon } from './sprache.js';
+
+function punkteFuer(karte, markierte) {
+  const daten = datenZu(karte.id);
+  let punkte = daten.bewertung ? PUNKTE[daten.bewertung] : 0;
+  for (const feld of ['umgedreht', 'originalGeoeffnet', 'spaeter', 'erklaerungGelesen', 'notiz', 'originalGelesen']) {
+    if (daten[feld]) punkte += PUNKTE[feld];
+  }
+  return punkte + (markierte.has(karte.id) ? PUNKTE.markierung : 0);
+}
+
+// Gibt pro Thema Gewicht (für die Auswahl im Feed) und Anteil in Prozent (zum Anzeigen) zurück.
+export function berechneProfil(karten) {
+  const markierte = new Set(alleMarkierungen().map((stelle) => stelle.karte));
+  const themen = new Map();
+  for (const karte of karten) {
+    const stand = themen.get(karte.topic) ?? { punkte: 0, gezeigt: 0 };
+    stand.punkte += punkteFuer(karte, markierte);
+    stand.gezeigt += datenZu(karte.id).zuletztGezeigt ? 1 : 0;
+    themen.set(karte.topic, stand);
+  }
+  const summe = [...themen.values()].reduce((bisher, { punkte }) => bisher + Math.max(0, punkte), 0);
+  for (const stand of themen.values()) {
+    // Durchschnitt pro gezeigter Karte. Die +2 bremst, solange es erst wenige Karten gab.
+    // Die Grenzen sorgen dafür, dass kein Thema ganz verschwindet oder alles verdrängt.
+    stand.gewicht = Math.min(3, Math.max(0.35, 1 + stand.punkte / (stand.gezeigt + 2) / 4));
+    stand.anteil = summe > 0 ? Math.round((Math.max(0, stand.punkte) / summe) * 100) : 0;
+  }
+  return themen;
+}
+
+// Damit Claude Karten schreibt, die man direkt in die App einfügen kann.
+const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antworte mit einem einzigen JSON-Block:
+{"format":"wissensfeed","version":1,"cards":[{
+"id":"JJJJ-MM-kurzer-name","kind":"artikel","created":"JJJJ-MM-TT","topic":"Psychologie","subtopic":"…",
+"type":"essay | ratgeber | meinung | journalismus | wissenschaft","typeLabel":"Persönlicher Essay","title":"Titel auf Deutsch",
+"source":{"title":"Originaltitel","publication":"…","platform":"…","url":"https://…","language":"en","minutes":12,"paywall":false},
+"bullets":["…","…","…"],"blurb":"Klappentext, höchstens 80 Wörter",
+"explanation":{"minutes":4,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"ul","items":["…"]},{"t":"ol","items":["…"]},{"t":"easy","text":"einfach erklärt"},{"t":"check","label":"Einordnung","text":"…"}]},
+"terms":["…"],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}]}
+Dabei gilt:
+- Nur echte Artikel mit geprüftem Link, alles in eigenen Worten, unsichere Behauptungen einordnen.
+- "art" ist das Bild der Karte, eins von: ${MOTIVNAMEN.join(', ')}.
+- Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;
+
+// Der Text für „Profil für Claude kopieren“.
+export function profilText(karten) {
+  const titel = (liste) => liste.map((karte) => `„${texteVon(karte).titel}“ (${karte.topic})`).join(', ') || 'noch nichts';
+  const nach = (feld) => karten.filter((karte) => datenZu(karte.id)[feld]).sort((a, b) => datenZu(b.id)[feld] - datenZu(a.id)[feld]).slice(0, 8);
+  const bewertet = (wert) => karten.filter((karte) => datenZu(karte.id).bewertung === wert).slice(-8);
+  const anteile = [...berechneProfil(karten)].filter(([, { anteil }]) => anteil > 0).sort(([, a], [, b]) => b.anteil - a.anteil).map(([thema, { anteil }]) => `${thema} ${anteil} %`);
+  return [
+    'Mein Interessenprofil aus dem Wissens-Feed:',
+    `Themen: ${anteile.join(', ') || 'noch keine Tendenz'}`,
+    `Mehr davon: ${titel(bewertet('mehr'))}`,
+    `Weniger davon: ${titel(bewertet('weniger'))}`,
+    `Originalartikel gelesen: ${titel(nach('originalGelesen'))}`,
+    `Erklärung gelesen: ${titel(nach('erklaerungGelesen'))}`,
+    `Für später aufgehoben: ${titel(nach('spaeter'))}`,
+    '',
+    'Such mir bitte passende neue Artikel, dazu ein oder zwei aus Themen, die hier fehlen.',
+    `Diese Karten habe ich schon (ids): ${karten.map((karte) => karte.id).join(', ')}`,
+    '',
+    ANLEITUNG,
+  ].join('\n');
+}

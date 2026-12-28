@@ -1,0 +1,218 @@
+// Die ausführliche Erklärung: lesen, Stellen markieren, Notiz schreiben, kurz checken.
+import { oeffneBlatt } from './blatt.js';
+import { baue, melde, symbol } from './dom.js';
+import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
+import { motivFuer, varianteVon } from './motive.js';
+import { baueNotizfeld } from './notiz.js';
+import { datenZu, merkeZurKarte } from './nutzerdaten.js';
+import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
+import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
+import { faerbe } from './themen.js';
+import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
+
+let offen = false;
+
+export function oeffneLeseansicht(karte) {
+  if (offen) return;
+  offen = true;
+  const vorher = document.activeElement;
+  const kopf = baue('header', { class: 'lese-kopf' });
+  const rolle = baue('div', { class: 'lese-rolle', tabindex: '-1' });
+  const markierknopf = baue('button', { type: 'button', class: 'markierknopf', hidden: '' }, 'Stelle markieren');
+  const huelle = baue('div', { class: 'lese', role: 'dialog', 'aria-modal': 'true', 'aria-label': texteVon(karte).titel }, kopf, rolle, markierknopf);
+  faerbe(huelle, karte.topic, varianteVon(karte.id));
+
+  const dahinter = [...document.querySelectorAll('#bereiche, .leiste')];
+  dahinter.forEach((element) => (element.inert = true));
+  const ende = new AbortController(); // Entfernt beim Schließen alle Horcher auf einmal.
+
+  const schliesse = () => {
+    ende.abort();
+    gelesenWache.disconnect();
+    offen = false;
+    dahinter.forEach((element) => (element.inert = false));
+    huelle.classList.add('geht');
+    setTimeout(() => huelle.remove(), 350);
+    vorher?.focus?.({ preventScroll: true });
+    document.dispatchEvent(new Event('leseansichtzu'));
+  };
+
+  const zeichne = () => {
+    const texte = texteVon(karte);
+    kopf.replaceChildren(
+      baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
+      ...[hatEnglisch(karte) && baueSprachknopf(texte.sprache), karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
+    zeichneInhalt(karte, texte, rolle);
+  };
+  zeichne();
+
+  // Beim Sprachwechsel bleiben wir am selben Absatz. Beide Fassungen sind gleich aufgebaut.
+  document.addEventListener('sprachwechsel', () => {
+    const oben = rolle.getBoundingClientRect().top;
+    const block = [...rolle.querySelectorAll('[data-abschnitt]')].find((element) => element.getBoundingClientRect().bottom > oben);
+    zeichne();
+    if (rolle.scrollTop > 0) rolle.querySelector(`[data-abschnitt="${block?.dataset.abschnitt}"]`)?.scrollIntoView({ block: 'start' });
+  }, { signal: ende.signal });
+  document.addEventListener('keydown', (ereignis) => ereignis.key === 'Escape' && !document.querySelector('.blatt') && schliesse(), { signal: ende.signal });
+  starteMarkieren(karte, rolle, markierknopf, ende.signal);
+
+  document.body.append(huelle);
+  rolle.focus({ preventScroll: true });
+}
+
+// Wer bis zum Ende der Erklärung scrollt, hat sie gelesen.
+let gelesenWache = null;
+function achteAufsEnde(karte, textende, rolle) {
+  gelesenWache?.disconnect();
+  gelesenWache = new IntersectionObserver((eintraege) => {
+    if (!eintraege.some((eintrag) => eintrag.isIntersecting)) return;
+    gelesenWache.disconnect();
+    if (!datenZu(karte.id).erklaerungGelesen) merkeZurKarte(karte.id, { erklaerungGelesen: Date.now() });
+    legeWiederholungenAn(karte);
+    // Der große Rand oben zählt auch, wenn man schnell über das Ende hinausscrollt.
+  }, { root: rolle, rootMargin: '99999px 0px 0px 0px' });
+  gelesenWache.observe(textende);
+}
+
+function zeichneInhalt(karte, texte, rolle) {
+  const text = baue('div', { class: 'lese-text', lang: texte.sprache }, ...texte.explanation.blocks.map(baueBlock));
+  const textende = baue('div', { class: 'textende' });
+  const stellen = baue('section', { class: 'lese-teil', 'data-stellenliste': '' });
+
+  rolle.replaceChildren(
+    baue('div', { class: 'bild' }, motivFuer(karte, 'YMid')),
+    baue('article', { class: 'lese-spalte' },
+      baue('p', { class: 'lese-art' }, `${karte.topic} · ${texte.typeLabel}`),
+      baue('h1', { lang: texte.titelSprache }, texte.titel),
+      texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
+      baue('p', { class: 'leise' }, karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
+      text, textende,
+      texte.terms.length > 0 && baue('ul', { class: 'begriffe', lang: texte.sprache, 'aria-label': 'Begriffe' }, ...texte.terms.map((begriff) => baue('li', {}, begriff))),
+      karte.source && baue('section', { class: 'lese-teil original-kasten' },
+        baue('h2', {}, 'Neugierig aufs Original?'),
+        baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
+        baueOriginalLink(karte, 'gross voll'),
+        baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
+      stellen,
+      baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
+      texte.quiz.length > 0 && baueCheck(karte, texte)));
+
+  zeigeMarkierungen(karte, texte, rolle);
+  achteAufsEnde(karte, textende, rolle);
+}
+
+// data-block/data-punkt: hier lässt sich markieren. data-abschnitt: Stelle beim Sprachwechsel.
+function baueBlock(block, nr) {
+  const absatz = (name, roh, punkt) => {
+    const element = baue(name, { 'data-block': nr, ...(punkt === undefined ? {} : { 'data-punkt': punkt }) });
+    element.roh = roh;
+    return element;
+  };
+  const element = {
+    h: () => baue('h2', {}, block.text),
+    p: () => absatz('p', block.text),
+    ul: () => baue('ul', {}, ...block.items.map((text, i) => absatz('li', text, i))),
+    ol: () => baue('ol', {}, ...block.items.map((text, i) => absatz('li', text, i))),
+    easy: () => baue('aside', { class: 'einfach' }, baue('h3', { lang: 'de' }, 'Einfach erklärt'), absatz('p', block.text)),
+    check: () => baue('aside', { class: 'einordnung' }, baue('h3', {}, block.label), absatz('p', block.text)),
+  }[block.t]();
+  element.dataset.abschnitt = nr;
+  return element;
+}
+
+function zeigeMarkierungen(karte, texte, rolle) {
+  const alle = markierungenZu(karte.id);
+  for (const element of rolle.querySelectorAll('[data-block]')) {
+    const { block, punkt } = element.dataset;
+    fuelleText(element, element.roh, alle.filter((stelle) =>
+      stelle.sprache === texte.sprache && stelle.block === Number(block) && String(stelle.punkt ?? '') === (punkt ?? '')));
+  }
+  const liste = rolle.querySelector('[data-stellenliste]');
+  liste.hidden = alle.length === 0;
+  liste.replaceChildren(
+    baue('h2', {}, 'Deine Stellen'),
+    ...alle.map((stelle) => baueStelle(stelle, () => oeffneStelle(stelle.id, karte, rolle))));
+}
+
+// Eine Lieblingsstelle als Zitat. Antippen öffnet Notiz und Löschen.
+export function baueStelle(stelle, klick) {
+  return baue('button', { type: 'button', class: 'stelle', klick },
+    baue('q', { lang: stelle.sprache }, stelle.text), stelle.notiz && baue('span', { class: 'leise' }, stelle.notiz));
+}
+
+function oeffneStelle(id, karte, rolle) {
+  const neuZeichnen = () => rolle.isConnected && zeigeMarkierungen(karte, texteVon(karte), rolle);
+  bearbeiteStelle(markierungenZu(karte.id).find((stelle) => stelle.id === id), neuZeichnen);
+}
+
+export function bearbeiteStelle(stelle, danach) {
+  const feld = baue('textarea', { class: 'notizfeld', rows: '3', 'aria-label': 'Notiz zur Stelle', placeholder: 'Warum gefällt dir das?' });
+  feld.value = stelle.notiz ?? '';
+  let geloescht = false;
+  feld.addEventListener('input', () => aendereMarkierung(stelle.id, { notiz: feld.value }));
+  const schliesse = oeffneBlatt({
+    titel: 'Deine Stelle',
+    inhalt: [
+      baue('blockquote', { lang: stelle.sprache }, stelle.text),
+      feld,
+      baue('button', { type: 'button', class: 'gross voll', klick: () => schliesse() }, 'Fertig'),
+      baue('button', { type: 'button', class: 'textknopf', klick: () => { geloescht = true; schliesse(); } }, 'Markierung entfernen'),
+    ],
+    beimSchliessen: async () => {
+      if (geloescht) await entferneMarkierung(stelle.id);
+      danach();
+    },
+  });
+}
+
+function starteMarkieren(karte, rolle, knopf, signal) {
+  let auswahl = null;
+  let uhr;
+  document.addEventListener('selectionchange', () => {
+    const neu = getSelection();
+    const text = rolle.querySelector('.lese-text');
+    clearTimeout(uhr);
+    if (neu.rangeCount && !neu.isCollapsed && neu.toString().trim() && neu.getRangeAt(0).intersectsNode(text)) {
+      auswahl = neu.getRangeAt(0).cloneRange();
+      knopf.hidden = false;
+    } else {
+      // Kurz warten: Auf dem iPhone verschwindet die Auswahl, bevor der Knopf den Tipp bekommt.
+      uhr = setTimeout(() => (knopf.hidden = true), 300);
+    }
+  }, { signal });
+  knopf.addEventListener('pointerdown', (ereignis) => ereignis.preventDefault());
+  knopf.addEventListener('click', async () => {
+    if (!auswahl) return;
+    const texte = texteVon(karte);
+    const anzahl = await markiere(karte.id, texte.sprache, auswahl, rolle.querySelectorAll('[data-block]'));
+    auswahl = null;
+    getSelection().removeAllRanges();
+    knopf.hidden = true;
+    zeigeMarkierungen(karte, texte, rolle);
+    melde(anzahl > 0 ? 'Markiert' : 'Überschriften lassen sich nicht markieren.');
+  });
+  rolle.addEventListener('click', (ereignis) => {
+    const treffer = ereignis.target.closest('mark');
+    if (treffer && getSelection().isCollapsed) oeffneStelle(treffer.dataset.stelle, karte, rolle);
+  });
+}
+
+// Freiwillig und eingeklappt, damit es niemanden drängt.
+function baueCheck(karte, texte) {
+  return baue('details', { class: 'lese-teil check' },
+    baue('summary', {}, 'Kurz checken?'),
+    ...texte.quiz.map((frage, nr) => {
+      const antwort = baue('p', { class: 'leise', role: 'status' });
+      const knoepfe = frage.options.map((option, i) => baue('button', { type: 'button', class: 'antwort', klick: () => {
+        const richtig = i === frage.answer;
+        knoepfe.forEach((knopf) => (knopf.disabled = true));
+        knoepfe[frage.answer].classList.add('richtig');
+        if (!richtig) {
+          knoepfe[i].classList.add('daneben');
+          legeQuizfrageAn(karte, nr);
+        }
+        antwort.textContent = richtig ? 'Genau.' : 'Knapp daneben, die richtige Antwort ist markiert.';
+      } }, option));
+      return baue('div', { class: 'quizfrage', lang: texte.sprache }, baue('p', {}, frage.q), ...knoepfe, antwort);
+    }));
+}

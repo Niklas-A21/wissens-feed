@@ -27,6 +27,13 @@ export async function ladeKartenVonDerSeite() {
   return ergebnisse.flatMap((ergebnis, i) => ergebnis.fehler.map((text) => `${dateien[i]}: ${text}`));
 }
 
+// Für den Import von Hand. Gibt { karten, fehler } zurück.
+export async function uebernimmDatei(daten) {
+  const ergebnis = pruefeDatei(daten);
+  await speichere('karten', ergebnis.karten);
+  return ergebnis;
+}
+
 async function ladeDatei(name) {
   try {
     return pruefeDatei(await holeJson(name));

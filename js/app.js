@@ -1,25 +1,36 @@
 // Startpunkt der App: ruft die einzelnen Module auf.
-import { starteFeed } from './feed.js';
+import { ladeEinstellungen } from './einstellungen.js';
+import { starteFeed, uebernimmNeueKarten } from './feed.js';
+import { starteGesammelt } from './gesammelt.js';
 import { alleKarten, ladeKartenVonDerSeite } from './karten.js';
-import { zeigeKartenstand } from './mehr.js';
+import { ladeMarkierungen } from './markierungen.js';
+import { starteMehr, zeigeLadeprobleme } from './mehr.js';
 import { starteNavigation, zeigeBereich } from './navigation.js';
 import { ladeNutzerdaten } from './nutzerdaten.js';
+import { starteOfflineBetrieb } from './offline.js';
+import { frageNachOffenemOriginal } from './original.js';
 import { bitteUmDauerhaftenSpeicher } from './speicher.js';
-import { zeigeThemenliste } from './themen.js';
+import { ladeWiederholungen } from './wiederholungen.js';
+import { starteWissen } from './wissen.js';
 
+starteOfflineBetrieb();
 starteNavigation();
-zeigeThemenliste(document.querySelector('#themenliste'));
+starteWissen();
+starteGesammelt();
+starteMehr();
 zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await ladeNutzerdaten();
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeMarkierungen(), ladeWiederholungen()]);
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;
   await starteFeed();
-  zeigeKartenstand(await alleKarten(), await neueKarten);
+  frageNachOffenemOriginal(await alleKarten());
+  zeigeLadeprobleme(await neueKarten);
+  await uebernimmNeueKarten();
 } catch (fehler) {
   console.error(fehler);
-  zeigeKartenstand([], ['Der Speicher auf diesem Gerät ist gerade nicht verfügbar.']);
+  zeigeLadeprobleme(['Der Speicher auf diesem Gerät ist gerade nicht verfügbar.']);
 }

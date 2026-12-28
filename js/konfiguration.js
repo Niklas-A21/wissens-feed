@@ -1,28 +1,52 @@
 // Alles, was man ohne Programmierkenntnisse anpassen können soll.
 
-// Thema → Farbe. Weiße Schrift muss darauf gut lesbar sein, also keine hellen Töne.
-export const THEMENFARBEN = {
-  Psychologie: '#5b3fd6',
-  Sprache: '#0f7a66',
-  Gesellschaft: '#c2410c',
-  Philosophie: '#1f2f6b',
-  Wissenschaft: '#1c69b8',
-  Geschichte: '#7a4a2b',
+// Farben und Bilder pro Thema.
+//   farbe:  Hauptfarbe. Weiße Schrift muss darauf gut lesbar sein.
+//   tief:   dunkle Töne für den Bildhintergrund, pro Karte wird einer ausgewählt.
+//   akzent, hell: Farben der Formen im Bild.
+//   motive: passende Bilder aus js/motive.js, falls die Karte selbst keins nennt.
+export const THEMEN = {
+  Psychologie: { farbe: '#5b3fd6', tief: ['#2a1a78', '#571a5e'], akzent: '#ff8a5c', hell: '#d3c8ff', motive: ['schichten', 'auge', 'umlauf'] },
+  Sprache: { farbe: '#0f7a66', tief: ['#06423b', '#0b3b5a'], akzent: '#ffd15c', hell: '#b4ead9', motive: ['sprechblasen', 'worte'] },
+  Gesellschaft: { farbe: '#c2410c', tief: ['#661d0c', '#66143a'], akzent: '#ffc247', hell: '#ffd9c2', motive: ['menge', 'auge', 'sprechblasen'] },
+  Philosophie: { farbe: '#1f2f6b', tief: ['#0d1640', '#33184f'], akzent: '#f4c653', hell: '#c0ccff', motive: ['treppe', 'schichten', 'umlauf'] },
+  Wissenschaft: { farbe: '#1c69b8', tief: ['#0a305c', '#221c6b'], akzent: '#ff7a63', hell: '#bfe3ff', motive: ['umlauf', 'formen'] },
+  Geschichte: { farbe: '#7a4a2b', tief: ['#3a2011', '#39401d'], akzent: '#f2b750', hell: '#f3dfc6', motive: ['bogen', 'treppe'] },
 };
 
 // Für Themen, die oben noch nicht stehen.
-export const STANDARDFARBE = '#4a4f57';
-
-// So viele Karten hat eine Runde. Danach kommt „Fertig für jetzt“.
-export const RUNDENGROESSE = 8;
+export const STANDARDTHEMA = { farbe: '#4a4f57', tief: ['#22262c', '#1f3038'], akzent: '#f2a65e', hell: '#dbe0e8', motive: ['formen', 'schichten', 'umlauf'] };
 
 // Nach wie vielen Tagen taucht eine Karte frühestens wieder auf?
 export const WIEDER_NACH_TAGEN = {
   mehr: 1, // „Mehr davon“ gedrückt
   gewischt: 2, // nur weitergewischt
+  spaeter: 4, // für später aufgehoben
   umgedreht: 5, // Klappentext angesehen, sonst nichts
   weniger: 90, // „Weniger davon“ gedrückt
 };
 
 // Ohne Reaktion verdoppelt sich der Abstand jedes Mal, aber höchstens bis hierhin.
 export const HOECHSTENS_TAGE = 30;
+
+// Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
+export const UEBERRASCHUNG_JEDE = 3;
+
+// Abstände in Tagen für „Weißt du noch?“ (Leitner-Prinzip).
+export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
+
+// Nach so vielen Tagen erinnert die App leise an ein Backup.
+export const BACKUP_NACH_TAGEN = 21;
+
+// So viel zählt es fürs Interessenprofil, was du mit einer Karte machst.
+export const PUNKTE = {
+  umgedreht: 1,
+  originalGeoeffnet: 2,
+  spaeter: 2,
+  erklaerungGelesen: 3,
+  notiz: 3,
+  markierung: 3,
+  originalGelesen: 4,
+  mehr: 4,
+  weniger: -4,
+};
