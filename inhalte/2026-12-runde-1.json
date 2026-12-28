@@ -1,0 +1,379 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "cards": [
+    {
+      "id": "2026-12-reiz-des-potenzials",
+      "kind": "artikel",
+      "created": "2026-12-22",
+      "topic": "Psychologie",
+      "subtopic": "Selbstentwicklung",
+      "type": "essay",
+      "typeLabel": "Persönlicher Essay",
+      "title": "Der Reiz des Potenzials",
+      "source": {
+        "title": "The Pleasure Of Potential: The Seduction Of Everything You Could Become",
+        "publication": "The Forbidden Files",
+        "platform": "Substack",
+        "url": "https://ixcarus.substack.com/p/the-pleasure-of-potential-the-seduction",
+        "minutes": 12,
+        "paywall": false
+      },
+      "bullets": [
+        "Warum sich Pläne oft besser anfühlen als Anfangen",
+        "Forschung: Wir mögen „könnte großartig werden“ oft lieber als „ist schon gut“",
+        "Wie man vom Ausmalen ins Machen kommt"
+      ],
+      "blurb": "Ein Text für alle mit vielen Interessen, die mehr planen als anfangen. Er fragt, warum die Vorstellung davon, wer wir werden könnten, so angenehm ist, und warum genau diese Freude uns oft vom Loslegen abhält. Mit Studien aus der Psychologie, Gedanken von Kierkegaard und Aristoteles und einem praktischen Ansatz zum Schluss.",
+      "explanation": {
+        "minutes": 4,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Das Grundproblem"
+          },
+          {
+            "t": "p",
+            "text": "Solange etwas nur möglich ist, kann es nicht schiefgehen. Die Version von dir, die irgendwann Gitarre spielt, ein Buch schreibt oder fließend Spanisch spricht, ist perfekt, weil sie nie auf die Probe gestellt wurde. Sobald du anfängst, triffst du auf die echte Welt: Fehler, Grenzen, Langeweile. Genau deshalb bleibt man gern beim Planen."
+          },
+          {
+            "t": "h",
+            "text": "Drei Gründe, warum Potenzial verführt"
+          },
+          {
+            "t": "ol",
+            "items": [
+              "**Vorfreude ist eine echte Belohnung.** Die Psychologie spricht von antizipatorischem Nutzen: Schon das Ausmalen einer schönen Zukunft fühlt sich gut an. Pläne schmieden, Tutorials schauen oder Ausrüstung vergleichen gibt deshalb das Gefühl, produktiv zu sein, obwohl der eigentliche Schritt fehlt.",
+              "**Was nie getestet wird, kann nicht scheitern.** Wer nicht anfängt, muss nie herausfinden, dass er noch nicht so gut ist, wie er hofft. Verwandt ist das Self-Handicapping: Man strengt sich unbewusst nicht voll an, damit ein Misserfolg an den Umständen liegen kann statt an einem selbst.",
+              "**Wir überschätzen Potenzial allgemein.** Tormala, Jia und Norton zeigten 2012 in Experimenten, dass Menschen jemanden mit Potenzial oft attraktiver finden als jemanden mit gleich guter, schon bewiesener Leistung. Bei uns selbst sind wir besonders großzügig: Uns messen wir an unserer besten Möglichkeit, andere an dem, was sie tatsächlich tun."
+            ]
+          },
+          {
+            "t": "easy",
+            "text": "Die Vorstellung „Ich könnte richtig gut Gitarre spielen“ ist angenehm. Die ersten drei Wochen mit wunden Fingern und schiefen Akkorden sind es nicht. Das Gehirn wählt lieber die angenehme Version und nennt das „Ich fange bald an“."
+          },
+          {
+            "t": "h",
+            "text": "Was Philosophen dazu sagen"
+          },
+          {
+            "t": "p",
+            "text": "Aristoteles unterschied zwischen Möglichkeit und Wirklichkeit: Ein Samen ist der Möglichkeit nach ein Baum, aber erst das Wachsen macht ihn zu einem. Kierkegaard beschrieb, dass ein Mensch, der sich alles offenhält und nie wählt, niemand Bestimmtes wird. Jede echte Entscheidung schließt andere Türen, und das ist unangenehm. Die Angst davor nannte er den „Schwindel der Freiheit“."
+          },
+          {
+            "t": "h",
+            "text": "Was hilft"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**Den Weg vorstellen, nicht das Ziel.** Nicht die Bühne, sondern das tägliche Üben. Das bereitet besser auf das Handeln vor.",
+              "**Mentales Kontrastieren (WOOP).** Die Psychologin Gabriele Oettingen empfiehlt vier Schritte: Wunsch, bestes Ergebnis, das innere Hindernis, dann ein Plan. Etwa: „Wenn ich nach der Uni heimkomme, übe ich 15 Minuten, bevor ich zum Handy greife.“ Solche Wenn-dann-Pläne erhöhen nachweislich, dass man etwas wirklich tut.",
+              "**Anfangen, um herauszufinden.** Manche Möglichkeiten entstehen erst beim Machen. Was dir liegt und was dir Spaß macht, merkst du nicht beim Planen, sondern beim Tun."
+            ]
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Persönlicher Essay, kein Fachartikel. Die genannten Studien gibt es. Einzelne Befunde sind in der Forschung aber weniger eindeutig, als ein Essay sie erzählen kann."
+          }
+        ]
+      },
+      "terms": [
+        "Antizipatorischer Nutzen",
+        "Self-Handicapping",
+        "Mentales Kontrastieren",
+        "Wenn-dann-Plan"
+      ],
+      "quiz": [
+        {
+          "q": "Was beschreibt Self-Handicapping?",
+          "options": [
+            "Sich nicht voll anstrengen, damit Scheitern an den Umständen liegen kann",
+            "Sich zu viele Ziele gleichzeitig vornehmen",
+            "Eigene Erfolge kleinreden"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was gehört beim mentalen Kontrastieren dazu?",
+          "options": [
+            "Sich das Ziel möglichst oft und lebhaft vorstellen",
+            "Das innere Hindernis benennen und einen Wenn-dann-Plan machen",
+            "Ziele aufschreiben und sichtbar aufhängen"
+          ],
+          "answer": 1
+        }
+      ],
+      "review": [
+        {
+          "q": "Was steckt hinter „Self-Handicapping“?",
+          "a": "Man strengt sich, oft unbewusst, nicht voll an. Geht es schief, kann man es auf die Umstände schieben statt auf die eigenen Fähigkeiten. So schützt man sein Selbstbild."
+        },
+        {
+          "q": "Warum fühlt sich Planen oft so gut an?",
+          "a": "Weil schon die Vorstellung einer schönen Zukunft belohnt (antizipatorischer Nutzen) und weil Ungetestetes nicht scheitern kann."
+        }
+      ],
+      "related": [
+        "2026-12-wissen-und-worte"
+      ],
+      "flags": []
+    },
+    {
+      "id": "2026-12-wissen-und-worte",
+      "kind": "artikel",
+      "created": "2026-12-22",
+      "topic": "Sprache",
+      "subtopic": "Lernen",
+      "type": "ratgeber",
+      "typeLabel": "Ratgeber-Essay",
+      "title": "Warum Wissen nicht automatisch zu guten Worten wird",
+      "source": {
+        "title": "why you sound dumber than you are",
+        "publication": "The Meta Brain",
+        "platform": "Substack",
+        "url": "https://eraysona.substack.com/p/how-to-say-exactly-what-you-think",
+        "minutes": 22,
+        "paywall": false
+      },
+      "bullets": [
+        "Wörter kennen ist nicht dasselbe wie Wörter benutzen",
+        "Füllwörter zeigen, wo ein Gedanke noch unscharf ist",
+        "Übungen, die den aktiven Wortschatz trainieren"
+      ],
+      "blurb": "Du weißt die Antwort, aber beim Sprechen kommt sie wackelig raus? Der Text argumentiert, dass das selten an fehlender Intelligenz liegt, sondern daran, wie schnell man die passenden Wörter abrufen kann. Und dass sich genau das trainieren lässt. Mit vielen Studien, Vorher-nachher-Sätzen und konkreten Übungen.",
+      "explanation": {
+        "minutes": 4,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Passiver und aktiver Wortschatz"
+          },
+          {
+            "t": "p",
+            "text": "Jeder Mensch hat zwei Wortschätze: einen passiven mit allen Wörtern, die er versteht, und einen aktiven mit denen, die er selbst benutzt. Der passive ist um ein Vielfaches größer. Lesen füllt vor allem den passiven. In den aktiven kommt ein Wort erst, wenn du es selbst abrufst und verwendest. Deshalb kann man belesen sein und trotzdem beim Sprechen nach Worten suchen."
+          },
+          {
+            "t": "h",
+            "text": "Warum Abrufen so gut wirkt"
+          },
+          {
+            "t": "p",
+            "text": "Zwei gut belegte Effekte aus der Lernforschung stecken dahinter:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**Retrieval Practice:** Roediger und Karpicke zeigten 2006, dass Stoff, den man aktiv aus dem Gedächtnis holt, langfristig besser hängen bleibt als Stoff, den man nochmal liest.",
+              "**Generation Effect:** Was man selbst erzeugt, etwa ein Wort erraten oder einen eigenen Satz bilden, merkt man sich besser als Vorgegebenes (Slamecka und Graf, 1978)."
+            ]
+          },
+          {
+            "t": "p",
+            "text": "Das gilt für Wörter genauso wie für Uni-Stoff."
+          },
+          {
+            "t": "h",
+            "text": "Füllwörter als Warnsignal"
+          },
+          {
+            "t": "p",
+            "text": "Wörter wie „irgendwie“, „halt“ oder „so Sachen“ markieren oft eine Lücke: Das treffende Wort, Beispiel oder die genaue Ursache fehlt gerade. Ganz verteufeln muss man sie aber nicht. Ein „äh“ zeigt Zuhörern zum Beispiel eine kurze Denkpause an. Das Ziel ist nicht null Füllwörter, sondern weniger Unschärfe."
+          },
+          {
+            "t": "easy",
+            "text": "Vorher: „Das ist halt irgendwie so ein Ding mit dem Gehirn und Lernen.“ Nachher: „Wer Wissen abruft, statt es nochmal zu lesen, behält es länger.“ Der zweite Satz ist kürzer, konkreter und passt in einen Atemzug."
+          },
+          {
+            "t": "h",
+            "text": "Übungen"
+          },
+          {
+            "t": "ol",
+            "items": [
+              "**Erst abrufen, dann nachschauen:** Bevor du ein Wort nachschlägst, rate die Bedeutung.",
+              "**Neues Wort sofort benutzen:** in einem Satz über deinen eigenen Tag.",
+              "**Ein-Atemzug-Test:** Kannst du einen Gedanken in einem Atemzug sagen? Wenn nicht, ist er noch nicht ganz klar.",
+              "**Franklin-Methode:** Benjamin Franklin zerlegte gute Texte in Stichpunkte, schrieb sie später daraus neu und verglich mit dem Original.",
+              "**Gefühle genau benennen:** statt „gestresst“ lieber „überfordert“, „nervös“ oder „enttäuscht“. Forschung zum sogenannten Affect Labeling deutet darauf hin, dass genaues Benennen beruhigt."
+            ]
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Die Kernidee, also Abrufen und selbst Formulieren, ist gut belegt. Vorsicht beim Dual-n-back-Training, das der Text als große Hilfe nennt: Übersichtsstudien finden kaum Effekte, die über die trainierte Aufgabe hinausgehen. Und „präzise“ heißt nicht „kompliziert“: Laut Oppenheimer (2006) wirken unnötig komplizierte Wörter sogar weniger intelligent."
+          }
+        ]
+      },
+      "terms": [
+        "Aktiver und passiver Wortschatz",
+        "Retrieval Practice",
+        "Generation Effect",
+        "Affect Labeling"
+      ],
+      "quiz": [
+        {
+          "q": "Was trainiert den aktiven Wortschatz am meisten?",
+          "options": [
+            "Möglichst viel lesen",
+            "Wörter selbst abrufen und in eigenen Sätzen benutzen",
+            "Wortlisten mehrmals durchlesen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was fand Oppenheimer (2006) heraus?",
+          "options": [
+            "Fremdwörter wirken kompetenter",
+            "Lange Sätze bleiben besser im Gedächtnis",
+            "Unnötig komplizierte Wörter wirken weniger intelligent"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was ist der Unterschied zwischen passivem und aktivem Wortschatz?",
+          "a": "Passiv: Wörter, die man versteht. Aktiv: Wörter, die man selbst benutzt. Ins Aktive kommt ein Wort erst durch eigenes Abrufen und Verwenden."
+        },
+        {
+          "q": "Was besagt Retrieval Practice?",
+          "a": "Aktives Abrufen aus dem Gedächtnis festigt Wissen langfristig besser als erneutes Lesen."
+        }
+      ],
+      "related": [
+        "2026-12-reiz-des-potenzials"
+      ],
+      "flags": []
+    },
+    {
+      "id": "2026-12-niemand-will-denken",
+      "kind": "artikel",
+      "created": "2026-12-22",
+      "topic": "Gesellschaft",
+      "subtopic": "Medien",
+      "type": "meinung",
+      "typeLabel": "Meinungsessay, kapitalismuskritisch",
+      "title": "Niemand will mehr denken?",
+      "source": {
+        "title": "Nobody Wants to Think Anymore",
+        "publication": "notes from underground",
+        "platform": "Substack",
+        "url": "https://notesfromundergroundd.substack.com/p/our-brains-are-gone",
+        "minutes": 17,
+        "paywall": false
+      },
+      "bullets": [
+        "These: Gedankenlosigkeit als Systemproblem, nicht als persönliches",
+        "Aufmerksamkeit als Ware, Politik als Spektakel",
+        "KI und das Auslagern des Denkens"
+      ],
+      "blurb": "Ein bewusst zugespitzter Essay aus marxistischer Sicht. Er argumentiert, dass passives Konsumieren kein Charakterfehler einzelner ist, sondern von einem profitorientierten System gefördert wird: über Plattformen, Medien und den Glauben, dass Technik alles löst. Anregend, aber einseitig und mit einigen unbelegten Zahlen.",
+      "explanation": {
+        "minutes": 5,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Die Kernthese"
+          },
+          {
+            "t": "p",
+            "text": "Der Essay dreht die übliche Kritik um: Nicht wir sind faul geworden, sondern das System belohnt Nicht-Denken. Das zeigt er an drei Bereichen: Konsum und Unterhaltung, Politik und Medien, Technik und KI."
+          },
+          {
+            "t": "h",
+            "text": "Aufmerksamkeit als Ware"
+          },
+          {
+            "t": "p",
+            "text": "Dieser Teil steht auf festem Boden. Viele Plattformen verdienen ihr Geld mit Werbung, also letztlich mit deiner Zeit und Aufmerksamkeit. Die Idee einer Aufmerksamkeitsökonomie geht auf den Ökonomen Herbert Simon zurück: Wo es sehr viel Information gibt, wird Aufmerksamkeit knapp und damit wertvoll. Feeds, die auf möglichst lange Verweildauer optimiert sind, folgen direkt aus diesem Geschäftsmodell."
+          },
+          {
+            "t": "h",
+            "text": "Huxley statt Orwell"
+          },
+          {
+            "t": "p",
+            "text": "Der Gedanke ist älter als der Essay. Der Medienkritiker Neil Postman schrieb 1985 in „Wir amüsieren uns zu Tode“, dass die größere Gefahr nicht Überwachung und Unterdrückung sei wie bei Orwell, sondern Ablenkung durch Unterhaltung wie in Huxleys „Schöne neue Welt“. Der Essay führt diese Linie bis zu Streaming und TikTok weiter."
+          },
+          {
+            "t": "h",
+            "text": "Politik als Spektakel"
+          },
+          {
+            "t": "p",
+            "text": "Hier wird es vor allem Meinung. Die Position des Essays: Politik und Medien setzen auf Empörung und schnelle Meinungen, und selbst betonte Neutralität („beide Seiten sind extrem“) sei eine Form, nicht nachzudenken. Kritiker würden einwenden, dass Ausgewogenheit oft gerade das Ergebnis von Nachdenken ist und dass sich nicht jeder politische Konflikt auf ein Klassenschema zurückführen lässt."
+          },
+          {
+            "t": "h",
+            "text": "Denken auslagern"
+          },
+          {
+            "t": "p",
+            "text": "Die Forschung spricht von Cognitive Offloading: Wir lagern Gedächtnis und Denkarbeit an Werkzeuge aus, an Notizen, Navi, Suchmaschine oder KI. Das ist oft sinnvoll, kann aber dazu führen, dass wir selbst weniger behalten. Der Essay verweist auf eine MIT-Studie, in der Personen, die Aufsätze mit ChatGPT schrieben, im EEG schwächere Vernetzung im Gehirn zeigten. Wichtig dazu: Die Studie war klein (54 Teilnehmende), erschien zunächst als Preprint, und Fachleute warnen davor, zu viel hineinzulesen."
+          },
+          {
+            "t": "easy",
+            "text": "Wer immer mit Navi fährt, kommt zuverlässig an, kennt sich in der eigenen Stadt aber oft schlechter aus. Werkzeuge nehmen uns Arbeit ab, und manchmal genau die, durch die wir etwas gelernt hätten."
+          },
+          {
+            "t": "h",
+            "text": "Die Gegenposition"
+          },
+          {
+            "t": "p",
+            "text": "Die Kommunikationswissenschaft kennt eine wichtige Gegenstimme: Der Uses-and-Gratifications-Ansatz sieht Menschen nicht als passive Opfer von Medien, sondern als Nutzer, die Medien gezielt für Bedürfnisse einsetzen, etwa Entspannung, Flucht aus dem Alltag oder Kontakt. Andere betonen die eigene Verantwortung oder sehen in Technik vor allem Chancen. Außerdem sind einige Zahlen im Essay unbelegt oder stark vereinfacht, etwa dass der Durchschnittsmensch weniger als ein Buch pro Jahr lese. Umfragen, zum Beispiel von Pew in den USA, kommen im Mittel auf mehrere Bücher."
+          },
+          {
+            "t": "check",
+            "label": "Was nehme ich mit?",
+            "text": "Unabhängig davon, wie man die politische Deutung findet: Die Frage „Wann denke ich selbst, und wann lasse ich denken?“ lohnt sich. Eine einfache Faustregel ist, erst selbst nachzudenken und dann das Werkzeug zu fragen."
+          }
+        ]
+      },
+      "terms": [
+        "Aufmerksamkeitsökonomie",
+        "Cognitive Offloading",
+        "Uses and Gratifications",
+        "Tech-Solutionismus"
+      ],
+      "quiz": [
+        {
+          "q": "Wessen Zukunftsbild hielt Neil Postman für die treffendere Warnung?",
+          "options": [
+            "Aldous Huxley, Ablenkung durch Unterhaltung",
+            "George Orwell, Überwachung und Zwang",
+            "Karl Marx, Ausbeutung der Arbeit"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was ist bei der MIT-Studie zu ChatGPT wichtig zu wissen?",
+          "options": [
+            "Sie beweist, dass ChatGPT dauerhaft dümmer macht",
+            "Sie ist klein und vorläufig, Fachleute warnen vor Überinterpretation",
+            "Sie wurde mit mehreren Tausend Schülern durchgeführt"
+          ],
+          "answer": 1
+        }
+      ],
+      "review": [
+        {
+          "q": "Was bedeutet Cognitive Offloading?",
+          "a": "Gedächtnis- und Denkarbeit an Werkzeuge auslagern, etwa an Notizen, Navi oder KI. Praktisch, kann aber dazu führen, dass man selbst weniger behält."
+        },
+        {
+          "q": "Was sagt der Uses-and-Gratifications-Ansatz?",
+          "a": "Menschen nutzen Medien aktiv und gezielt für eigene Bedürfnisse, statt ihnen nur passiv ausgeliefert zu sein."
+        }
+      ],
+      "related": [
+        "2026-12-reiz-des-potenzials"
+      ],
+      "flags": [
+        "einseitig"
+      ]
+    }
+  ]
+}

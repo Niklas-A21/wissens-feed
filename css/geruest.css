@@ -34,6 +34,11 @@ body {
 .platzhalter-karte p { margin: 0; font-weight: 500; }
 .platzhalter-karte h1 { font-size: 46px; max-width: 11ch; margin: 0; }
 
+.bereich p { margin: 0; }
+
+.probleme { margin: 0; padding: 0; list-style: none; font-size: 15px; }
+.probleme li { margin-top: 10px; padding-left: 12px; border-left: 3px solid #c2410c; overflow-wrap: anywhere; }
+
 .themenliste { list-style: none; margin: 0; padding: 0; }
 .themenliste li {
   display: flex;
