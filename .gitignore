@@ -6,3 +6,6 @@
 
 # Backups enthalten persönliche Notizen.
 *backup*.json
+
+# Persönliche Interessen für die Auswahl neuer Artikel.
+/interessen.md
