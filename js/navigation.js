@@ -18,4 +18,5 @@ export function zeigeBereich(name) {
     else knopf.removeAttribute('aria-current');
   }
   faerbeStatusleiste();
+  document.dispatchEvent(new Event('bereichswechsel')); // Darauf reagiert zum Beispiel der Feed.
 }

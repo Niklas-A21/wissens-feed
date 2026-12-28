@@ -12,3 +12,17 @@ export const THEMENFARBEN = {
 
 // Für Themen, die oben noch nicht stehen.
 export const STANDARDFARBE = '#4a4f57';
+
+// So viele Karten hat eine Runde. Danach kommt „Fertig für jetzt“.
+export const RUNDENGROESSE = 8;
+
+// Nach wie vielen Tagen taucht eine Karte frühestens wieder auf?
+export const WIEDER_NACH_TAGEN = {
+  mehr: 1, // „Mehr davon“ gedrückt
+  gewischt: 2, // nur weitergewischt
+  umgedreht: 5, // Klappentext angesehen, sonst nichts
+  weniger: 90, // „Weniger davon“ gedrückt
+};
+
+// Ohne Reaktion verdoppelt sich der Abstand jedes Mal, aber höchstens bis hierhin.
+export const HOECHSTENS_TAGE = 30;

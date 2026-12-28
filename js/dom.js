@@ -1,0 +1,43 @@
+// Kleine Helfer zum Bauen der Oberfläche.
+
+// Beispiel: baue('p', { class: 'leise' }, 'Hallo')
+// Texte werden immer als reiner Text eingefügt, nie als HTML.
+export function baue(name, eigenschaften = {}, ...kinder) {
+  const element = document.createElement(name);
+  for (const [schluessel, wert] of Object.entries(eigenschaften)) {
+    if (schluessel === 'klick') element.addEventListener('click', wert);
+    else element.setAttribute(schluessel, wert);
+  }
+  element.append(...kinder.filter((kind) => kind != null));
+  return element;
+}
+
+const SYMBOLE = {
+  drehen: 'M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5',
+  mehr: 'M12 5v14M5 12h14',
+  weniger: 'M5 12h14',
+  merken: 'M7 4h10a1.5 1.5 0 0 1 1.5 1.5V20L12 15.5 5.5 20V5.5A1.5 1.5 0 0 1 7 4z',
+  notiz: 'M14.5 5.5l4 4M4 20l1-4.5L16 4.5a1.4 1.4 0 0 1 2 0l1.5 1.5a1.4 1.4 0 0 1 0 2L8.5 19z',
+  extern: 'M8 16 18 6M10 6h8v8',
+};
+
+export function symbol(name) {
+  const svg = document.createElementNS('http://www.w3.org/2000/svg', 'svg');
+  svg.setAttribute('viewBox', '0 0 24 24');
+  svg.setAttribute('aria-hidden', 'true');
+  svg.setAttribute('class', 'symbol');
+  const pfad = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+  pfad.setAttribute('d', SYMBOLE[name]);
+  svg.append(pfad);
+  return svg;
+}
+
+// Kurze Meldung am unteren Rand, verschwindet von selbst.
+let uhr;
+export function melde(text) {
+  const meldung = document.querySelector('#meldung');
+  meldung.textContent = text;
+  meldung.classList.add('sichtbar');
+  clearTimeout(uhr);
+  uhr = setTimeout(() => meldung.classList.remove('sichtbar'), 2200);
+}

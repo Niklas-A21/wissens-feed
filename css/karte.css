@@ -1,0 +1,199 @@
+/* Der Feed und seine Vollbild-Karten. */
+
+.feed {
+  /* Ganze Pixel, sonst blitzt am Rand ein Haarstrich der Nachbarkarte durch. */
+  height: round(down, 100%, 1px);
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+  scroll-snap-type: y mandatory;
+  scrollbar-width: none;
+}
+.feed::-webkit-scrollbar { display: none; }
+
+/* Ein Platz im Feed ist genau einen Bildschirm hoch. */
+.platz {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  scroll-snap-align: start;
+  scroll-snap-stop: always; /* Pro Wisch nur eine Karte weiter. */
+  perspective: 1600px;
+  background: color-mix(in oklab, var(--thema), black 45%); /* Sichtbar nur während des Drehens. */
+}
+
+.dreher {
+  height: 100%;
+  cursor: pointer;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.45, 0.05, 0.3, 1);
+}
+.dreher.umgedreht { transform: rotateY(180deg); }
+
+.seite {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  padding: calc(var(--rand-oben) + 22px) 26px 12px;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  -webkit-user-select: none;
+  user-select: none;
+}
+.vorne { background: var(--thema); color: #fff; }
+.hinten {
+  transform: rotateY(180deg);
+  background: var(--papier);
+  border-top: 8px solid var(--thema);
+  padding-top: calc(var(--rand-oben) + 14px);
+}
+
+.seite p, .seite ul { margin: 0; padding: 0; list-style: none; }
+
+.kopf { display: flex; justify-content: space-between; align-items: center; gap: 16px; font-size: 15px; }
+.kopf p:last-child { flex: none; }
+
+.karte-text { flex: 1; min-height: 0; display: flex; flex-direction: column; overflow: hidden; }
+.karte-text.scrollt { overflow-y: auto; }
+
+/* Vorderseite. --groesse verkleinert Schrift bei langen Texten, siehe passeSchriftAn(). */
+.vorne .art { margin-top: auto; padding-top: 24px; font-size: 15px; }
+.vorne h2 {
+  margin: 8px 0 calc(26px * var(--groesse, 1));
+  font-size: calc(clamp(36px, 11vw, 50px) * var(--groesse, 1));
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+  hyphens: auto;
+}
+.punkte li {
+  padding: calc(12px * var(--groesse, 1)) 0;
+  border-top: 1px solid rgb(255 255 255 / 0.35);
+  font-size: calc(18px * var(--groesse, 1));
+  line-height: 1.38;
+}
+.vorne .chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.chips li { padding: 5px 12px; border-radius: 20px; background: rgb(0 0 0 / 0.2); font-size: 13px; }
+
+/* Rückseite */
+.hinten .kopf { color: var(--leise); }
+.hinten .kopf p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.hinten h2 {
+  margin: auto 0 14px;
+  color: var(--thema-text);
+  font-size: calc(36px * var(--groesse, 1));
+}
+.klappentext {
+  margin-bottom: auto !important;
+  padding-bottom: 16px !important;
+  font-size: calc(19px * var(--groesse, 1));
+  line-height: 1.58;
+}
+.wege { display: grid; gap: 10px; }
+
+/* Knöpfe */
+.gross {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 56px;
+  padding: 0 24px;
+  border: 1.5px solid var(--linie);
+  border-radius: 16px;
+  background: none;
+  color: var(--tinte);
+  font-size: 17px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.gross.voll { border-color: var(--thema); background: var(--thema); color: #fff; }
+
+.fuss { display: flex; justify-content: space-between; align-items: stretch; margin-top: 12px; }
+.klein, .drehhinweis {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-width: 76px;
+  min-height: 58px;
+  padding: 0 4px;
+  border: 0;
+  background: none;
+  font-size: 12px;
+}
+.drehhinweis { font-size: 13px; }
+.hinten .klein { color: var(--leise); }
+.klein .symbol { padding: 3px; border-radius: 50%; }
+.klein[aria-pressed="true"] { font-weight: 600; }
+.vorne .klein[aria-pressed="true"] .symbol { background: #fff; color: var(--thema); }
+.hinten .klein[aria-pressed="true"] { color: var(--thema-text); }
+.hinten .klein[aria-pressed="true"] .symbol { background: var(--thema); color: #fff; }
+
+.nur-symbol {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 48px;
+  height: 48px;
+  margin-right: -12px;
+  border: 0;
+  background: none;
+}
+
+.symbol {
+  width: 26px;
+  height: 26px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.gross .symbol { width: 20px; height: 20px; }
+
+/* „Fertig für jetzt“ und Startseite */
+.ruhe {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 16px;
+  padding: calc(var(--rand-oben) + 24px) 26px 24px;
+  background: var(--papier);
+}
+.ruhe h2 { font-size: 46px; max-width: 9ch; }
+.ruhe p { margin: 0; max-width: 32ch; }
+.ruhe .gross { margin-top: 14px; }
+
+#meldung {
+  position: fixed;
+  left: 50%;
+  bottom: calc(var(--rand-unten) + 150px);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 88vw;
+  padding: 11px 18px;
+  border-radius: 22px;
+  background: var(--tinte);
+  color: var(--papier);
+  font-size: 15px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s;
+}
+#meldung.sichtbar { opacity: 1; }
+
+/* Größere Bildschirme: Text nicht über die ganze Breite ziehen. */
+@media (min-width: 700px) {
+  .seite, .ruhe { padding-left: calc(50% - 300px); padding-right: calc(50% - 300px); }
+}
+
+/* „Bewegung reduzieren“: überblenden statt drehen. */
+@media (prefers-reduced-motion: reduce) {
+  .dreher { transform-style: flat; transition: none; }
+  .dreher.umgedreht, .hinten { transform: none; }
+  .seite { transition: opacity 0.25s; }
+  .hinten, .umgedreht .vorne { opacity: 0; }
+  .umgedreht .hinten { opacity: 1; }
+}

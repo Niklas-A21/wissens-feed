@@ -66,6 +66,14 @@ export const speichere = (lager, eintraege) =>
     for (const eintrag of eintraege) l.put(eintrag);
   });
 
+// Liest einen Eintrag, ändert ihn und speichert ihn in einem einzigen Vorgang.
+// So gehen keine Daten verloren, wenn zwei Änderungen fast gleichzeitig kommen.
+export const aendere = (lager, schluessel, aenderung) =>
+  mitLager(lager, 'readwrite', (l) => {
+    const anfrage = l.get(schluessel);
+    anfrage.onsuccess = () => l.put(aenderung(anfrage.result));
+  });
+
 // Bittet das iPhone, die Daten nicht von selbst zu löschen, wenn der Speicher knapp wird.
 export async function bitteUmDauerhaftenSpeicher() {
   try {
