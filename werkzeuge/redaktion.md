@@ -6,7 +6,7 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 
 ## Menge pro Woche
 
-- 5 Artikel, 10 Fakten und 5 Zeitpunkte für das Zeitspiel in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
+- 5 Artikel, 10 Fakten und 10 Zeitpunkte für die Spiele in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
 - Findet sich weniger Gutes, dann weniger. Nie mit Mittelmaß auffüllen.
 
 ## Artikel auswählen
@@ -52,7 +52,7 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 
 ## Zeitpunkte schreiben
 
-Für das tägliche Zeitspiel: berühmte Menschen und Ereignisse, die man zeitlich einordnet. Vorlage: `inhalte/2026-12-zeitspiel.json`, die Einträge stehen in `times`.
+Für die Spiele „Welches Jahr?“ und „Der Reihe nach“: berühmte Menschen und Ereignisse, die man zeitlich einordnet. `art` ist das Bild dazu, die Namen stehen in `js/motive.js`. Vorlage: `inhalte/2026-12-zeitspiel.json`, die Einträge stehen in `times`.
 
 - `id` beginnt mit `zeit-`, `kind` ist `ereignis` oder `person`. `year` ist das Jahr des Ereignisses oder der Geburt, vor Christus negativ. Bei Personen steht in `end` das Todesjahr, bei ungefähren Jahren `"circa": true`.
 - `title` höchstens 60 Zeichen, `hint` ein kurzer Hinweis auf Ort oder Bedeutung. Beide dürfen das Jahr nicht verraten.

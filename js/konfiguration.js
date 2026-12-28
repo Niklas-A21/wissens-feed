@@ -24,12 +24,13 @@ export const WIEDER_NACH_TAGEN = {
   mehr: 1, // „Mehr davon“ gedrückt
   gewischt: 2, // nur weitergewischt
   spaeter: 4, // für später aufgehoben
-  umgedreht: 5, // Klappentext angesehen, sonst nichts
+  umgedreht: 3, // Klappentext angesehen, sonst nichts
   weniger: 90, // „Weniger davon“ gedrückt
 };
 
 // Ohne Reaktion verdoppelt sich der Abstand jedes Mal, aber höchstens bis hierhin.
-export const HOECHSTENS_TAGE = 30;
+// Wegwischen heißt nur „gerade nicht“. Ganz aussortieren kann allein „Weniger davon“.
+export const HOECHSTENS_TAGE = 10;
 
 // Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
 export const UEBERRASCHUNG_JEDE = 3;
@@ -37,11 +38,10 @@ export const UEBERRASCHUNG_JEDE = 3;
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
 
-// Das Spiel des Tages „Wann war das?“
-export const ZEITSPIEL = {
-  ordnen: 5, // so viele werden geordnet
-  schaetzen: 2, // bei so vielen wird das Jahr geschätzt
-  bekannte: 4, // höchstens so viele kennst du schon aus früheren Spielen, solange es Neues gibt
+// Die Spiele
+export const SPIEL = {
+  runden: 5, // so viele Runden hat jedes Tagesspiel
+  ordnen: 4, // so viele Karten liegen beim Tagesspiel „Der Reihe nach“ in einer Runde
   wiederNachTagen: [2, 5, 14, 40, 90], // was daneben lag, beginnt wieder vorne
 };
 

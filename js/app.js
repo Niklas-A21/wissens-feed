@@ -2,7 +2,6 @@
 import { ladeEinstellungen } from './einstellungen.js';
 import { ladeFakten } from './fakten.js';
 import { starteFeed, uebernimmNeueKarten } from './feed.js';
-import { starteGesammelt } from './gesammelt.js';
 import { alleKarten, ladeKartenVonDerSeite } from './karten.js';
 import { ladeMarkierungen } from './markierungen.js';
 import { starteMehr, zeigeLadeprobleme } from './mehr.js';
@@ -11,6 +10,8 @@ import { ladeNutzerdaten } from './nutzerdaten.js';
 import { starteOfflineBetrieb } from './offline.js';
 import { frageNachOffenemOriginal } from './original.js';
 import { bitteUmDauerhaftenSpeicher } from './speicher.js';
+import { ladeSpiele } from './spiel.js';
+import { starteSpielen } from './spielen.js';
 import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
 import { ladeWuensche } from './wuensche.js';
@@ -19,13 +20,13 @@ import { ladeZeitpunkte } from './zeitpunkte.js';
 starteOfflineBetrieb();
 starteNavigation();
 starteWissen();
-starteGesammelt();
+starteSpielen();
 starteMehr();
 zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeZeitpunkte()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeZeitpunkte(), ladeSpiele()]);
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;

@@ -1,10 +1,12 @@
 // Der Feed: zeigt eine Runde Karten, merkt sich die Stelle und endet mit „Fertig für jetzt“.
 import { backupWaereGut } from './backup.js';
+import { oeffneBlatt } from './blatt.js';
 import { baue, symbol } from './dom.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { holeFakt, urteilZu, waehleFakten } from './fakten.js';
 import { baueFaktenstapel } from './faktenstapel.js';
 import { baueFragenkarte } from './fragenkarte.js';
+import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
 import { FAKTEN_PRO_RUNDE, UEBERRASCHUNG_JEDE } from './konfiguration.js';
@@ -15,14 +17,15 @@ import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { waehleRunde } from './runde.js';
 import { lies, speichere } from './speicher.js';
+import { offenesSpiel } from './spiel.js';
+import { setzeQuizkarten } from './spiel-quiz.js';
+import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
 import { fuerDieRunde, holeWiederholung, inhaltVon, legeWiederholungenAn } from './wiederholungen.js';
 import { istGewuenscht } from './wuensche.js';
 import { baueZeitwahl } from './zeit.js';
-import { kannSpielen, spielVonHeute } from './zeitpunkte.js';
-import { baueSpielknopf, baueSpielseite } from './zeitspiel.js';
 
 const feed = document.querySelector('#feed');
 const fortschritt = document.querySelector('#fortschritt');
@@ -70,13 +73,14 @@ export async function uebernimmNeueKarten() {
 
 async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
+  setzeQuizkarten([...nachId.values()]);
   // Auch zu früher Gelesenem gehören inzwischen Begriffe. Vorhandene Fragen bleiben, wie sie sind.
   for (const karte of nachId.values()) if (istGelesen(datenZu(karte.id))) legeWiederholungenAn(karte);
 }
 
 const gibtEs = ({ typ, id, ids }) => {
   if (typ === 'fakten') return ids.some(holeFakt);
-  if (typ === 'spiel') return kannSpielen();
+  if (typ === 'spiel') return true;
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
@@ -115,8 +119,8 @@ async function neueRunde() {
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
 
-  // Zum Abschluss das Spiel des Tages, falls du es heute noch nicht gespielt hast.
-  if (kannSpielen() && !spielVonHeute()) plaetze.push({ typ: 'spiel', id: 'spiel' });
+  // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
+  if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
 
   sichere(setze({ rundenNr }));
   runde = { name: 'runde', plaetze, position: 0, gezeigt: [], fertig: false };
@@ -224,20 +228,29 @@ function baueRuheseite(amAnfang) {
 
 function fuelleRuheseite(seite, amAnfang) {
   const { auswahl, nochmal } = waehle(1);
-  const text = !amAnfang ? 'Das war deine Runde. Leg das Handy ruhig weg, die nächste läuft nicht davon.'
+  const text = !amAnfang ? 'Das war deine Runde. Leg das Handy ruhig weg. Was du weggewischt hast, kommt in ein paar Tagen wieder.'
     : auswahl.length === 0 ? 'Gerade gibt es keine Karten für dich.'
     : nochmal ? 'Neue Karten gibt es gerade nicht. Du kannst dir die bekannten nochmal ansehen.'
     : 'Lust auf eine Runde? Danach ist wieder Schluss.';
   seite.querySelector('.ruhe-text').replaceChildren(...[
     baue('h2', {}, amAnfang ? 'Schön, dass du da bist' : 'Fertig für jetzt'),
     baue('p', {}, text),
-    kannSpielen() && baueSpielknopf(),
+    !amAnfang && baueVorbeiknopf(),
     baueLesetipp(),
     nachId.size > 0 && baueZeitwahl([...nachId.values()]),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.
     auswahl.length > 0 && baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Karten nochmal ansehen' : 'Neue Runde'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),
   ].filter(Boolean));
+}
+
+// Doch neugierig auf etwas von eben? Hier geht es zurück, ohne bis zur nächsten Runde zu warten.
+function baueVorbeiknopf() {
+  const vonEben = vorbeigewischte(runde.gezeigt.map((id) => nachId.get(id)).filter(Boolean));
+  if (vonEben.length === 0) return null;
+  return baue('button', { type: 'button', class: 'gross', klick: () => oeffneBlatt({
+    titel: 'Eben weggewischt', text: 'Später findest du sie auch unter „Mein Wissen“ bei „Gemerkt“.', inhalt: [baue('div', {}, ...vonEben.map(baueKartenzeile))],
+  }) }, vonEben.length === 1 ? 'Die weggewischte Karte zeigen' : `Die ${vonEben.length} weggewischten zeigen`);
 }
 
 // Statt noch einer Runde: ein Artikel, den du dir aufgehoben hast. Der älteste zuerst.

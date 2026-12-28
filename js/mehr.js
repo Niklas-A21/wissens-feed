@@ -55,7 +55,7 @@ function baueWuensche(karten) {
       baue('button', { type: 'button', class: 'textknopf', klick: async () => { await vergissWunsch(id); zeichne(); } }, 'Entfernen')))),
     wuensche.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => kopiere(`Bitte schreib mir Karten für meinen Wissens-Feed zu diesen Wünschen. Trag bei jeder Karte das angegebene Feld "wish" ein:\n${wunschText(karten)}`) }, 'Wünsche für Claude kopieren'),
     baue('p', { class: 'leise' }, wuensche.length > 0 ? 'Füge die Liste in den Chat mit Claude ein. Die fertige Karte erkennst du am Hinweis „Hat dich interessiert“.'
-      : 'Tippe im Spiel „Wann war das?“ oder bei einem gemerkten Fakt auf „Dazu will ich mehr“, dann sammelt sich das hier.'));
+      : 'Tippe in den Spielen oder bei einem gemerkten Fakt auf „Dazu will ich mehr“, dann sammelt sich das hier.'));
 }
 
 function baueThemen(karten) {
@@ -143,7 +143,7 @@ async function importiere(text) {
   const teile = [
     karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
     fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
-    zeitpunkte.length > 0 && `${zeitpunkte.length} fürs Zeitspiel`,
+    zeitpunkte.length > 0 && `${zeitpunkte.length} für die Spiele`,
   ].filter(Boolean);
   return { meldung: teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };
 }

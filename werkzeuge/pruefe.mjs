@@ -79,7 +79,8 @@ for (const punkt of zeitpunkte) {
   if (!Object.hasOwn(THEMEN, punkt.topic)) melde(punkt.id, `das Thema „${punkt.topic}“ hat keine Farbe`);
   if (!punkt.id.startsWith('zeit-')) melde(punkt.id, 'die id muss mit zeit- beginnen');
   if (!punkt.hint) melde(punkt.id, '„hint“ fehlt');
-  if (punkt.title.length > 60 || punkt.text.length > 300) melde(punkt.id, 'ist zu lang für das Zeitspiel');
+  if (!MOTIVNAMEN.includes(punkt.art)) melde(punkt.id, `das Bild „${punkt.art}“ gibt es nicht`);
+  if (punkt.title.length > 60 || punkt.text.length > 300) melde(punkt.id, 'ist zu lang für die Spiele');
   if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
 }
 

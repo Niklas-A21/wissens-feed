@@ -1,4 +1,4 @@
-// Kartenwünsche: Was dich im Zeitspiel oder bei den Fakten neugierig macht, kann eine eigene Karte werden.
+// Kartenwünsche: Was dich in den Spielen oder bei den Fakten neugierig macht, kann eine eigene Karte werden.
 // Die App schreibt selbst keine Karten. Sie merkt sich den Wunsch, und du gibst die Liste an Claude weiter.
 import { baue, melde, symbol } from './dom.js';
 import { baueSammlung } from './sammlung.js';

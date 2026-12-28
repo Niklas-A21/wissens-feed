@@ -270,6 +270,218 @@ const MOTIVE = {
     pfad('M176 14l24 26 24-26', { l: 'hell', 'stroke-width': 6 }),
   ],
 
+  // Bilder für die Spiele: Ereignisse und Persönlichkeiten.
+  tempel: () => [
+    pfad('M52 128L200 48l148 80z', { f: 'akzent' }), kasten(60, 128, 280, 20, 0, { f: 'hell' }),
+    ...[78, 142, 206, 270].map((x) => kasten(x, 156, 50, 112, 4, { f: 'hell' })), ...[96, 160, 224, 288].map((x) => kasten(x, 160, 8, 104, 0, { f: 'thema' })),
+    kasten(48, 268, 304, 20, 0, { f: 'hell' }), kasten(24, 288, 352, 60, 0, { f: 'thema' }),
+  ],
+  krone: () => [
+    pfad('M88 232L66 106l72 54 62-94 62 94 72-54-22 126z', { f: 'akzent' }), kasten(84, 238, 232, 34, 8, { f: 'hell' }),
+    ...[[66, 98], [200, 58], [334, 98]].map(([x, y]) => kreis(x, y, 17, { f: 'hell' })), ...[128, 200, 272].map((x) => kreis(x, 255, 9, { f: 'thema' })),
+  ],
+  lorbeer: () => [
+    pfad('M170 272C84 246 60 150 122 70M230 272c86-26 110-122 48-202', { l: 'hell', 'stroke-width': 9 }),
+    ...[[96, 218, 30], [80, 170, 0], [88, 120, -24], [118, 80, -44]].flatMap(([x, y, g]) => [
+      form('g', { transform: `rotate(${g} ${x} ${y})` }, form('ellipse', { cx: x - 20, cy: y, rx: 30, ry: 13, f: 'akzent' })),
+      form('g', { transform: `rotate(${-g} ${400 - x} ${y})` }, form('ellipse', { cx: 420 - x, cy: y, rx: 30, ry: 13, f: 'akzent' })),
+    ]),
+    kreis(200, 178, 42, { f: 'thema' }), pfad('M200 152v52M182 164l18-14', { l: 'hell', 'stroke-width': 11 }),
+  ],
+  vulkan: () => [
+    pfad('M200 118c-46-14-60-66-12-78 6-34 62-30 62 4 44 0 46 60-4 72z', { f: 'hell' }),
+    pfad('M20 300L160 124h80l140 176z', { f: 'thema' }), pfad('M160 124h80l26 34-26 40-20-22-18 52-20-66-28 18z', { f: 'akzent' }),
+    kreis(104, 92, 8, { f: 'akzent' }), kreis(304, 104, 10, { f: 'akzent' }), kreis(286, 62, 6, { f: 'akzent' }), kasten(-10, 292, 420, 50, 0, { f: 'hell' }),
+  ],
+  mond: () => [
+    kreis(196, 136, 82, { f: 'akzent' }), kreis(230, 120, 70, { f: 'tief' }),
+    pfad('M282 82l7 16 17 2-13 12 4 17-15-9-15 9 4-17-13-12 17-2z', { f: 'hell' }),
+    pfad('M-10 262c90-56 150-14 220 0s130 10 200-30v110H-10z', { f: 'hell' }), pfad('M-10 296c110-40 210 12 420-22v70H-10z', { f: 'thema' }),
+  ],
+  note: () => [
+    ...[0, 1, 2, 3, 4].map((i) => pfad(`M-10 ${104 + i * 34}c120-34 260 34 420 0`, { l: 'thema', 'stroke-width': 6 })),
+    pfad('M146 232V92l130-26v140', { l: 'akzent', 'stroke-width': 15 }), pfad('M146 118l130-26', { l: 'akzent', 'stroke-width': 19 }),
+    form('ellipse', { cx: 120, cy: 236, rx: 36, ry: 27, f: 'akzent' }), form('ellipse', { cx: 250, cy: 210, rx: 36, ry: 27, f: 'akzent' }),
+  ],
+  zelt: () => [
+    kreis(312, 90, 38, { f: 'akzent' }), pfad('M84 188c18-66 74-98 116-98s98 32 116 98z', { f: 'hell' }), kasten(92, 188, 216, 94, 6, { f: 'hell' }),
+    pfad('M88 188h224M92 222h216', { l: 'akzent', 'stroke-width': 11 }), kasten(174, 208, 52, 74, 4, { f: 'thema' }), kasten(-10, 280, 420, 60, 0, { f: 'thema' }),
+  ],
+  urkunde: () => [
+    form('g', { transform: 'rotate(-5 200 170)' }, kasten(104, 46, 192, 238, 8, { f: 'hell' }),
+      pfad('M132 86h136M132 114h136M132 142h136M132 170h90', { l: 'thema', 'stroke-width': 9 }), pfad('M132 236c14-22 22 14 36-4s20 8 34-4', { l: 'tief', 'stroke-width': 6 })),
+    pfad('M246 236l-10 60 24-16 24 16-10-60z', { f: 'thema' }), kreis(262, 226, 34, { f: 'akzent' }), kreis(262, 226, 19, { l: 'tief', 'stroke-width': 5 }),
+  ],
+  kompass: () => [
+    kreis(200, 170, 126, { f: 'hell' }), kreis(200, 170, 104, { f: 'thema' }),
+    ...[0, 45, 90, 135, 180, 225, 270, 315].map((g) => form('g', { transform: `rotate(${g} 200 170)` }, pfad('M200 78v16', { l: 'hell', 'stroke-width': 8 }))),
+    form('g', { transform: 'rotate(32 200 170)' }, pfad('M200 82l24 88h-48z', { f: 'akzent' }), pfad('M200 258l24-88h-48z', { f: 'hell' })), kreis(200, 170, 11, { f: 'tief' }),
+  ],
+  muenze: () => [
+    ...[0, 1, 2, 3].map((i) => form('ellipse', { cx: 292, cy: 268 - i * 22, rx: 70, ry: 21, f: i % 2 ? 'hell' : 'thema' })),
+    kreis(162, 164, 100, { f: 'akzent' }), kreis(162, 164, 78, { l: 'tief', 'stroke-width': 6 }), pfad('M192 128a44 44 0 1 0 0 72M108 154h62M108 176h54', { l: 'tief', 'stroke-width': 13 }),
+  ],
+  gold: () => [
+    ...[0, 1, 2, 3].map((i) => form('ellipse', { cx: 292, cy: 268 - i * 22, rx: 70, ry: 21, f: i % 2 ? 'hell' : 'thema' })),
+    kreis(162, 164, 100, { f: 'akzent' }), kreis(162, 164, 78, { l: 'tief', 'stroke-width': 6 }), pfad('M162 116l14 32 35 3-27 23 8 34-30-18-30 18 8-34-27-23 35-3z', { f: 'tief' }),
+  ],
+  virus: () => [
+    ...[0, 45, 90, 135, 180, 225, 270, 315].map((g) => form('g', { transform: `rotate(${g + 12} 200 168)` }, pfad('M200 88V56', { l: 'akzent', 'stroke-width': 13 }), kreis(200, 48, 15, { f: 'akzent' }))),
+    kreis(200, 168, 84, { f: 'akzent' }), kreis(172, 146, 17, { f: 'tief' }), kreis(226, 180, 22, { f: 'tief' }), kreis(182, 206, 10, { f: 'tief' }),
+    kreis(46, 78, 19, { f: 'thema' }), kreis(352, 256, 25, { f: 'thema' }), kreis(352, 70, 12, { f: 'hell' }),
+  ],
+  fahne: () => [
+    pfad('M96 300V44', { l: 'hell', 'stroke-width': 13 }), kreis(96, 40, 13, { f: 'akzent' }),
+    pfad('M102 62c60-30 100 30 210-4l-30 66 30 66c-110 34-150-26-210 4z', { f: 'akzent' }), pfad('M102 106c60-30 104 28 188 4l-8 14 10 20c-90 26-130-24-190 6z', { f: 'hell' }),
+    pfad('M-10 292c120-34 260-22 420 0v50H-10z', { f: 'thema' }),
+  ],
+  buch: () => [
+    pfad('M200 100c-46-34-108-36-162-22v178c54-14 116-12 162 22z', { f: 'hell' }), pfad('M200 100c46-34 108-36 162-22v178c-54-14-116-12-162 22z', { f: 'akzent' }),
+    pfad('M66 120c34-6 70-4 104 14M66 156c34-6 70-4 104 14M66 192c34-6 70-4 104 14', { l: 'thema', 'stroke-width': 9 }), pfad('M334 120c-34-6-70-4-104 14M334 156c-34-6-70-4-104 14M334 192c-34-6-70-4-104 14', { l: 'tief', 'stroke-width': 9 }),
+  ],
+  feder: () => [
+    pfad('M322 40c-120 0-196 82-204 196l24 8c110-14 180-90 180-204z', { f: 'akzent' }), pfad('M286 78C220 130 150 190 112 286', { l: 'hell', 'stroke-width': 9 }),
+    pfad('M196 152l50 6M170 186l50 4', { l: 'tief', 'stroke-width': 7 }), pfad('M40 292c40-26 60 20 100-4s70 14 200-6', { l: 'thema', 'stroke-width': 11 }),
+  ],
+  teleskop: () => [
+    kreis(310, 88, 42, { f: 'akzent' }), ...[[258, 60, 7], [356, 132, 8], [270, 124, 6], [70, 70, 5], [120, 50, 7]].map(([x, y, r]) => kreis(x, y, r, { f: 'hell' })),
+    form('g', { transform: 'rotate(-30 170 200)' }, kasten(64, 172, 130, 50, 6, { f: 'thema' }), kasten(186, 162, 92, 70, 8, { f: 'hell' }), kasten(48, 180, 22, 34, 4, { f: 'akzent' })),
+    pfad('M168 214l-50 90M172 214l54 90M170 214v90', { l: 'hell', 'stroke-width': 11 }),
+  ],
+  fenster: () => [
+    kasten(104, 34, 192, 220, 8, { f: 'hell' }), kasten(122, 52, 156, 184, 2, { f: 'tief' }), pfad('M200 52v184M122 144h156', { l: 'hell', 'stroke-width': 11 }),
+    pfad('M122 52l-66 26v176l66-18zM278 52l66 26v176l-66-18z', { f: 'thema' }), kasten(88, 252, 224, 20, 4, { f: 'akzent' }), kreis(242, 96, 15, { f: 'akzent' }),
+  ],
+  apfel: () => [
+    kreis(200, 92, 116, { f: 'thema' }), pfad('M186 200V320h38V200', { f: 'hell' }),
+    pfad('M300 168c-26-16-56 2-54 40 2 36 24 60 40 60 8 0 10-5 16-5s8 5 16 5c16 0 38-26 38-60 0-38-32-56-56-40z', { f: 'akzent' }), pfad('M300 166c0-14 6-24 16-30', { l: 'hell', 'stroke-width': 8 }),
+    pfad('M302 120V92M270 126l-6-22M334 126l6-22', { l: 'hell', 'stroke-width': 7 }),
+  ],
+  beben: () => [
+    form('g', { transform: 'rotate(-8 110 200)' }, kasten(56, 104, 108, 170, 4, { f: 'hell' }), ...[[76, 128], [118, 128], [76, 176], [118, 176]].map(([x, y]) => kasten(x, y, 26, 30, 2, { f: 'tief' }))),
+    form('g', { transform: 'rotate(9 290 200)' }, kasten(236, 74, 108, 200, 4, { f: 'akzent' }), ...[[256, 98], [298, 98], [256, 146], [298, 146]].map(([x, y]) => kasten(x, y, 26, 30, 2, { f: 'tief' }))),
+    pfad('M-10 256h180l24 34-20 50H-10zM410 256H236l-24 30 22 54h176z', { f: 'thema' }),
+  ],
+  hut: () => [
+    kreis(200, 176, 128, { f: 'thema' }), pfad('M32 222C64 74 336 74 368 222c-54-34-108-46-168-46S86 188 32 222z', { f: 'hell' }),
+    pfad('M32 222c54-34 108-46 168-46s114 12 168 46', { l: 'akzent', 'stroke-width': 13 }), pfad('M200 112v62', { l: 'akzent', 'stroke-width': 11 }), kreis(200, 134, 27, { f: 'akzent' }), kreis(200, 134, 15, { f: 'thema' }), kreis(200, 134, 6, { f: 'hell' }),
+  ],
+  ballon: () => [
+    pfad('M200 34c62 0 104 44 104 98 0 48-44 82-72 112h-64c-28-30-72-64-72-112 0-54 42-98 104-98z', { f: 'akzent' }), pfad('M200 34c-30 20-44 58-44 98 0 44 14 80 26 112h36c12-32 26-68 26-112 0-40-14-78-44-98z', { f: 'hell' }),
+    pfad('M172 246l6 24M228 246l-6 24', { l: 'hell', 'stroke-width': 5 }), kasten(172, 268, 56, 34, 8, { f: 'thema' }), kreis(48, 226, 26, { f: 'thema' }), kreis(82, 236, 20, { f: 'thema' }), kreis(350, 92, 24, { f: 'thema' }), kreis(320, 100, 18, { f: 'thema' }),
+  ],
+  spritze: () => [
+    form('g', { transform: 'rotate(-38 200 168)' }, kasten(116, 132, 158, 72, 8, { f: 'hell' }), kasten(116, 132, 92, 72, 8, { f: 'akzent' }), pfad('M116 168H36', { l: 'hell', 'stroke-width': 8 }),
+      kasten(274, 152, 70, 32, 0, { f: 'thema' }), kasten(340, 126, 18, 84, 6, { f: 'hell' }), pfad('M150 132v24M184 132v24M218 132v24M250 132v24', { l: 'tief', 'stroke-width': 6 })),
+    kreis(62, 286, 13, { f: 'akzent' }),
+  ],
+  zahnrad: () => [
+    form('g', { transform: 'translate(150 182)' }, ...[0, 45, 90, 135].map((g) => form('g', { transform: `rotate(${g})` }, kasten(-20, -112, 40, 224, 6, { f: 'hell' }))), kreis(0, 0, 86, { f: 'hell' }), kreis(0, 0, 38, { f: 'tief' })),
+    form('g', { transform: 'translate(298 98) rotate(20)' }, ...[0, 45, 90, 135].map((g) => form('g', { transform: `rotate(${g})` }, kasten(-13, -72, 26, 144, 4, { f: 'akzent' }))), kreis(0, 0, 54, { f: 'akzent' }), kreis(0, 0, 22, { f: 'tief' })),
+  ],
+  zug: () => [
+    kreis(134, 54, 25, { f: 'hell' }), kreis(172, 34, 18, { f: 'hell' }), kreis(204, 26, 12, { f: 'hell' }), kasten(86, 80, 34, 56, 4, { f: 'thema' }),
+    kasten(62, 130, 190, 90, 20, { f: 'akzent' }), kasten(228, 72, 112, 150, 8, { f: 'thema' }), kasten(250, 94, 68, 50, 4, { f: 'hell' }), kasten(46, 214, 306, 20, 4, { f: 'hell' }),
+    ...[96, 166, 292].map((x) => kreis(x, 244, 32, { f: 'hell' })), ...[96, 166, 292].map((x) => kreis(x, 244, 14, { f: 'tief' })), kasten(-10, 278, 420, 12, 0, { f: 'thema' }),
+  ],
+  kette: () => [
+    ...[[36, 170], [104, 170]].map(([x, y]) => kasten(x, y - 28, 88, 56, 28, { l: 'hell', 'stroke-width': 17 })), ...[[214, 124], [282, 108]].map(([x, y]) => form('g', { transform: `rotate(-18 ${x + 44} ${y})` }, kasten(x, y - 28, 88, 56, 28, { l: 'hell', 'stroke-width': 17 }))),
+    pfad('M206 196l14 34M220 182l34 22M192 100l-10-34', { l: 'akzent', 'stroke-width': 11 }),
+  ],
+  atom: () => [
+    ...[0, 60, 120].map((g) => form('g', { transform: `rotate(${g} 200 168)` }, form('ellipse', { cx: 200, cy: 168, rx: 140, ry: 50, l: 'hell', 'stroke-width': 9 }))),
+    kreis(200, 168, 29, { f: 'akzent' }), kreis(340, 168, 14, { f: 'akzent' }), kreis(130, 47, 14, { f: 'akzent' }), kreis(130, 289, 14, { f: 'akzent' }),
+  ],
+  telefon: () => [
+    pfad('M76 122c30-66 218-66 248 0l-6 34h-62l-8-32h-96l-8 32H82z', { f: 'akzent' }), pfad('M142 150h116l54 110a18 18 0 0 1-16 26H104a18 18 0 0 1-16-26z', { f: 'hell' }),
+    kreis(200, 216, 47, { f: 'tief' }), ...[0, 45, 90, 135, 180, 225, 270, 315].map((g) => form('g', { transform: `rotate(${g} 200 216)` }, kreis(200, 184, 7, { f: 'akzent' }))), kreis(200, 216, 14, { f: 'thema' }),
+  ],
+  globus: () => [
+    kreis(200, 152, 106, { f: 'thema' }), pfad('M150 76c30-16 60-4 56 16s-34 14-38 36 26 22 22 52-22 34-34 20-10-40-30-54-20-46 24-70zM244 108c22-8 44 6 50 30s-16 46-32 40-8-22-20-34-16-30 2-36z', { f: 'akzent' }),
+    pfad('M118 68a122 122 0 1 0 172 172', { l: 'hell', 'stroke-width': 11 }), pfad('M200 276v22M140 304h120', { l: 'hell', 'stroke-width': 15 }),
+  ],
+  auto: () => [
+    kreis(318, 82, 36, { f: 'akzent' }), pfad('M132 130h108M232 132v66', { l: 'hell', 'stroke-width': 11 }), pfad('M62 206c0-34 26-40 62-40h28l20 40h148c18 0 26 10 26 28v8H62z', { f: 'akzent' }),
+    ...[112, 292].flatMap((x) => [kreis(x, 242, 44, { f: 'hell' }), kreis(x, 242, 32, { f: 'tief' }), ...[0, 60, 120].map((g) => form('g', { transform: `rotate(${g} ${x} 242)` }, pfad(`M${x} 214v56`, { l: 'hell', 'stroke-width': 5 })))]), kasten(-10, 284, 420, 50, 0, { f: 'thema' }),
+  ],
+  wahlurne: () => [
+    form('g', { transform: 'rotate(-7 200 100)' }, kasten(142, 32, 116, 128, 4, { f: 'hell' }), pfad('M172 78l20 22 38-46', { l: 'thema', 'stroke-width': 13 })),
+    kasten(82, 142, 236, 146, 10, { f: 'akzent' }), kasten(70, 128, 260, 30, 8, { f: 'thema' }), kasten(134, 138, 132, 10, 5, { f: 'tief' }), kasten(-10, 288, 420, 50, 0, { f: 'thema' }),
+  ],
+  flugzeug: () => [
+    kreis(74, 86, 25, { f: 'thema' }), kreis(108, 96, 19, { f: 'thema' }), form('g', { transform: 'rotate(-9 200 170)' },
+      kasten(44, 108, 272, 18, 6, { f: 'akzent' }), kasten(44, 192, 272, 18, 6, { f: 'akzent' }), pfad('M80 126v66M140 126v66M220 126v66M280 126v66M80 126l60 66M280 126l-60 66', { l: 'hell', 'stroke-width': 6 }), kasten(120, 156, 160, 13, 6, { f: 'hell' }), kasten(336, 130, 11, 66, 4, { f: 'hell' }), pfad('M280 162h62', { l: 'hell', 'stroke-width': 7 })),
+    pfad('M-10 286c140-18 280-18 420 0v50H-10z', { f: 'thema' }),
+  ],
+  draht: () => [
+    ...[104, 178, 252].map((y) => pfad(`M-10 ${y}c70-18 140 18 210 0s140-18 210 0`, { l: 'hell', 'stroke-width': 7 })),
+    ...[[70, 97], [200, 104], [330, 110], [130, 184], [264, 171], [70, 245], [200, 252], [330, 258]].map(([x, y]) => pfad(`M${x - 15} ${y - 15}l30 30M${x + 15} ${y - 15}l-30 30`, { l: 'akzent', 'stroke-width': 7 })),
+  ],
+  kerze: () => [
+    kreis(200, 112, 98, { f: 'thema' }), pfad('M200 48c26 34 36 50 36 70a36 36 0 0 1-72 0c0-20 10-36 36-70z', { f: 'akzent' }), pfad('M200 94c10 14 14 20 14 28a14 14 0 0 1-28 0c0-8 4-14 14-28z', { f: 'hell' }),
+    pfad('M200 150v22', { l: 'hell', 'stroke-width': 6 }), kasten(164, 170, 72, 124, 8, { f: 'hell' }), kasten(124, 290, 152, 18, 9, { f: 'akzent' }),
+  ],
+  kurve: () => [
+    ...[70, 130, 190, 250].map((y) => pfad(`M40 ${y}h320`, { l: 'thema', 'stroke-width': 5 })), pfad('M40 176l50-34 40 20 52-78 34 24 40 110 30-26 62 88', { l: 'akzent', 'stroke-width': 15 }), pfad('M348 226v58h-58', { l: 'akzent', 'stroke-width': 15 }), kreis(182, 84, 15, { f: 'hell' }),
+  ],
+  waage: () => [
+    pfad('M200 66v206', { l: 'hell', 'stroke-width': 13 }), pfad('M84 104h232', { l: 'hell', 'stroke-width': 13 }), kreis(200, 62, 18, { f: 'akzent' }), pfad('M92 106l-44 84h88zM308 106l-44 84h88z', { l: 'thema', 'stroke-width': 7 }),
+    pfad('M38 190h108a54 44 0 0 1-108 0zM254 190h108a54 44 0 0 1-108 0z', { f: 'akzent' }), kasten(132, 268, 136, 22, 8, { f: 'hell' }),
+  ],
+  helix: () => {
+    const stufen = Array.from({ length: 11 }, (_, i) => ({ x: 24 + i * 35, s: Math.sin(i * 0.72) * 82 }));
+    return [...stufen.map(({ x, s }) => pfad(`M${x} ${170 - s}V${170 + s}`, { l: 'thema', 'stroke-width': 9 })), ...stufen.flatMap(({ x, s }) => [kreis(x, 170 - s, 17, { f: 'akzent' }), kreis(x, 170 + s, 17, { f: 'hell' })])];
+  },
+  bus: () => [
+    kasten(36, 96, 328, 156, 22, { f: 'akzent' }), kasten(36, 194, 328, 16, 0, { f: 'hell' }), ...[58, 118, 178, 238].map((x) => kasten(x, 118, 50, 54, 6, { f: 'hell' })), kasten(302, 118, 44, 116, 6, { f: 'tief' }), kreis(143, 146, 14, { f: 'thema' }), pfad('M122 172a21 18 0 0 1 42 0z', { f: 'thema' }),
+    ...[104, 276].flatMap((x) => [kreis(x, 254, 31, { f: 'hell' }), kreis(x, 254, 14, { f: 'tief' })]), kasten(-10, 284, 420, 50, 0, { f: 'thema' }),
+  ],
+  satellit: () => [
+    pfad('M-10 300c110-74 310-74 420 0v50H-10z', { f: 'thema' }), kreis(222, 132, 54, { f: 'hell' }), pfad('M182 162L56 206M190 172L92 262M176 146L42 146M206 180l-46 82', { l: 'akzent', 'stroke-width': 7 }), pfad('M190 102a54 54 0 0 1 40-24', { l: 'akzent', 'stroke-width': 8 }),
+    ...[[330, 70, 6], [92, 70, 7], [352, 178, 6], [300, 220, 5]].map(([x, y, r]) => kreis(x, y, r, { f: 'hell' })),
+  ],
+  mauer: () => [
+    kreis(318, 72, 32, { f: 'akzent' }), ...[0, 1, 2, 3, 4].flatMap((reihe) => Array.from({ length: 6 }, (_, i) => kasten(i * 84 - (reihe % 2 ? 52 : 10), 120 + reihe * 42, 78, 36, 3, { f: (i * 3 + reihe * 2) % 5 === 0 ? 'thema' : 'hell' }))),
+  ],
+  mauerfall: () => [
+    kreis(200, 150, 86, { f: 'akzent' }), ...[0, 1, 2, 3, 4].flatMap((reihe) => Array.from({ length: 6 }, (_, i) => [i * 84 - (reihe % 2 ? 52 : 10), 120 + reihe * 42]).filter(([x]) => x + 78 < 172 - reihe * 6 || x > 214 + reihe * 6).map(([x, y], i) => kasten(x, y, 78, 36, 3, { f: (i + reihe) % 4 === 0 ? 'thema' : 'hell' }))),
+    form('g', { transform: 'rotate(24 190 292)' }, kasten(158, 276, 58, 30, 3, { f: 'hell' })),
+  ],
+  mikro: () => [
+    pfad('M96 120a120 120 0 0 0 0 110M58 92a176 176 0 0 0 0 166M304 120a120 120 0 0 1 0 110M342 92a176 176 0 0 1 0 166', { l: 'thema', 'stroke-width': 11 }), kasten(154, 40, 92, 154, 46, { f: 'akzent' }), pfad('M156 92h88M156 122h88', { l: 'tief', 'stroke-width': 7 }), pfad('M126 150a74 74 0 0 0 148 0M200 226v52M150 284h100', { l: 'hell', 'stroke-width': 12 }),
+  ],
+  rakete: () => [
+    kreis(328, 72, 46, { f: 'hell' }), kreis(314, 62, 9, { f: 'thema' }), kreis(342, 88, 12, { f: 'thema' }), form('g', { transform: 'rotate(24 180 170)' },
+      pfad('M180 26c44 40 52 92 44 158h-88c-8-66 0-118 44-158z', { f: 'hell' }), pfad('M136 140l-38 62 40-8zM224 140l38 62-40-8z', { f: 'akzent' }), kreis(180, 112, 21, { f: 'thema' }), pfad('M152 188h56c4 42-14 62-28 92-14-30-32-50-28-92z', { f: 'akzent' })),
+    ...[[56, 72, 6], [92, 134, 5], [276, 206, 6], [340, 254, 7]].map(([x, y, r]) => kreis(x, y, r, { f: 'hell' })),
+  ],
+  kraftwerk: () => [
+    kreis(128, 58, 31, { f: 'hell' }), kreis(168, 42, 25, { f: 'hell' }), kreis(290, 78, 23, { f: 'hell' }), pfad('M70 292c26-74 26-124 10-188h112c-16 64-16 114 10 188zM232 292c18-54 18-92 8-150h92c-10 58-10 96 8 150z', { f: 'thema' }),
+    pfad('M80 104h112M240 142h92', { l: 'hell', 'stroke-width': 11 }), kreis(202, 238, 41, { f: 'akzent' }), kreis(202, 238, 8, { f: 'tief' }), ...[0, 120, 240].map((g) => form('g', { transform: `rotate(${g} 202 238)` }, pfad('M188 214a28 28 0 0 1 28 0l-8 14a12 12 0 0 0-12 0z', { f: 'tief' }))), kasten(-10, 288, 420, 50, 0, { f: 'thema' }),
+  ],
+  schaf: () => [
+    pfad('M146 220v64M184 224v60M246 224v60M282 220v64', { l: 'thema', 'stroke-width': 16 }), ...[[134, 160, 48], [186, 130, 54], [250, 136, 52], [288, 180, 46], [226, 196, 54], [158, 200, 46]].map(([x, y, r]) => kreis(x, y, r, { f: 'hell' })),
+    form('ellipse', { cx: 92, cy: 150, rx: 33, ry: 43, f: 'akzent' }), form('ellipse', { cx: 126, cy: 124, rx: 22, ry: 11, f: 'akzent' }), kreis(84, 142, 6, { f: 'tief' }), kasten(-10, 280, 420, 60, 0, { f: 'thema' }),
+  ],
+  handy: () => [
+    form('g', { transform: 'rotate(-8 200 166)' }, kasten(130, 26, 140, 276, 26, { f: 'hell' }), kasten(142, 58, 116, 196, 6, { f: 'tief' }), kreis(200, 278, 13, { f: 'thema' }),
+      ...[0, 1, 2].flatMap((x) => [0, 1, 2, 3].map((y) => kasten(154 + x * 34, 72 + y * 44, 25, 25, 7, { f: ['akzent', 'thema', 'hell'][(x + y * 2) % 3] })))),
+  ],
+  palette: () => [
+    pfad('M196 50c92 0 152 52 152 116 0 48-38 60-74 54-26-4-36 14-22 34 16 24-14 42-56 42C104 296 48 240 48 172S108 50 196 50z', { f: 'hell' }), kreis(126, 132, 23, { f: 'akzent' }), kreis(192, 100, 21, { f: 'thema' }), kreis(262, 118, 23, { f: 'tief' }), kreis(108, 200, 21, { f: 'thema' }), kreis(168, 242, 21, { f: 'akzent' }),
+    pfad('M358 40L232 214', { l: 'akzent', 'stroke-width': 13 }), pfad('M250 188l-32 46c-8 12 2 18 12 8l34-42z', { f: 'tief' }),
+  ],
+
+  // Bilder der Spiele selbst.
+  ordnung: () => [
+    pfad('M64 40v250', { l: 'hell', 'stroke-width': 9 }), ...[[62, 210, 'akzent'], [132, 268, 'hell'], [202, 164, 'thema'], [272, 236, 'akzent']].flatMap(([y, b, f], i) => [kasten(104, y - 24, b, 48, 14, { f }), kreis(64, y, 17, { f: i === 2 ? 'akzent' : 'hell' })]),
+    pfad('M318 224v-46M298 194l20-20 20 20', { l: 'akzent', 'stroke-width': 11 }),
+  ],
+  lampe: () => [
+    ...[-72, -36, 0, 36, 72].map((g) => form('g', { transform: `rotate(${g} 200 150)` }, pfad('M200 26V6', { l: 'akzent', 'stroke-width': 13 }))), kreis(200, 136, 88, { f: 'akzent' }), pfad('M156 196h88l-10 48h-68z', { f: 'akzent' }),
+    pfad('M176 206l-14-62 24 16 14-20 14 20 24-16-14 62', { l: 'tief', 'stroke-width': 8 }), kasten(164, 244, 72, 16, 6, { f: 'hell' }), kasten(170, 264, 60, 16, 6, { f: 'hell' }), kasten(182, 284, 36, 14, 6, { f: 'hell' }),
+  ],
+
   blaetter: (z) => [40, 120, 200, 280, 360].map((x, i) => {
     const hoch = z.zwischen(130, 230);
     return form('g', { transform: `translate(${x} 330) rotate(${z.zwischen(-14, 14)})` },
@@ -294,7 +506,7 @@ const MOTIVE = {
   ],
 };
 
-export const MOTIVNAMEN = Object.keys(MOTIVE).filter((name) => !['feierabend', 'frage'].includes(name));
+export const MOTIVNAMEN = Object.keys(MOTIVE).filter((name) => !['feierabend', 'frage', 'ordnung', 'lampe'].includes(name));
 export const kenntMotiv = (name) => Object.hasOwn(MOTIVE, name);
 
 // Welcher dunkle Hintergrund? Bleibt pro Karte immer gleich.

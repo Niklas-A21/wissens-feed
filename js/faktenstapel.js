@@ -25,7 +25,7 @@ export function baueFaktenstapel(ids, danach) {
     knoepfe.classList.toggle('unsichtbar', offene.length === 0);
     knoepfe.inert = offene.length === 0;
     if (offene.length === 0) {
-      stapel.replaceChildren(baue('div', { class: 'stapel-ende' }, baue('h2', {}, 'Das waren die Fakten'), baue('p', {}, 'Was du interessant fandest, liegt unter „Gemerkt“.')));
+      stapel.replaceChildren(baue('div', { class: 'stapel-ende' }, baue('h2', {}, 'Das waren die Fakten'), baue('p', {}, 'Was du interessant fandest, liegt unter „Mein Wissen“ bei „Gemerkt“.')));
       return;
     }
     // Der nächste Fakt schaut schon hinter dem obersten hervor.
