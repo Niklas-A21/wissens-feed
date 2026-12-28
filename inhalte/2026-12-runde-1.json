@@ -81,10 +81,24 @@
         ]
       },
       "terms": [
-        "Antizipatorischer Nutzen",
-        "Self-Handicapping",
-        "Mentales Kontrastieren",
-        "Wenn-dann-Plan"
+        {
+          "term": "Antizipatorischer Nutzen",
+          "text": "Die Freude, die schon die Vorstellung von etwas Schönem macht, bevor es passiert. Zum Beispiel, wenn die Vorfreude auf den Urlaub fast so gut ist wie der Urlaub.",
+          "wort": "antizipatorischem Nutzen"
+        },
+        {
+          "term": "Self-Handicapping",
+          "text": "Man legt sich selbst Steine in den Weg, etwa indem man zu spät mit dem Lernen anfängt. Geht es schief, lag es an den Umständen und nicht am eigenen Können."
+        },
+        {
+          "term": "Mentales Kontrastieren",
+          "text": "Man stellt sich erst das Ziel vor und dann das Hindernis in einem selbst, das im Weg steht. So wird aus einem Wunsch eher ein Plan."
+        },
+        {
+          "term": "Wenn-dann-Plan",
+          "text": "Ein Vorsatz mit festem Auslöser: „Wenn ich den Kaffee aufsetze, dann lese ich eine Seite.“ Man muss im entscheidenden Moment nicht mehr überlegen.",
+          "wort": "Wenn-dann-Pläne"
+        }
       ],
       "quiz": [
         {
@@ -184,10 +198,22 @@
           ]
         },
         "terms": [
-          "Anticipatory utility",
-          "Self-handicapping",
-          "Mental contrasting",
-          "If-then plan"
+          {
+            "term": "Anticipatory utility",
+            "text": "The pleasure you get from imagining something good before it happens, like looking forward to a holiday almost as much as enjoying it."
+          },
+          {
+            "term": "Self-handicapping",
+            "text": "Putting obstacles in your own way, such as starting to study too late. If it goes wrong, the circumstances were to blame and not your ability."
+          },
+          {
+            "term": "Mental contrasting",
+            "text": "You first picture the goal and then the obstacle inside yourself that stands in the way. That makes it easier to turn a wish into a plan."
+          },
+          {
+            "term": "If-then plan",
+            "text": "A resolution with a fixed trigger: “If I put the coffee on, then I’ll read a page.” You no longer have to decide in the moment."
+          }
         ],
         "quiz": [
           {
@@ -309,10 +335,23 @@
         ]
       },
       "terms": [
-        "Aktiver und passiver Wortschatz",
-        "Retrieval Practice",
-        "Generation Effect",
-        "Affect Labeling"
+        {
+          "term": "Aktiver und passiver Wortschatz",
+          "text": "Passiv sind alle Wörter, die du verstehst. Aktiv sind die, die du beim Reden und Schreiben selbst benutzt.",
+          "wort": "zwei Wortschätze"
+        },
+        {
+          "term": "Retrieval Practice",
+          "text": "Lernen durch Abrufen: Man holt etwas aus dem Gedächtnis, statt es nochmal nachzulesen. Karteikarten funktionieren so."
+        },
+        {
+          "term": "Generation Effect",
+          "text": "Was du dir selbst ausdenkst oder herleitest, merkst du dir besser als das, was dir fertig vorgesetzt wird."
+        },
+        {
+          "term": "Affect Labeling",
+          "text": "Gefühle in Worte fassen. Studien deuten darauf hin, dass ein Gefühl schon dadurch etwas an Wucht verliert."
+        }
       ],
       "quiz": [
         {
@@ -421,10 +460,23 @@
           ]
         },
         "terms": [
-          "Active and passive vocabulary",
-          "Retrieval practice",
-          "Generation effect",
-          "Affect labeling"
+          {
+            "term": "Active and passive vocabulary",
+            "text": "Passive words are all those you understand. Active words are the ones you use yourself when you speak and write.",
+            "wort": "two vocabularies"
+          },
+          {
+            "term": "Retrieval practice",
+            "text": "Learning by recalling: you bring something back from memory instead of reading it again. Flashcards work this way."
+          },
+          {
+            "term": "Generation effect",
+            "text": "You remember what you come up with or work out yourself better than what is handed to you ready-made."
+          },
+          {
+            "term": "Affect labeling",
+            "text": "Putting feelings into words. Studies suggest that this alone takes some of the force out of a feeling."
+          }
         ],
         "quiz": [
           {
@@ -545,10 +597,23 @@
         ]
       },
       "terms": [
-        "Aufmerksamkeitsökonomie",
-        "Cognitive Offloading",
-        "Uses and Gratifications",
-        "Tech-Solutionismus"
+        {
+          "term": "Aufmerksamkeitsökonomie",
+          "text": "Die Idee, dass Aufmerksamkeit ein knappes Gut ist, um das Firmen konkurrieren. Wer sie bekommt, kann sie an Werbekunden verkaufen."
+        },
+        {
+          "term": "Cognitive Offloading",
+          "text": "Denkarbeit nach außen verlagern, zum Beispiel auf Notizen, das Navi oder eine KI. Das entlastet, kann aber dazu führen, dass man selbst weniger behält."
+        },
+        {
+          "term": "Uses and Gratifications",
+          "text": "Ein Ansatz der Kommunikationswissenschaft. Er fragt nicht, was Medien mit Menschen machen, sondern was Menschen mit Medien machen und welche Bedürfnisse sie damit erfüllen.",
+          "wort": "Uses-and-Gratifications-Ansatz"
+        },
+        {
+          "term": "Tech-Solutionismus",
+          "text": "Der Glaube, dass sich fast jedes Problem mit der richtigen Technik lösen lässt, auch wenn es eigentlich politisch oder menschlich ist."
+        }
       ],
       "quiz": [
         {
@@ -658,10 +723,22 @@
           ]
         },
         "terms": [
-          "Attention economy",
-          "Cognitive offloading",
-          "Uses and gratifications",
-          "Tech solutionism"
+          {
+            "term": "Attention economy",
+            "text": "The idea that attention is a scarce good that companies compete for. Whoever gets it can sell it to advertisers."
+          },
+          {
+            "term": "Cognitive offloading",
+            "text": "Moving mental work outside your head, for example to notes, a sat nav or an AI. It takes a load off, but you may retain less yourself."
+          },
+          {
+            "term": "Uses and gratifications",
+            "text": "An approach in communication studies. Instead of asking what media do to people, it asks what people do with media and which needs they meet that way."
+          },
+          {
+            "term": "Tech solutionism",
+            "text": "The belief that almost any problem can be solved with the right technology, even when it is really a political or human one."
+          }
         ],
         "quiz": [
           {

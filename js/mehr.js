@@ -36,6 +36,7 @@ async function zeichne() {
       baue('button', { type: 'button', class: 'gross', klick: oeffneImport }, 'Karten oder Backup einlesen')),
     abschnitt('Einstellungen',
       baueWahl('Karten pro Runde', { 5: '5', 8: '8', 12: '12' }, String(einstellungen.rundengroesse), (wert) => setze({ rundengroesse: Number(wert) })),
+      baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),
       baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('„Weißt du noch?“ im Feed', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
     abschnitt('Backup',

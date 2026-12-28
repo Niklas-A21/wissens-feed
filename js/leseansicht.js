@@ -1,15 +1,19 @@
-// Die ausführliche Erklärung: lesen, Stellen markieren, Notiz schreiben, kurz checken.
+// Die ausführliche Erklärung: lesen oder anhören, Stellen markieren, Notiz schreiben, kurz checken.
+import { baueBegriffsliste, oeffneBegriff } from './begriffe.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
+import { alleKarten } from './karten.js';
 import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
-import { merkeLesung } from './nutzerdaten.js';
+import { datenZu, istGelesen, merkeLesung } from './nutzerdaten.js';
 import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
 import { faerbe } from './themen.js';
+import { baueVorleser } from './vorlesen.js';
 import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
+import { baueZeile } from './zeile.js';
 
 let offen = false;
 
@@ -27,7 +31,12 @@ export function oeffneLeseansicht(karte) {
   dahinter.forEach((element) => (element.inert = true));
   const ende = new AbortController(); // Entfernt beim Schließen alle Horcher auf einmal.
 
+  const vorleser = baueVorleser(rolle, () => merkeGelesen(karte));
+  // Wer das Original öffnet, will nicht gleichzeitig die Erklärung hören.
+  rolle.addEventListener('click', (ereignis) => ereignis.target.closest('a') && vorleser?.stoppe());
+
   const schliesse = () => {
+    vorleser?.stoppe();
     ende.abort();
     gelesenWache.disconnect();
     offen = false;
@@ -38,12 +47,18 @@ export function oeffneLeseansicht(karte) {
     document.dispatchEvent(new Event('leseansichtzu'));
   };
 
+  const wechsleZu = (andere) => {
+    schliesse();
+    oeffneLeseansicht(andere);
+  };
+
   const zeichne = () => {
+    vorleser?.stoppe();
     const texte = texteVon(karte);
     kopf.replaceChildren(
       baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
-      ...[hatEnglisch(karte) && baueSprachknopf(karte), karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
-    zeichneInhalt(karte, texte, rolle);
+      ...[hatEnglisch(karte) && baueSprachknopf(karte), vorleser?.knopf, karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
+    zeichneInhalt(karte, texte, rolle, wechsleZu);
   };
   zeichne();
 
@@ -61,23 +76,28 @@ export function oeffneLeseansicht(karte) {
   rolle.focus({ preventScroll: true });
 }
 
-// Wer bis zum Ende der Erklärung scrollt, hat sie gelesen.
+function merkeGelesen(karte) {
+  merkeLesung(karte.id, 'erklaerung');
+  legeWiederholungenAn(karte);
+}
+
+// Wer bis zum Ende der Erklärung scrollt oder zuhört, hat sie gelesen.
 let gelesenWache = null;
 function achteAufsEnde(karte, textende, rolle) {
   gelesenWache?.disconnect();
   gelesenWache = new IntersectionObserver((eintraege) => {
     if (!eintraege.some((eintrag) => eintrag.isIntersecting)) return;
     gelesenWache.disconnect();
-    merkeLesung(karte.id, 'erklaerung');
-    legeWiederholungenAn(karte);
+    merkeGelesen(karte);
     // Der große Rand oben zählt auch, wenn man schnell über das Ende hinausscrollt.
   }, { root: rolle, rootMargin: '99999px 0px 0px 0px' });
   gelesenWache.observe(textende);
 }
 
-function zeichneInhalt(karte, texte, rolle) {
+function zeichneInhalt(karte, texte, rolle, wechsleZu) {
   const text = baue('div', { class: 'lese-text', lang: texte.sprache }, ...texte.explanation.blocks.map(baueBlock));
   const textende = baue('div', { class: 'textende' });
+  const passend = baue('section', { class: 'lese-teil', hidden: '' });
   const stellen = baue('section', { class: 'lese-teil', 'data-stellenliste': '' });
 
   rolle.replaceChildren(
@@ -88,7 +108,7 @@ function zeichneInhalt(karte, texte, rolle) {
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
       baue('p', { class: 'leise' }, karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
       text, textende,
-      texte.terms.length > 0 && baue('ul', { class: 'begriffe', lang: texte.sprache, 'aria-label': 'Begriffe' }, ...texte.terms.map((begriff) => baue('li', {}, begriff))),
+      baueBegriffsliste(texte.terms, texte.sprache),
       baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'), baueBewertung(karte.id)),
       karte.source && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
@@ -97,10 +117,23 @@ function zeichneInhalt(karte, texte, rolle) {
         baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
       baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
-      texte.quiz.length > 0 && baueCheck(karte, texte)));
+      texte.quiz.length > 0 && baueCheck(karte, texte),
+      passend));
 
   zeigeMarkierungen(karte, texte, rolle);
   achteAufsEnde(karte, textende, rolle);
+  fuellePassendes(karte, passend, wechsleZu);
+}
+
+// Höchstens zwei verwandte Karten. Es soll neugierig machen, aber keine Kette werden.
+async function fuellePassendes(karte, bereich, wechsleZu) {
+  const nachId = new Map((await alleKarten()).map((andere) => [andere.id, andere]));
+  const andere = karte.related.map((id) => nachId.get(id)).filter(Boolean).slice(0, 2);
+  if (andere.length === 0) return;
+  bereich.hidden = false;
+  bereich.replaceChildren(baue('h2', {}, 'Passt dazu'), baue('div', {}, ...andere.map((eine) => baueZeile(eine, [
+    eine.topic, istGelesen(datenZu(eine.id)) ? 'Schon gelesen' : eine.explanation.minutes && `Erklärung, ${eine.explanation.minutes} Min`,
+  ], () => wechsleZu(eine)))));
 }
 
 // data-block/data-punkt: hier lässt sich markieren. data-abschnitt: Stelle beim Sprachwechsel.
@@ -124,10 +157,12 @@ function baueBlock(block, nr) {
 
 function zeigeMarkierungen(karte, texte, rolle) {
   const alle = markierungenZu(karte.id);
+  let begriffe = texte.terms.filter(({ text }) => text); // Jeder wird nur beim ersten Vorkommen unterstrichen.
   for (const element of rolle.querySelectorAll('[data-block]')) {
     const { block, punkt } = element.dataset;
-    fuelleText(element, element.roh, alle.filter((stelle) =>
-      stelle.sprache === texte.sprache && stelle.block === Number(block) && String(stelle.punkt ?? '') === (punkt ?? '')));
+    const gefunden = fuelleText(element, element.roh, alle.filter((stelle) =>
+      stelle.sprache === texte.sprache && stelle.block === Number(block) && String(stelle.punkt ?? '') === (punkt ?? '')), begriffe);
+    begriffe = begriffe.filter((begriff) => !gefunden.includes(begriff));
   }
   const liste = rolle.querySelector('[data-stellenliste]');
   liste.hidden = alle.length === 0;
@@ -193,10 +228,17 @@ function starteMarkieren(karte, rolle, knopf, signal) {
     zeigeMarkierungen(karte, texte, rolle);
     melde(anzahl > 0 ? 'Markiert' : 'Überschriften lassen sich nicht markieren.');
   });
-  rolle.addEventListener('click', (ereignis) => {
-    const treffer = ereignis.target.closest('mark');
-    if (treffer && getSelection().isCollapsed) oeffneStelle(treffer.dataset.stelle, karte, rolle);
+  const erklaere = (element) => {
+    const texte = texteVon(karte);
+    oeffneBegriff(texte.terms.find(({ term }) => term === element.dataset.begriff), texte.sprache);
+  };
+  rolle.addEventListener('click', ({ target }) => {
+    if (!getSelection().isCollapsed) return;
+    const [stelle, begriff] = [target.closest('mark'), target.closest('[data-begriff]')];
+    if (stelle) oeffneStelle(stelle.dataset.stelle, karte, rolle);
+    else if (begriff) erklaere(begriff);
   });
+  rolle.addEventListener('keydown', ({ key, target }) => key === 'Enter' && target.matches('[data-begriff]') && erklaere(target));
 }
 
 // Freiwillig und eingeklappt, damit es niemanden drängt.

@@ -6,6 +6,7 @@ export const einstellungen = {
   rundengroesse: 8,
   wiederholungen: true, // „Weißt du noch?“ im Feed
   fakten: true, // Faktenstapel im Feed
+  vorlesetempo: 1, // 1 = normal
   sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
   rundenNr: 0,
   backupAm: null,

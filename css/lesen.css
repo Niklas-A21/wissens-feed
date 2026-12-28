@@ -56,7 +56,6 @@
 mark { border-radius: 3px; background: color-mix(in oklab, var(--akzent), transparent 55%); color: inherit; cursor: pointer; }
 
 .begriffe { display: flex; flex-wrap: wrap; gap: 7px; margin: 20px 0 0; padding: 0; list-style: none; }
-.begriffe li { padding: 5px 12px; border: 1px solid var(--linie); border-radius: 18px; font-size: 14px; }
 
 .lese-teil { display: grid; gap: 12px; margin-top: 34px; }
 .lese-teil > h2 { font-size: 25px; }
@@ -147,3 +146,17 @@ mark { border-radius: 3px; background: color-mix(in oklab, var(--akzent), transp
 .sterne-wort { color: var(--leise); font-size: 15px; }
 .klein-sterne { width: 85px; height: 19px; cursor: inherit; }
 .klein-sterne svg { width: 17px; padding: 1px; }
+
+/* Vorlesen */
+.kopf-knopf { display: flex; align-items: center; min-height: 48px; padding: 0 8px; border: 0; background: none; }
+.lese-kopf .zurueck + .kopf-knopf { margin-left: auto; }
+.spricht { border-radius: 6px; background: color-mix(in oklab, var(--akzent), transparent 78%); box-shadow: 0 0 0 6px color-mix(in oklab, var(--akzent), transparent 78%); }
+
+@media (max-width: 360px) { .lese-kopf .zurueck { font-size: 0; } } /* Dann reicht der Pfeil. */
+
+/* Begriffe */
+.begriff { text-decoration: underline dotted var(--thema-text) 2px; text-underline-offset: 4px; cursor: pointer; }
+
+.begriffe :is(button, li > span) { display: inline-flex; align-items: center; min-height: 40px; padding: 0 15px; border: 1px solid var(--linie); border-radius: 20px; background: none; font-size: 15px; }
+.begriffe button { border-color: var(--thema-text); }
+.begriff-text { font-size: 18px; line-height: 1.55; }

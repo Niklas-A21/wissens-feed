@@ -19,6 +19,7 @@ import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
 import { dranSeiend, holeWiederholung, inhaltVon } from './wiederholungen.js';
+import { baueZeitwahl } from './zeit.js';
 
 const feed = document.querySelector('#feed');
 const fortschritt = document.querySelector('#fortschritt');
@@ -215,6 +216,7 @@ function fuelleRuheseite(seite, amAnfang) {
     baue('h2', {}, amAnfang ? 'Schön, dass du da bist' : 'Fertig für jetzt'),
     baue('p', {}, text),
     baueLesetipp(),
+    nachId.size > 0 && baueZeitwahl([...nachId.values()]),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.
     auswahl.length > 0 && baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Karten nochmal ansehen' : 'Neue Runde'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),

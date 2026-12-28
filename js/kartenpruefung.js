@@ -95,6 +95,9 @@ function pruefeKarte(roh) {
     }
   };
 
+  // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung.
+  const begriff = (wert, feld) => (istObjekt(wert) ? { term: text(wert.term, feld), text: text(wert.text, feld), ...(wert.wort ? { wort: text(wert.wort, feld) } : {}) } : text(wert, feld));
+
   const quizfrage = (wert, feld) => {
     const options = liste(wert?.options, `${feld} options`, text, 2);
     if (!Number.isInteger(wert?.answer) || !options?.[wert.answer]) {
@@ -116,7 +119,7 @@ function pruefeKarte(roh) {
       minutes: minuten(wert.explanation?.minutes),
       blocks: liste(wert.explanation?.blocks, `${vor}explanation.blocks`, baustein, 1),
     },
-    terms: liste(wert.terms, `${vor}terms`, text),
+    terms: liste(wert.terms, `${vor}terms`, begriff),
     quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),
     review: liste(wert.review, `${vor}review`, (eintrag, feld) => ({ q: text(eintrag?.q, feld), a: text(eintrag?.a, feld) })),
   });

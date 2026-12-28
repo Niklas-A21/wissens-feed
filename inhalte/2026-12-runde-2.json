@@ -73,9 +73,19 @@
         ]
       },
       "terms": [
-        "Moralische Panik",
-        "Trägheit (indolence)",
-        "Moralische Autorität"
+        {
+          "term": "Moralische Panik",
+          "text": "Die Öffentlichkeit regt sich stark über eine angebliche Gefahr für die Gesellschaft auf, oft viel stärker, als die Belege hergeben. Früher traf es Romane, später Comics und Computerspiele."
+        },
+        {
+          "term": "Trägheit (indolence)",
+          "text": "Ein Hang zum Nichtstun. Im 18. Jahrhundert galt das nicht als Laune, sondern als Laster."
+        },
+        {
+          "term": "Moralische Autorität",
+          "text": "Der Anspruch, anderen zu sagen, was richtig und wichtig ist. Kirche, Eltern und Lehrer hatten ihn lange fast selbstverständlich.",
+          "wort": "Streit um Autorität"
+        }
       ],
       "quiz": [
         {
@@ -168,9 +178,19 @@
           ]
         },
         "terms": [
-          "Moral panic",
-          "Indolence",
-          "Moral authority"
+          {
+            "term": "Moral panic",
+            "text": "Strong public alarm about a supposed threat to society, often far beyond what the evidence supports. It once hit novels, later comics and video games."
+          },
+          {
+            "term": "Indolence",
+            "text": "A tendency to avoid effort. In the 18th century this was seen not as a mood but as a vice."
+          },
+          {
+            "term": "Moral authority",
+            "text": "The standing to tell others what is right and important. Churches, parents and teachers long held it almost as a matter of course.",
+            "wort": "dispute about authority"
+          }
         ],
         "quiz": [
           {
@@ -280,9 +300,21 @@
         ]
       },
       "terms": [
-        "Situative Langeweile",
-        "Existenzielle Langeweile",
-        "HI-SEAS"
+        {
+          "term": "Situative Langeweile",
+          "text": "Langeweile, die an einer bestimmten Lage hängt, etwa im Wartezimmer. Ändert sich die Lage, ist sie weg.",
+          "wort": "Situativ"
+        },
+        {
+          "term": "Existenzielle Langeweile",
+          "text": "Ein tieferes Gefühl von Leere, bei dem nichts mehr Bedeutung zu haben scheint. Sie lässt sich nicht einfach mit Beschäftigung vertreiben.",
+          "wort": "Existenziell"
+        },
+        {
+          "term": "HI-SEAS",
+          "text": "Eine Forschungsstation auf einem Vulkan in Hawaii. Dort lebten kleine Gruppen monatelang wie auf dem Mars, bezahlt von der NASA.",
+          "wort": "Station"
+        }
       ],
       "quiz": [
         {
@@ -380,9 +412,21 @@
           ]
         },
         "terms": [
-          "Situational boredom",
-          "Existential boredom",
-          "HI-SEAS"
+          {
+            "term": "Situational boredom",
+            "text": "Boredom tied to a particular setting, such as a waiting room. When the setting changes, it is gone.",
+            "wort": "Situational"
+          },
+          {
+            "term": "Existential boredom",
+            "text": "A deeper sense of emptiness in which nothing seems to matter. You can’t simply drive it away by keeping busy.",
+            "wort": "Existential"
+          },
+          {
+            "term": "HI-SEAS",
+            "text": "A research station on a volcano in Hawaii. Small crews lived there for months as if on Mars, funded by NASA.",
+            "wort": "station"
+          }
         ],
         "quiz": [
           {
@@ -491,10 +535,24 @@
         ]
       },
       "terms": [
-        "Pessimismus",
-        "Askese",
-        "Stoa",
-        "Ataraxie"
+        {
+          "term": "Pessimismus",
+          "text": "Bei Schopenhauer mehr als schlechte Laune: die These, dass Leid zum Leben gehört und mehr wiegt als das Glück."
+        },
+        {
+          "term": "Askese",
+          "text": "Der bewusste Verzicht auf Genuss und Besitz, um von den eigenen Wünschen frei zu werden.",
+          "wort": "Asketen"
+        },
+        {
+          "term": "Stoa",
+          "text": "Eine Philosophenschule der Antike. Sie rät, sich nur um das zu sorgen, was man selbst beeinflussen kann.",
+          "wort": "Stoikern"
+        },
+        {
+          "term": "Ataraxie",
+          "text": "Das altgriechische Wort für Seelenruhe: ein Zustand, in dem einen nichts mehr aus dem Gleichgewicht bringt."
+        }
       ],
       "quiz": [
         {
@@ -591,10 +649,24 @@
           ]
         },
         "terms": [
-          "Pessimism",
-          "Asceticism",
-          "Stoicism",
-          "Ataraxia"
+          {
+            "term": "Pessimism",
+            "text": "For Schopenhauer more than a bad mood: the claim that suffering is part of life and outweighs happiness."
+          },
+          {
+            "term": "Asceticism",
+            "text": "Deliberately giving up pleasure and possessions in order to become free of your own wishes.",
+            "wort": "ascetics"
+          },
+          {
+            "term": "Stoicism",
+            "text": "A school of ancient philosophy. It advises you to worry only about what you can influence yourself.",
+            "wort": "Stoics"
+          },
+          {
+            "term": "Ataraxia",
+            "text": "The ancient Greek word for peace of mind: a state in which nothing throws you off balance."
+          }
         ],
         "quiz": [
           {
@@ -703,8 +775,16 @@
         ]
       },
       "terms": [
-        "Aufwärmübung",
-        "Kontrollgruppe"
+        {
+          "term": "Aufwärmübung",
+          "text": "In der Studie: drei Minuten lang Leuten schreiben, mit denen man ohnehin in Kontakt ist, bevor man sich an die schwierige Nachricht macht.",
+          "wort": "drei Minuten lang Nachrichten"
+        },
+        {
+          "term": "Kontrollgruppe",
+          "text": "Die Vergleichsgruppe in einem Experiment. Sie macht alles gleich, nur ohne das, was man testen will. Erst so sieht man, ob es wirklich wirkt.",
+          "wort": "Vergleichsgruppe"
+        }
       ],
       "quiz": [
         {
@@ -796,8 +876,16 @@
           ]
         },
         "terms": [
-          "Warm-up exercise",
-          "Control group"
+          {
+            "term": "Warm-up exercise",
+            "text": "In the study: spending three minutes writing to people you are in touch with anyway before tackling the difficult message.",
+            "wort": "three minutes messaging"
+          },
+          {
+            "term": "Control group",
+            "text": "The comparison group in an experiment. It does everything the same except for the thing being tested. Only then can you see whether it really works.",
+            "wort": "comparison group"
+          }
         ],
         "quiz": [
           {
@@ -898,9 +986,20 @@
         ]
       },
       "terms": [
-        "Sakkaden",
-        "Bottom-up und Top-down",
-        "Prioritätenkarte"
+        {
+          "term": "Sakkaden",
+          "text": "Schnelle, ruckartige Bewegungen der Augen, mehrmals pro Sekunde. Du bemerkst sie nicht, weil dein Gehirn sie ausblendet.",
+          "wort": "springen deine Augen"
+        },
+        {
+          "term": "Bottom-up und Top-down",
+          "text": "Zwei Richtungen der Aufmerksamkeit. Bottom-up: Etwas drängt sich auf, etwa ein Knall. Top-down: Du suchst gezielt, etwa deinen Schlüssel.",
+          "wort": "von unten nach oben"
+        },
+        {
+          "term": "Prioritätenkarte",
+          "text": "Die Vorstellung, dass das Gehirn ständig eine Art Landkarte davon führt, welche Stelle im Blickfeld gerade am wichtigsten ist."
+        }
       ],
       "quiz": [
         {
@@ -993,9 +1092,20 @@
           ]
         },
         "terms": [
-          "Saccades",
-          "Bottom-up and top-down",
-          "Priority map"
+          {
+            "term": "Saccades",
+            "text": "Quick, jerky eye movements that happen several times a second. You don’t notice them because your brain hides them.",
+            "wort": "jump back and forth"
+          },
+          {
+            "term": "Bottom-up and top-down",
+            "text": "Two directions of attention. Bottom-up: something forces itself on you, such as a bang. Top-down: you search on purpose, for instance for your keys.",
+            "wort": "bottom-up"
+          },
+          {
+            "term": "Priority map",
+            "text": "The idea that the brain constantly keeps a kind of map showing which spot in your view matters most right now."
+          }
         ],
         "quiz": [
           {
@@ -1101,9 +1211,20 @@
         ]
       },
       "terms": [
-        "Selbstbedienung",
-        "Piggly Wiggly",
-        "Jim Crow"
+        {
+          "term": "Selbstbedienung",
+          "text": "Kunden nehmen die Ware selbst aus dem Regal. Heute selbstverständlich, 1912 eine Neuheit.",
+          "wort": "bediente sich selbst"
+        },
+        {
+          "term": "Piggly Wiggly",
+          "text": "Eine amerikanische Supermarktkette, gegründet in Memphis. Ihr Gründer Clarence Saunders ließ sich den Aufbau mit Gängen und Drehkreuzen patentieren."
+        },
+        {
+          "term": "Jim Crow",
+          "text": "Sammelname für die Gesetze und Bräuche, die Schwarze im Süden der USA bis in die 1960er-Jahre von Weißen trennten und benachteiligten.",
+          "wort": "Im Süden der USA"
+        }
       ],
       "quiz": [
         {
@@ -1196,9 +1317,19 @@
           ]
         },
         "terms": [
-          "Self-service",
-          "Piggly Wiggly",
-          "Jim Crow"
+          {
+            "term": "Self-service",
+            "text": "Customers take the goods from the shelf themselves. Normal today, a novelty in 1912."
+          },
+          {
+            "term": "Piggly Wiggly",
+            "text": "An American supermarket chain founded in Memphis. Its founder Clarence Saunders patented the layout with aisles and turnstiles."
+          },
+          {
+            "term": "Jim Crow",
+            "text": "A collective name for the laws and customs that segregated and disadvantaged Black people in the American South until the 1960s.",
+            "wort": "American South"
+          }
         ],
         "quiz": [
           {
@@ -1303,8 +1434,15 @@
         ]
       },
       "terms": [
-        "Serendipität",
-        "Rekonstruktion"
+        {
+          "term": "Serendipität",
+          "text": "Etwas Wertvolles finden, das man gar nicht gesucht hat. Dazu gehört auch, zu merken, dass es wertvoll ist.",
+          "wort": "Glücksfall"
+        },
+        {
+          "term": "Rekonstruktion",
+          "text": "Ein Ereignis aus Spuren und Berichten möglichst genau nachbilden. Ganz sicher kann man sich dabei nie sein."
+        }
       ],
       "quiz": [
         {
@@ -1397,8 +1535,15 @@
           ]
         },
         "terms": [
-          "Serendipity",
-          "Reconstruction"
+          {
+            "term": "Serendipity",
+            "text": "Finding something valuable you weren’t looking for. Part of it is noticing that it is valuable.",
+            "wort": "lucky break"
+          },
+          {
+            "term": "Reconstruction",
+            "text": "Piecing an event together as exactly as possible from traces and reports. You can never be entirely sure."
+          }
         ],
         "quiz": [
           {
@@ -1507,10 +1652,24 @@
         ]
       },
       "terms": [
-        "Approximanten",
-        "Plosive",
-        "Willkür des Zeichens",
-        "Lautmalerei"
+        {
+          "term": "Approximanten",
+          "text": "Laute, bei denen die Luft fast ungehindert strömt, zum Beispiel l oder das englische w. Sie klingen weich und gleitend."
+        },
+        {
+          "term": "Plosive",
+          "text": "Laute, bei denen die Luft kurz gestaut wird und dann herausplatzt: p, t, k, aber auch b, d, g.",
+          "wort": "harte Laute"
+        },
+        {
+          "term": "Willkür des Zeichens",
+          "text": "Der Gedanke, dass ein Wort seinen Klang nur aus Gewohnheit hat. Ein Hund könnte genauso gut anders heißen, und in anderen Sprachen tut er das ja auch.",
+          "wort": "Willkür"
+        },
+        {
+          "term": "Lautmalerei",
+          "text": "Wörter, die klingen wie das, was sie meinen: summen, platschen, Kuckuck."
+        }
       ],
       "quiz": [
         {
@@ -1606,10 +1765,25 @@
           ]
         },
         "terms": [
-          "Approximants",
-          "Plosives",
-          "Arbitrariness of the sign",
-          "Onomatopoeia"
+          {
+            "term": "Approximants",
+            "text": "Sounds in which the air flows almost freely, for example l or w. They sound soft and gliding."
+          },
+          {
+            "term": "Plosives",
+            "text": "Sounds in which the air is held briefly and then bursts out: p, t, k, but also b, d, g.",
+            "wort": "hard sounds"
+          },
+          {
+            "term": "Arbitrariness of the sign",
+            "text": "The idea that a word has its sound only by convention. A dog might just as well be called something else, and in other languages it is.",
+            "wort": "arbitrariness"
+          },
+          {
+            "term": "Onomatopoeia",
+            "text": "Words that sound like what they mean: buzz, splash, cuckoo.",
+            "wort": "imitates a sound"
+          }
         ],
         "quiz": [
           {
@@ -1727,10 +1901,24 @@
         ]
       },
       "terms": [
-        "Timeline",
-        "Überwachungskapitalismus",
-        "Filterblase",
-        "Fediverse"
+        {
+          "term": "Timeline",
+          "text": "Der Strom an Beiträgen, den du beim Öffnen einer App siehst. Früher war er nach Uhrzeit sortiert, heute meist nach einer Schätzung, was dich fesselt."
+        },
+        {
+          "term": "Überwachungskapitalismus",
+          "text": "Ein Begriff von Shoshana Zuboff: Firmen sammeln Verhaltensdaten, sagen damit unser Verhalten voraus und verdienen daran.",
+          "wort": "Geschäft mit Verhaltensdaten"
+        },
+        {
+          "term": "Filterblase",
+          "text": "Die Vermutung, dass Algorithmen uns nur noch zeigen, was zu unserer Meinung passt. Studien finden den Effekt schwächer, als viele glauben."
+        },
+        {
+          "term": "Fediverse",
+          "text": "Viele unabhängige soziale Netzwerke, die miteinander verbunden sind, ähnlich wie E-Mail-Anbieter. Mastodon gehört dazu.",
+          "wort": "Netzwerke wie Mastodon"
+        }
       ],
       "quiz": [
         {
@@ -1856,10 +2044,24 @@
         ]
       },
       "terms": [
-        "FOMO",
-        "Mikrobrüche",
-        "Korrelation und Kausalität",
-        "Digital Services Act"
+        {
+          "term": "FOMO",
+          "text": "Kurz für „fear of missing out“: die Sorge, dass andere gerade etwas erleben und man selbst nicht dabei ist.",
+          "wort": "Angst, etwas zu verpassen"
+        },
+        {
+          "term": "Mikrobrüche",
+          "text": "Ein Begriff der Autorin für kleine Verletzungen in Beziehungen, etwa eine Nachricht, auf die nie eine Antwort kommt. Einzeln fast nichts, zusammen spürbar."
+        },
+        {
+          "term": "Korrelation und Kausalität",
+          "text": "Korrelation heißt: Zwei Dinge treten gemeinsam auf. Kausalität heißt: Das eine verursacht das andere. Aus dem ersten folgt nicht automatisch das zweite.",
+          "wort": "Was dabei Ursache ist und was Folge"
+        },
+        {
+          "term": "Digital Services Act",
+          "text": "Ein Gesetz der EU, das große Plattformen verpflichtet, Risiken ihrer Dienste zu prüfen und zu verringern. Für Minderjährige gelten besondere Schutzregeln."
+        }
       ],
       "quiz": [
         {

@@ -2,6 +2,7 @@
 //
 // Eine Markierung merkt sich Block, Listenpunkt und Zeichenpositionen, dazu den Text selbst.
 // Ändert sich die Erklärung später, wird die Stelle über den Text wiedergefunden.
+import { findeBegriff } from './begriffe.js';
 import { baue } from './dom.js';
 import { baueSammlung } from './sammlung.js';
 
@@ -20,29 +21,35 @@ function zerlege(roh) {
   return roh.split(/\*\*(.+?)\*\*/).map((text, i) => ({ text, fett: i % 2 === 1 })).filter((teil) => teil.text);
 }
 
-// Schreibt Text samt Fettschrift und Markierungen in ein Element.
-export function fuelleText(element, roh, stellen = []) {
+// Schreibt Text samt Fettschrift, Markierungen und erklärten Begriffen in ein Element.
+// Gibt die Begriffe zurück, die darin vorkamen.
+export function fuelleText(element, roh, stellen = [], begriffe = []) {
   const teile = zerlege(roh);
   const klartext = teile.map((teil) => teil.text).join('');
   const bereiche = stellen.map((stelle) => finde(stelle, klartext)).filter(Boolean);
+
+  const woerter = begriffe.map((begriff) => ({ begriff, ...findeBegriff(klartext, begriff) })).filter(({ ende }) => ende);
 
   const stuecke = [];
   let position = 0;
   for (const { text, fett } of teile) {
     const ende = position + text.length;
     const grenzen = new Set([position, ende]);
-    for (const b of bereiche) for (const g of [b.start, b.ende]) if (g > position && g < ende) grenzen.add(g);
+    for (const b of [...bereiche, ...woerter]) for (const g of [b.start, b.ende]) if (g > position && g < ende) grenzen.add(g);
     const sortiert = [...grenzen].sort((a, b) => a - b);
     for (let i = 0; i < sortiert.length - 1; i++) {
       const [von, bis] = [sortiert[i], sortiert[i + 1]];
       const treffer = bereiche.find((b) => b.start <= von && b.ende >= bis);
       let stueck = klartext.slice(von, bis);
       if (fett) stueck = baue('strong', {}, stueck);
+      const wort = woerter.find((w) => w.start <= von && w.ende >= bis);
+      if (wort) stueck = baue('span', { class: 'begriff', role: 'button', tabindex: '0', 'data-begriff': wort.begriff.term }, stueck);
       stuecke.push(treffer ? baue('mark', { 'data-stelle': treffer.id }, stueck) : stueck);
     }
     position = ende;
   }
   element.replaceChildren(...stuecke);
+  return woerter.map(({ begriff }) => begriff);
 }
 
 function finde({ id, start, ende, text }, klartext) {

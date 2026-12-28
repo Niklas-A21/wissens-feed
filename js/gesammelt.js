@@ -2,13 +2,14 @@
 import { baue } from './dom.js';
 import { beurteile, beurteilteFakten } from './fakten.js';
 import { alleKarten } from './karten.js';
-import { baueZeile, oeffneKartenblatt, suchtext } from './kartenliste.js';
+import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { baueStelle, bearbeiteStelle } from './leseansicht.js';
 import { alleMarkierungen } from './markierungen.js';
 import { oeffneNotiz } from './notiz.js';
 import { datenZu } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
+import { baueZeile } from './zeile.js';
 
 const bereich = document.querySelector('#bereich-gesammelt');
 const FAECHER = { spaeter: 'Für später', stellen: 'Stellen & Notizen', fakten: 'Fakten' };
@@ -55,7 +56,7 @@ const neueste = (feld) => (a, b) => datenZu(b.id)[feld] - datenZu(a.id)[feld];
 const FACHINHALT = {
   spaeter: (karten) => karten.filter((karte) => datenZu(karte.id).spaeter).sort(neueste('spaeter'))
     .map((karte) => ({ karte, text: suchtext(karte), baue: () => baueZeile(karte, [
-      karte.source?.minutes && `${karte.source.minutes} Min`, datenZu(karte.id).erklaerungGelesen ? 'Erklärung schon gelesen' : karte.source?.publication]) })),
+      karte.source?.minutes && `${karte.source.minutes} Min`, datenZu(karte.id).erklaerungGelesen ? 'Erklärung schon gelesen' : karte.source?.publication], () => oeffneKartenblatt(karte)) })),
 
   stellen: (karten) => {
     const nachId = new Map(karten.map((karte) => [karte.id, karte]));

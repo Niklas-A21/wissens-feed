@@ -1,8 +1,9 @@
 // Alles, was du gelesen hast: durchsuchen, nach Thema filtern, sortieren.
 import { baue } from './dom.js';
 import { einstellungen, setze } from './einstellungen.js';
-import { baueZeile, suchtext } from './kartenliste.js';
+import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { datenZu, istGelesen, lesungenVon } from './nutzerdaten.js';
+import { baueZeile } from './zeile.js';
 
 const zuletzt = (karte) => Math.max(0, ...lesungenVon(datenZu(karte.id)).map(({ am }) => am));
 const sterne = (karte) => datenZu(karte.id).sterne ?? 0;
@@ -50,7 +51,7 @@ export function baueBibliothek() {
 
     liste.replaceChildren(...sichtbar.flatMap((karte, i) => [
       sortierung === 'thema' && !thema && karte.topic !== sichtbar[i - 1]?.topic && baue('h2', { class: 'gruppe' }, karte.topic),
-      baueZeile(karte, beschreibe(karte), sterne(karte)),
+      baueZeile(karte, beschreibe(karte), () => oeffneKartenblatt(karte), sterne(karte)),
     ].filter(Boolean)));
     if (sichtbar.length === 0) {
       liste.append(baue('p', { class: 'leer' }, gelesene.length > 0 ? 'Dazu habe ich nichts gefunden.'

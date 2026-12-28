@@ -1,29 +1,16 @@
-// Karten als Zeilen in einer Liste und das Blatt, das sich beim Antippen öffnet.
+// Das Blatt zu einer Karte in den Listen und die Suche darin.
+import { alsBegriff } from './begriffe.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde } from './dom.js';
 import { oeffneLeseansicht } from './leseansicht.js';
-import { motivFuer, varianteVon } from './motive.js';
 import { datenZu, istGelesen, vergissLesungen } from './nutzerdaten.js';
 import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
 import { texteVon } from './sprache.js';
-import { baueBewertung, zeigeSterne } from './sterne.js';
-import { faerbe } from './themen.js';
+import { baueBewertung } from './sterne.js';
 import { entferneWiederholungen } from './wiederholungen.js';
 
 export const suchtext = (karte) =>
-  [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms, datenZu(karte.id).notiz].join(' ').toLowerCase();
-
-export function baueZeile(karte, angaben, sterne = null) {
-  const texte = texteVon(karte);
-  const zeile = baue('button', { type: 'button', class: 'zeile', klick: () => oeffneKartenblatt(karte) },
-    baue('span', { class: 'bild' }, motivFuer(karte, 'YMid')),
-    baue('span', {},
-      baue('strong', { lang: texte.titelSprache }, texte.titel),
-      sterne && zeigeSterne(sterne),
-      baue('small', {}, angaben.filter(Boolean).join(' · '))));
-  faerbe(zeile, karte.topic, varianteVon(karte.id));
-  return zeile;
-}
+  [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms.map((eintrag) => alsBegriff(eintrag).term), datenZu(karte.id).notiz].join(' ').toLowerCase();
 
 export function oeffneKartenblatt(karte) {
   const texte = texteVon(karte);
