@@ -1,0 +1,1223 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "times": [
+    {
+      "id": "zeit-cheops-pyramide",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Bau der Cheops-Pyramide",
+      "hint": "Ägypten",
+      "year": -2600,
+      "circa": true,
+      "text": "Rund 3800 Jahre lang war sie das höchste Bauwerk der Welt. Als Kleopatra lebte, war die Pyramide schon so alt, dass die Königin zeitlich näher an der Mondlandung war als am Bau.",
+      "source": {
+        "title": "Wikipedia: Cheops-Pyramide",
+        "url": "https://de.wikipedia.org/wiki/Cheops-Pyramide"
+      }
+    },
+    {
+      "id": "zeit-olympia-antike",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Erste überlieferte Olympische Spiele",
+      "hint": "Griechenland",
+      "year": -776,
+      "text": "Aus diesem Jahr stammt der erste Eintrag der Siegerlisten. Anfangs gab es nur einen Wettlauf über eine Stadionlänge. Später kamen Ringen, Faustkampf und Wagenrennen dazu.",
+      "source": {
+        "title": "Wikipedia: Olympische Spiele der Antike",
+        "url": "https://de.wikipedia.org/wiki/Olympische_Spiele_der_Antike"
+      }
+    },
+    {
+      "id": "zeit-konfuzius",
+      "kind": "person",
+      "topic": "Philosophie",
+      "title": "Konfuzius",
+      "hint": "Chinesischer Philosoph",
+      "year": -551,
+      "end": -479,
+      "circa": true,
+      "text": "Er lehrte, dass eine gute Ordnung bei jedem Einzelnen und in der Familie beginnt. Aufgeschrieben haben seine Gedanken erst seine Schüler, in den „Gesprächen“.",
+      "source": {
+        "title": "Wikipedia: Konfuzius",
+        "url": "https://de.wikipedia.org/wiki/Konfuzius"
+      }
+    },
+    {
+      "id": "zeit-sokrates",
+      "kind": "person",
+      "topic": "Philosophie",
+      "title": "Sokrates",
+      "hint": "Philosoph aus Athen",
+      "year": -469,
+      "end": -399,
+      "circa": true,
+      "text": "Er schrieb selbst nichts auf und stellte lieber Fragen. In Athen verurteilte man ihn zum Tod, weil er angeblich die Jugend verdarb. Er trank den Schierlingsbecher, obwohl er hätte fliehen können.",
+      "source": {
+        "title": "Wikipedia: Sokrates",
+        "url": "https://de.wikipedia.org/wiki/Sokrates"
+      }
+    },
+    {
+      "id": "zeit-alexander",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Alexander der Große",
+      "hint": "König von Makedonien",
+      "year": -356,
+      "end": -323,
+      "text": "Mit 20 wurde er König, mit 32 starb er in Babylon. Dazwischen eroberte er ein Reich, das bis nach Indien reichte. Sein Lehrer war der Philosoph Aristoteles.",
+      "source": {
+        "title": "Wikipedia: Alexander der Große",
+        "url": "https://de.wikipedia.org/wiki/Alexander_der_Gro%C3%9Fe"
+      }
+    },
+    {
+      "id": "zeit-china-vereint",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "China wird zum Kaiserreich",
+      "hint": "Unter Qin Shihuangdi",
+      "year": -221,
+      "text": "Der König von Qin besiegte die anderen Staaten und nannte sich „Erster Kaiser“. Er vereinheitlichte Schrift, Maße und Münzen. Über sein Grab wacht die berühmte Terrakotta-Armee.",
+      "source": {
+        "title": "Wikipedia: Qin Shihuangdi",
+        "url": "https://de.wikipedia.org/wiki/Qin_Shihuangdi"
+      }
+    },
+    {
+      "id": "zeit-caesar",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Ermordung Caesars",
+      "hint": "Rom, an den Iden des März",
+      "year": -44,
+      "text": "Eine Gruppe von Senatoren erstach ihn, um die Republik zu retten. Das Gegenteil trat ein: Nach langen Bürgerkriegen wurde sein Großneffe Augustus der erste Kaiser.",
+      "source": {
+        "title": "Wikipedia: Gaius Iulius Caesar",
+        "url": "https://de.wikipedia.org/wiki/Gaius_Iulius_Caesar"
+      }
+    },
+    {
+      "id": "zeit-kleopatra",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Kleopatra",
+      "hint": "Letzte Königin des alten Ägypten",
+      "year": -69,
+      "end": -30,
+      "text": "Ihre Familie stammte nicht aus Ägypten, sondern von einem makedonischen General Alexanders ab. Sie soll als Erste ihrer Dynastie überhaupt Ägyptisch gesprochen haben.",
+      "source": {
+        "title": "Wikipedia: Kleopatra VII.",
+        "url": "https://de.wikipedia.org/wiki/Kleopatra_VII."
+      }
+    },
+    {
+      "id": "zeit-vesuv",
+      "kind": "ereignis",
+      "topic": "Natur",
+      "title": "Vesuv verschüttet Pompeji",
+      "hint": "Golf von Neapel",
+      "year": 79,
+      "text": "Asche und Bimsstein begruben die Stadt so schnell, dass sogar Brote im Ofen erhalten blieben. Der Augenzeuge Plinius der Jüngere beschrieb den Ausbruch in zwei Briefen.",
+      "source": {
+        "title": "Wikipedia: Pompeji",
+        "url": "https://de.wikipedia.org/wiki/Pompeji"
+      }
+    },
+    {
+      "id": "zeit-westrom",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Ende des Weströmischen Reichs",
+      "hint": "Der letzte Kaiser wird abgesetzt",
+      "year": 476,
+      "text": "Der Heerführer Odoaker setzte den jungen Romulus Augustulus ab. Im Osten lebte das Reich mit der Hauptstadt Konstantinopel noch fast tausend Jahre weiter.",
+      "source": {
+        "title": "Wikipedia: Romulus Augustulus",
+        "url": "https://de.wikipedia.org/wiki/Romulus_Augustulus"
+      }
+    },
+    {
+      "id": "zeit-hidschra",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Die islamische Zeitrechnung beginnt",
+      "hint": "Mohammed zieht nach Medina",
+      "year": 622,
+      "text": "Die Auswanderung aus Mekka heißt Hidschra. Der islamische Kalender zählt von diesem Jahr an. Weil er nach dem Mond geht, sind seine Jahre etwa elf Tage kürzer als unsere.",
+      "source": {
+        "title": "Wikipedia: Hidschra",
+        "url": "https://de.wikipedia.org/wiki/Hidschra"
+      }
+    },
+    {
+      "id": "zeit-karl-der-grosse",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Kaiserkrönung Karls des Großen",
+      "hint": "Rom, an Weihnachten",
+      "year": 800,
+      "text": "Papst Leo III. setzte ihm am ersten Weihnachtstag die Krone auf. Damit gab es im Westen nach mehr als 300 Jahren wieder einen Kaiser.",
+      "source": {
+        "title": "Wikipedia: Karl der Große",
+        "url": "https://de.wikipedia.org/wiki/Karl_der_Gro%C3%9Fe"
+      }
+    },
+    {
+      "id": "zeit-wikinger-amerika",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Wikinger fällen Bäume in Amerika",
+      "hint": "Neufundland, Kanada",
+      "year": 1021,
+      "text": "Fast 500 Jahre vor Kolumbus waren schon Europäer dort. Das genaue Jahr verriet ein Sonnensturm: Er hinterließ in den Jahresringen des Holzes eine Spur, von der aus man weiterzählen konnte.",
+      "source": {
+        "title": "Wikipedia: L’Anse aux Meadows",
+        "url": "https://de.wikipedia.org/wiki/L%E2%80%99Anse_aux_Meadows"
+      }
+    },
+    {
+      "id": "zeit-hildegard",
+      "kind": "person",
+      "topic": "Wissenschaft",
+      "title": "Hildegard von Bingen",
+      "hint": "Äbtissin, Komponistin, Heilkundige",
+      "year": 1098,
+      "end": 1179,
+      "text": "Sie schrieb über Pflanzen, Heilkunde und Glauben, komponierte und legte sich brieflich mit Mächtigen an. Offiziell heiliggesprochen wurde sie erst 2012.",
+      "source": {
+        "title": "Wikipedia: Hildegard von Bingen",
+        "url": "https://de.wikipedia.org/wiki/Hildegard_von_Bingen"
+      }
+    },
+    {
+      "id": "zeit-dschingis-khan",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Dschingis Khan",
+      "hint": "Gründer des Mongolischen Reichs",
+      "year": 1162,
+      "end": 1227,
+      "circa": true,
+      "text": "Er hieß eigentlich Temüdschin und einte 1206 die Stämme der Mongolei. Unter seinen Nachfolgern wurde daraus das größte zusammenhängende Reich der Geschichte.",
+      "source": {
+        "title": "Wikipedia: Dschingis Khan",
+        "url": "https://de.wikipedia.org/wiki/Dschingis_Khan"
+      }
+    },
+    {
+      "id": "zeit-magna-carta",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Die Magna Carta",
+      "hint": "England",
+      "year": 1215,
+      "text": "Aufständische Adlige zwangen König Johann Ohneland, seine Macht schriftlich zu begrenzen. Dass niemand ohne rechtmäßiges Urteil eingesperrt werden darf, geht bis auf sie zurück.",
+      "source": {
+        "title": "Wikipedia: Magna Carta",
+        "url": "https://de.wikipedia.org/wiki/Magna_Carta"
+      }
+    },
+    {
+      "id": "zeit-marco-polo",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Marco Polo",
+      "hint": "Reisender aus Venedig",
+      "year": 1254,
+      "end": 1324,
+      "text": "Er erzählte von 17 Jahren am Hof des mongolischen Herrschers Kublai Khan. Aufgeschrieben hat es ein Mitgefangener, als beide in Genua im Gefängnis saßen.",
+      "source": {
+        "title": "Wikipedia: Marco Polo",
+        "url": "https://de.wikipedia.org/wiki/Marco_Polo"
+      }
+    },
+    {
+      "id": "zeit-mansa-musa",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Mansa Musas Pilgerfahrt nach Mekka",
+      "hint": "Der König von Mali",
+      "year": 1324,
+      "text": "Er gab unterwegs in Kairo so viel Gold aus, dass der Goldpreis dort für Jahre fiel. Manche halten ihn für den reichsten Menschen, der je gelebt hat.",
+      "source": {
+        "title": "Wikipedia: Mansa Musa",
+        "url": "https://de.wikipedia.org/wiki/Mansa_Musa"
+      }
+    },
+    {
+      "id": "zeit-pest",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Die Pest erreicht Europa",
+      "hint": "Der Schwarze Tod",
+      "year": 1347,
+      "text": "In wenigen Jahren starb schätzungsweise ein Drittel der Menschen in Europa. Händler brachten die Krankheit mit dem Schiff über das Mittelmeer. Ihren Erreger kannte noch niemand.",
+      "source": {
+        "title": "Wikipedia: Schwarzer Tod",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Tod"
+      }
+    },
+    {
+      "id": "zeit-jeanne-darc",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Jeanne d’Arc",
+      "hint": "Heerführerin aus Frankreich",
+      "year": 1412,
+      "end": 1431,
+      "circa": true,
+      "text": "Als Bauerntochter führte sie mit etwa 17 Jahren französische Truppen zum Sieg bei Orléans. Mit 19 wurde sie verbrannt. 1920 sprach die Kirche sie heilig.",
+      "source": {
+        "title": "Wikipedia: Jeanne d’Arc",
+        "url": "https://de.wikipedia.org/wiki/Jeanne_d%E2%80%99Arc"
+      }
+    },
+    {
+      "id": "zeit-buchdruck",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Gutenberg druckt mit beweglichen Lettern",
+      "hint": "Mainz",
+      "year": 1450,
+      "circa": true,
+      "text": "Einzelne Buchstaben aus Metall ließen sich immer neu zusammensetzen. In Korea gab es das schon früher, aber erst in Europa machte es Bücher massenhaft verfügbar.",
+      "source": {
+        "title": "Wikipedia: Geschichte des Buchdrucks",
+        "url": "https://de.wikipedia.org/wiki/Geschichte_des_Buchdrucks"
+      }
+    },
+    {
+      "id": "zeit-leonardo",
+      "kind": "person",
+      "topic": "Wissenschaft",
+      "title": "Leonardo da Vinci",
+      "hint": "Maler, Forscher, Erfinder",
+      "year": 1452,
+      "end": 1519,
+      "text": "Von ihm sind nur etwa 15 bis 20 Gemälde bekannt, aber Tausende Seiten Notizen. Er schrieb sie in Spiegelschrift, vermutlich weil er Linkshänder war.",
+      "source": {
+        "title": "Wikipedia: Leonardo da Vinci",
+        "url": "https://de.wikipedia.org/wiki/Leonardo_da_Vinci"
+      }
+    },
+    {
+      "id": "zeit-konstantinopel",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Eroberung Konstantinopels",
+      "hint": "Ende des Byzantinischen Reichs",
+      "year": 1453,
+      "text": "Sultan Mehmed II. ließ einen Teil seiner Schiffe über Land ziehen, um die Sperrkette im Hafen zu umgehen. Die Stadt heißt heute Istanbul.",
+      "source": {
+        "title": "Wikipedia: Eroberung von Konstantinopel (1453)",
+        "url": "https://de.wikipedia.org/wiki/Eroberung_von_Konstantinopel_%281453%29"
+      }
+    },
+    {
+      "id": "zeit-kolumbus",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Kolumbus landet in Amerika",
+      "hint": "Auf den Bahamas",
+      "year": 1492,
+      "text": "Er suchte den Seeweg nach Asien und glaubte wohl bis zu seinem Tod, dort gewesen zu sein. Für die Menschen, die schon da waren, begann eine Katastrophe.",
+      "source": {
+        "title": "Wikipedia: Christoph Kolumbus",
+        "url": "https://de.wikipedia.org/wiki/Christoph_Kolumbus"
+      }
+    },
+    {
+      "id": "zeit-luther",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Luthers 95 Thesen",
+      "hint": "Wittenberg",
+      "year": 1517,
+      "text": "Er protestierte gegen den Handel mit Ablassbriefen. Ob er die Thesen wirklich an die Kirchentür hämmerte, ist umstritten. Dank des Buchdrucks kannte sie bald halb Europa.",
+      "source": {
+        "title": "Wikipedia: 95 Thesen",
+        "url": "https://de.wikipedia.org/wiki/95_Thesen"
+      }
+    },
+    {
+      "id": "zeit-kopernikus",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Kopernikus rückt die Sonne in die Mitte",
+      "hint": "Sein Hauptwerk erscheint",
+      "year": 1543,
+      "text": "Sein Buch sagte, dass die Erde um die Sonne kreist und nicht umgekehrt. Es kam erst in seinem Todesjahr heraus. Später setzte die Kirche es auf den Index.",
+      "source": {
+        "title": "Wikipedia: De revolutionibus orbium coelestium",
+        "url": "https://de.wikipedia.org/wiki/De_revolutionibus_orbium_coelestium"
+      }
+    },
+    {
+      "id": "zeit-shakespeare",
+      "kind": "person",
+      "topic": "Sprache",
+      "title": "William Shakespeare",
+      "hint": "Dichter aus England",
+      "year": 1564,
+      "end": 1616,
+      "text": "Er schrieb 38 Dramen und 154 Sonette. Viele Wendungen aus seinen Stücken benutzen wir bis heute, zum Beispiel „Sein oder Nichtsein“.",
+      "source": {
+        "title": "Wikipedia: William Shakespeare",
+        "url": "https://de.wikipedia.org/wiki/William_Shakespeare"
+      }
+    },
+    {
+      "id": "zeit-jupitermonde",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Galilei entdeckt Monde des Jupiter",
+      "hint": "Mit einem selbst gebauten Fernrohr",
+      "year": 1610,
+      "text": "Vier Lichtpunkte wanderten Nacht für Nacht um den Planeten. Damit war klar: Nicht alles am Himmel dreht sich um die Erde.",
+      "source": {
+        "title": "Wikipedia: Galileische Monde",
+        "url": "https://de.wikipedia.org/wiki/Galileische_Monde"
+      }
+    },
+    {
+      "id": "zeit-fenstersturz",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Prager Fenstersturz",
+      "hint": "Der Dreißigjährige Krieg beginnt",
+      "year": 1618,
+      "text": "Wütende protestantische Adlige warfen drei Männer aus einem Fenster der Prager Burg. Alle drei überlebten. Der Krieg, der folgte, kostete Millionen das Leben.",
+      "source": {
+        "title": "Wikipedia: Zweiter Prager Fenstersturz",
+        "url": "https://de.wikipedia.org/wiki/Zweiter_Prager_Fenstersturz"
+      }
+    },
+    {
+      "id": "zeit-bach",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Johann Sebastian Bach",
+      "hint": "Komponist aus Eisenach",
+      "year": 1685,
+      "end": 1750,
+      "text": "Zu Lebzeiten war er vor allem als Organist berühmt. Seine Musik geriet nach seinem Tod weitgehend in Vergessenheit, bis Mendelssohn 1829 die Matthäus-Passion wieder aufführte.",
+      "source": {
+        "title": "Wikipedia: Johann Sebastian Bach",
+        "url": "https://de.wikipedia.org/wiki/Johann_Sebastian_Bach"
+      }
+    },
+    {
+      "id": "zeit-newton",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Newton erklärt die Schwerkraft",
+      "hint": "Die „Principia“ erscheinen",
+      "year": 1687,
+      "text": "Ein und dasselbe Gesetz erklärt, warum ein Apfel fällt und warum der Mond um die Erde kreist. Den Druck bezahlte Edmond Halley, nach dem der Komet benannt ist.",
+      "source": {
+        "title": "Wikipedia: Philosophiae Naturalis Principia Mathematica",
+        "url": "https://de.wikipedia.org/wiki/Philosophiae_Naturalis_Principia_Mathematica"
+      }
+    },
+    {
+      "id": "zeit-kant",
+      "kind": "person",
+      "topic": "Philosophie",
+      "title": "Immanuel Kant",
+      "hint": "Philosoph der Aufklärung",
+      "year": 1724,
+      "end": 1804,
+      "text": "„Habe Mut, dich deines eigenen Verstandes zu bedienen“ ist sein Satz. Er lebte fast sein ganzes Leben in Königsberg und schrieb trotzdem über die ganze Welt.",
+      "source": {
+        "title": "Wikipedia: Immanuel Kant",
+        "url": "https://de.wikipedia.org/wiki/Immanuel_Kant"
+      }
+    },
+    {
+      "id": "zeit-katharina",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Katharina die Große",
+      "hint": "Zarin von Russland",
+      "year": 1729,
+      "end": 1796,
+      "text": "Sie war gar keine Russin, sondern eine deutsche Prinzessin, geboren in Stettin. An die Macht kam sie 1762 durch einen Putsch gegen ihren eigenen Mann.",
+      "source": {
+        "title": "Wikipedia: Katharina II.",
+        "url": "https://de.wikipedia.org/wiki/Katharina_II."
+      }
+    },
+    {
+      "id": "zeit-goethe",
+      "kind": "person",
+      "topic": "Sprache",
+      "title": "Johann Wolfgang von Goethe",
+      "hint": "Dichter aus Frankfurt",
+      "year": 1749,
+      "end": 1832,
+      "text": "Mit 25 wurde er durch „Die Leiden des jungen Werthers“ in ganz Europa berühmt. Nebenbei war er Minister in Weimar und forschte über Farben und Pflanzen.",
+      "source": {
+        "title": "Wikipedia: Johann Wolfgang von Goethe",
+        "url": "https://de.wikipedia.org/wiki/Johann_Wolfgang_von_Goethe"
+      }
+    },
+    {
+      "id": "zeit-lissabon",
+      "kind": "ereignis",
+      "topic": "Natur",
+      "title": "Erdbeben von Lissabon",
+      "hint": "Portugal, an Allerheiligen",
+      "year": 1755,
+      "text": "Erdbeben, Flutwelle und Feuer zerstörten eine der reichsten Städte Europas. Viele fragten sich danach, wie ein gütiger Gott so etwas zulassen kann.",
+      "source": {
+        "title": "Wikipedia: Erdbeben von Lissabon 1755",
+        "url": "https://de.wikipedia.org/wiki/Erdbeben_von_Lissabon_1755"
+      }
+    },
+    {
+      "id": "zeit-mozart",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Wolfgang Amadeus Mozart",
+      "hint": "Komponist aus Salzburg",
+      "year": 1756,
+      "end": 1791,
+      "text": "Schon mit sechs Jahren trat er an Fürstenhöfen auf. Er wurde nur 35 Jahre alt und hinterließ trotzdem mehr als 600 Werke.",
+      "source": {
+        "title": "Wikipedia: Wolfgang Amadeus Mozart",
+        "url": "https://de.wikipedia.org/wiki/Wolfgang_Amadeus_Mozart"
+      }
+    },
+    {
+      "id": "zeit-napoleon",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Napoleon Bonaparte",
+      "hint": "Kaiser der Franzosen",
+      "year": 1769,
+      "end": 1821,
+      "text": "Er war nicht besonders klein: Mit etwa 1,68 Metern lag er über dem Durchschnitt seiner Zeit. Sein Gesetzbuch prägt das Recht vieler Länder bis heute.",
+      "source": {
+        "title": "Wikipedia: Napoleon Bonaparte",
+        "url": "https://de.wikipedia.org/wiki/Napoleon_Bonaparte"
+      }
+    },
+    {
+      "id": "zeit-beethoven",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Ludwig van Beethoven",
+      "hint": "Komponist aus Bonn",
+      "year": 1770,
+      "end": 1827,
+      "text": "Als er seine 9. Sinfonie mit der „Ode an die Freude“ schrieb, war er fast völlig taub. Ihre Melodie ist heute die Hymne der Europäischen Union.",
+      "source": {
+        "title": "Wikipedia: Ludwig van Beethoven",
+        "url": "https://de.wikipedia.org/wiki/Ludwig_van_Beethoven"
+      }
+    },
+    {
+      "id": "zeit-usa",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Unabhängigkeitserklärung der USA",
+      "hint": "Philadelphia",
+      "year": 1776,
+      "text": "13 britische Kolonien erklärten sich für frei. „Alle Menschen sind gleich erschaffen“ steht darin. Für die versklavten Menschen im Land galt das nicht.",
+      "source": {
+        "title": "Wikipedia: Unabhängigkeitserklärung der Vereinigten Staaten",
+        "url": "https://de.wikipedia.org/wiki/Unabh%C3%A4ngigkeitserkl%C3%A4rung_der_Vereinigten_Staaten"
+      }
+    },
+    {
+      "id": "zeit-ballon",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Erste Menschen fliegen im Heißluftballon",
+      "hint": "Paris",
+      "year": 1783,
+      "text": "Die Brüder Montgolfier hatten ihn gebaut. Vor den Menschen durften im selben Jahr schon ein Schaf, eine Ente und ein Hahn abheben. Alle drei landeten lebend.",
+      "source": {
+        "title": "Wikipedia: Montgolfière",
+        "url": "https://de.wikipedia.org/wiki/Montgolfi%C3%A8re"
+      }
+    },
+    {
+      "id": "zeit-bastille",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Sturm auf die Bastille",
+      "hint": "Beginn der Französischen Revolution",
+      "year": 1789,
+      "text": "In dem gefürchteten Gefängnis saßen an diesem Tag nur sieben Häftlinge. Der 14. Juli ist bis heute der französische Nationalfeiertag.",
+      "source": {
+        "title": "Wikipedia: Sturm auf die Bastille",
+        "url": "https://de.wikipedia.org/wiki/Sturm_auf_die_Bastille"
+      }
+    },
+    {
+      "id": "zeit-pockenimpfung",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Jenner impft gegen die Pocken",
+      "hint": "England",
+      "year": 1796,
+      "text": "Er infizierte einen achtjährigen Jungen mit harmlosen Kuhpocken und zeigte, dass er danach vor den echten geschützt war. Das Wort Vakzin kommt vom lateinischen „vacca“ für Kuh.",
+      "source": {
+        "title": "Wikipedia: Edward Jenner",
+        "url": "https://de.wikipedia.org/wiki/Edward_Jenner"
+      }
+    },
+    {
+      "id": "zeit-haiti",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Haiti wird unabhängig",
+      "hint": "Karibik",
+      "year": 1804,
+      "text": "Es war der einzige Aufstand versklavter Menschen, aus dem ein eigener Staat entstand. Frankreich verlangte später eine riesige Entschädigung, an der das Land über Jahrzehnte zahlte.",
+      "source": {
+        "title": "Wikipedia: Haitianische Revolution",
+        "url": "https://de.wikipedia.org/wiki/Haitianische_Revolution"
+      }
+    },
+    {
+      "id": "zeit-tambora",
+      "kind": "ereignis",
+      "topic": "Natur",
+      "title": "Ausbruch des Tambora",
+      "hint": "Indonesien",
+      "year": 1815,
+      "text": "Es war der stärkste Vulkanausbruch der letzten Jahrhunderte. Seine Asche verdunkelte den Himmel weltweit, und das Jahr darauf ging als „Jahr ohne Sommer“ in die Geschichte ein.",
+      "source": {
+        "title": "Wikipedia: Tambora",
+        "url": "https://de.wikipedia.org/wiki/Tambora"
+      }
+    },
+    {
+      "id": "zeit-ada-lovelace",
+      "kind": "person",
+      "topic": "Wissenschaft",
+      "title": "Ada Lovelace",
+      "hint": "Mathematikerin aus England",
+      "year": 1815,
+      "end": 1852,
+      "text": "Sie schrieb 1843 ein Programm für eine Rechenmaschine, die nie fertig gebaut wurde. Viele nennen sie deshalb die erste Programmiererin. Ihr Vater war der Dichter Lord Byron.",
+      "source": {
+        "title": "Wikipedia: Ada Lovelace",
+        "url": "https://de.wikipedia.org/wiki/Ada_Lovelace"
+      }
+    },
+    {
+      "id": "zeit-marx",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Karl Marx",
+      "hint": "Philosoph und Ökonom aus Trier",
+      "year": 1818,
+      "end": 1883,
+      "text": "Sein Hauptwerk „Das Kapital“ schrieb er im Londoner Exil, oft in Geldnot. Sein Freund Friedrich Engels, Sohn eines Fabrikanten, unterstützte ihn finanziell.",
+      "source": {
+        "title": "Wikipedia: Karl Marx",
+        "url": "https://de.wikipedia.org/wiki/Karl_Marx"
+      }
+    },
+    {
+      "id": "zeit-eisenbahn",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Erste Eisenbahn mit Dampflok in Deutschland",
+      "hint": "Von Nürnberg nach Fürth",
+      "year": 1835,
+      "text": "Die Lokomotive hieß „Adler“ und kam aus England. Weil Kohle teuer war, zogen anfangs meistens Pferde die Wagen.",
+      "source": {
+        "title": "Wikipedia: Ludwigseisenbahn",
+        "url": "https://de.wikipedia.org/wiki/Ludwigseisenbahn"
+      }
+    },
+    {
+      "id": "zeit-paulskirche",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Das erste gesamtdeutsche Parlament tagt",
+      "hint": "Frankfurter Paulskirche",
+      "year": 1848,
+      "text": "Die Abgeordneten schrieben Grundrechte auf und boten dem preußischen König die Kaiserkrone an. Er lehnte ab. Vieles davon steht heute im Grundgesetz.",
+      "source": {
+        "title": "Wikipedia: Frankfurter Nationalversammlung",
+        "url": "https://de.wikipedia.org/wiki/Frankfurter_Nationalversammlung"
+      }
+    },
+    {
+      "id": "zeit-van-gogh",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Vincent van Gogh",
+      "hint": "Maler aus den Niederlanden",
+      "year": 1853,
+      "end": 1890,
+      "text": "Er malte nur etwa zehn Jahre lang, in dieser Zeit aber rund 860 Bilder. Verkaufen konnte er zu Lebzeiten nur ganz wenige.",
+      "source": {
+        "title": "Wikipedia: Vincent van Gogh",
+        "url": "https://de.wikipedia.org/wiki/Vincent_van_Gogh"
+      }
+    },
+    {
+      "id": "zeit-freud",
+      "kind": "person",
+      "topic": "Psychologie",
+      "title": "Sigmund Freud",
+      "hint": "Begründer der Psychoanalyse",
+      "year": 1856,
+      "end": 1939,
+      "text": "Seine Couch steht heute in London, wohin er 1938 vor den Nationalsozialisten floh. Viele seiner Thesen gelten als widerlegt, Wörter wie „verdrängen“ sind geblieben.",
+      "source": {
+        "title": "Wikipedia: Sigmund Freud",
+        "url": "https://de.wikipedia.org/wiki/Sigmund_Freud"
+      }
+    },
+    {
+      "id": "zeit-darwin",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Darwins „Entstehung der Arten“",
+      "hint": "Das Buch erscheint",
+      "year": 1859,
+      "text": "Er hatte fast 20 Jahre gezögert, seine Theorie zu veröffentlichen. Erst als Alfred Russel Wallace auf dieselbe Idee kam, ging es plötzlich schnell.",
+      "source": {
+        "title": "Wikipedia: Charles Darwin",
+        "url": "https://de.wikipedia.org/wiki/Charles_Darwin"
+      }
+    },
+    {
+      "id": "zeit-sklaverei-usa",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Ende der Sklaverei in den USA",
+      "hint": "Der 13. Zusatz zur Verfassung",
+      "year": 1865,
+      "text": "Der Bürgerkrieg war gerade vorbei. Der Bundesstaat Mississippi stimmte dem Zusatz erst 1995 zu, und offiziell gemeldet wurde das sogar erst 2013.",
+      "source": {
+        "title": "Wikipedia: 13. Zusatzartikel zur Verfassung der Vereinigten Staaten",
+        "url": "https://de.wikipedia.org/wiki/13._Zusatzartikel_zur_Verfassung_der_Vereinigten_Staaten"
+      }
+    },
+    {
+      "id": "zeit-marie-curie",
+      "kind": "person",
+      "topic": "Wissenschaft",
+      "title": "Marie Curie",
+      "hint": "Physikerin und Chemikerin",
+      "year": 1867,
+      "end": 1934,
+      "text": "Sie ist bis heute die einzige Frau mit zwei Nobelpreisen, in Physik und in Chemie. Das Element Polonium nannte sie nach ihrer Heimat Polen.",
+      "source": {
+        "title": "Wikipedia: Marie Curie",
+        "url": "https://de.wikipedia.org/wiki/Marie_Curie"
+      }
+    },
+    {
+      "id": "zeit-gandhi",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Mahatma Gandhi",
+      "hint": "Kämpfer für Indiens Unabhängigkeit",
+      "year": 1869,
+      "end": 1948,
+      "text": "1930 lief er mit Anhängern fast 400 Kilometer zum Meer, um aus Protest gegen die britische Steuer selbst Salz zu gewinnen. Den Friedensnobelpreis bekam er nie.",
+      "source": {
+        "title": "Wikipedia: Mohandas Karamchand Gandhi",
+        "url": "https://de.wikipedia.org/wiki/Mohandas_Karamchand_Gandhi"
+      }
+    },
+    {
+      "id": "zeit-kaiserreich",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Gründung des Deutschen Kaiserreichs",
+      "hint": "Ausgerufen im Schloss von Versailles",
+      "year": 1871,
+      "text": "Dass Wilhelm I. ausgerechnet dort zum Kaiser wurde, empfand Frankreich als Demütigung. 1919 musste Deutschland im selben Spiegelsaal den Friedensvertrag unterschreiben.",
+      "source": {
+        "title": "Wikipedia: Deutsche Reichsgründung",
+        "url": "https://de.wikipedia.org/wiki/Deutsche_Reichsgr%C3%BCndung"
+      }
+    },
+    {
+      "id": "zeit-telefon",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Bell lässt das Telefon patentieren",
+      "hint": "USA",
+      "year": 1876,
+      "text": "Ein anderer Erfinder, Elisha Gray, meldete seine Idee am selben Tag. Der Deutsche Philipp Reis hatte schon 1861 ein Gerät gezeigt, das Töne übertrug.",
+      "source": {
+        "title": "Wikipedia: Alexander Graham Bell",
+        "url": "https://de.wikipedia.org/wiki/Alexander_Graham_Bell"
+      }
+    },
+    {
+      "id": "zeit-einstein",
+      "kind": "person",
+      "topic": "Wissenschaft",
+      "title": "Albert Einstein",
+      "hint": "Physiker aus Ulm",
+      "year": 1879,
+      "end": 1955,
+      "text": "Den Nobelpreis bekam er nicht für die Relativitätstheorie, sondern für die Erklärung, wie Licht Elektronen aus Metall löst. 1905 veröffentlichte er gleich mehrere bahnbrechende Arbeiten.",
+      "source": {
+        "title": "Wikipedia: Albert Einstein",
+        "url": "https://de.wikipedia.org/wiki/Albert_Einstein"
+      }
+    },
+    {
+      "id": "zeit-kongokonferenz",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Kongokonferenz in Berlin",
+      "hint": "Europa teilt sich Afrika auf",
+      "year": 1884,
+      "text": "Bismarck lud ein, 14 Staaten verhandelten. Vertreter aus Afrika saßen nicht mit am Tisch. In den Jahren danach teilten Europas Mächte fast den ganzen Kontinent unter sich auf.",
+      "source": {
+        "title": "Wikipedia: Kongokonferenz",
+        "url": "https://de.wikipedia.org/wiki/Kongokonferenz"
+      }
+    },
+    {
+      "id": "zeit-auto",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Carl Benz meldet sein Auto zum Patent an",
+      "hint": "Mannheim",
+      "year": 1886,
+      "text": "Berühmt machte es seine Frau: Bertha Benz fuhr 1888 mit den Söhnen einfach los, gut 100 Kilometer bis Pforzheim. Den Treibstoff kaufte sie unterwegs in einer Apotheke.",
+      "source": {
+        "title": "Wikipedia: Bertha Benz",
+        "url": "https://de.wikipedia.org/wiki/Bertha_Benz"
+      }
+    },
+    {
+      "id": "zeit-eiffelturm",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Der Eiffelturm wird eröffnet",
+      "hint": "Zur Weltausstellung in Paris",
+      "year": 1889,
+      "text": "Künstler nannten ihn einen Schandfleck, und nach 20 Jahren sollte er wieder weg. Gerettet hat ihn, dass er sich als Funkmast nützlich machte.",
+      "source": {
+        "title": "Wikipedia: Eiffelturm",
+        "url": "https://de.wikipedia.org/wiki/Eiffelturm"
+      }
+    },
+    {
+      "id": "zeit-wahlrecht-neuseeland",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Frauen dürfen in Neuseeland wählen",
+      "hint": "Als erstes Land der Welt",
+      "year": 1893,
+      "text": "Kate Sheppard und ihre Mitstreiterinnen hatten fast ein Viertel aller erwachsenen Frauen im Land zum Unterschreiben gebracht. Ihr Bild ist heute auf dem Zehn-Dollar-Schein.",
+      "source": {
+        "title": "Wikipedia: Kate Sheppard",
+        "url": "https://de.wikipedia.org/wiki/Kate_Sheppard"
+      }
+    },
+    {
+      "id": "zeit-roentgen",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Röntgen entdeckt die X-Strahlen",
+      "hint": "Würzburg",
+      "year": 1895,
+      "text": "Eines der ersten Bilder zeigt die Hand seiner Frau mit Ring. Er bekam den allerersten Nobelpreis für Physik und verzichtete darauf, die Entdeckung zu patentieren.",
+      "source": {
+        "title": "Wikipedia: Wilhelm Conrad Röntgen",
+        "url": "https://de.wikipedia.org/wiki/Wilhelm_Conrad_R%C3%B6ntgen"
+      }
+    },
+    {
+      "id": "zeit-wright",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Erster Motorflug der Brüder Wright",
+      "hint": "Kitty Hawk, USA",
+      "year": 1903,
+      "text": "Der erste Hüpfer dauerte zwölf Sekunden und war kürzer als die Spannweite eines heutigen Jumbojets. Nur 66 Jahre später stand der erste Mensch auf dem Mond.",
+      "source": {
+        "title": "Wikipedia: Brüder Wright",
+        "url": "https://de.wikipedia.org/wiki/Br%C3%BCder_Wright"
+      }
+    },
+    {
+      "id": "zeit-arendt",
+      "kind": "person",
+      "topic": "Philosophie",
+      "title": "Hannah Arendt",
+      "hint": "Politische Denkerin",
+      "year": 1906,
+      "end": 1975,
+      "text": "Sie floh vor den Nationalsozialisten und wurde in New York berühmt. Über den Prozess gegen Adolf Eichmann schrieb sie den Satz von der „Banalität des Bösen“.",
+      "source": {
+        "title": "Wikipedia: Hannah Arendt",
+        "url": "https://de.wikipedia.org/wiki/Hannah_Arendt"
+      }
+    },
+    {
+      "id": "zeit-frida-kahlo",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Frida Kahlo",
+      "hint": "Malerin aus Mexiko",
+      "year": 1907,
+      "end": 1954,
+      "text": "Ein schwerer Busunfall mit 18 fesselte sie monatelang ans Bett, dort begann sie zu malen. Fast ein Drittel ihrer Bilder sind Selbstporträts.",
+      "source": {
+        "title": "Wikipedia: Frida Kahlo",
+        "url": "https://de.wikipedia.org/wiki/Frida_Kahlo"
+      }
+    },
+    {
+      "id": "zeit-titanic",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Untergang der Titanic",
+      "hint": "Nordatlantik",
+      "year": 1912,
+      "text": "Auf der ersten Fahrt rammte sie einen Eisberg. In die Rettungsboote passte nur etwa die Hälfte der Menschen an Bord, und viele Boote legten nicht einmal voll ab.",
+      "source": {
+        "title": "Wikipedia: RMS Titanic",
+        "url": "https://de.wikipedia.org/wiki/RMS_Titanic"
+      }
+    },
+    {
+      "id": "zeit-erster-weltkrieg",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Beginn des Ersten Weltkriegs",
+      "hint": "Nach dem Attentat von Sarajevo",
+      "year": 1914,
+      "text": "Viele Soldaten glaubten, an Weihnachten wieder zu Hause zu sein. Der Krieg dauerte mehr als vier Jahre und kostete rund 17 Millionen Menschen das Leben.",
+      "source": {
+        "title": "Wikipedia: Erster Weltkrieg",
+        "url": "https://de.wikipedia.org/wiki/Erster_Weltkrieg"
+      }
+    },
+    {
+      "id": "zeit-mandela",
+      "kind": "person",
+      "topic": "Gesellschaft",
+      "title": "Nelson Mandela",
+      "hint": "Präsident von Südafrika",
+      "year": 1918,
+      "end": 2013,
+      "text": "27 Jahre saß er im Gefängnis, weil er gegen die Apartheid kämpfte. Vier Jahre nach der Freilassung wurde er 1994 der erste schwarze Präsident seines Landes.",
+      "source": {
+        "title": "Wikipedia: Nelson Mandela",
+        "url": "https://de.wikipedia.org/wiki/Nelson_Mandela"
+      }
+    },
+    {
+      "id": "zeit-oktoberrevolution",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Oktoberrevolution in Russland",
+      "hint": "Lenins Partei übernimmt die Macht",
+      "year": 1917,
+      "text": "Nach unserem Kalender war es November. Russland rechnete damals noch nach dem alten julianischen Kalender und lag 13 Tage zurück.",
+      "source": {
+        "title": "Wikipedia: Oktoberrevolution",
+        "url": "https://de.wikipedia.org/wiki/Oktoberrevolution"
+      }
+    },
+    {
+      "id": "zeit-frauenwahlrecht",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Frauen wählen zum ersten Mal in Deutschland",
+      "hint": "Wahl zur Nationalversammlung",
+      "year": 1919,
+      "text": "Über 80 Prozent der Frauen gingen hin. Marie Juchacz hielt kurz darauf als erste Frau eine Rede in einem deutschen Parlament. In der Schweiz dauerte es bis 1971.",
+      "source": {
+        "title": "Wikipedia: Frauenwahlrecht",
+        "url": "https://de.wikipedia.org/wiki/Frauenwahlrecht"
+      }
+    },
+    {
+      "id": "zeit-penicillin",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Entdeckung des Penicillins",
+      "hint": "London, durch eine verschimmelte Schale",
+      "year": 1928,
+      "text": "Alexander Fleming kam aus den Ferien zurück und sah, dass um einen Schimmelpilz herum keine Bakterien wuchsen. Als Medikament gab es Penicillin erst in den 1940er-Jahren.",
+      "source": {
+        "title": "Wikipedia: Penicilline",
+        "url": "https://de.wikipedia.org/wiki/Penicilline"
+      }
+    },
+    {
+      "id": "zeit-anne-frank",
+      "kind": "person",
+      "topic": "Geschichte",
+      "title": "Anne Frank",
+      "hint": "Schrieb im Versteck ein Tagebuch",
+      "year": 1929,
+      "end": 1945,
+      "text": "Gut zwei Jahre lang versteckte sich die Familie in einem Hinterhaus in Amsterdam. Anne starb mit 15 im Konzentrationslager Bergen-Belsen. Ihr Vater veröffentlichte das Tagebuch.",
+      "source": {
+        "title": "Wikipedia: Anne Frank",
+        "url": "https://de.wikipedia.org/wiki/Anne_Frank"
+      }
+    },
+    {
+      "id": "zeit-boersencrash",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Der große Börsencrash",
+      "hint": "New York, Beginn der Weltwirtschaftskrise",
+      "year": 1929,
+      "text": "In den USA heißt er „Schwarzer Donnerstag“, in Europa „Schwarzer Freitag“, denn hier war es schon nach Mitternacht, als die Kurse stürzten.",
+      "source": {
+        "title": "Wikipedia: Schwarzer Donnerstag",
+        "url": "https://de.wikipedia.org/wiki/Schwarzer_Donnerstag"
+      }
+    },
+    {
+      "id": "zeit-machtuebernahme",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Hitler wird Reichskanzler",
+      "hint": "Berlin",
+      "year": 1933,
+      "text": "Er wurde nicht direkt gewählt, sondern von Reichspräsident Hindenburg ernannt. Innerhalb weniger Monate waren Grundrechte, Gewerkschaften und alle anderen Parteien abgeschafft.",
+      "source": {
+        "title": "Wikipedia: Machtergreifung",
+        "url": "https://de.wikipedia.org/wiki/Machtergreifung"
+      }
+    },
+    {
+      "id": "zeit-zweiter-weltkrieg",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Beginn des Zweiten Weltkriegs",
+      "hint": "Deutschland überfällt Polen",
+      "year": 1939,
+      "text": "Den Vorwand lieferte ein vorgetäuschter Überfall auf den Sender Gleiwitz, ausgeführt von der SS. Am Ende waren über 60 Millionen Menschen tot.",
+      "source": {
+        "title": "Wikipedia: Zweiter Weltkrieg",
+        "url": "https://de.wikipedia.org/wiki/Zweiter_Weltkrieg"
+      }
+    },
+    {
+      "id": "zeit-hiroshima",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Atombombe auf Hiroshima",
+      "hint": "Japan",
+      "year": 1945,
+      "text": "Drei Tage später fiel eine zweite auf Nagasaki. Es sind bis heute die einzigen Atombomben, die in einem Krieg eingesetzt wurden.",
+      "source": {
+        "title": "Wikipedia: Atombombenabwürfe auf Hiroshima und Nagasaki",
+        "url": "https://de.wikipedia.org/wiki/Atombombenabw%C3%BCrfe_auf_Hiroshima_und_Nagasaki"
+      }
+    },
+    {
+      "id": "zeit-menschenrechte",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Allgemeine Erklärung der Menschenrechte",
+      "hint": "Vereinte Nationen",
+      "year": 1948,
+      "text": "Eleanor Roosevelt leitete die Kommission, die sie ausarbeitete. Mit weit über 500 Übersetzungen gehört sie zu den meistübersetzten Texten der Welt.",
+      "source": {
+        "title": "Wikipedia: Allgemeine Erklärung der Menschenrechte",
+        "url": "https://de.wikipedia.org/wiki/Allgemeine_Erkl%C3%A4rung_der_Menschenrechte"
+      }
+    },
+    {
+      "id": "zeit-grundgesetz",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Das Grundgesetz tritt in Kraft",
+      "hint": "Bundesrepublik Deutschland",
+      "year": 1949,
+      "text": "Es war nur als Übergangslösung gedacht und heißt deshalb nicht Verfassung. Dass Männer und Frauen gleichberechtigt sind, setzte Elisabeth Selbert gegen großen Widerstand durch.",
+      "source": {
+        "title": "Wikipedia: Grundgesetz für die Bundesrepublik Deutschland",
+        "url": "https://de.wikipedia.org/wiki/Grundgesetz_f%C3%BCr_die_Bundesrepublik_Deutschland"
+      }
+    },
+    {
+      "id": "zeit-dna",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Die Doppelhelix der DNA",
+      "hint": "Cambridge",
+      "year": 1953,
+      "text": "Watson und Crick stützten sich auf Röntgenbilder von Rosalind Franklin, die davon nichts wusste. Als es den Nobelpreis gab, war sie schon gestorben.",
+      "source": {
+        "title": "Wikipedia: Rosalind Franklin",
+        "url": "https://de.wikipedia.org/wiki/Rosalind_Franklin"
+      }
+    },
+    {
+      "id": "zeit-rosa-parks",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Rosa Parks bleibt im Bus sitzen",
+      "hint": "Montgomery, USA",
+      "year": 1955,
+      "text": "Sie sollte ihren Platz für einen Weißen räumen und weigerte sich. Danach boykottierten Schwarze die Busse der Stadt mehr als ein Jahr lang, bis die Trennung verboten wurde.",
+      "source": {
+        "title": "Wikipedia: Rosa Parks",
+        "url": "https://de.wikipedia.org/wiki/Rosa_Parks"
+      }
+    },
+    {
+      "id": "zeit-sputnik",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Sputnik, der erste Satellit",
+      "hint": "Sowjetunion",
+      "year": 1957,
+      "text": "Die Kugel war kaum größer als ein Wasserball und sendete nur Piepstöne. Der Westen war so geschockt, dass die USA ein Jahr später die NASA gründeten.",
+      "source": {
+        "title": "Wikipedia: Sputnik 1",
+        "url": "https://de.wikipedia.org/wiki/Sputnik_1"
+      }
+    },
+    {
+      "id": "zeit-mauerbau",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Bau der Berliner Mauer",
+      "hint": "In der Nacht zum 13. August",
+      "year": 1961,
+      "text": "Zwei Monate vorher hatte Walter Ulbricht noch gesagt: „Niemand hat die Absicht, eine Mauer zu errichten.“ Sie stand gut 28 Jahre.",
+      "source": {
+        "title": "Wikipedia: Berliner Mauer",
+        "url": "https://de.wikipedia.org/wiki/Berliner_Mauer"
+      }
+    },
+    {
+      "id": "zeit-i-have-a-dream",
+      "kind": "ereignis",
+      "topic": "Gesellschaft",
+      "title": "Martin Luther Kings Rede „I Have a Dream“",
+      "hint": "Washington",
+      "year": 1963,
+      "text": "Der berühmteste Teil stand gar nicht im Manuskript. Die Sängerin Mahalia Jackson soll ihm zugerufen haben: „Erzähl ihnen von dem Traum, Martin!“",
+      "source": {
+        "title": "Wikipedia: I Have a Dream",
+        "url": "https://de.wikipedia.org/wiki/I_Have_a_Dream"
+      }
+    },
+    {
+      "id": "zeit-mondlandung",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Erste Menschen auf dem Mond",
+      "hint": "Apollo 11",
+      "year": 1969,
+      "text": "Armstrong und Aldrin waren nur gut zweieinhalb Stunden draußen unterwegs. Michael Collins kreiste währenddessen allein um den Mond und verpasste den Moment, auf den alle schauten.",
+      "source": {
+        "title": "Wikipedia: Apollo 11",
+        "url": "https://de.wikipedia.org/wiki/Apollo_11"
+      }
+    },
+    {
+      "id": "zeit-tschernobyl",
+      "kind": "ereignis",
+      "topic": "Natur",
+      "title": "Reaktorunglück von Tschernobyl",
+      "hint": "Damals Sowjetunion, heute Ukraine",
+      "year": 1986,
+      "text": "Es passierte ausgerechnet bei einem Sicherheitstest. Die Welt erfuhr davon, weil in einem Atomkraftwerk in Schweden plötzlich erhöhte Strahlung gemessen wurde.",
+      "source": {
+        "title": "Wikipedia: Nuklearkatastrophe von Tschernobyl",
+        "url": "https://de.wikipedia.org/wiki/Nuklearkatastrophe_von_Tschernobyl"
+      }
+    },
+    {
+      "id": "zeit-mauerfall",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Fall der Berliner Mauer",
+      "hint": "9. November",
+      "year": 1989,
+      "text": "Günter Schabowski las bei einer Pressekonferenz eine neue Reiseregel vor und stammelte, sie gelte „sofort, unverzüglich“. Eigentlich war sie erst für den nächsten Tag gedacht.",
+      "source": {
+        "title": "Wikipedia: Mauerfall",
+        "url": "https://de.wikipedia.org/wiki/Mauerfall"
+      }
+    },
+    {
+      "id": "zeit-www",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Das World Wide Web wird öffentlich",
+      "hint": "Forschungszentrum CERN",
+      "year": 1991,
+      "text": "Tim Berners-Lee wollte nur, dass Forscher leichter Informationen austauschen. Er und das CERN verzichteten darauf, damit Geld zu verdienen. Deshalb ist es bis heute frei.",
+      "source": {
+        "title": "Wikipedia: World Wide Web",
+        "url": "https://de.wikipedia.org/wiki/World_Wide_Web"
+      }
+    },
+    {
+      "id": "zeit-dolly",
+      "kind": "ereignis",
+      "topic": "Wissenschaft",
+      "title": "Klonschaf Dolly wird geboren",
+      "hint": "Schottland",
+      "year": 1996,
+      "text": "Sie war das erste Säugetier, das aus der Zelle eines erwachsenen Tieres geklont wurde. Die Zelle kam aus einem Euter, deshalb benannte man sie nach der Sängerin Dolly Parton.",
+      "source": {
+        "title": "Wikipedia: Dolly (Schaf)",
+        "url": "https://de.wikipedia.org/wiki/Dolly_%28Schaf%29"
+      }
+    },
+    {
+      "id": "zeit-elfter-september",
+      "kind": "ereignis",
+      "topic": "Geschichte",
+      "title": "Anschläge vom 11. September",
+      "hint": "New York und Washington",
+      "year": 2001,
+      "text": "Fast 3000 Menschen starben. Kurz darauf begann der Krieg in Afghanistan, der 20 Jahre dauern sollte.",
+      "source": {
+        "title": "Wikipedia: Terroranschläge am 11. September 2001",
+        "url": "https://de.wikipedia.org/wiki/Terroranschl%C3%A4ge_am_11._September_2001"
+      }
+    },
+    {
+      "id": "zeit-euro",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Der Euro kommt als Bargeld",
+      "hint": "In zwölf Ländern zugleich",
+      "year": 2002,
+      "text": "Als Buchgeld gab es ihn schon seit 1999. Die Brücken auf den Scheinen gab es nicht wirklich, damit sich kein Land benachteiligt fühlt.",
+      "source": {
+        "title": "Wikipedia: Euro",
+        "url": "https://de.wikipedia.org/wiki/Euro"
+      }
+    },
+    {
+      "id": "zeit-iphone",
+      "kind": "ereignis",
+      "topic": "Alltag",
+      "title": "Das erste iPhone kommt auf den Markt",
+      "hint": "USA",
+      "year": 2007,
+      "text": "Einen App Store gab es am Anfang noch nicht, der kam erst ein Jahr später. Auch Videos aufnehmen oder Text kopieren konnte es nicht.",
+      "source": {
+        "title": "Wikipedia: IPhone (1. Generation)",
+        "url": "https://de.wikipedia.org/wiki/IPhone_%281._Generation%29"
+      }
+    }
+  ]
+}

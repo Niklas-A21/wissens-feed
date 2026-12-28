@@ -28,7 +28,8 @@ export function zeigeSterne(wert) {
 }
 
 // Zum Bewerten. Hält sich selbst aktuell, falls dieselbe Karte an zwei Stellen offen ist.
-export function baueBewertung(id) {
+// danach(wert) wird nach jeder Änderung aufgerufen, 0 heißt: zurückgenommen.
+export function baueBewertung(id, danach = () => {}) {
   const [leer, voll] = reihe(0);
   const wort = baue('span', { class: 'sterne-wort' });
   const regler = baue('div', {
@@ -50,6 +51,7 @@ export function baueBewertung(id) {
       console.error(fehler);
       melde('Die Bewertung konnte nicht gespeichert werden.');
     });
+    danach(wert);
     document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
   };
 

@@ -1,4 +1,4 @@
-// Bereich „Gesammelt“: für später Aufgehobenes, Lieblingsstellen, Notizen und Fakten.
+// Bereich „Gemerkt“: für später Aufgehobenes, Lieblingsstellen, Notizen und Fakten.
 import { baue } from './dom.js';
 import { beurteile, beurteilteFakten } from './fakten.js';
 import { alleKarten } from './karten.js';
@@ -9,6 +9,7 @@ import { oeffneNotiz } from './notiz.js';
 import { datenZu } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
+import { baueWunschknopf } from './wuensche.js';
 import { baueZeile } from './zeile.js';
 
 const bereich = document.querySelector('#bereich-gesammelt');
@@ -21,7 +22,7 @@ const LEER = {
 
 let fach = 'spaeter';
 let thema = null;
-const suche = baue('input', { type: 'search', class: 'suche', placeholder: 'Suchen', 'aria-label': 'Gesammeltes durchsuchen', enterkeyhint: 'search' });
+const suche = baue('input', { type: 'search', class: 'suche', placeholder: 'Suchen', 'aria-label': 'Gemerktes durchsuchen', enterkeyhint: 'search' });
 const reiter = baue('div', { class: 'reiter', role: 'group', 'aria-label': 'Was möchtest du sehen?' });
 const filter = baue('div', { class: 'filter', role: 'group', 'aria-label': 'Nach Thema filtern' });
 const liste = baue('div', { class: 'liste' });
@@ -89,6 +90,7 @@ function baueFakt(fakt) {
     baue('p', { class: 'fakt-thema' }, fakt.topic),
     baue('h2', {}, fakt.title),
     baue('p', {}, fakt.text),
+    baueWunschknopf(fakt),
     baue('p', { class: 'fakt-fuss' },
       baue('a', { class: 'textknopf', href: fakt.source.url, target: '_blank', rel: 'noopener noreferrer' }, fakt.source.title),
       baue('button', { type: 'button', class: 'textknopf', klick: async () => { await beurteile(fakt.id, 'entfernt'); zeichne(); } }, 'Entfernen')));

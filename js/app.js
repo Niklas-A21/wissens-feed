@@ -13,6 +13,8 @@ import { frageNachOffenemOriginal } from './original.js';
 import { bitteUmDauerhaftenSpeicher } from './speicher.js';
 import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
+import { ladeWuensche } from './wuensche.js';
+import { ladeZeitpunkte } from './zeitpunkte.js';
 
 starteOfflineBetrieb();
 starteNavigation();
@@ -23,7 +25,7 @@ zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeZeitpunkte()]);
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;

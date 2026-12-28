@@ -2,7 +2,7 @@
 //
 // Jede Karte startet in der Sprache des Originalartikels. Oben lässt sie sich umschalten,
 // das gilt nur für diese Karte und nur bis zum nächsten Start der App.
-import { alsBegriff } from './begriffe.js';
+import { alsBegriff } from './begriffsuche.js';
 import { baue } from './dom.js';
 
 const umgeschaltet = new Set(); // ids der Karten, die gerade in der Übersetzung zu sehen sind
@@ -21,8 +21,8 @@ function wechsle(karte) {
 // Gibt alle Texte einer Karte in der gewählten Sprache zurück.
 export function texteVon(karte) {
   const sprache = spracheVon(karte);
-  const { typeLabel, bullets, blurb, explanation, terms, quiz, review } = sprache === 'en' ? karte.en : karte;
-  return { ...titelVon(karte, sprache === 'en'), sprache, typeLabel, bullets, blurb, explanation, terms: terms.map(alsBegriff), quiz, review };
+  const { typeLabel, bullets, blurb, explanation, tell = '', terms, quiz, review } = sprache === 'en' ? karte.en : karte;
+  return { ...titelVon(karte, sprache === 'en'), sprache, typeLabel, bullets, blurb, explanation, tell, terms: terms.map(alsBegriff), quiz, review };
 }
 
 // Groß steht immer der Originaltitel, damit nichts durch Übersetzung verfälscht wird.

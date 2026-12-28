@@ -45,7 +45,7 @@ export function frageNachOriginal(karte) {
       baueBewertung(karte.id),
       baueNotizfeld(karte.id),
       baue('button', { type: 'button', class: 'gross voll', klick: erledige(true, 'Steht jetzt unter „Mein Wissen“.') }, 'Hab ihn gelesen'),
-      baue('button', { type: 'button', class: 'gross', klick: erledige(false, 'Liegt unter „Gesammelt“ für dich bereit.') }, symbol('spaeter'), 'Später weiterlesen'),
+      baue('button', { type: 'button', class: 'gross', klick: erledige(false, 'Liegt unter „Gemerkt“ für dich bereit.') }, symbol('spaeter'), 'Später weiterlesen'),
     ],
     beimSchliessen: () => setze({ offenesOriginal: null }),
   });
@@ -72,7 +72,7 @@ export function baueSpaeterKnopf(karte, klasse, texte = { aus: 'Später lesen', 
     const an = !datenZu(karte.id).spaeter;
     merkeZurKarte(karte.id, { spaeter: an ? Date.now() : null });
     meldeAenderung(karte.id);
-    melde(an ? 'Liegt unter „Gesammelt“ für dich bereit.' : 'Nicht mehr aufgehoben');
+    melde(an ? 'Liegt unter „Gemerkt“ für dich bereit.' : 'Nicht mehr aufgehoben');
   });
   return knopf;
 }

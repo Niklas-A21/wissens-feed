@@ -1,0 +1,70 @@
+/* „Wann war das?“, Kartenwünsche und „Zum Weitererzählen“. */
+
+.spiel .lese-spalte { display: grid; gap: 14px; padding-bottom: 28px; }
+.spiel h1 { margin: 0; font-size: 34px; }
+.spiel h2 { margin-top: 10px; font-size: 24px; }
+.spiel .leise { font-size: 15px; }
+.spielstand { margin-left: auto; padding-right: 8px; font-weight: 600; }
+.spielfuss { padding: 10px max(22px, calc(50% - 298px)) calc(var(--rand-unten) + 14px); border-top: 1px solid var(--linie); background: var(--papier); }
+.gross:disabled { opacity: 0.4; }
+
+/* Ordnen */
+.ordnen-liste { display: grid; gap: 9px; }
+.ordnen { display: flex; align-items: center; gap: 14px; min-height: 66px; padding: 9px 14px; border: 1.5px solid var(--linie); border-radius: 16px; background: none; text-align: left; }
+.ordnen strong { display: block; font-family: var(--schrift-titel); font-size: 19px; font-weight: 600; line-height: 1.2; }
+.ordnen small { display: block; margin-top: 3px; color: var(--leise); font-size: 14px; line-height: 1.3; }
+.nummer { display: grid; flex: none; place-items: center; width: 36px; height: 36px; border: 1.5px dashed var(--leise); border-radius: 50%; }
+.ordnen[aria-pressed="true"] { border-color: var(--thema-text); }
+.ordnen[aria-pressed="true"] .nummer { border: 0; background: var(--thema); color: #fff; }
+
+/* Zeitleiste */
+.zeitleiste { margin: 0; padding: 0 0 0 20px; border-left: 3px solid var(--linie); list-style: none; }
+.zeitleiste li { position: relative; }
+.zeitleiste li::before { content: ""; position: absolute; left: -29px; top: 19px; width: 15px; height: 15px; border: 3px solid var(--papier); border-radius: 50%; background: var(--thema-text); }
+.zeitleiste summary { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 0; cursor: pointer; list-style: none; }
+.zeitleiste summary::-webkit-details-marker { display: none; }
+.zeitleiste summary b { display: block; color: var(--thema-text); font-size: 15px; }
+.zeitleiste summary strong { font-family: var(--schrift-titel); font-size: 20px; font-weight: 600; line-height: 1.2; }
+.zeitleiste details[open] { padding-bottom: 12px; }
+.zeitleiste p { margin: 0 0 6px; }
+.punktzahl { flex: none; color: var(--leise); font-weight: 600; }
+.eintrag-fuss { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.eintrag-fuss a { display: flex; align-items: center; }
+
+/* Schätzen */
+.schaetzen { display: grid; gap: 16px; margin-top: 18px; }
+.jahrwahl { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.jahr { font-family: var(--schrift-titel); font-size: 50px; font-weight: 600; line-height: 1.1; font-variant-numeric: lining-nums tabular-nums; text-align: center; }
+.rund { display: grid; flex: none; place-items: center; width: 52px; height: 52px; border: 1.5px solid var(--linie); border-radius: 50%; background: none; touch-action: manipulation; }
+.regler { width: 100%; height: 44px; margin: 0; background: none; -webkit-appearance: none; appearance: none; touch-action: pan-y; }
+.regler::-webkit-slider-runnable-track { height: 8px; border-radius: 4px; background: var(--linie); }
+.regler::-webkit-slider-thumb { width: 36px; height: 36px; margin-top: -14px; border: 4px solid var(--papier); border-radius: 50%; background: var(--thema-text); box-shadow: 0 2px 8px rgb(0 0 0 / 0.35); -webkit-appearance: none; }
+/* Der Knopf des Reglers bleibt am Rand innerhalb der Leiste, die Zahlen rücken deshalb mit ein. */
+.skala { position: relative; height: 22px; margin: 0 18px; color: var(--leise); font-size: 13px; }
+.skala span { position: absolute; transform: translateX(-50%); }
+.vergleich { padding-top: 6px; }
+.strecke { position: relative; height: 34px; margin: 0 18px; }
+.strecke::before { content: ""; position: absolute; inset: 14px -18px auto; height: 6px; border-radius: 3px; background: var(--linie); }
+.strecke i { position: absolute; top: 7px; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; }
+.strecke .du { border: 4px solid var(--leise); background: var(--papier); }
+.strecke .wahr { background: var(--akzent); }
+.ergebnis { font-size: 18px; }
+.ergebnis strong { font-family: var(--schrift-titel); font-size: 76px; font-weight: 600; line-height: 1; }
+
+/* Kartenwünsche */
+.wunschknopf { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 15px 0 11px; border: 1.5px solid var(--linie); border-radius: 22px; background: none; font-size: 15px; font-weight: 600; }
+.wunschknopf .symbol { width: 21px; height: 21px; }
+.wunschknopf[aria-pressed="true"] { border-color: var(--thema-text); color: var(--thema-text); }
+.wunschknopf[aria-pressed="true"] .symbol { fill: currentColor; }
+.fakt .wunschknopf { margin-top: 10px; }
+.wunschliste { margin: 0; padding: 0; list-style: none; }
+.wunschliste li { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--linie); }
+button.lesetipp { width: 100%; border: 0; text-align: left; }
+.lesetipp > span:last-child { flex: none; font-weight: 600; }
+#bereich-wissen .lesetipp { margin-top: 14px; }
+
+/* Zum Weitererzählen */
+.erzaehlen { margin: 26px 0 0; padding: 20px 20px 22px; border-radius: 20px; background: var(--thema); color: #fff; }
+.erzaehlen :is(h2, h3) { margin-bottom: 8px; font: 600 15px/1.4 var(--schrift-text); }
+.erzaehlen p { font-family: var(--schrift-titel); font-size: 21px; line-height: 1.36; }
+.blatt .erzaehlen { margin-top: 0; }

@@ -2,7 +2,7 @@
 //
 // Eine Markierung merkt sich Block, Listenpunkt und Zeichenpositionen, dazu den Text selbst.
 // Ändert sich die Erklärung später, wird die Stelle über den Text wiedergefunden.
-import { findeBegriff } from './begriffe.js';
+import { findeBegriff } from './begriffsuche.js';
 import { baue } from './dom.js';
 import { baueSammlung } from './sammlung.js';
 

@@ -21,7 +21,7 @@ export function wiederAb(daten) {
 // gewichtVon(thema): wie gern du das Thema magst, siehe profil.js.
 // Gibt { auswahl: [{ karte, anlass }], nochmal } zurück. nochmal heißt: Es war keine Karte
 // dran, deshalb kommen schon gezeigte noch einmal.
-export function waehleRunde({ karten, datenZu, gewichtVon, groesse, ueberraschung = false, jetzt = Date.now() }) {
+export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht = () => false, ueberraschung = false, jetzt = Date.now() }) {
   const dran = karten.filter((karte) => wiederAb(datenZu(karte.id)) <= jetzt);
   const istAufgehoben = (karte) => Boolean(datenZu(karte.id).spaeter);
   const normale = dran.filter((karte) => !istAufgehoben(karte));
@@ -40,9 +40,13 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, ueberraschun
   const aufgehoben = mische(dran.filter(istAufgehoben))[0];
   if (aufgehoben && groesse > 1) besondere.set(aufgehoben, 'Für später aufgehoben');
 
+  // Karten zu deinen Wünschen kommen sofort dran.
+  for (const karte of normale.filter((eine) => gewuenscht(eine) && !datenZu(eine.id).zuletztGezeigt).slice(0, 2)) besondere.set(karte, 'Hat dich interessiert');
+
   const themen = [...new Set(normale.map((karte) => karte.topic))].sort((a, b) => gewichtVon(a) - gewichtVon(b));
   if (ueberraschung && themen.length >= WENIGE_THEMEN) {
-    besondere.set(mische(normale.filter((karte) => karte.topic === themen[0]))[0], 'Überraschung');
+    const karte = mische(normale.filter((eine) => eine.topic === themen[0]))[0];
+    if (!besondere.has(karte)) besondere.set(karte, 'Überraschung');
   }
 
   const rest = normale

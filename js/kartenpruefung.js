@@ -1,20 +1,20 @@
-// Prüft Dateien mit Karten und Fakten. Fehlerhafte Einträge werden übersprungen und gemeldet.
+// Prüft Dateien mit Karten, Fakten und Zeitpunkten. Fehlerhafte Einträge werden übersprungen und gemeldet.
 //
 // Aus jeder Karte werden nur die bekannten Felder übernommen. So kann sich der Rest
 // der App darauf verlassen, dass alles da ist und den richtigen Typ hat.
 
 const ARTEN = ['artikel', 'wissen'];
 
-// Nimmt den Inhalt einer Datei, gibt { karten, fakten, fehler } zurück.
+// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
-    return { karten: [], fakten: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
+    return { karten: [], fakten: [], zeitpunkte: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
   }
   if (daten.version !== 1) {
-    return { karten: [], fakten: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
+    return { karten: [], fakten: [], zeitpunkte: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
   }
-  if (!Array.isArray(daten.cards) && !Array.isArray(daten.facts)) {
-    return { karten: [], fakten: [], fehler: ['Die Liste „cards“ oder „facts“ fehlt.'] };
+  if (![daten.cards, daten.facts, daten.times].some(Array.isArray)) {
+    return { karten: [], fakten: [], zeitpunkte: [], fehler: ['Die Liste „cards“, „facts“ oder „times“ fehlt.'] };
   }
 
   const fehler = [];
@@ -28,7 +28,24 @@ export function pruefeDatei(daten) {
     });
     return [...gute.values()];
   };
-  return { karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt), fehler };
+  return {
+    karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt),
+    zeitpunkte: sammle(daten.times, 'Zeitpunkt', pruefeZeitpunkt), fehler,
+  };
+}
+
+// Ein Zeitpunkt ist aufgebaut wie ein Fakt und hat dazu ein Jahr. Negative Jahre liegen vor Christus.
+function pruefeZeitpunkt(roh) {
+  const { eintrag, probleme } = pruefeFakt(roh);
+  if (!eintrag) return { probleme };
+  const istJahr = (wert) => Number.isInteger(wert) && wert >= -3000 && wert <= 2030;
+  if (!istJahr(roh.year)) probleme.push('„year“ ist kein gültiges Jahr');
+  if (roh.end != null && !istJahr(roh.end)) probleme.push('„end“ ist kein gültiges Jahr');
+  Object.assign(eintrag, {
+    kind: roh.kind === 'person' ? 'person' : 'ereignis', year: roh.year, end: roh.end ?? null, circa: roh.circa === true,
+    hint: typeof roh.hint === 'string' ? roh.hint.trim() : '',
+  });
+  return { eintrag, probleme };
 }
 
 function pruefeFakt(roh) {
@@ -119,6 +136,7 @@ function pruefeKarte(roh) {
       minutes: minuten(wert.explanation?.minutes),
       blocks: liste(wert.explanation?.blocks, `${vor}explanation.blocks`, baustein, 1),
     },
+    tell: wert.tell ? text(wert.tell, `${vor}tell`) : '', // Zum Weitererzählen, freiwillig
     terms: liste(wert.terms, `${vor}terms`, begriff),
     quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),
     review: liste(wert.review, `${vor}review`, (eintrag, feld) => ({ q: text(eintrag?.q, feld), a: text(eintrag?.a, feld) })),
@@ -135,6 +153,7 @@ function pruefeKarte(roh) {
     source: brauchtQuelle ? quelle(roh.source) : null,
     ...texte(roh, ''),
     related: liste(roh.related, 'related', text),
+    wish: typeof roh.wish === 'string' ? roh.wish : '', // Der Kartenwunsch, aus dem die Karte entstanden ist
     flags: liste(roh.flags, 'flags', text),
     art: typeof roh.art === 'string' ? roh.art : '', // Name eines Motivs, freiwillig
     en: istObjekt(roh.en) ? texte(roh.en, 'en.') : null, // Englische Fassung, freiwillig

@@ -1,5 +1,5 @@
 // Das Blatt zu einer Karte in den Listen und die Suche darin.
-import { alsBegriff } from './begriffe.js';
+import { alsBegriff } from './begriffsuche.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde } from './dom.js';
 import { oeffneLeseansicht } from './leseansicht.js';
@@ -19,6 +19,7 @@ export function oeffneKartenblatt(karte) {
     titel: texte.titel,
     text: texte.blurb,
     inhalt: [
+      gelesen && texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h3', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       gelesen && baueBewertung(karte.id),
       karte.source && baueOriginalLink(karte, 'gross voll'),
       baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneLeseansicht(karte); } }, 'Ausführlich erklärt'),

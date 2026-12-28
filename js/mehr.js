@@ -6,6 +6,7 @@ import { einstellungen, setze } from './einstellungen.js';
 import { alleKarten, uebernimmDatei } from './karten.js';
 import { berechneProfil, profilText } from './profil.js';
 import { faerbe } from './themen.js';
+import { offeneWuensche, vergissWunsch, wunschText } from './wuensche.js';
 
 const bereich = document.querySelector('#bereich-mehr');
 let ladeprobleme = [];
@@ -30,6 +31,7 @@ async function zeichne() {
       baueThemen(karten),
       baue('button', { type: 'button', class: 'gross', klick: () => kopiere(profilText(karten)) }, 'Profil für Claude kopieren'),
       baue('p', { class: 'leise' }, 'Füge den Text in einen Chat mit Claude ein. Die Antwort kopierst du und fügst sie unten bei „Karten oder Backup einlesen“ ein.')),
+    baueWuensche(karten),
     abschnitt('Karten',
       baue('p', {}, karten.length === 1 ? '1 Karte auf diesem Gerät' : `${karten.length} Karten auf diesem Gerät`),
       ladeprobleme.length > 0 && baue('ul', { class: 'probleme' }, ...ladeprobleme.map((text) => baue('li', {}, text))),
@@ -44,6 +46,16 @@ async function zeichne() {
         ? `Zuletzt gesichert am ${new Date(einstellungen.backupAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}.`
         : 'Notizen, Sterne und Markierungen liegen nur auf diesem Gerät. Löschst du die App vom Homescreen, sind sie ohne Backup weg.'),
       baue('button', { type: 'button', class: 'gross', klick: startBackup }, 'Backup sichern')));
+}
+
+function baueWuensche(karten) {
+  const wuensche = offeneWuensche(karten);
+  return baue('section', {}, baue('h2', {}, 'Deine Kartenwünsche'),
+    baue('ul', { class: 'wunschliste' }, ...wuensche.map(({ id, titel }) => baue('li', {}, titel,
+      baue('button', { type: 'button', class: 'textknopf', klick: async () => { await vergissWunsch(id); zeichne(); } }, 'Entfernen')))),
+    wuensche.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => kopiere(`Bitte schreib mir Karten für meinen Wissens-Feed zu diesen Wünschen. Trag bei jeder Karte das angegebene Feld "wish" ein:\n${wunschText(karten)}`) }, 'Wünsche für Claude kopieren'),
+    baue('p', { class: 'leise' }, wuensche.length > 0 ? 'Füge die Liste in den Chat mit Claude ein. Die fertige Karte erkennst du am Hinweis „Hat dich interessiert“.'
+      : 'Tippe im Spiel „Wann war das?“ oder bei einem gemerkten Fakt auf „Dazu will ich mehr“, dann sammelt sich das hier.'));
 }
 
 function baueThemen(karten) {
@@ -127,10 +139,11 @@ async function importiere(text) {
     setTimeout(() => location.reload(), 1200);
     return { meldung: 'Backup eingelesen', fehler: [] };
   }
-  const { karten, fakten, fehler } = await uebernimmDatei(daten);
+  const { karten, fakten, zeitpunkte, fehler } = await uebernimmDatei(daten);
   const teile = [
     karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
     fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
+    zeitpunkte.length > 0 && `${zeitpunkte.length} fürs Zeitspiel`,
   ].filter(Boolean);
   return { meldung: teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };
 }

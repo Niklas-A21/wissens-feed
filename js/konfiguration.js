@@ -37,6 +37,14 @@ export const UEBERRASCHUNG_JEDE = 3;
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
 
+// Das Spiel des Tages „Wann war das?“
+export const ZEITSPIEL = {
+  ordnen: 5, // so viele werden geordnet
+  schaetzen: 2, // bei so vielen wird das Jahr geschätzt
+  bekannte: 4, // höchstens so viele kennst du schon aus früheren Spielen, solange es Neues gibt
+  wiederNachTagen: [2, 5, 14, 40, 90], // was daneben lag, beginnt wieder vorne
+};
+
 // Abstände in Tagen für „Weißt du noch?“ (Leitner-Prinzip).
 export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
 

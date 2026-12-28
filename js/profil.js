@@ -6,6 +6,7 @@ import { MOTIVNAMEN } from './motive.js';
 import { datenZu } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { alsZahl } from './sterne.js';
+import { wunschText } from './wuensche.js';
 
 function punkteFuer(karte, markierte) {
   const daten = datenZu(karte.id);
@@ -51,13 +52,14 @@ const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antwor
 "source":{"title":"Originaltitel","publication":"…","platform":"…","url":"https://…","language":"en","minutes":12,"paywall":false},
 "bullets":["…","…","…"],"blurb":"Klappentext, höchstens 80 Wörter",
 "explanation":{"minutes":4,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"ul","items":["…"]},{"t":"ol","items":["…"]},{"t":"easy","text":"einfach erklärt"},{"t":"check","label":"Einordnung","text":"…"}]},
-"terms":[{"term":"Fachbegriff","text":"in ein bis zwei Sätzen erklärt"}],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}],
+"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","text":"in ein bis zwei Sätzen erklärt"}],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}],
 "facts":[{"id":"fakt-kurzer-name","topic":"Natur","title":"Der Fakt in einem kurzen Satz","text":"Ein bis zwei Sätze dazu.","source":{"title":"Wikipedia: …","url":"https://…"}}]}
 Dabei gilt:
 - Nur echte Artikel mit geprüftem Link, die ohne Anmeldung und ohne Bezahlung ganz lesbar sind. Lies sie vorher. Alles in eigenen Worten, unsichere Behauptungen einordnen.
 - Dazu etwa zehn Fakten mit frei lesbarer Quelle: Allgemeinwissen oder Nützliches für den Alltag, keine Legenden.
+- Die Erklärung ist das Wichtigste, denn meistens lese ich nur sie: 500 bis 850 Wörter, schön erzählt und inhaltlich vollständig.
 - "art" ist das Bild der Karte, eins von: ${MOTIVNAMEN.join(', ')}.
-- Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;
+- Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, tell, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;
 
 function besteListe(karten) {
   const sterne = (karte) => datenZu(karte.id).sterne ?? 0;
@@ -80,6 +82,7 @@ export function profilText(karten) {
     `Originalartikel gelesen: ${titel(nach('originalGelesen'))}`,
     `Erklärung gelesen: ${titel(nach('erklaerungGelesen'))}`,
     `Für später aufgehoben: ${titel(nach('spaeter'))}`,
+    `Dazu wünsche ich mir eine eigene Karte (Feld "wish" mit angeben):\n${wunschText(karten) || 'gerade nichts'}`,
     '',
     'Such mir bitte passende neue Artikel, dazu ein oder zwei aus Themen, die hier fehlen.',
     `Diese Karten habe ich schon (ids): ${karten.map((karte) => karte.id).join(', ')}`,

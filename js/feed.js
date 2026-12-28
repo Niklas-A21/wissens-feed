@@ -10,7 +10,7 @@ import { alleKarten } from './karten.js';
 import { FAKTEN_PRO_RUNDE, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
-import { datenZu, merkeZurKarte } from './nutzerdaten.js';
+import { datenZu, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { waehleRunde } from './runde.js';
@@ -18,15 +18,18 @@ import { lies, speichere } from './speicher.js';
 import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
-import { dranSeiend, holeWiederholung, inhaltVon } from './wiederholungen.js';
+import { fuerDieRunde, holeWiederholung, inhaltVon, legeWiederholungenAn } from './wiederholungen.js';
+import { istGewuenscht } from './wuensche.js';
 import { baueZeitwahl } from './zeit.js';
+import { kannSpielen, spielVonHeute } from './zeitpunkte.js';
+import { baueSpielknopf, baueSpielseite } from './zeitspiel.js';
 
 const feed = document.querySelector('#feed');
 const fortschritt = document.querySelector('#fortschritt');
 
 // Die laufende Runde wird gespeichert. Schließt iOS die App, geht es an derselben Stelle
 // weiter, statt dass heimlich eine neue Runde beginnt.
-// Felder: plaetze ([{ typ: "karte", "frage" oder "fakten", id, anlass, ids }]), position, gezeigt (ids), fertig
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -40,6 +43,10 @@ export async function starteFeed() {
   });
   document.addEventListener('sprachwechsel', zeichneNeu);
   document.addEventListener('leseansichtzu', zeichneNeu);
+  document.addEventListener('spielzu', () => {
+    zeichneNeu();
+    if (istPause()) fuelleRuheseite(feed.lastElementChild, feed.children.length === 1);
+  });
 
   await merkeKarten();
   runde = (await lies('einstellungen', 'runde')) ?? null;
@@ -63,10 +70,13 @@ export async function uebernimmNeueKarten() {
 
 async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
+  // Auch zu früher Gelesenem gehören inzwischen Begriffe. Vorhandene Fragen bleiben, wie sie sind.
+  for (const karte of nachId.values()) if (istGelesen(datenZu(karte.id))) legeWiederholungenAn(karte);
 }
 
 const gibtEs = ({ typ, id, ids }) => {
   if (typ === 'fakten') return ids.some(holeFakt);
+  if (typ === 'spiel') return kannSpielen();
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
@@ -79,6 +89,7 @@ function waehle(rundenNr) {
     karten, datenZu,
     gewichtVon: (thema) => profil.get(thema)?.gewicht ?? 1,
     groesse: einstellungen.rundengroesse,
+    gewuenscht: ({ wish }) => Boolean(wish) && istGewuenscht(wish),
     ueberraschung: rundenNr % UEBERRASCHUNG_JEDE === 0,
   });
 }
@@ -92,9 +103,10 @@ async function neueRunde() {
     zeigeSeiten([baueRuheseite(true)]);
     return;
   }
-  // Höchstens eine „Weißt du noch?“-Karte, ungefähr in der Mitte.
-  const frage = einstellungen.wiederholungen && dranSeiend().find(({ id }) => gibtEs({ typ: 'frage', id }));
-  if (frage) plaetze.splice(Math.ceil(plaetze.length / 2), 0, { typ: 'frage', id: frage.id });
+  // „Weißt du noch?“: eine Karte ungefähr in der Mitte, die zweite gegen Ende.
+  const fragen = einstellungen.wiederholungen ? fuerDieRunde(({ id }) => gibtEs({ typ: 'frage', id })) : [];
+  const mitte = Math.ceil(plaetze.length / 2);
+  fragen.forEach(({ id }, i) => plaetze.splice(i === 0 ? mitte : plaetze.length - 1, 0, { typ: 'frage', id }));
 
   // Ein kleiner Stapel Fakten als Abwechslung, nach der dritten Karte.
   if (einstellungen.fakten) {
@@ -102,6 +114,9 @@ async function neueRunde() {
     const ids = waehleFakten(FAKTEN_PRO_RUNDE, (thema) => profil.get(thema)?.gewicht ?? 1);
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
+
+  // Zum Abschluss das Spiel des Tages, falls du es heute noch nicht gespielt hast.
+  if (kannSpielen() && !spielVonHeute()) plaetze.push({ typ: 'spiel', id: 'spiel' });
 
   sichere(setze({ rundenNr }));
   runde = { name: 'runde', plaetze, position: 0, gezeigt: [], fertig: false };
@@ -120,6 +135,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
     }, 1100));
     return seite;
   }
+  if (typ === 'spiel') return baueSpielseite();
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
     return baueFragenkarte(frage, nachId.get(frage.karte), () => setTimeout(weiter, 500));
@@ -136,9 +152,9 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
 function zeichneNeu() {
   if (istPause()) return;
   runde.plaetze.forEach((platz, i) => {
-    if (platz.typ !== 'karte') return;
+    if (platz.typ !== 'karte' && platz.typ !== 'spiel') return;
     const alt = feed.children[i];
-    const neu = bauePlatz(platz, alt.querySelector('.dreher').classList.contains('umgedreht'));
+    const neu = bauePlatz(platz, alt.querySelector('.dreher')?.classList.contains('umgedreht'));
     neu.classList.toggle('aktiv', alt.classList.contains('aktiv'));
     seitenwache.unobserve(alt);
     alt.replaceWith(neu);
@@ -215,6 +231,7 @@ function fuelleRuheseite(seite, amAnfang) {
   seite.querySelector('.ruhe-text').replaceChildren(...[
     baue('h2', {}, amAnfang ? 'Schön, dass du da bist' : 'Fertig für jetzt'),
     baue('p', {}, text),
+    kannSpielen() && baueSpielknopf(),
     baueLesetipp(),
     nachId.size > 0 && baueZeitwahl([...nachId.values()]),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.

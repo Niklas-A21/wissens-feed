@@ -4,13 +4,16 @@
 // damit ein Karten-Update niemals Notizen oder Markierungen überschreibt.
 
 const NAME = 'wissens-feed';
-const VERSION = 2; // Erhöhen, wenn neue Lager dazukommen.
+const VERSION = 3; // Erhöhen, wenn neue Lager dazukommen.
 
 const LAGER = {
   karten: 'id', // Inhalt der Karten, kommt aus den JSON-Dateien
   nutzerdaten: 'id', // pro Karte: gesehen, gelesen, aufgehoben, Bewertung, Notiz
   fakten: 'id', // Inhalt der Fakten, kommt aus den JSON-Dateien
   faktendaten: 'id', // pro Fakt: interessant, eher nicht oder schon gewusst
+  zeitpunkte: 'id', // Ereignisse und Persönlichkeiten für „Wann war das?“
+  zeitdaten: 'id', // pro Zeitpunkt: wann er im Spiel wiederkommt
+  wuensche: 'id', // wozu du dir eine eigene Karte wünschst
   markierungen: 'id', // Lieblingsstellen
   wiederholungen: 'id', // „Weißt du noch?“-Karten
   einstellungen: 'name',

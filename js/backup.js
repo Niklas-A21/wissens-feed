@@ -7,8 +7,8 @@ import { alleNutzerdaten } from './nutzerdaten.js';
 import { liesAlle, speichere } from './speicher.js';
 
 export const BACKUP_FORMAT = 'wissensfeed-backup';
-const INHALT = ['karten', 'fakten'];
-const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen'];
+const INHALT = ['karten', 'fakten', 'zeitpunkte'];
+const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche'];
 
 // Gibt false zurück, wenn du das Teilen abbrichst.
 export async function sichereBackup() {
@@ -40,7 +40,7 @@ export async function sichereBackup() {
 export async function spieleBackupEin(backup) {
   if (backup.version !== 1 || typeof backup.daten !== 'object' || backup.daten === null) throw new Error('Dieses Backup kennt die App nicht.');
 
-  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [] });
+  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [] });
   for (const lager of INHALT) {
     const vorhanden = new Set((await liesAlle(lager)).map(({ id }) => id));
     await speichere(lager, geprueft[lager].filter(({ id }) => !vorhanden.has(id)));

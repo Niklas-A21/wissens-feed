@@ -40,6 +40,10 @@
   transition: transform 0.6s cubic-bezier(0.45, 0.05, 0.3, 1);
 }
 .dreher.umgedreht { transform: rotateY(180deg); }
+/* Das iPhone zeigt Teile der abgewandten Seite manchmal trotzdem, und zwar spiegelverkehrt.
+   Deshalb wird sie auf halber Drehung zusätzlich ganz ausgeblendet. */
+.dreher > .seite { transition: visibility 0s 0.23s; }
+.dreher:not(.umgedreht) > .hinten, .dreher.umgedreht > .vorne { visibility: hidden; }
 
 .seite {
   position: absolute;
@@ -150,6 +154,9 @@
 .chips li { padding: 4px 11px; border-radius: 20px; background: rgb(0 0 0 / 0.22); font-size: 13px; }
 
 .vorne .frage { font-size: calc(clamp(30px, 8.6vw, 40px) * var(--groesse, 1)); line-height: 1.12; padding-bottom: 26px; }
+
+.frage-zusatz { padding-bottom: 22px !important; }
+.vorne .frage:has(+ .frage-zusatz) { padding-bottom: 10px; }
 
 /* Rückseite */
 .hinten .karte-text { flex: 1 1 auto; display: flex; flex-direction: column; }
@@ -271,7 +278,7 @@
 @media (prefers-reduced-motion: reduce) {
   .dreher { transform-style: flat; transition: none; }
   .dreher.umgedreht, .hinten { transform: none; }
-  .seite { transition: opacity 0.25s; }
+  .dreher > .seite { transition: opacity 0.25s, visibility 0.25s; }
   .hinten, .umgedreht .vorne { opacity: 0; }
   .umgedreht .hinten { opacity: 1; }
   .platz .motiv { transform: none; transition: none; }

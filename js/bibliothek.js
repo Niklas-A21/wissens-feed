@@ -55,7 +55,7 @@ export function baueBibliothek() {
     ].filter(Boolean)));
     if (sichtbar.length === 0) {
       liste.append(baue('p', { class: 'leer' }, gelesene.length > 0 ? 'Dazu habe ich nichts gefunden.'
-        : 'Hier steht bald alles, was du gelesen hast. Eine Erklärung landet hier, sobald du am Ende ankommst, ein Original, sobald du „Hab ihn gelesen“ antippst.'));
+        : 'Hier steht bald alles, was du gelesen hast. Eine Erklärung landet hier, sobald du ihr Sterne gibst oder „Fertig gelesen“ antippst, ein Original, sobald du „Hab ihn gelesen“ antippst.'));
     }
   }
 

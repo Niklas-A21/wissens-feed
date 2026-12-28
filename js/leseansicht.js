@@ -31,14 +31,17 @@ export function oeffneLeseansicht(karte) {
   dahinter.forEach((element) => (element.inert = true));
   const ende = new AbortController(); // Entfernt beim Schließen alle Horcher auf einmal.
 
-  const vorleser = baueVorleser(rolle, () => merkeGelesen(karte));
+  const vorleser = baueVorleser(rolle, () => {
+    merkeGelesen(karte);
+    melde('Zu Ende gehört, zählt als gelesen.');
+    zeigeFertigknopf(rolle, karte);
+  });
   // Wer das Original öffnet, will nicht gleichzeitig die Erklärung hören.
   rolle.addEventListener('click', (ereignis) => ereignis.target.closest('a') && vorleser?.stoppe());
 
   const schliesse = () => {
     vorleser?.stoppe();
     ende.abort();
-    gelesenWache.disconnect();
     offen = false;
     dahinter.forEach((element) => (element.inert = false));
     huelle.classList.add('geht');
@@ -51,6 +54,11 @@ export function oeffneLeseansicht(karte) {
     schliesse();
     oeffneLeseansicht(andere);
   };
+  const fertig = () => {
+    merkeGelesen(karte);
+    schliesse();
+    melde('Steht jetzt unter „Mein Wissen“.');
+  };
 
   const zeichne = () => {
     vorleser?.stoppe();
@@ -58,7 +66,7 @@ export function oeffneLeseansicht(karte) {
     kopf.replaceChildren(
       baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
       ...[hatEnglisch(karte) && baueSprachknopf(karte), vorleser?.knopf, karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
-    zeichneInhalt(karte, texte, rolle, wechsleZu);
+    zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig });
   };
   zeichne();
 
@@ -76,27 +84,23 @@ export function oeffneLeseansicht(karte) {
   rolle.focus({ preventScroll: true });
 }
 
+// Gelesen ist eine Erklärung erst, wenn du sie bewertest, „Fertig gelesen“ antippst oder sie zu Ende
+// gehört hast. Nur ans Ende zu scrollen reicht nicht, sonst verschwinden Karten aus Versehen.
 function merkeGelesen(karte) {
   merkeLesung(karte.id, 'erklaerung');
   legeWiederholungenAn(karte);
 }
 
-// Wer bis zum Ende der Erklärung scrollt oder zuhört, hat sie gelesen.
-let gelesenWache = null;
-function achteAufsEnde(karte, textende, rolle) {
-  gelesenWache?.disconnect();
-  gelesenWache = new IntersectionObserver((eintraege) => {
-    if (!eintraege.some((eintrag) => eintrag.isIntersecting)) return;
-    gelesenWache.disconnect();
-    merkeGelesen(karte);
-    // Der große Rand oben zählt auch, wenn man schnell über das Ende hinausscrollt.
-  }, { root: rolle, rootMargin: '99999px 0px 0px 0px' });
-  gelesenWache.observe(textende);
+function zeigeFertigknopf(rolle, karte) {
+  const gelesen = Boolean(datenZu(karte.id).erklaerungGelesen);
+  rolle.querySelector('[data-fertig]').textContent = gelesen ? 'Fertig' : 'Fertig gelesen';
+  rolle.querySelector('[data-fertig-hinweis]').textContent = gelesen
+    ? 'Zählt als gelesen und steht unter „Mein Wissen“.'
+    : 'Erst damit oder mit deinen Sternen zählt es als gelesen. Gehst du einfach zurück, kommt die Karte später nochmal vorbei.';
 }
 
-function zeichneInhalt(karte, texte, rolle, wechsleZu) {
+function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig }) {
   const text = baue('div', { class: 'lese-text', lang: texte.sprache }, ...texte.explanation.blocks.map(baueBlock));
-  const textende = baue('div', { class: 'textende' });
   const passend = baue('section', { class: 'lese-teil', hidden: '' });
   const stellen = baue('section', { class: 'lese-teil', 'data-stellenliste': '' });
 
@@ -107,13 +111,20 @@ function zeichneInhalt(karte, texte, rolle, wechsleZu) {
       baue('h1', { lang: texte.titelSprache }, texte.titel),
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
       baue('p', { class: 'leise' }, karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
-      text, textende,
+      text,
+      texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       baueBegriffsliste(texte.terms, texte.sprache),
-      baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'), baueBewertung(karte.id)),
+      baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
+        baueBewertung(karte.id, (wert) => {
+          if (wert) merkeGelesen(karte);
+          zeigeFertigknopf(rolle, karte);
+        }),
+        baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
+        baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
       karte.source && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
         baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
-        baueOriginalLink(karte, 'gross voll'),
+        baueOriginalLink(karte),
         baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
       baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
@@ -121,7 +132,7 @@ function zeichneInhalt(karte, texte, rolle, wechsleZu) {
       passend));
 
   zeigeMarkierungen(karte, texte, rolle);
-  achteAufsEnde(karte, textende, rolle);
+  zeigeFertigknopf(rolle, karte);
   fuellePassendes(karte, passend, wechsleZu);
 }
 
@@ -157,11 +168,15 @@ function baueBlock(block, nr) {
 
 function zeigeMarkierungen(karte, texte, rolle) {
   const alle = markierungenZu(karte.id);
+  const absaetze = [...rolle.querySelectorAll('[data-block]')];
+  const klartext = (element) => element.roh.replaceAll('**', '');
+  const istHier = (stelle, { dataset }) => stelle.block === Number(dataset.block) && String(stelle.punkt ?? '') === (dataset.punkt ?? '');
+  // Wurde die Erklärung überarbeitet, steht der Satz vielleicht in einem anderen Absatz.
+  const ortVon = (stelle) => absaetze.find((element) => istHier(stelle, element) && klartext(element).includes(stelle.text)) ?? absaetze.find((element) => klartext(element).includes(stelle.text));
+  const orte = new Map(alle.filter((stelle) => stelle.sprache === texte.sprache).map((stelle) => [stelle, ortVon(stelle)]));
   let begriffe = texte.terms.filter(({ text }) => text); // Jeder wird nur beim ersten Vorkommen unterstrichen.
-  for (const element of rolle.querySelectorAll('[data-block]')) {
-    const { block, punkt } = element.dataset;
-    const gefunden = fuelleText(element, element.roh, alle.filter((stelle) =>
-      stelle.sprache === texte.sprache && stelle.block === Number(block) && String(stelle.punkt ?? '') === (punkt ?? '')), begriffe);
+  for (const element of absaetze) {
+    const gefunden = fuelleText(element, element.roh, [...orte.keys()].filter((stelle) => orte.get(stelle) === element), begriffe);
     begriffe = begriffe.filter((begriff) => !gefunden.includes(begriff));
   }
   const liste = rolle.querySelector('[data-stellenliste]');

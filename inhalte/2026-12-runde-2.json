@@ -27,43 +27,75 @@
       ],
       "blurb": "Wir können uns nicht mehr konzentrieren, schuld ist das Handy. Ein Soziologe hält dagegen: Diese Klage ist rund 300 Jahre älter als das Smartphone. Er erzählt, wie aus Unaufmerksamkeit erst eine Charakterschwäche, dann eine Gefahr für den Fortschritt und schließlich eine Diagnose wurde.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Die Klage ist alt"
+            "text": "Eine sehr alte Klage"
           },
           {
             "t": "p",
-            "text": "Um 1710 taucht das Wort „inattention“ im Englischen auf, gleich neben der Trägheit. Von da an wird Zerstreutheit zum Thema für Moralisten. Lord Chesterfield schrieb seinem Sohn in Briefen, wie unhöflich und geistig faul er Unaufmerksamkeit fand. Wer nicht bei der Sache war, hatte nach damaliger Sicht einen schwachen Charakter."
+            "text": "Kaum legst du das Handy weg, willst du es wieder in der Hand haben. Viele glauben deshalb, das Internet habe unsere Gehirne beschädigt. Der Soziologe Frank Furedi hält dagegen: Die Klage über zerstreute Menschen ist ungefähr dreihundert Jahre älter als das Smartphone. Das englische Wort für Unaufmerksamkeit ist im Oxford-Wörterbuch zum ersten Mal für 1710 belegt, und schon damals stand es neben der Trägheit. Beides galt nicht als Pech, sondern als schlechter Charakter."
           },
           {
             "t": "h",
-            "text": "Drei Deutungen, ein Unbehagen"
+            "text": "Ein Laster, das alle anderen nach sich zieht"
           },
           {
-            "t": "ol",
-            "items": [
-              "**Laster (18. Jahrhundert).** Unaufmerksam zu sein, galt als moralisches Versagen. 1775 empfahl der deutsche Arzt Melchior Adam Weikard dagegen unter anderem saure Milch, Stahlpulver und Reiten.",
-              "**Gefahr für den Fortschritt (19. Jahrhundert).** In der Industriegesellschaft wurde Konzentration zur Voraussetzung für Leistung. Zerstreutheit sah nun nach Verfall aus.",
-              "**Diagnose (20. Jahrhundert).** Mediziner beschrieben unruhige Kinder, ab den 1970er-Jahren entstand daraus ein eigenes Krankheitsbild."
-            ]
+            "t": "p",
+            "text": "Warum gerade im 18. Jahrhundert? Es war die Zeit der Aufklärung. Vernunft und Beweise sollten zählen statt Tradition und Glaube, und dafür brauchte man Menschen, die bei der Sache bleiben. Aufmerksamkeit wurde zur wichtigsten Fähigkeit des Geistes erklärt, und wer sie nicht aufbrachte, machte sich verdächtig."
+          },
+          {
+            "t": "p",
+            "text": "Der schottische Philosoph James Beattie sah in der Unaufmerksamkeit sogar die Quelle weiterer Laster und fürchtete um die ganze Ordnung. Lord Chesterfield schärfte seinem Sohn in Briefen ein, nichts beleidige eine Gesellschaft mehr als ein zerstreuter Gast. Nur wenige widersprachen. Einer davon war der französische Philosoph Helvétius: Wozu, fragte er, stellt man Unaufmerksamkeit ständig als Verbrechen hin?"
+          },
+          {
+            "t": "h",
+            "text": "Saure Milch gegen Tagträume"
+          },
+          {
+            "t": "p",
+            "text": "Bald nahm sich auch die Medizin der Sache an. Der deutsche Arzt Melchior Adam Weikard beschrieb 1775 den Mangel an Aufmerksamkeit wie eine Krankheit, schimpfte dabei aber munter weiter: Die Betroffenen seien leichtsinnig, flatterhaft und unzuverlässig. Schuld sei oft schlechte Erziehung. Er verordnete saure Milch, Stahlpulver und Reiten."
+          },
+          {
+            "t": "p",
+            "text": "Sein Kollege Alexander Crichton klang 1798 schon verständnisvoller. Er schrieb von einer unnatürlichen Unruhe im Kopf und hielt fest, wie die Leute selbst dazu sagten: Sie hätten „the fidgets“, also das Zappeln."
+          },
+          {
+            "t": "h",
+            "text": "Vom Charakterfehler zur Diagnose"
+          },
+          {
+            "t": "p",
+            "text": "Im 19. Jahrhundert wurde es noch größer. Jetzt gefährdete Unaufmerksamkeit angeblich den Fortschritt und den Wohlstand ganzer Länder. Der Ökonom William Playfair gab ihr sogar eine Mitschuld an der Französischen Revolution: Der Adel habe nicht auf seine Pflichten geachtet. Gegen Ende des Jahrhunderts wurde sie zum Zeichen von Entartung erklärt, ein düsteres Kapitel."
+          },
+          {
+            "t": "p",
+            "text": "Erst in den 1970er-Jahren setzte sich eine medizinische Diagnose durch, die einer Gruppe von Menschen mit einer echten Beeinträchtigung gerecht wurde. Und heute hat sich das Bild umgedreht. Früher galt der Zerstreute als Ausnahme, inzwischen heißt es, wir seien es alle."
+          },
+          {
+            "t": "h",
+            "text": "Aufmerksam, aber für wen?"
+          },
+          {
+            "t": "p",
+            "text": "Furedi bemerkt etwas, das leicht untergeht. Schülerinnen und Schüler, die ihrem Lehrer nicht zuhören, lesen ihre Nachrichten oft mit größter Hingabe. Ihnen fehlt also keine Aufmerksamkeit. Sie liegt nur woanders, als Erwachsene es gern hätten."
           },
           {
             "t": "easy",
             "text": "Stell dir vor, eine Lehrerin ruft: „Pass auf!“ Das heißt fast immer: „Pass auf MICH auf.“ Der Junge, der aus dem Fenster schaut, ist ja aufmerksam, nur eben für den Vogel draußen."
           },
           {
+            "t": "p",
+            "text": "Deshalb hält er die Sorge für einen verkleideten Streit um Autorität. Solange klar war, wem man zuzuhören hat, der Kirche etwa oder den Eltern, war Zerstreutheit kein großes Thema. Seit mehrere Stimmen um uns werben, ist sie eines. Neue Medien liefern dann den Anlass für die nächste moralische Panik."
+          },
+          {
             "t": "h",
-            "text": "Die eigentliche Frage"
+            "text": "Sein Rat: nicht aufgeben"
           },
           {
             "t": "p",
-            "text": "Genau darin liegt die These des Essays: Hinter der Sorge steckt oft ein Streit um Autorität. Es geht weniger darum, ob Menschen aufmerksam sein können, sondern wem oder was sie ihre Aufmerksamkeit schenken. Neue Technik ist dann ein bequemer Schuldiger."
-          },
-          {
-            "t": "p",
-            "text": "Neu ist nach Ansicht des Autors etwas anderes: Früher galt Zerstreutheit als Ausnahme, heute als Normalzustand. Er kritisiert, dass sich Universitäten damit abfinden und Studierenden lange Texte gar nicht mehr zutrauen. Dabei glaubten schon Denker der Aufklärung, dass man Aufmerksamkeit üben und wecken kann."
+            "text": "Ihn ärgert weniger das Handy als die Resignation. Wenn Hochschulen nur noch kurze, leichte Texte ausgeben, weil Studierende angeblich nichts Langes mehr schaffen, ist das für ihn der falsche Schluss. Helvétius war überzeugt, dass jeder Mensch ausdauernde Aufmerksamkeit lernen kann. Diese Zuversicht hätte Furedi gern zurück."
           },
           {
             "t": "check",
@@ -72,6 +104,7 @@
           }
         ]
       },
+      "tell": "Schon 1775 gab es eine ärztliche Kur gegen Konzentrationsprobleme: saure Milch, Stahlpulver und Reiten. Dass sich angeblich keiner mehr konzentrieren kann, ist also keine Erfindung des Smartphones.",
       "terms": [
         {
           "term": "Moralische Panik",
@@ -132,43 +165,75 @@
         ],
         "blurb": "We can no longer concentrate, and the phone is to blame. A sociologist disagrees: this complaint is about 300 years older than the smartphone. He traces how inattention became first a flaw of character, then a threat to progress, and finally a diagnosis.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
             {
               "t": "h",
-              "text": "An old complaint"
+              "text": "A very old complaint"
             },
             {
               "t": "p",
-              "text": "Around 1710 the word “inattention” turns up in English, right next to indolence. From then on, distraction is a subject for moralists. In letters to his son, Lord Chesterfield explained how rude and mentally lazy he found it. Anyone whose mind wandered was thought to have a weak character."
+              "text": "You have hardly put your phone down when you want it back in your hand. That is why many people believe the internet has damaged our brains. The sociologist Frank Furedi disagrees: complaints about distracted people are roughly three hundred years older than the smartphone. The Oxford English Dictionary’s first example of the word “inattention” dates from 1710, and even then it stood next to indolence. Neither was seen as bad luck. Both were seen as bad character."
             },
             {
               "t": "h",
-              "text": "Three readings, one unease"
+              "text": "A vice that brings all the others with it"
             },
             {
-              "t": "ol",
-              "items": [
-                "**A vice (18th century).** Being inattentive counted as a moral failing. In 1775 the German physician Melchior Adam Weikard recommended sour milk, steel powder and horse riding, among other things.",
-                "**A threat to progress (19th century).** In industrial society, concentration became a condition for achievement. Distraction now looked like decline.",
-                "**A diagnosis (20th century).** Doctors described restless children, and from the 1970s this grew into a condition of its own."
-              ]
+              "t": "p",
+              "text": "Why the 18th century of all times? It was the age of the Enlightenment. Reason and evidence were to count instead of tradition and faith, and for that you needed people who could stay with a subject. Attention was declared the most important faculty of the mind, and anyone who could not muster it looked suspicious."
+            },
+            {
+              "t": "p",
+              "text": "The Scottish philosopher James Beattie even saw inattention as the source of further vices and feared for the whole social order. In letters to his son, Lord Chesterfield insisted that nothing offends a company more than a distracted guest. Few disagreed. One who did was the French philosopher Helvétius: what is the point, he asked, of constantly presenting inattention as a crime?"
+            },
+            {
+              "t": "h",
+              "text": "Sour milk against daydreams"
+            },
+            {
+              "t": "p",
+              "text": "Soon medicine took up the matter too. In 1775 the German physician Melchior Adam Weikard described the lack of attention like an illness, but went on scolding all the same: those affected were careless, flighty and unreliable. Poor upbringing was often to blame. He prescribed sour milk, steel powder and horse riding."
+            },
+            {
+              "t": "p",
+              "text": "By 1798 his colleague Alexander Crichton sounded more understanding. He wrote of an unnatural restlessness of the mind and recorded what people themselves called it: they had “the fidgets”."
+            },
+            {
+              "t": "h",
+              "text": "From character flaw to diagnosis"
+            },
+            {
+              "t": "p",
+              "text": "In the 19th century the stakes rose further. Inattention now supposedly threatened the progress and prosperity of entire nations. The economist William Playfair even gave it part of the blame for the French Revolution: the nobility had not paid attention to its duties. Towards the end of the century it was declared a sign of degeneration, a grim chapter."
+            },
+            {
+              "t": "p",
+              "text": "Only in the 1970s did a medical diagnosis become established that did justice to a group of people with a real disability. And today the picture has flipped. The distracted person used to be the exception; now we are told that it is all of us."
+            },
+            {
+              "t": "h",
+              "text": "Attentive, but to whom?"
+            },
+            {
+              "t": "p",
+              "text": "Furedi notices something that is easily missed. Pupils who do not listen to their teacher often read their messages with the greatest devotion. So they do not lack attention. It just lies somewhere other than where adults would like it."
             },
             {
               "t": "easy",
-              "text": "Picture a teacher calling out: “Pay attention!” It almost always means: “Pay attention to ME.” The boy looking out of the window is being attentive, just to the bird outside."
+              "text": "Imagine a teacher calling out: “Pay attention!” It nearly always means: “Pay attention to ME.” The boy looking out of the window is being attentive, only to the bird outside."
+            },
+            {
+              "t": "p",
+              "text": "That is why he sees the worry as a dispute about authority in disguise. As long as it was clear whom you had to listen to, such as the church or your parents, distraction was no great topic. Now that several voices compete for us, it is one. New media then provide the occasion for the next moral panic."
             },
             {
               "t": "h",
-              "text": "The real question"
+              "text": "His advice: don’t give up"
             },
             {
               "t": "p",
-              "text": "That is the essay’s central claim: behind the worry there is often a dispute about authority. The issue is less whether people can pay attention than whom or what they give it to. New technology then makes a convenient culprit."
-            },
-            {
-              "t": "p",
-              "text": "What is new, the author says, is something else: distraction used to be seen as the exception, and is now seen as the normal state. He criticises universities for accepting this and no longer trusting students with long texts. Yet thinkers of the Enlightenment already believed that attention can be trained and awakened."
+              "text": "What annoys him is less the phone than the resignation. When universities hand out only short, easy texts because students supposedly cannot manage anything long, he thinks they have drawn the wrong conclusion. Helvétius was convinced that everyone can learn sustained attention. Furedi would like that confidence back."
             },
             {
               "t": "check",
@@ -177,6 +242,7 @@
             }
           ]
         },
+        "tell": "There was a medical cure for poor concentration as early as 1775: sour milk, steel powder and horse riding. So the idea that nobody can concentrate any more was not invented along with the smartphone.",
         "terms": [
           {
             "term": "Moral panic",
@@ -249,28 +315,58 @@
       ],
       "blurb": "Auf einem Vulkan in Hawaii tun sechs Leute vier Monate lang so, als wären sie auf dem Mars. Eine von ihnen will herausfinden, was Langeweile mit Menschen macht, und stellt fest, dass sie selbst längst mittendrin steckt. Ein persönlicher Text mit Abstechern zu Philosophie, Forschung und Polarexpeditionen.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Der fremde Mann in der Kuppel"
+            "text": "Der Fremde im Badezimmer"
           },
           {
             "t": "p",
-            "text": "Eines Tages steht ein Unbekannter in der Station. Die Autorin erschrickt, bis sie begreift: Es ist ihr Mitbewohner Simon, nur ohne Bart. Erst dieser Schreck zeigt ihr, wie abgestumpft sie war. Langeweile fühlt sich nämlich nicht immer nach Langeweile an. Manchmal wird einfach alles gleich."
+            "text": "Die Autorin sitzt in ihrer winzigen Kabine, als ein Unbekannter an der offenen Tür vorbeigeht und sich im Waschraum das Gesicht wäscht. Schwarzes T-Shirt, zurückgekämmtes Haar, glatt rasiert. Hier dürfte niemand sein. Die weiße Kuppel steht einsam an einem Vulkanhang auf Hawaii, und die sechs Menschen darin tun seit Monaten so, als lebten sie auf dem Mars. Ihr Herz rast. Dann spricht der Mann, und sie erkennt ihn an der Stimme: Es ist Simon, der Ingenieur der Gruppe. Er hat sich den Bart abgenommen."
+          },
+          {
+            "t": "p",
+            "text": "Als der Schreck nachlässt, fällt ihr etwas auf. So stark hat sie seit Monaten nichts mehr gefühlt. Sie hatte sich für beschäftigt gehalten. In Wahrheit war sie dumpf geworden, ohne es zu merken."
           },
           {
             "t": "h",
-            "text": "Langeweile ist nicht gleich Langeweile"
+            "text": "Warum die NASA sich für Langeweile interessiert"
+          },
+          {
+            "t": "p",
+            "text": "Die Station heißt HI-SEAS, und vier Monate dort sollten eine praktische Frage klären. Astronauten bekommen fertig verpacktes Essen irgendwann satt und essen dann zu wenig. Hilft es, wenn sie selbst kochen? Dahinter steckt ein größeres Problem. Ein Flug zum Mars dauert 200 bis 300 Tage, auf engstem Raum, mit immer gleichen Mahlzeiten, Kleidern und Gesprächen. Funksprüche brauchen bis zu zwanzig Minuten, ein Anruf zu Hause ist unmöglich."
+          },
+          {
+            "t": "p",
+            "text": "Gefährlich wird das, weil gelangweilte Menschen Fehler machen. Ein altes Schiff knarrt, wenn etwas nicht stimmt. In einer Raumkapsel blinkt vielleicht nur ein Lämpchen. Und selbst der schönste Zeitvertreib auf der Raumstation fällt weg, nämlich aus dem Fenster auf die Erde zu schauen. Fachleute haben deshalb schon über ein Fernrohr nachgedacht, das sie heranholt."
+          },
+          {
+            "t": "h",
+            "text": "Leere Tage im Eis"
+          },
+          {
+            "t": "p",
+            "text": "Entdecker kannten das lange vor der Raumfahrt. Als Ernest Shackletons Schiff Endurance ab 1915 im Packeis der Antarktis festsaß, erkannte einer seiner Männer den Sonntag nur noch daran, dass es Leber mit Speck gab, und fürchtete sich vor dem Tag, an dem der Speck ausgeht. Die Britin Felicity Aston, die 59 Tage allein durch die Antarktis lief, begann mit der Sonne zu reden. Manchmal antwortete die Sonne."
+          },
+          {
+            "t": "h",
+            "text": "Viele Arten, sich zu langweilen"
+          },
+          {
+            "t": "p",
+            "text": "Was Langeweile genau ist, darüber streitet die Psychologie. Grob unterscheidet sie zwei Sorten:"
           },
           {
             "t": "ul",
             "items": [
-              "**Situativ:** Der Vortrag zieht sich, der Zug kommt nicht. Sobald sich die Lage ändert, ist sie weg.",
-              "**Existenziell:** Nichts scheint mehr Bedeutung zu haben. Sie hängt nicht an einer Situation und geht deshalb auch nicht mit ihr.",
-              "**Überdruss:** zu viel vom Gleichen, wie beim Lieblingsessen an zehn Tagen hintereinander.",
-              "**Schöpferisch:** eine Unruhe, die einen zu etwas Neuem treibt."
+              "**Situativ:** Eine Lage fesselt dich nicht, etwa ein zäher Vortrag. Ist er vorbei, ist sie weg.",
+              "**Existenziell:** Sie legt sich über alles wie eine nasse Wolldecke. Nichts scheint mehr Bedeutung zu haben."
             ]
+          },
+          {
+            "t": "p",
+            "text": "Ein deutscher Forscher ergänzt die Langeweile aus Überdruss, wenn man von etwas zu viel hatte, und eine schöpferische, die einen zu Neuem drängt. Auch ihre Wirkung ist zwiespältig. Sie wird mit Unfällen, Frustessen und Drogen in Verbindung gebracht, aber auch mit Tagträumen, guten Einfällen und Großzügigkeit."
           },
           {
             "t": "easy",
@@ -278,19 +374,15 @@
           },
           {
             "t": "h",
-            "text": "Warum sich die Raumfahrt dafür interessiert"
+            "text": "Und auf dem Vulkan?"
           },
           {
             "t": "p",
-            "text": "Eine Reise zum Mars dauert 200 bis 300 Tage, und ein Funksignal ist bis zu 20 Minuten unterwegs. Wer sich dort langweilt, macht womöglich Fehler oder sucht den Kick. In Studien hängt Langeweile mit Unfällen, übermäßigem Essen und Drogen zusammen, in anderen aber auch mit Kreativität und Hilfsbereitschaft."
-          },
-          {
-            "t": "h",
-            "text": "Was half"
+            "text": "Zur Halbzeit fragte eine Journalistin, ob ihnen langweilig sei. Die sechs berieten sich und verneinten. Sie hatten ja ständig zu tun: Berichte, Fragebögen, Putzen, Sport. Erst im Rückblick sah die Autorin das Muster. Immer dieselben Plätze am Tisch, dieselben Fragen, dieselben paar Kleidungsstücke, weiße Wände, die niemand verschönert hatte. Beschäftigt sein und sich langweilen schließen sich eben nicht aus."
           },
           {
             "t": "p",
-            "text": "Die Autorin merkte, dass es wieder aufwärts ging, als sie sich die Zukunft auszumalen begann und neue Pläne schmiedete. Ihr Schluss: Langeweile muss man nicht sofort wegdrücken. Wer sie eine Weile aushält, erfährt etwas darüber, was ihm fehlt."
+            "text": "Sie erkannte auch sich selbst wieder. Ständig neue Pläne, neue Hobbys, neue Ziele: Das ist typisch für Menschen, die sich langweilen, und so war sie schon immer. Auf dem Mars lernte sie beide Seiten kennen. Die Ruhe schenkte ihr Zeichnungen, Texte und Tagträume, die an Glück grenzten. Nur für die nötigen, immer gleichen Handgriffe machte sie sie stumpf."
           },
           {
             "t": "check",
@@ -299,6 +391,7 @@
           }
         ]
       },
+      "tell": "Sechs Leute lebten vier Monate auf einem Vulkan, als wären sie auf dem Mars. Eine von ihnen war am Ende so abgestumpft, dass sie einen Mitbewohner für einen Einbrecher hielt. Er hatte sich nur den Bart abrasiert.",
       "terms": [
         {
           "term": "Situative Langeweile",
@@ -312,8 +405,7 @@
         },
         {
           "term": "HI-SEAS",
-          "text": "Eine Forschungsstation auf einem Vulkan in Hawaii. Dort lebten kleine Gruppen monatelang wie auf dem Mars, bezahlt von der NASA.",
-          "wort": "Station"
+          "text": "Eine Forschungsstation auf einem Vulkan in Hawaii. Dort lebten kleine Gruppen monatelang wie auf dem Mars, bezahlt von der NASA."
         }
       ],
       "quiz": [
@@ -361,48 +453,74 @@
         ],
         "blurb": "On a volcano in Hawaii, six people spend four months pretending to be on Mars. One of them wants to find out what boredom does to people, and discovers that she has been in the middle of it for a while. A personal piece with detours into philosophy, research and polar expeditions.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
             {
               "t": "h",
-              "text": "The stranger in the dome"
+              "text": "The stranger in the bathroom"
             },
             {
               "t": "p",
-              "text": "One day there is an unknown man in the station. The author is startled until she understands: it is her crewmate Simon, only without his beard. The shock shows her how numb she had become. Boredom does not always feel like boredom. Sometimes everything simply turns the same."
+              "text": "The author is sitting in her tiny cabin when a stranger walks past the open door and washes his face in the washroom. Black T-shirt, slicked-back hair, clean-shaven. Nobody should be here. The white dome stands alone on the slope of a volcano in Hawaii, and for months the six people inside have been living as if they were on Mars. Her heart is racing. Then the man speaks, and she knows him by his voice: it is Simon, the crew’s engineer. He has shaved off his beard."
+            },
+            {
+              "t": "p",
+              "text": "As the fright wears off, she notices something. She has not felt anything this strongly in months. She had thought of herself as busy. In truth she had gone numb without realising it."
             },
             {
               "t": "h",
-              "text": "Not all boredom is the same"
+              "text": "Why NASA cares about boredom"
+            },
+            {
+              "t": "p",
+              "text": "The station is called HI-SEAS, and the four months there were meant to settle a practical question. Astronauts grow tired of pre-packaged meals and then eat too little. Does it help if they cook for themselves? Behind this lies a bigger problem. A flight to Mars takes 200 to 300 days in a cramped space, with the same meals, clothes and conversations over and over. Radio messages take up to twenty minutes, and calling home is impossible."
+            },
+            {
+              "t": "p",
+              "text": "This becomes dangerous because bored people make mistakes. An old ship creaks when something is wrong. In a space capsule there may be nothing but a small blinking light. And even the loveliest pastime on the space station falls away, which is gazing out of the window at Earth. Experts have therefore considered a periscope that would bring it closer."
+            },
+            {
+              "t": "h",
+              "text": "Empty days in the ice"
+            },
+            {
+              "t": "p",
+              "text": "Explorers knew this long before spaceflight. When Ernest Shackleton’s ship Endurance was stuck in the Antarctic pack ice from 1915, one of his men could tell Sundays only by the liver and bacon, and dreaded the day the bacon would run out. The British explorer Felicity Aston, who skied across Antarctica alone for 59 days, began talking to the sun. Sometimes the sun answered."
+            },
+            {
+              "t": "h",
+              "text": "Many ways of being bored"
+            },
+            {
+              "t": "p",
+              "text": "Psychologists disagree on what exactly boredom is. Broadly, they distinguish two kinds:"
             },
             {
               "t": "ul",
               "items": [
-                "**Situational:** the lecture drags on, the train doesn’t come. As soon as things change, it is gone.",
-                "**Existential:** nothing seems to mean anything any more. It isn’t tied to a situation, so it doesn’t leave with one either.",
-                "**Satiety:** too much of the same, like your favourite meal ten days in a row.",
-                "**Creative:** a restlessness that pushes you towards something new."
+                "**Situational:** something fails to hold your interest, such as a tedious talk. When it ends, so does the boredom.",
+                "**Existential:** it settles over everything like a wet woollen blanket. Nothing seems to matter any more."
               ]
             },
             {
+              "t": "p",
+              "text": "One German researcher adds the boredom of having had too much of something, and a creative kind that pushes you towards something new. Its effects are mixed as well. It has been linked to accidents, comfort eating and drugs, but also to daydreams, good ideas and generosity."
+            },
+            {
               "t": "easy",
-              "text": "Boredom is like hunger: a signal that something is missing. You can quiet it with crisps, meaning the next short clip. Or you can ask what you really have an appetite for."
+              "text": "Boredom is like hunger: a signal that something is missing. You can quiet it with crisps, meaning the next short clip. Or you can ask yourself what you really have an appetite for."
             },
             {
               "t": "h",
-              "text": "Why space agencies care"
+              "text": "And on the volcano?"
             },
             {
               "t": "p",
-              "text": "A trip to Mars takes 200 to 300 days, and a radio signal needs up to 20 minutes. Someone bored out there may make mistakes or go looking for a thrill. Studies link boredom to accidents, overeating and drug use, while others link it to creativity and helpfulness."
-            },
-            {
-              "t": "h",
-              "text": "What helped"
+              "text": "Halfway through, a journalist asked whether they were bored. The six of them talked it over and said no. After all, they always had something to do: reports, questionnaires, cleaning, exercise. Only in hindsight did the author see the pattern. Always the same seats at the table, the same questions, the same few clothes, white walls that nobody had decorated. Being busy and being bored are not opposites."
             },
             {
               "t": "p",
-              "text": "The author noticed things were looking up when she began to imagine the future and make new plans. Her conclusion: you don’t have to push boredom away at once. If you put up with it for a while, you learn something about what you are missing."
+              "text": "She recognised herself, too. Always new plans, new hobbies, new goals: that is typical of people who are bored, and she had been like that all her life. On Mars she got to know both sides. The quiet gave her sketches, texts and daydreams that bordered on bliss. But it also dulled her to the necessary tasks that never change."
             },
             {
               "t": "check",
@@ -411,6 +529,7 @@
             }
           ]
         },
+        "tell": "Six people lived on a volcano for four months as if they were on Mars. By the end, one of them was so numbed that she took a crewmate for an intruder. All he had done was shave off his beard.",
         "terms": [
           {
             "term": "Situational boredom",
@@ -424,8 +543,7 @@
           },
           {
             "term": "HI-SEAS",
-            "text": "A research station on a volcano in Hawaii. Small crews lived there for months as if on Mars, funded by NASA.",
-            "wort": "station"
+            "text": "A research station on a volcano in Hawaii. Small crews lived there for months as if on Mars, funded by NASA."
           }
         ],
         "quiz": [
@@ -485,47 +603,75 @@
       ],
       "blurb": "Arthur Schopenhauer gilt als der große Schwarzseher der Philosophie. Trotzdem hat er viel darüber nachgedacht, wie man halbwegs gut lebt. Dieser Essay zeigt, was bei ihm von Glück übrig bleibt: kein Dauerhoch, sondern ein guter Rhythmus aus Wünschen und Erfüllung.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Das Pendel"
+            "text": "Ein schwieriger Sohn"
           },
           {
             "t": "p",
-            "text": "Solange wir etwas wollen, fehlt uns etwas, und das tut weh. Bekommen wir es, freuen wir uns kurz, dann wird es fad. Schopenhauer beschreibt das Leben deshalb als Pendel, das zwischen Schmerz und Langeweile schwingt."
+            "text": "Im Dezember 1807 schrieb Johanna Schopenhauer ihrem neunzehnjährigen Sohn Arthur einen bemerkenswerten Satz: Zu ihrem Glück müsse sie wissen, dass er glücklich sei, aber dabei sein wolle sie lieber nicht. Sie fand ihn unerträglich, einen Besserwisser. Er wiederum fand die meisten anderen Menschen unerträglich. Wäre er König, sagte er einmal, würde er zuerst befehlen, dass man ihn in Ruhe lässt."
+          },
+          {
+            "t": "p",
+            "text": "Ausgerechnet dieser Mann, der als größter Schwarzseher der europäischen Philosophie gilt, hat viel über das Glück nachgedacht."
           },
           {
             "t": "h",
-            "text": "Glück heißt: Es drückt nichts"
+            "text": "Warum das Leben pendelt"
           },
           {
             "t": "p",
-            "text": "Für ihn ist Glück nichts, was dazukommt, sondern das Ausbleiben von Leid. Daraus folgt eine unbequeme Beobachtung: Was gut läuft, bemerken wir nicht. Gesundheit, Jugend und Freiheit fallen uns oft erst auf, wenn sie weg sind."
+            "text": "Sein Pessimismus beginnt mit einer Beobachtung über uns. Wir sind nicht nur denkende, sondern vor allem wollende Wesen. Hinter jedem Wunsch steckt ein Mangel, und der schmerzt. Geht der Wunsch in Erfüllung, stehen schon die nächsten an. Und fehlt uns einmal gar nichts, wird uns langweilig. Das Leben schwingt bei ihm wie ein Pendel zwischen Schmerz und Langeweile."
+          },
+          {
+            "t": "p",
+            "text": "Dann schaut er sich die Welt an, und es wird nicht besser. Tiere müssen andere Tiere fressen, um zu überleben. Die Zivilisation fügt Schlachtfelder, Gefängnisse und Krankensäle hinzu. Sein Fazit klingt wie aus der Buchhaltung: Das Leben ist ein Geschäft, das seine Kosten nicht deckt."
+          },
+          {
+            "t": "h",
+            "text": "Glück ist eine Lücke"
+          },
+          {
+            "t": "p",
+            "text": "Dass es Glück gibt, bestreitet er trotzdem nicht. Er meint nur, wir verstehen es falsch. Glück kommt nicht dazu. Es ist der Moment, in dem etwas aufhört wehzutun. Wer endlich eine eigene Wohnung hat, freut sich vor allem, dass die Suche vorbei ist, und bald rücken neue Sorgen nach."
+          },
+          {
+            "t": "p",
+            "text": "Darum ist Glück so leicht zu übersehen. Schmerz meldet sich von allein, Wohlbefinden schweigt. Gesundheit, Jugend und Freiheit sind für ihn die drei größten Güter, und wir bemerken sie meist erst, wenn sie weg sind."
           },
           {
             "t": "easy",
             "text": "Du spürst nicht deinen ganzen gesunden Körper, sondern die eine Stelle, an der der Schuh drückt. Und nach einer Erkältung ist frei atmen zwei Tage lang herrlich. Danach ist es wieder selbstverständlich."
           },
           {
-            "t": "h",
-            "text": "Was sich daraus machen lässt"
-          },
-          {
-            "t": "ul",
-            "items": [
-              "**Zurückdenken.** Weil sich Gutes nicht von selbst meldet, muss man sich daran erinnern, etwa an überstandene Zeiten.",
-              "**Vorsicht beim Vergleichen.** Fremdes Leid kann das eigene Glück spürbar machen. Schopenhauer warnt aber vor dem Schritt zur Schadenfreude.",
-              "**Realistisch wünschen.** Hier ist er nah an den Stoikern: Nicht der Mangel schmerzt, sondern der Wunsch, etwas haben zu müssen."
-            ]
+            "t": "p",
+            "text": "Daraus folgt immerhin ein Trick: Erinnern hilft. Wer daran denkt, wie es vorher war oder wie es hätte kommen können, spürt wieder, was er hat. Schopenhauer warnt nur vor der dunklen Schwester dieses Gefühls. Sich über das Unglück anderer zu freuen, war für ihn der schlimmste Zug des Menschen."
           },
           {
             "t": "h",
-            "text": "Halb zufrieden ist ziemlich gut"
+            "text": "Was er bei den Stoikern fand und was nicht"
           },
           {
             "t": "p",
-            "text": "Ganz wunschlos zu werden, wie Asketen es versuchen, bewunderte er, lebte es aber nicht: Er spielte Flöte, aß kräftig, schlief lange und liebte seine Pudel. Das Beste, was wir erreichen können, ist nach diesem Essay ein halb zufriedenes Leben, in dem Wunsch und Erfüllung einander zügig genug abwechseln, sodass weder Schmerz noch Langeweile lange bleiben."
+            "text": "Verwandte im Geiste entdeckte er in der Antike. Die Stoiker lehrten, dass nicht das Fehlen weh tut, sondern das Habenwollen. Wer weniger verlangt, leidet weniger. Ihr Ziel war die Ataraxie, eine Ruhe, die auch bei Sturm hält. Tröstlich fand Schopenhauer dabei einen Gedanken, der erst einmal hart klingt: Leid gehört dazu. Wer glaubt, die Welt schulde ihm Glück, ist ständig enttäuscht. Wer mit Leid rechnet, wird davon nicht mehr aus der Bahn geworfen."
+          },
+          {
+            "t": "p",
+            "text": "In einem Punkt widersprach er. Ein durchweg glückliches Leben, wie es die alten Schulen versprachen, hielt er für unmöglich. Mehr bewunderte er die Asketen, also Heilige und Mystiker, die das Wünschen ganz aufgeben. Glücklich sind die bei ihm allerdings auch nicht, eher still und gelassen."
+          },
+          {
+            "t": "h",
+            "text": "Halb zufrieden reicht"
+          },
+          {
+            "t": "p",
+            "text": "Für alle, die keine Heiligen sind, bleibt eine bescheidene Lösung: das richtige Tempo. Ein gutes Leben hat genug Erfolg, damit der Mangel nicht quält, und genug unerfüllte Wünsche, damit keine Langeweile aufkommt. Wunsch, Erfüllung, neuer Wunsch, und das Pendel bleibt nirgends zu lange stehen. Mehr als halb zufrieden wird man so nicht. Weniger aber auch nicht."
+          },
+          {
+            "t": "p",
+            "text": "Er selbst lebte übrigens ganz angenehm. Morgens ein kaltes Bad und Kaffee, dann ein paar Stunden schreiben, Flöte spielen, üppig essen im Gasthaus, ein Nickerchen, ein Spaziergang mit Zigarre und seinem Pudel Atma, danach neun Stunden Schlaf. Nietzsche fand, wer jeden Tag Flöte spielt, könne kein echter Pessimist sein."
           },
           {
             "t": "check",
@@ -534,6 +680,7 @@
           }
         ]
       },
+      "tell": "Schopenhauer, der große Pessimist, spielte jeden Tag eine halbe Stunde Flöte und ging mit seinem weißen Pudel spazieren. Nietzsche fand das verdächtig: So einer könne es mit dem Pessimismus nicht ganz ernst meinen.",
       "terms": [
         {
           "term": "Pessimismus",
@@ -547,7 +694,7 @@
         {
           "term": "Stoa",
           "text": "Eine Philosophenschule der Antike. Sie rät, sich nur um das zu sorgen, was man selbst beeinflussen kann.",
-          "wort": "Stoikern"
+          "wort": "Stoiker"
         },
         {
           "term": "Ataraxie",
@@ -599,47 +746,75 @@
         ],
         "blurb": "Arthur Schopenhauer is known as philosophy’s great pessimist. Even so, he thought a lot about how to live reasonably well. This essay shows what remains of happiness in his view: no permanent high, but a good rhythm of wishing and fulfilment.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
             {
               "t": "h",
-              "text": "The pendulum"
+              "text": "A difficult son"
             },
             {
               "t": "p",
-              "text": "As long as we want something, we lack something, and that hurts. When we get it, we are pleased for a moment, then it goes stale. Schopenhauer therefore describes life as a pendulum swinging between pain and boredom."
+              "text": "In December 1807 Johanna Schopenhauer wrote a remarkable sentence to her nineteen-year-old son Arthur: for her own happiness she needed to know that he was happy, but she would rather not be there to see it. She found him unbearable, a know-it-all. He in turn found most other people unbearable. If he were king, he once said, his first command would be to be left alone."
+            },
+            {
+              "t": "p",
+              "text": "This man of all people, regarded as the deepest pessimist in European philosophy, thought a great deal about happiness."
             },
             {
               "t": "h",
-              "text": "Happiness means nothing pinches"
+              "text": "Why life swings back and forth"
             },
             {
               "t": "p",
-              "text": "For him, happiness is not something added but the absence of suffering. An uncomfortable observation follows: we don’t notice what is going well. Health, youth and freedom often only strike us once they are gone."
+              "text": "His pessimism starts with an observation about ourselves. We are not only thinking beings but above all wanting ones. Behind every wish lies a lack, and it hurts. When the wish is granted, the next ones are already waiting. And if for once we lack nothing at all, we get bored. For him, life swings like a pendulum between pain and boredom."
+            },
+            {
+              "t": "p",
+              "text": "Then he looks at the world, and things get no better. Animals must eat other animals to survive. Civilisation adds battlefields, prisons and hospital wards. His conclusion sounds like bookkeeping: life is a business that does not cover its costs."
+            },
+            {
+              "t": "h",
+              "text": "Happiness is a gap"
+            },
+            {
+              "t": "p",
+              "text": "Even so, he does not deny that happiness exists. He just thinks we misunderstand it. Happiness is not something added. It is the moment when something stops hurting. If you finally have a home of your own, you are mostly glad that the search is over, and soon new worries move in."
+            },
+            {
+              "t": "p",
+              "text": "That is why happiness is so easy to overlook. Pain announces itself, well-being keeps quiet. Health, youth and freedom are the three greatest goods in his eyes, and we usually notice them only when they are gone."
             },
             {
               "t": "easy",
-              "text": "You don’t feel your whole healthy body, only the one spot where the shoe pinches. And after a cold, breathing freely is wonderful for two days. Then you take it for granted again."
-            },
-            {
-              "t": "h",
-              "text": "What you can do with that"
-            },
-            {
-              "t": "ul",
-              "items": [
-                "**Look back.** Because good things don’t announce themselves, you have to remember them, for instance the hard times you got through.",
-                "**Be careful with comparison.** Other people’s suffering can make your own happiness visible. But Schopenhauer warns against the step to gloating.",
-                "**Wish realistically.** Here he is close to the Stoics: it isn’t the lack that hurts, but the wish that you must have something."
-              ]
-            },
-            {
-              "t": "h",
-              "text": "Half satisfied is pretty good"
+              "text": "You do not feel your whole healthy body, only the one spot where the shoe pinches. And after a cold, breathing freely is glorious for two days. Then it is taken for granted again."
             },
             {
               "t": "p",
-              "text": "He admired ascetics who try to give up wishing altogether, but didn’t live that way: he played the flute, ate heartily, slept long and loved his poodles. The best we can reach, according to this essay, is a semi-satisfied life in which wish and fulfilment follow each other quickly enough that neither pain nor boredom stays for long."
+              "text": "At least one trick follows from this: remembering helps. If you recall how things used to be, or how they might have turned out, you feel once more what you have. Schopenhauer only warns of this feeling’s dark sister. Taking pleasure in other people’s misfortune was, to him, the worst trait in human nature."
+            },
+            {
+              "t": "h",
+              "text": "What he found in the Stoics, and what he did not"
+            },
+            {
+              "t": "p",
+              "text": "He discovered kindred spirits in antiquity. The Stoics taught that it is not the lack that hurts but the wanting to have. Those who demand less suffer less. Their aim was ataraxia, a calm that holds even in a storm. Schopenhauer drew comfort from a thought that sounds harsh at first: suffering is part of life. Anyone who believes the world owes them happiness is constantly disappointed. Anyone who expects suffering is no longer knocked off course by it."
+            },
+            {
+              "t": "p",
+              "text": "On one point he disagreed. He considered a thoroughly happy life, as promised by the ancient schools, impossible. He had more admiration for ascetics, the saints and mystics who give up wishing altogether. Mind you, he does not call them happy either, but rather composed and at peace."
+            },
+            {
+              "t": "h",
+              "text": "Half satisfied will do"
+            },
+            {
+              "t": "p",
+              "text": "For those of us who are no saints, there remains a modest solution: the right tempo. A good life has enough success that want does not torment us, and enough unfulfilled wishes that boredom never sets in. Wish, fulfilment, new wish, and the pendulum never rests anywhere for long. You will not get more than half satisfied that way. But no less either."
+            },
+            {
+              "t": "p",
+              "text": "He himself lived quite pleasantly, by the way. A cold sponge bath and coffee in the morning, a few hours of writing, playing the flute, a hearty meal at a hotel, a nap, a walk with a cigar and his poodle Atma, then nine hours of sleep. Nietzsche felt that a man who plays the flute every day could not be a real pessimist."
             },
             {
               "t": "check",
@@ -648,6 +823,7 @@
             }
           ]
         },
+        "tell": "Schopenhauer, the great pessimist, played the flute for half an hour every day and took his white poodle for walks. Nietzsche found that suspicious: a man like that could not be entirely serious about his pessimism.",
         "terms": [
           {
             "term": "Pessimism",
@@ -729,19 +905,47 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Wollen und tun"
+            "text": "Die Nachricht, die nie rausgeht"
           },
           {
             "t": "p",
-            "text": "Die meisten Befragten hatten eine alte Freundschaft, die eingeschlafen war. Bereit, sich zu melden, waren wenige: Es reizte sie ungefähr so sehr, wie mit Fremden zu reden oder Müll aufzusammeln. In zwei Experimenten bekamen über 1.000 Menschen ein paar Minuten Zeit, so eine Nachricht zu schreiben. Abgeschickt haben sie nur 30 Prozent."
+            "text": "Bestimmt gibt es jemanden, an den du manchmal denkst. Ihr habt euch nie gestritten, ihr habt euch einfach verloren. Vielleicht hast du sogar schon etwas getippt und wieder gelöscht. Damit bist du in guter Gesellschaft. In sieben Studien fragten Psychologinnen nach solchen alten Freunden, und die meisten Menschen haben einen."
+          },
+          {
+            "t": "p",
+            "text": "Melden wollen sich trotzdem die wenigsten. Von über 400 Befragten waren die meisten unentschlossen oder lehnten ab. In einer der Studien war die Lust, sich zu melden, nicht größer als die Lust, mit Fremden zu reden oder Müll aufzusammeln."
           },
           {
             "t": "h",
-            "text": "Warum die Hürde so hoch ist"
+            "text": "Es liegt nicht an der Zeit"
           },
           {
             "t": "p",
-            "text": "Mit der Zeit fühlen sich alte Freunde fast wie Fremde an. Man fragt sich, ob es peinlich wird oder stört. Hinweise wie „Der andere freut sich bestimmt“ oder „Denk nicht zu lange nach“ änderten daran nichts."
+            "text": "Nun sagt man in Umfragen viel. Also machten die Forscherinnen die Probe. Mehr als 1.000 Menschen bekamen ein paar Minuten, um einem alten Freund zu schreiben und die Nachricht gleich abzuschicken. Alles war vorbereitet, es fehlte nur der Druck auf den Knopf. Etwa 30 Prozent drückten."
+          },
+          {
+            "t": "p",
+            "text": "Dabei spricht viel dafür. Einsamkeit ist weit verbreitet und schadet Körper und Seele. Das Gefühl, mit niemandem verbunden zu sein, gilt als ähnlich ungesund wie fünfzehn Zigaretten am Tag. Und wer Rat sucht, hört meist nur, er solle mehr Zeit mit Familie und engen Freunden verbringen. An die alten denkt kaum jemand."
+          },
+          {
+            "t": "h",
+            "text": "Was nicht half"
+          },
+          {
+            "t": "p",
+            "text": "Der erste Versuch, den Leuten einen Schubs zu geben, war gutes Zureden. Sie lasen, dass so eine Nachricht eine freundliche Geste ist und dass sich die andere Person mehr darüber freut, als man denkt. Andere bekamen den Rat, nicht so viel zu grübeln und einfach abzuschicken. Beides klingt vernünftig. Beides brachte nichts."
+          },
+          {
+            "t": "h",
+            "text": "Ein Freund, der sich fremd anfühlt"
+          },
+          {
+            "t": "p",
+            "text": "Der entscheidende Hinweis kam aus einer Befragung mit über 500 Leuten. Je fremder ihnen ein alter Freund vorkam, desto weniger wollten sie sich melden. Die Hürde ist also weniger Faulheit als eine Art Schüchternheit, so wie vor einem Unbekannten."
+          },
+          {
+            "t": "p",
+            "text": "Dagegen kennt die Forschung etwas: Übung. Wer eine Woche lang immer wieder Fremde anspricht, wird ruhiger dabei. Warum sollte das nicht auch hier klappen?"
           },
           {
             "t": "easy",
@@ -749,22 +953,26 @@
           },
           {
             "t": "h",
-            "text": "Was wirkte"
+            "text": "Drei Minuten warmschreiben"
           },
           {
             "t": "p",
-            "text": "Genau das machten die Forscherinnen: Eine Gruppe schrieb drei Minuten lang Nachrichten an Leute, mit denen sie ohnehin Kontakt hat. Danach meldete sich über die Hälfte bei der alten Freundin oder dem alten Freund. In der Vergleichsgruppe, die so lange durch soziale Medien scrollte, waren es nur 30 Prozent."
+            "text": "Also ließen sie eine Gruppe drei Minuten lang Nachrichten an Leute schicken, mit denen sie ohnehin Kontakt hat. Die Vergleichsgruppe scrollte so lange durch soziale Medien. Danach bekamen alle dieselbe Aufgabe: Schreib einem alten Freund. Ohne Aufwärmen blieb es bei 30 Prozent. Mit Aufwärmen schickte über die Hälfte die Nachricht ab."
+          },
+          {
+            "t": "p",
+            "text": "Offen ist noch, wem das von Natur aus leichter fällt. Neue Daten von rund 300 Menschen deuten auf etwas Überraschendes hin: Wer offen für Neues ist, sagt zwar eher, dass er sich melden würde, tut es dann aber nicht unbedingt. Wichtiger könnte die Überzeugung sein, dass eine Freundschaft nicht so leicht zerbricht."
           },
           {
             "t": "h",
-            "text": "Zum Ausprobieren"
+            "text": "Falls dir jemand eingefallen ist"
           },
           {
             "t": "ol",
             "items": [
-              "Schreib zwei, drei Leuten, mit denen du sowieso redest.",
-              "Schreib direkt danach der Person von früher, kurz und ohne Entschuldigung für die lange Pause.",
-              "Schick es ab, bevor du es noch einmal überarbeitest."
+              "Schreib erst zwei, drei Leuten, mit denen du sowieso gerade Kontakt hast.",
+              "Dann gleich die alte Freundin oder der alte Freund. Kurz genügt: „Musste gerade an dich denken. Wie geht’s dir?“",
+              "Abschicken, bevor du anfängst zu feilen."
             ]
           },
           {
@@ -774,6 +982,7 @@
           }
         ]
       },
+      "tell": "In einer Studie hatten Leute ungefähr so viel Lust, sich bei einem alten Freund zu melden, wie Müll aufzusammeln. Was half, war kein guter Rat, sondern drei Minuten Aufwärmen: erst ein paar Leuten schreiben, mit denen man sowieso Kontakt hat.",
       "terms": [
         {
           "term": "Aufwärmübung",
@@ -830,42 +1039,74 @@
           "blocks": [
             {
               "t": "h",
-              "text": "Wanting and doing"
+              "text": "The message that never gets sent"
             },
             {
               "t": "p",
-              "text": "Most people surveyed had an old friendship that had gone quiet. Few were ready to get in touch: it appealed to them about as much as talking to a stranger or picking up rubbish. In two experiments, more than 1,000 people were given a few minutes to write such a message. Only 30 percent sent it."
+              "text": "There is probably someone you think of now and then. You never fell out, you simply lost each other. Perhaps you have even typed something and deleted it again. You are in good company. In seven studies, psychologists asked about old friends like this, and most people have one."
+            },
+            {
+              "t": "p",
+              "text": "Very few want to get in touch, though. Of more than 400 people asked, most were undecided or unwilling. In one of the studies, people were no keener to reach out than they were to talk to a stranger or pick up rubbish."
             },
             {
               "t": "h",
-              "text": "Why the barrier is so high"
+              "text": "It is not a matter of time"
             },
             {
               "t": "p",
-              "text": "Over time, old friends come to feel almost like strangers. You wonder whether it will be awkward or a bother. Hints such as “they will surely be pleased” or “don’t overthink it” made no difference."
+              "text": "People say all sorts of things in surveys. So the researchers put it to the test. More than 1,000 people were given a few minutes to write to an old friend and send the message straight away. Everything was ready; all that was missing was the tap on the button. About 30 per cent tapped it."
+            },
+            {
+              "t": "p",
+              "text": "Yet there is a lot to be said for it. Loneliness is widespread and harms both body and mind. Lacking a sense of connection is considered about as unhealthy as smoking fifteen cigarettes a day. And those who look for advice are usually just told to spend more time with family and close friends. Hardly anyone thinks of the old ones."
+            },
+            {
+              "t": "h",
+              "text": "What did not help"
+            },
+            {
+              "t": "p",
+              "text": "The first attempt at a nudge was gentle persuasion. People read that such a message is an act of kindness and that the other person will be more pleased than you think. Others were advised not to overthink it and just press send. Both sound sensible. Neither achieved anything."
+            },
+            {
+              "t": "h",
+              "text": "A friend who feels like a stranger"
+            },
+            {
+              "t": "p",
+              "text": "The decisive clue came from a survey of more than 500 people. The more unfamiliar an old friend felt to them, the less they wanted to get in touch. So the hurdle is less laziness than a kind of shyness, as if facing someone you do not know."
+            },
+            {
+              "t": "p",
+              "text": "Research does know a remedy for that: practice. People who talk to strangers again and again for a week become calmer about it. Why should that not work here too?"
             },
             {
               "t": "easy",
-              "text": "If the water is cold, a lecture on how lovely swimming is won’t help. Dipping your feet in first does."
+              "text": "Faced with cold water, a lecture on the joys of swimming is no help. What helps is dipping your feet in first."
             },
             {
               "t": "h",
-              "text": "What worked"
+              "text": "Three minutes of warming up"
             },
             {
               "t": "p",
-              "text": "That is what the researchers tried: one group spent three minutes messaging people they were already in touch with. Afterwards more than half contacted the old friend. In the comparison group, who scrolled through social media for the same time, it was only 30 percent."
+              "text": "So one group spent three minutes messaging people they were in touch with anyway. The comparison group scrolled through social media for the same time. Then everyone was given the same task: write to an old friend. Without a warm-up it stayed at 30 per cent. With one, more than half sent the message."
+            },
+            {
+              "t": "p",
+              "text": "It is still open who finds this easier by nature. New data from around 300 people point to something surprising: those who are open to new experiences are more likely to say they would get in touch, but do not necessarily do it. What may matter more is the belief that a friendship does not break that easily."
             },
             {
               "t": "h",
-              "text": "To try yourself"
+              "text": "In case someone has come to mind"
             },
             {
               "t": "ol",
               "items": [
-                "Write to two or three people you talk to anyway.",
-                "Right after that, write to the person from the past, briefly and without apologising for the long silence.",
-                "Send it before you start editing it again."
+                "First write to two or three people you are in touch with at the moment anyway.",
+                "Then go straight to the old friend. Short is fine: “You just crossed my mind. How are you?”",
+                "Send it before you start polishing."
               ]
             },
             {
@@ -875,6 +1116,7 @@
             }
           ]
         },
+        "tell": "In one study, people were about as keen to contact an old friend as they were to pick up rubbish. What helped was not good advice but a three-minute warm-up: first message a few people you are in touch with anyway.",
         "terms": [
           {
             "term": "Warm-up exercise",
@@ -944,39 +1186,63 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Filtern ohne Absicht"
+            "text": "Der Fischadler über dem Fluss"
           },
           {
             "t": "p",
-            "text": "Unter Aufmerksamkeit verstehen wir meist etwas Bewusstes: Ich konzentriere mich auf dieses Buch. Ein großer Teil läuft aber von selbst ab und viel früher. Zum Beispiel springen deine Augen ständig hin und her. Dass dabei nicht die ganze Welt wackelt, liegt daran, dass das Gehirn die eigene Bewegung herausrechnet."
+            "text": "Ein Fischadler kreist über einem Fluss. Unter ihm glitzert, strömt und schäumt es, und mitten darin entdeckt er eine unscheinbare Forelle. Dass das gelingt, liegt nicht nur an scharfen Augen. Sein Gehirn wirft das meiste von dem, was die Augen liefern, sofort wieder weg."
+          },
+          {
+            "t": "p",
+            "text": "Deines macht das auch. Manchmal hast du es selbst in der Hand: Du suchst in einer Menge die Freundin mit der roten Jacke, und Grün und Blau treten zurück. In diesem Artikel geht es aber um die andere Sorte Filter. Sie arbeitet, ohne dass du es willst, und du erfährst nie davon."
           },
           {
             "t": "h",
-            "text": "Das Rätsel der großen Bewegung"
+            "text": "Die Welt müsste eigentlich wackeln"
           },
           {
             "t": "p",
-            "text": "2003 stieß der Forscher Duje Tadin auf etwas Merkwürdiges: Wie sich kleine Objekte bewegen, erkennen Menschen leichter als bei großen. Eigentlich müsste es umgekehrt sein. Die Erklärung: Was groß ist und sich gleichmäßig bewegt, ist im Alltag meistens Hintergrund, und den dämpft das Gehirn."
+            "text": "Ein Beispiel trägst du ständig mit dir herum. Deine Augen stehen nie ganz still, sie machen fortwährend kleine Sprünge, die Sakkaden. Würdest du sehen, was sie wirklich aufnehmen, wäre die Welt ein verwackeltes Handyvideo. Dein Gehirn rechnet das Zittern heraus und zeigt dir ein ruhiges Bild. Solche Filter sitzen nicht an einer einzigen Stelle, sie arbeiten fast überall im Gehirn."
+          },
+          {
+            "t": "h",
+            "text": "Großes sehen wir schlechter"
+          },
+          {
+            "t": "p",
+            "text": "Der Neurowissenschaftler Duje Tadin stieß 2003 mit seinem Team auf etwas, das zuerst nach einem Fehler klingt. Wie sich ein kleines Ding bewegt, erkennen wir gut. Macht man dasselbe Ding einfach größer, fällt es uns viel schwerer."
+          },
+          {
+            "t": "p",
+            "text": "Die Erklärung lieferten sie später nach. Was für uns wichtig ist, ist meist klein, und was sich großflächig bewegt, ist meist Kulisse. Für einen Habicht zählt die Maus, die durchs Feld huscht, nicht das Gras, das im Wind schwankt. Also dämpft das Gehirn die Bewegung im Hintergrund. Der Preis dafür: Alles Große wird mitgedämpft, auch wenn es ausnahmsweise wichtig wäre."
           },
           {
             "t": "easy",
-            "text": "Ein Greifvogel über einer Wiese sieht wogendes Gras, Schatten und Wolken. Wichtig ist nur die Maus. Dein Gehirn dreht das Gras leiser, damit du die Maus hörst."
+            "text": "Es ist wie bei einem Tonmischer im Konzert. Er dreht das Publikum leiser, damit man die Sängerin hört. Ruft einmal jemand etwas Wichtiges aus der Menge, geht das leider auch unter."
           },
           {
             "t": "h",
-            "text": "Besser durch schlechter"
+            "text": "Besser werden, indem man schlechter wird"
           },
           {
             "t": "p",
-            "text": "Bei älteren Menschen arbeitet dieser Filter schwächer. Nach einigen Wochen Training erkannten sie kleine Objekte vor bewegtem Hintergrund deutlich besser. Der Grund überrascht: Sie nahmen den Hintergrund nun schlechter wahr. Sie hatten gelernt zu ignorieren."
+            "text": "Bei älteren Menschen lässt diese Dämpfung nach. Man wusste schon, dass sie große und kleine Bewegungen etwa gleich gut wahrnehmen. Das klingt nach einem Vorteil. Tadins Team vermutete das Gegenteil, und so war es auch: Vor einem bewegten Hintergrund übersahen sie kleine Dinge leichter."
+          },
+          {
+            "t": "p",
+            "text": "Ein paar Wochen Training halfen deutlich. Verblüffend war, warum. Die Teilnehmenden sahen die kleinen Dinge für sich genommen kein bisschen besser als vorher. Sie waren schlechter darin geworden, den Hintergrund zu bemerken. Ihr Gehirn hatte gelernt, etwas wegzuwerfen, das es fünf Wochen zuvor noch verarbeitet hatte. Aufmerksamkeit heißt eben auch, Dinge nicht zu sehen."
           },
           {
             "t": "h",
-            "text": "Zwei Kräfte, eine Karte"
+            "text": "Zwei Richtungen, eine Karte"
           },
           {
             "t": "p",
-            "text": "Nach einer verbreiteten Vorstellung laufen zwei Dinge zusammen: das, was von außen auffällt (von unten nach oben), und das, was du gerade suchst (von oben nach unten). Zusammen ergibt das eine Art Prioritätenkarte, nach der das Gehirn auswählt."
+            "text": "Es wird also zweimal aussortiert. Von unten nach oben drängt sich auf, was hell ist oder sich bewegt, sehr schnell und ganz von selbst. Von oben nach unten lenkst du selbst, wenn du etwas suchst. Das ist klüger und beweglicher, kostet aber Mühe. Bevor deine Aufmerksamkeit überhaupt anfängt, ist schon vieles weg."
+          },
+          {
+            "t": "p",
+            "text": "Aus beidem zusammen entsteht, so beschreibt es ein Forscher aus Princeton, eine Art Prioritätenkarte: eine Landschaft mit Bergen und Tälern, die anzeigt, wohin sich der Blick gerade lohnt. Was du lernst und was du willst, verschiebt die Berge. Was du siehst, ist deshalb nie einfach die Welt, sondern eine sehr gute Auswahl."
           },
           {
             "t": "check",
@@ -985,16 +1251,16 @@
           }
         ]
       },
+      "tell": "Deine Augen springen ständig hin und her. Dein Gehirn rechnet das heraus, sonst sähe die Welt aus wie ein verwackeltes Handyvideo.",
       "terms": [
         {
           "term": "Sakkaden",
-          "text": "Schnelle, ruckartige Bewegungen der Augen, mehrmals pro Sekunde. Du bemerkst sie nicht, weil dein Gehirn sie ausblendet.",
-          "wort": "springen deine Augen"
+          "text": "Schnelle, ruckartige Bewegungen der Augen, mehrmals pro Sekunde. Du bemerkst sie nicht, weil dein Gehirn sie ausblendet."
         },
         {
           "term": "Bottom-up und Top-down",
           "text": "Zwei Richtungen der Aufmerksamkeit. Bottom-up: Etwas drängt sich auf, etwa ein Knall. Top-down: Du suchst gezielt, etwa deinen Schlüssel.",
-          "wort": "von unten nach oben"
+          "wort": "Von unten nach oben"
         },
         {
           "term": "Prioritätenkarte",
@@ -1050,39 +1316,63 @@
           "blocks": [
             {
               "t": "h",
-              "text": "Filtering without trying"
+              "text": "The osprey above the river"
             },
             {
               "t": "p",
-              "text": "We usually think of attention as something deliberate: I am concentrating on this book. But much of it happens by itself, and far earlier. Your eyes, for example, jump back and forth all the time. The world doesn’t shake because the brain subtracts your own movement."
+              "text": "An osprey circles above a river. Below it everything glitters, flows and foams, and in the middle of it all it spots an unassuming trout. That this works is not only down to sharp eyes. Its brain instantly throws away most of what the eyes deliver."
+            },
+            {
+              "t": "p",
+              "text": "Yours does the same. Sometimes it is in your own hands: you look for the friend in the red jacket in a crowd, and green and blue fade into the background. But this article is about the other kind of filter. It works without your wanting it to, and you never hear about it."
             },
             {
               "t": "h",
-              "text": "The puzzle of large motion"
+              "text": "The world really ought to wobble"
             },
             {
               "t": "p",
-              "text": "In 2003 the researcher Duje Tadin came across something odd: people find it easier to tell how small objects are moving than large ones. You would expect the opposite. The explanation: in daily life, things that are large and move evenly are mostly background, and the brain tones that down."
+              "text": "You carry one example around with you all the time. Your eyes are never quite still; they constantly make small jumps called saccades. If you saw what they actually take in, the world would be a shaky phone video. Your brain subtracts the jitter and shows you a steady picture. Filters like this do not sit in one single place. They are at work almost everywhere in the brain."
+            },
+            {
+              "t": "h",
+              "text": "We are worse at seeing big things"
+            },
+            {
+              "t": "p",
+              "text": "In 2003 the neuroscientist Duje Tadin and his team came across something that sounds like a mistake at first. We are good at seeing how a small thing moves. Simply make the same thing bigger, and we find it much harder."
+            },
+            {
+              "t": "p",
+              "text": "They supplied the explanation later. What matters to us is usually small, and what moves across a large area is usually scenery. For a hawk it is the mouse darting through the field that counts, not the grass swaying in the wind. So the brain turns down movement in the background. The price: everything large is turned down too, even when it happens to be important."
             },
             {
               "t": "easy",
-              "text": "A bird of prey above a meadow sees swaying grass, shadows and clouds. Only the mouse matters. Your brain turns down the grass so that you can hear the mouse."
+              "text": "It is like a sound engineer at a concert. They turn the audience down so that you can hear the singer. If someone in the crowd shouts something important for once, sadly that is lost as well."
             },
             {
               "t": "h",
-              "text": "Better by getting worse"
+              "text": "Getting better by getting worse"
             },
             {
               "t": "p",
-              "text": "In older people this filter works less well. After a few weeks of training, they were clearly better at spotting small objects against a moving background. The reason is surprising: they had become worse at perceiving the background. They had learned to ignore."
+              "text": "In older people this damping weakens. It was already known that they perceive large and small movements about equally well. That sounds like an advantage. Tadin’s team suspected the opposite, and they were right: against a moving background, older people more easily missed small things."
+            },
+            {
+              "t": "p",
+              "text": "A few weeks of training helped considerably. The surprise was why. Taken on their own, the participants saw the small things no better than before. They had become worse at noticing the background. Their brains had learned to throw away something they had still been able to process five weeks earlier. Paying attention also means not seeing things."
             },
             {
               "t": "h",
-              "text": "Two forces, one map"
+              "text": "Two directions, one map"
             },
             {
               "t": "p",
-              "text": "According to a widespread view, two things come together: what stands out from outside (bottom-up) and what you are currently looking for (top-down). Combined, they form a kind of priority map that the brain uses to choose."
+              "text": "So the sorting happens twice. Bottom-up, whatever is bright or moving forces itself on you, very fast and all by itself. Top-down, you do the steering when you are looking for something. That is smarter and more flexible but takes effort. Before your attention even gets started, a great deal has already gone."
+            },
+            {
+              "t": "p",
+              "text": "Together, as a researcher at Princeton describes it, the two create a kind of priority map: a landscape with peaks and valleys that shows where it is worth looking right now. What you learn and what you want shifts the peaks. So what you see is never simply the world, but a very good selection."
             },
             {
               "t": "check",
@@ -1091,16 +1381,17 @@
             }
           ]
         },
+        "tell": "Your eyes are constantly jumping about. Your brain subtracts it all, otherwise the world would look like a shaky phone video.",
         "terms": [
           {
             "term": "Saccades",
             "text": "Quick, jerky eye movements that happen several times a second. You don’t notice them because your brain hides them.",
-            "wort": "jump back and forth"
+            "wort": "saccades"
           },
           {
             "term": "Bottom-up and top-down",
             "text": "Two directions of attention. Bottom-up: something forces itself on you, such as a bang. Top-down: you search on purpose, for instance for your keys.",
-            "wort": "bottom-up"
+            "wort": "Bottom-up"
           },
           {
             "term": "Priority map",
@@ -1168,40 +1459,63 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Vorher stand jemand dazwischen"
+            "text": "Bitte einmal warten"
           },
           {
             "t": "p",
-            "text": "Lange lief ein Einkauf so: Man sagte dem Verkäufer hinter der Theke, was man wollte, und wartete, bis er alles zusammengesucht und verpackt hatte. Am 7. Februar 1912 eröffnete in Butte, Montana, die „Marketeria“ der Lutey Brothers. Dort nahm man sich einen Korb, bediente sich selbst und zahlte am Ausgang."
+            "text": "Reißverschluss, Teebeutel, Pflaster: Manche Erfindungen sind so alltäglich, dass wir vergessen, dass jemand sie erfinden musste. Der Supermarkt gehört dazu. Wer früher Lebensmittel brauchte, stellte sich an einen Tresen, sagte seine Wünsche auf und sah zu, wie ein Verkäufer alles zusammensuchte und einwickelte. Auf dem Land dauerte der Wocheneinkauf leicht eine halbe Stunde. An die Ware selbst kam man gar nicht heran."
           },
           {
             "t": "h",
-            "text": "Eine Idee zieht viele nach sich"
-          },
-          {
-            "t": "ul",
-            "items": [
-              "**Preisschilder,** weil niemand mehr da war, den man fragen konnte.",
-              "**Verpackungen,** weil nicht mehr für jeden einzeln abgewogen wurde.",
-              "**Marken,** weil ein bekannter Name die Beratung ersetzte.",
-              "**Gänge und Drehkreuze:** Clarence Saunders ließ sich 1917 in Memphis einen Grundriss patentieren, der an allen Regalen vorbeiführt. Seine Kette hieß Piggly Wiggly."
-            ]
-          },
-          {
-            "t": "h",
-            "text": "Die Tugend der Kälte"
+            "text": "Butte, Montana, 7. Februar 1912"
           },
           {
             "t": "p",
-            "text": "Im Süden der USA mussten schwarze Kunden warten, bis alle weißen bedient waren, und bekamen oft schlechtere Ware. An der Kasse eines Selbstbedienungsladens galt dagegen meist: Wer zuerst kommt, ist zuerst dran. Der Soziologe Charles S. Johnson hielt das 1943 fest. Es war eine begrenzte Gleichheit, aber eine spürbare."
+            "text": "In einer kleinen Stadt, die vom Kupfer lebte, probierten die Lutey Brothers etwas aus. Sie eröffneten zwei Läden nebeneinander: einen wie immer und einen namens Marketeria. Dort nahm man sich einen Handkorb, ging an niedrigen Regalen entlang und zahlte am Ausgang. Der Laden wollte vor allem Löhne sparen und dadurch billiger werden."
+          },
+          {
+            "t": "p",
+            "text": "Es passierte aber noch mehr. Wer selbst herumgeht, sieht, was es alles gibt, und fängt an zu vergleichen. Eine Zeitung schwärmte, in wenigen Monaten lerne man hier so viel über Lebensmittel wie sonst in einem ganzen Leben. Und beschweren konnte man sich auch nicht mehr, denn man bediente sich selbst."
+          },
+          {
+            "t": "h",
+            "text": "Wenn die Ware für sich sprechen muss"
+          },
+          {
+            "t": "p",
+            "text": "Ohne Verkäufer brauchte es auf einmal Dinge, die uns heute selbstverständlich vorkommen. Auf jedem Stück musste ein Preis stehen, anfangs mit Wachsstift geschrieben. Lose Ware konnte niemand mehr abwiegen, also kam sie in Packungen. Und weil keiner beriet, halfen bekannte Marken: Wer den Namen kennt, muss nicht fragen. Selbstbedienung machte Marken groß, und Marken machten Selbstbedienung erst möglich."
+          },
+          {
+            "t": "p",
+            "text": "Ein Problem blieb: Diebstahl. Clarence Saunders aus Memphis ließ sich 1917 einen Grundriss patentieren, den du von jedem Einkauf kennst, mit Drehkreuz am Eingang, Gängen und Kassen am Ausgang. Das schreckte Diebe ab und sparte Platz. Vor allem führte es die Kundschaft an jedem einzelnen Regal vorbei. Seine Kette hieß Piggly Wiggly."
+          },
+          {
+            "t": "h",
+            "text": "Eine Schlange für alle"
+          },
+          {
+            "t": "p",
+            "text": "Jetzt kommt der Teil, der diesen Essay besonders macht. Im Süden der USA galten die Regeln von Jim Crow. Im alten Laden mussten schwarze Kundinnen warten, bis alle Weißen bedient waren, und manchmal bekamen sie schlechtere Ware, die eigens für sie beiseitegelegt war. In der Selbstbedienung fiel beides weg. Man nahm, was man wollte, und stellte sich an. Ein Angestellter aus Houston erzählte, wie an der Kasse einmal eine weiße Kundin vorgezogen wurde. Der Chef griff ein: Hier werde jeder gleich behandelt."
+          },
+          {
+            "t": "p",
+            "text": "Niemand hatte das geplant. Es ging um Tempo und niedrige Preise. Aber wem es egal ist, wer da vor ihm steht, der benachteiligt auch niemanden."
           },
           {
             "t": "easy",
             "text": "Ein Automat ist nicht nett zu dir. Er ist aber auch nicht netter zu jemand anderem."
           },
           {
+            "t": "h",
+            "text": "Der Korb, der zurückflog"
+          },
+          {
             "t": "p",
-            "text": "In England ging es nach dem Zweiten Weltkrieg um Klasse. Jemand warf Alan Sainsbury empört den Korb zurück, die Frau eines Richters beschimpfte ihn. Frauen aus der Arbeiterschicht mochten die neuen Läden: Hier wurde niemand bevorzugt."
+            "text": "Nach dem Zweiten Weltkrieg kam die Idee nach England. Dort trennte weniger die Hautfarbe als der Stand. Als Alan Sainsbury seinen Gästen am Eingang freundlich Drahtkörbe reichte, flog ihm einer davon empört entgegen. Die Frau eines Richters soll geflucht haben, weil sie die Arbeit eines Verkäufers machen sollte."
+          },
+          {
+            "t": "p",
+            "text": "Frauen aus einfachen Verhältnissen sahen es anders. Eine Londonerin schrieb, im alten Laden sei die feine Dame aus der Villa umschmeichelt worden, während die Nachbarin aus der Siedlung warten musste. Die neuen Geschäfte wüssten nichts von Rang und Geld, und gerade das sei gut. Darauf will die Autorin hinaus: Die Kälte des Supermarkts war seine Tugend."
           },
           {
             "t": "check",
@@ -1210,11 +1524,11 @@
           }
         ]
       },
+      "tell": "Als Alan Sainsbury seine Kundschaft in einem der ersten englischen Selbstbedienungsläden mit Einkaufskörben begrüßte, flog ihm ein Korb wütend entgegen. Selbst einzukaufen fanden manche Leute unter ihrer Würde.",
       "terms": [
         {
           "term": "Selbstbedienung",
-          "text": "Kunden nehmen die Ware selbst aus dem Regal. Heute selbstverständlich, 1912 eine Neuheit.",
-          "wort": "bediente sich selbst"
+          "text": "Kunden nehmen die Ware selbst aus dem Regal. Heute selbstverständlich, 1912 eine Neuheit."
         },
         {
           "term": "Piggly Wiggly",
@@ -1222,8 +1536,7 @@
         },
         {
           "term": "Jim Crow",
-          "text": "Sammelname für die Gesetze und Bräuche, die Schwarze im Süden der USA bis in die 1960er-Jahre von Weißen trennten und benachteiligten.",
-          "wort": "Im Süden der USA"
+          "text": "Sammelname für die Gesetze und Bräuche, die Schwarze im Süden der USA bis in die 1960er-Jahre von Weißen trennten und benachteiligten."
         }
       ],
       "quiz": [
@@ -1274,40 +1587,63 @@
           "blocks": [
             {
               "t": "h",
-              "text": "Someone used to stand in between"
+              "text": "Please wait to be served"
             },
             {
               "t": "p",
-              "text": "For a long time, shopping went like this: you told the clerk behind the counter what you wanted and waited until it had all been gathered and wrapped. On 7 February 1912, the Lutey Brothers opened their “Marketeria” in Butte, Montana. There you took a basket, helped yourself and paid on the way out."
+              "text": "Zips, tea bags, sticking plasters: some inventions are so everyday that we forget someone had to invent them. The supermarket is one of them. If you needed groceries in the old days, you stood at a counter, recited your wishes and watched a clerk gather and wrap everything. In the countryside the weekly shop could easily take half an hour. You never got near the goods themselves."
             },
             {
               "t": "h",
-              "text": "One idea pulls in many others"
-            },
-            {
-              "t": "ul",
-              "items": [
-                "**Price labels,** because there was no longer anyone to ask.",
-                "**Packaging,** because goods were no longer weighed out for each person.",
-                "**Brands,** because a familiar name replaced advice.",
-                "**Aisles and turnstiles:** in Memphis in 1917, Clarence Saunders patented a layout that leads past every shelf. His chain was called Piggly Wiggly."
-              ]
-            },
-            {
-              "t": "h",
-              "text": "The virtue of being cold"
+              "text": "Butte, Montana, 7 February 1912"
             },
             {
               "t": "p",
-              "text": "In the American South, Black customers had to wait until all white customers had been served, and were often given inferior goods. At the checkout of a self-service store, the rule was mostly first come, first served. The sociologist Charles S. Johnson recorded this in 1943. It was a limited equality, but one you could feel."
+              "text": "In a small town that lived off copper, the Lutey Brothers tried something out. They opened two shops side by side: one as usual and one called the Marketeria. There you picked up a hand basket, walked along low shelves and paid on the way out. The main aim was to save on wages and so to lower prices."
+            },
+            {
+              "t": "p",
+              "text": "But something else happened too. If you walk around by yourself, you see everything there is and start comparing. One newspaper enthused that a few months here would teach you as much about groceries as a lifetime elsewhere. And you could no longer complain, because you were serving yourself."
+            },
+            {
+              "t": "h",
+              "text": "When the goods must speak for themselves"
+            },
+            {
+              "t": "p",
+              "text": "Without a clerk, shops suddenly needed things that seem obvious to us now. Every item had to carry a price, at first written in wax pencil. Nobody could weigh out loose goods any more, so they came in packets. And since nobody gave advice, well-known brands helped: if you know the name, you need not ask. Self-service made brands big, and brands made self-service possible in the first place."
+            },
+            {
+              "t": "p",
+              "text": "One problem remained: theft. In 1917 Clarence Saunders of Memphis patented a floor plan you know from every shopping trip, with a turnstile at the entrance, aisles, and cashiers at the exit. It deterred thieves and saved space. Above all, it led customers past every single shelf. His chain was called Piggly Wiggly."
+            },
+            {
+              "t": "h",
+              "text": "One queue for everyone"
+            },
+            {
+              "t": "p",
+              "text": "Now comes the part that makes this essay special. In the American South, the rules of Jim Crow applied. In the old kind of shop, black customers had to wait until all the white ones had been served, and sometimes they were given inferior goods set aside for them. With self-service, both disappeared. You took what you wanted and joined the queue. A worker in Houston told how a white customer was once served first at the checkout. The manager stepped in: everyone here was to be treated the same."
+            },
+            {
+              "t": "p",
+              "text": "Nobody had planned this. It was about speed and low prices. But if you do not care who is standing in front of you, you do not put anyone at a disadvantage either."
             },
             {
               "t": "easy",
-              "text": "A vending machine isn’t nice to you. But it isn’t nicer to anyone else either."
+              "text": "A vending machine is not nice to you. But it is no nicer to anyone else."
+            },
+            {
+              "t": "h",
+              "text": "The basket that came flying back"
             },
             {
               "t": "p",
-              "text": "In England after the Second World War, the issue was class. One outraged customer threw the basket back at Alan Sainsbury, and a judge’s wife swore at him. Working-class women liked the new shops: nobody was given preference there."
+              "text": "After the Second World War the idea reached England. There it was class rather than skin colour that divided people. When Alan Sainsbury kindly handed out wire baskets at the entrance, one outraged customer threw theirs back at him. A judge’s wife is said to have sworn because she was expected to do a shop assistant’s job."
+            },
+            {
+              "t": "p",
+              "text": "Working-class women saw it differently. One Londoner wrote that in the old shop the lady from the mansion was fawned over while the housewife from the estate had to wait. The new shops knew nothing of rank or money, and that was precisely what was good about them. This is what the author is driving at: the coldness of the supermarket was its virtue."
             },
             {
               "t": "check",
@@ -1316,6 +1652,7 @@
             }
           ]
         },
+        "tell": "When Alan Sainsbury greeted customers with shopping baskets at one of England’s first self-service stores, one of them threw the basket back at him. Some people thought doing their own shopping was beneath them.",
         "terms": [
           {
             "term": "Self-service",
@@ -1327,8 +1664,7 @@
           },
           {
             "term": "Jim Crow",
-            "text": "A collective name for the laws and customs that segregated and disadvantaged Black people in the American South until the 1960s.",
-            "wort": "American South"
+            "text": "A collective name for the laws and customs that segregated and disadvantaged Black people in the American South until the 1960s."
           }
         ],
         "quiz": [
@@ -1392,15 +1728,35 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Drei Legenden im Test"
+            "text": "Drei wunderbare Geschichten"
           },
           {
-            "t": "ul",
-            "items": [
-              "**Fleming und das Penicillin.** Die Geschichte von den Sporen, die durchs Fenster kamen, erzählte er erst 1945, 16 Jahre nach seinem ersten Aufsatz. Kollegen sagten, das Fenster sei kaum je offen gewesen. Wahrscheinlicher kam der Pilz aus dem Labor ein Stockwerk tiefer.",
-              "**Pasteur und die Hühnercholera.** Der angebliche Glücksfall mit der alten Brühe war laut Historikern geplant: Sein Assistent Émile Roux machte die entscheidenden Versuche, während Pasteur bei der Hochzeit seiner Tochter war.",
-              "**Röntgen und das Leuchten.** Seine Notizen wurden nach seinem Tod auf seinen Wunsch verbrannt. Die bekannte Geschichte ist nur eine Vermutung."
-            ]
+            "t": "p",
+            "text": "Ein offenes Fenster, eine Spore weht herein, landet in einer Schale voller Bakterien, und Alexander Fleming hat das Penicillin entdeckt. Louis Pasteur vergisst eine Brühe, benutzt sie trotzdem, und schon gibt es einen Impfstoff gegen Hühnercholera. Wilhelm Röntgen sitzt im Dunkeln, plötzlich leuchtet ein Schirm neben ihm, und die Medizin kann in den Körper sehen."
+          },
+          {
+            "t": "p",
+            "text": "Schöne Geschichten. Die Autorin glaubt inzwischen keine davon so, wie sie erzählt wird."
+          },
+          {
+            "t": "h",
+            "text": "Das Fenster, das nie offen stand"
+          },
+          {
+            "t": "p",
+            "text": "Fleming beschrieb das Penicillin 1929. Woher die Spore kam, schrieb er nicht, das konnte er auch kaum wissen. Vom Fenster erzählte er zum ersten Mal 1945 in einem Interview, sechzehn Jahre später. Kollegen erinnerten sich, dass es fast nie geöffnet wurde. Auch der Ablauf passt nicht: Penicillin hindert Bakterien daran, ihre Hülle aufzubauen. Es muss also da sein, bevor sie wachsen, und nicht erst danach."
+          },
+          {
+            "t": "p",
+            "text": "Ronald Hare wollte es genau wissen und stellte den Versuch Dutzende Male nach. Nur eine Fassung ging auf. Die Spore stammte demnach aus dem Pilzlabor ein Stockwerk tiefer und war ungewöhnlich ergiebig. Sie landete auf der Schale, als Fleming gerade die Bakterien aussäte. Er vergaß, die Schale warm zu stellen. Und dann kam mitten im Sommer eine Kältewelle, bei der erst der Pilz wuchs und danach die Bakterien. Das ist noch viel unwahrscheinlicher als ein offenes Fenster. Die Autorin hat Hares Briefe im Archiv gelesen und hält seine Rekonstruktion trotzdem für richtig."
+          },
+          {
+            "t": "h",
+            "text": "Pasteur war auf einer Hochzeit"
+          },
+          {
+            "t": "p",
+            "text": "Bei der Hühnercholera ist es eher umgekehrt. Pasteur verbot seiner Familie, seine Notizen je zu zeigen. Ein Enkel tat es doch. Darin fanden Fachleute, dass die entscheidenden Versuche volle Absicht waren. Gemacht hatte sie sein Assistent Émile Roux, während Pasteur zur Hochzeit seiner Tochter gefahren war. Dahinter standen Hunderte Experimente. Wer das einen Zufall nennt, streicht die Arbeit einfach weg."
           },
           {
             "t": "easy",
@@ -1408,23 +1764,31 @@
           },
           {
             "t": "h",
-            "text": "Echte Zufälle gibt es auch"
+            "text": "Verbrannte Notizen"
           },
           {
             "t": "p",
-            "text": "Vor allem Nebenwirkungen lassen sich schwer vorhersagen. Sildenafil wurde gegen Brustenge getestet, bis eine andere Wirkung auffiel. Heute kennt man es als Viagra."
+            "text": "Warum aber versteckt jemand seine Aufzeichnungen? Pasteur hatte gute Gründe. Arzneien ließen sich in Frankreich damals nicht patentieren, und seine Methode war verblüffend einfach. Hätte er sie verraten, hätten andere damit eigene Impfstoffe entwickelt. Also durften Mitarbeiter nichts mitschreiben, und seine Hefte nahm er sogar auf Reisen mit."
+          },
+          {
+            "t": "p",
+            "text": "Auch Röntgens Notizen wurden nach seinem Tod verbrannt, auf eigenen Wunsch. Er lag im Streit mit seinem Kollegen Philipp Lenard, der ihm Methoden und eine Röhre überlassen hatte und sich um den Ruhm betrogen fühlte. Ob das der Grund war, weiß niemand. Man kann es ja nicht mehr nachlesen."
           },
           {
             "t": "h",
-            "text": "Warum die Legenden überleben"
+            "text": "Warum wir den Zufall lieben"
           },
           {
             "t": "p",
-            "text": "Ein offenes Fenster erzählt sich besser als hundert Versuche. Dazu kommt Geheimniskrämerei: Arzneimittel ließen sich in Frankreich damals nicht patentieren, also verriet Pasteur seine Methode lieber nicht. Und Röntgen stritt mit seinem Kollegen Philipp Lenard darüber, wem die Entdeckung gehörte."
+            "text": "Das Fenster lässt sich in einem Satz erzählen, die Wahrheit braucht vier Zufälle und eine Kältewelle. Außerdem tröstet die Legende: So etwas könnte ja jedem passieren."
           },
           {
             "t": "p",
-            "text": "Die Autorin findet die Legenden nicht nur falsch, sondern schade. Sie verdecken, wie Entdeckungen wirklich entstehen, und damit auch, wie man mehr davon machen könnte."
+            "text": "Echte Glücksfälle gibt es durchaus. Viagra wurde eigentlich gegen Herzbeschwerden getestet, als sich die berühmte Nebenwirkung zeigte. Doch das Besondere ist selten der Fund. Dass Kuhpocken vor den echten Pocken schützen, war schon vor Edward Jenner aufgefallen. Er aber hat es gründlich dokumentiert und in die Welt getragen. Und manche suchen das Glück sogar mit System: Sie schreiben auf, was sie genau brauchen, und gehen dann alle Wege durch, die dorthin führen könnten."
+          },
+          {
+            "t": "p",
+            "text": "Übrig bleibt ein Bild von Wissenschaft mit Eifersucht, Vergesslichkeit und sehr viel unscheinbarer Arbeit. Die Autorin findet das spannender als jedes offene Fenster."
           },
           {
             "t": "check",
@@ -1433,11 +1797,12 @@
           }
         ]
       },
+      "tell": "Die Geschichte, dass das Penicillin durchs offene Fenster kam, erzählte Fleming erst 16 Jahre später. Kollegen sagten, das Fenster sei fast nie offen gewesen. Wahrscheinlich kam der Pilz aus dem Labor einen Stock tiefer.",
       "terms": [
         {
           "term": "Serendipität",
           "text": "Etwas Wertvolles finden, das man gar nicht gesucht hat. Dazu gehört auch, zu merken, dass es wertvoll ist.",
-          "wort": "Glücksfall"
+          "wort": "Glücksfälle"
         },
         {
           "term": "Rekonstruktion",
@@ -1493,39 +1858,67 @@
           "blocks": [
             {
               "t": "h",
-              "text": "Three legends put to the test"
+              "text": "Three wonderful stories"
             },
             {
-              "t": "ul",
-              "items": [
-                "**Fleming and penicillin.** He first told the story of spores drifting in through the window in 1945, 16 years after his first paper. Colleagues said the window was hardly ever open. More likely, the mould came from the lab one floor below.",
-                "**Pasteur and chicken cholera.** According to historians, the supposed lucky break with the old broth was planned: his assistant Émile Roux did the key experiments while Pasteur was at his daughter’s wedding.",
-                "**Röntgen and the glow.** He had his notes burned after his death. The familiar story is only a guess."
-              ]
+              "t": "p",
+              "text": "An open window, a spore drifts in and lands in a dish of bacteria, and Alexander Fleming has discovered penicillin. Louis Pasteur forgets a broth, uses it anyway, and there is a vaccine against chicken cholera. Wilhelm Röntgen is sitting in the dark, a screen beside him suddenly glows, and medicine can look inside the body."
+            },
+            {
+              "t": "p",
+              "text": "Lovely stories. The author no longer believes any of them the way they are told."
+            },
+            {
+              "t": "h",
+              "text": "The window that was never open"
+            },
+            {
+              "t": "p",
+              "text": "Fleming described penicillin in 1929. He did not say where the spore had come from, and he could hardly have known. He first mentioned the window in an interview in 1945, sixteen years later. Colleagues recalled that it was hardly ever opened. The sequence does not fit either: penicillin stops bacteria from building their walls. So it has to be there before they grow, not afterwards."
+            },
+            {
+              "t": "p",
+              "text": "Ronald Hare wanted to know for certain and repeated the experiment dozens of times. Only one version worked. In it, the spore came from the fungus lab one floor below and was unusually productive. It landed on the dish just as Fleming was sowing the bacteria. He forgot to keep the dish warm. And then, in the middle of summer, came a cold spell in which the mould grew first and the bacteria later. That is far less likely than an open window. The author has read Hare’s letters in the archive and still considers his reconstruction correct."
+            },
+            {
+              "t": "h",
+              "text": "Pasteur was at a wedding"
+            },
+            {
+              "t": "p",
+              "text": "With chicken cholera it is more the other way round. Pasteur forbade his family ever to show his notes. A grandson did it anyway. In them, historians found that the decisive experiments were entirely deliberate. They were done by his assistant Émile Roux while Pasteur was away for his daughter’s wedding. Hundreds of experiments lay behind them. Call that an accident and you simply cross out the work."
             },
             {
               "t": "easy",
-              "text": "If you go fishing every day, you will pull out a strange fish at some point. That is luck. But only someone who knows fish notices that it is strange and doesn’t throw it back."
+              "text": "If you go fishing every day, sooner or later you will pull out a strange fish. That is luck. But only someone who knows fish will notice that it is strange and not throw it back."
             },
             {
               "t": "h",
-              "text": "Real accidents do happen"
+              "text": "Burnt notes"
             },
             {
               "t": "p",
-              "text": "Side effects in particular are hard to predict. Sildenafil was being tested for chest pain until a different effect was noticed. Today it is known as Viagra."
+              "text": "But why would anyone hide their records? Pasteur had good reasons. Medicines could not be patented in France at the time, and his method was astonishingly simple. Had he revealed it, others would have used it to develop vaccines of their own. So colleagues were not allowed to take notes, and he even took his notebooks with him when he travelled."
+            },
+            {
+              "t": "p",
+              "text": "Röntgen’s notes were burnt after his death too, at his own request. He had been in a dispute with his colleague Philipp Lenard, who had shared methods and a tube with him and felt cheated of the fame. Nobody knows whether that was the reason. After all, you can no longer look it up."
             },
             {
               "t": "h",
-              "text": "Why the legends survive"
+              "text": "Why we love accidents"
             },
             {
               "t": "p",
-              "text": "An open window makes a better story than a hundred experiments. Then there is secrecy: medicines could not be patented in France at the time, so Pasteur preferred not to reveal his method. And Röntgen was in dispute with his colleague Philipp Lenard over who the discovery belonged to."
+              "text": "The window can be told in one sentence; the truth needs four coincidences and a cold spell. The legend is comforting as well: something like that could happen to anyone."
             },
             {
               "t": "p",
-              "text": "To the author, the legends are not just wrong but a pity. They hide how discoveries really come about, and with that how we might make more of them."
+              "text": "A genuine lucky break does occur. Viagra was actually being tested for heart trouble when its famous side effect showed up. But the find is rarely what is special. People had noticed before Edward Jenner that cowpox protects against smallpox. He was the one who documented it thoroughly and took it to the world. And some even look for luck systematically: they write down exactly what they need and then go through every route that might lead there."
+            },
+            {
+              "t": "p",
+              "text": "What remains is a picture of science with jealousy, forgetfulness and a great deal of unglamorous work. The author finds that more exciting than any open window."
             },
             {
               "t": "check",
@@ -1534,6 +1927,7 @@
             }
           ]
         },
+        "tell": "Fleming only told the story of penicillin coming in through an open window 16 years later. Colleagues said that window was hardly ever open. The mould probably came from the lab one floor down.",
         "terms": [
           {
             "term": "Serendipity",
@@ -1606,19 +2000,35 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Eine Grundregel und ihre Ausnahmen"
+            "text": "Fluchen auf Kelvakisch"
           },
           {
             "t": "p",
-            "text": "Nichts an dem Wort „Fenster“ klingt nach Fenster, und auf Französisch heißt es ganz anders. Die Sprachwissenschaft nennt das Willkür: Laut und Bedeutung hängen nicht zusammen. Es gibt aber Ausnahmen, etwa Lautmalereien wie „summen“. Gehören Schimpfwörter dazu?"
+            "text": "In einem Science-Fiction-Roman schwärmt der Held davon, in einer erfundenen Sprache zu fluchen, weil deren harte Laute so befriedigend seien. Wer sich Schimpfwörter für Außerirdische ausdenkt, verlässt sich also auf ein Gefühl: So klingt etwas Unanständiges. Zwei Forschende aus London wollten wissen, ob dieses Gefühl überall auf der Erde dasselbe ist."
           },
           {
             "t": "h",
-            "text": "Nicht das Harte, sondern das fehlende Weiche"
+            "text": "Eigentlich ist der Klang egal"
           },
           {
             "t": "p",
-            "text": "Lange galten harte Laute wie p, t und k als Zutat eines guten Fluchs. Im Vergleich von Hebräisch, Hindi, Ungarisch, Koreanisch und Russisch war das nicht das gemeinsame Merkmal. Gemeinsam war etwas anderes: Sanft gleitende Laute wie l, r, w und das englische y kamen selten vor. Fachleute nennen sie Approximanten."
+            "text": "In der Sprachwissenschaft gilt ein Grundsatz: Klang und Bedeutung haben nichts miteinander zu tun. Am Wort „Fenster“ ist nichts Fensterhaftes, und auf Französisch, Arabisch oder Hebräisch heißt es völlig anders. Man nennt das die Willkür des Zeichens."
+          },
+          {
+            "t": "p",
+            "text": "Ein paar Ausnahmen gibt es. Lautmalerei ahmt nach, was sie meint, wie das Summen der Biene. Das i verbinden viele mit kleinen Dingen. Und das Wort für Nase enthält in auffällig vielen Sprachen ein n, also einen Laut, der durch die Nase geht. Gehören Schimpfwörter auch dazu?"
+          },
+          {
+            "t": "h",
+            "text": "Eine Liste der schlimmsten Wörter"
+          },
+          {
+            "t": "p",
+            "text": "Die beliebteste Vermutung lautet: Fluchen braucht harte Laute wie p, t und k, sogenannte Plosive. Bei ihnen staut sich die Luft kurz und platzt dann heraus, passend zur Wut. Fürs Englische fand eine Studie dafür tatsächlich Hinweise, als sie Schimpfwörter mit Weihnachts- und Wiegenliedern verglich."
+          },
+          {
+            "t": "p",
+            "text": "Aber gilt das auch anderswo? Die beiden baten Menschen, die Hebräisch, Hindi, Ungarisch, Koreanisch oder Russisch sprechen, um die schlimmsten Wörter ihrer Sprache. Einigen machte das großen Spaß. Das Ergebnis überraschte: Harte Laute kamen nicht besonders oft vor. Auffällig war, was fehlte. Weiche, gleitende Laute wie l, r und w, die Approximanten, tauchten selten auf. Ein Schimpfwort erkennt man also weniger daran, was darin steckt, als daran, was darin fehlt."
           },
           {
             "t": "easy",
@@ -1626,23 +2036,27 @@
           },
           {
             "t": "h",
-            "text": "Die Probe mit Fantasiewörtern"
+            "text": "Raten im Schimpfradar"
           },
           {
             "t": "p",
-            "text": "215 Menschen mit sechs verschiedenen Muttersprachen, darunter Deutsch, Arabisch und Chinesisch, hörten Paare erfundener Wörter. Sie sollten raten, welches davon ein Schimpfwort ist. Häufiger wählten sie das ohne die weichen Laute."
+            "text": "Dann kam der hübscheste Teil. Die beiden erfanden Wörter, die es nirgends gibt, immer in Paaren, die sich nur in einem Laut unterscheiden, etwa „yemik“ und „chemik“. 215 Menschen mit ganz verschiedenen Sprachen, darunter Arabisch, Chinesisch, Finnisch und Deutsch, sollten raten, welches davon ein Schimpfwort ist. Immer wieder zeigten sie auf das Wort ohne den weichen Laut. Dieses Gespür scheint also nicht an einer einzelnen Sprache zu hängen."
           },
           {
             "t": "h",
-            "text": "Entschärfte Flüche"
+            "text": "Wie man einen Fluch entschärft"
           },
           {
             "t": "p",
-            "text": "Im Englischen wird aus „damn“ gern „darn“. In solchen entschärften Varianten steckten mehr als doppelt so viele weiche Laute wie in den Originalen. Offenbar polstern wir Flüche unbewusst ab."
+            "text": "Wenn weiche Laute einem Fluch die Kraft nehmen, müsste man ihn damit auch zähmen können. Genau das tun wir offenbar längst. Im Englischen sagt man „darn“ statt „damn“, wenn Kinder zuhören. Solche entschärften Wörter enthielten mehr als doppelt so viele weiche Laute wie die Originale."
           },
           {
             "t": "p",
-            "text": "Und Fluchen hat auch etwas Gutes: Wer laut schimpft, hält nach anderen Studien Schmerzen besser aus."
+            "text": "Ganz verkneifen muss man es sich nicht. Lautes Fluchen kann helfen, Schmerz besser auszuhalten, und steigert sogar die körperliche Leistung. Seine Wucht verdankt ein Schimpfwort natürlich vor allem dem Tabu, um das es geht, meistens Sex oder Ausscheidungen. Der Klang hilft aber offenbar mit."
+          },
+          {
+            "t": "p",
+            "text": "Für das übrige Universum möchten sich die beiden nicht festlegen. In „Per Anhalter durch die Galaxis“ ist das unanständigste Wort überhaupt „Belgien“, und darin steckt ein ausgesprochen weiches l."
           },
           {
             "t": "check",
@@ -1651,6 +2065,7 @@
           }
         ]
       },
+      "tell": "Schimpfwörter haben in ganz verschiedenen Sprachen etwas gemeinsam: Weiche Laute wie l, r und w kommen darin selten vor. Und sagt man „darn“ statt „damn“, baut man genau so einen weichen Laut ein.",
       "terms": [
         {
           "term": "Approximanten",
@@ -1658,13 +2073,11 @@
         },
         {
           "term": "Plosive",
-          "text": "Laute, bei denen die Luft kurz gestaut wird und dann herausplatzt: p, t, k, aber auch b, d, g.",
-          "wort": "harte Laute"
+          "text": "Laute, bei denen die Luft kurz gestaut wird und dann herausplatzt: p, t, k, aber auch b, d, g."
         },
         {
           "term": "Willkür des Zeichens",
-          "text": "Der Gedanke, dass ein Wort seinen Klang nur aus Gewohnheit hat. Ein Hund könnte genauso gut anders heißen, und in anderen Sprachen tut er das ja auch.",
-          "wort": "Willkür"
+          "text": "Der Gedanke, dass ein Wort seinen Klang nur aus Gewohnheit hat. Ein Hund könnte genauso gut anders heißen, und in anderen Sprachen tut er das ja auch."
         },
         {
           "term": "Lautmalerei",
@@ -1719,43 +2132,63 @@
           "blocks": [
             {
               "t": "h",
-              "text": "A basic rule and its exceptions"
+              "text": "Cursing in Kelvak"
             },
             {
               "t": "p",
-              "text": "Nothing about the word “window” sounds like a window, and in French it is something else entirely. Linguists call this arbitrariness: sound and meaning are not connected. But there are exceptions, such as “buzz”, which imitates a sound. Do swear words belong to them?"
+              "text": "In a science fiction novel, the hero raves about cursing in an invented language because its harsh sounds are so satisfying. Anyone who makes up swear words for aliens is relying on a feeling: this is what something rude sounds like. Two researchers in London wanted to know whether that feeling is the same everywhere on Earth."
             },
             {
               "t": "h",
-              "text": "Not the harsh sounds, but the missing soft ones"
+              "text": "In principle, sound does not matter"
             },
             {
               "t": "p",
-              "text": "For a long time, hard sounds such as p, t and k were thought to be the ingredient of a good curse. In a comparison of Hebrew, Hindi, Hungarian, Korean and Russian, that was not the shared feature. Something else was: gently gliding sounds such as l, r, w and y were rare. Experts call them approximants."
+              "text": "Linguistics has a basic rule: sound and meaning have nothing to do with each other. There is nothing windowlike about the word “window”, and in French, Arabic or Hebrew it is completely different. This is known as the arbitrariness of the sign."
+            },
+            {
+              "t": "p",
+              "text": "There are a few exceptions. Onomatopoeia imitates what it means, like the buzz of a bee. Many people associate the sound i with small things. And the word for nose contains an n in a striking number of languages, a sound that goes through the nose. Do swear words belong here too?"
+            },
+            {
+              "t": "h",
+              "text": "A list of the worst words"
+            },
+            {
+              "t": "p",
+              "text": "The most popular theory says that swearing needs hard sounds such as p, t and k, known as plosives. The air is briefly held back and then bursts out, a good match for anger. One study did find signs of this in English when it compared swear words with carols and lullabies."
+            },
+            {
+              "t": "p",
+              "text": "But is it true elsewhere? The two asked speakers of Hebrew, Hindi, Hungarian, Korean and Russian for the worst words in their language. Some thoroughly enjoyed it. The result was a surprise: hard sounds were not particularly common. What stood out was what was missing. Soft, gliding sounds such as l, r and w, the approximants, rarely appeared. So you recognise a swear word less by what is in it than by what is not."
             },
             {
               "t": "easy",
-              "text": "Slowly say “la-la-loo” and then “zap!”. It is hard to sound angry with the first one."
+              "text": "Say “la-la-lullaby” slowly, then “zap!”. You can hardly sound angry with the first one."
             },
             {
               "t": "h",
-              "text": "The test with made-up words"
+              "text": "Guessing with sweardar"
             },
             {
               "t": "p",
-              "text": "215 people with six different native languages, including German, Arabic and Chinese, heard pairs of invented words. They were asked to guess which one was a swear word. More often they chose the one without the soft sounds."
+              "text": "Then came the prettiest part. The two invented words that exist nowhere, always in pairs differing in a single sound, such as “yemik” and “chemik”. 215 people with very different languages, among them Arabic, Chinese, Finnish and German, had to guess which one was a swear word. Again and again they pointed to the word without the soft sound. So this instinct does not seem to depend on any one language."
             },
             {
               "t": "h",
-              "text": "Defused curses"
+              "text": "How to defuse a curse"
             },
             {
               "t": "p",
-              "text": "In English, “damn” often becomes “darn”. Softened versions like this contained more than twice as many soft sounds as the originals. It seems we pad our curses without knowing it."
+              "text": "If soft sounds take the force out of a curse, you should also be able to tame one with them. Apparently we have been doing just that for ages. People say “darn” instead of “damn” when children are listening. Such softened words contained more than twice as many soft sounds as the originals."
             },
             {
               "t": "p",
-              "text": "And swearing has its good side: according to other studies, people who curse out loud can bear pain better."
+              "text": "There is no need to hold back entirely. Swearing aloud can help you bear pain and even boosts physical performance. A swear word owes its punch mainly to the taboo it touches, of course, usually sex or excretion. But the sound seems to help."
+            },
+            {
+              "t": "p",
+              "text": "As for the rest of the universe, the two would rather not commit themselves. In “The Hitchhiker’s Guide to the Galaxy” the rudest word of all is “Belgium”, which contains a decidedly soft l."
             },
             {
               "t": "check",
@@ -1764,6 +2197,7 @@
             }
           ]
         },
+        "tell": "Swear words in very different languages have something in common: soft sounds such as l, r and w are rare in them. And when people say “darn” instead of “damn”, they are adding exactly that kind of soft sound.",
         "terms": [
           {
             "term": "Approximants",
@@ -1772,17 +2206,16 @@
           {
             "term": "Plosives",
             "text": "Sounds in which the air is held briefly and then bursts out: p, t, k, but also b, d, g.",
-            "wort": "hard sounds"
+            "wort": "plosives"
           },
           {
             "term": "Arbitrariness of the sign",
             "text": "The idea that a word has its sound only by convention. A dog might just as well be called something else, and in other languages it is.",
-            "wort": "arbitrariness"
+            "wort": "arbitrariness of the sign"
           },
           {
             "term": "Onomatopoeia",
-            "text": "Words that sound like what they mean: buzz, splash, cuckoo.",
-            "wort": "imitates a sound"
+            "text": "Words that sound like what they mean: buzz, splash, cuckoo."
           }
         ],
         "quiz": [
@@ -1842,56 +2275,92 @@
       ],
       "blurb": "Soziale Medien wirken, als wären sie mit dem Smartphone vom Himmel gefallen. Dieser Überblick geht bis in die 1960er-Jahre zurück und zeigt, an welchen Stellen aus Werkzeugen zum Austausch Maschinen für Aufmerksamkeit wurden.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Älter als gedacht"
+            "text": "Älter als das Smartphone"
           },
           {
             "t": "p",
-            "text": "Schon 1968 beschrieben J. C. R. Licklider und Robert W. Taylor den Computer als Gerät zum Kommunizieren statt nur zum Rechnen. Auf der Lernplattform PLATO an der Universität von Illinois gab es in den 1970er-Jahren Foren, Chats und Spiele für mehrere Leute. Später kamen Mailboxen dazu, die Privatleute mit einem Modem selbst betrieben."
+            "text": "Wann haben soziale Medien angefangen? Mit Facebook, würden viele sagen. Man kann aber auch beim Brief in der Antike beginnen, dann ist allerdings jedes Medium sozial, und das Wort bedeutet nichts mehr. Der Medienwissenschaftler, der diesen Überblick geschrieben hat, wählt einen Mittelweg. Er fängt bei der Idee an, dass Computer nicht nur rechnen, sondern Menschen verbinden könnten."
+          },
+          {
+            "t": "p",
+            "text": "Diese Idee ist von 1968. Zwei Computerpioniere, Licklider und Taylor, hatten gerade eine Vorführung mit Fenstern und den ersten Mäusen gesehen. Danach sagten sie voraus, dass wir uns bald über Maschinen besser verständigen würden als im selben Raum. Sie beschrieben sogar schon Gemeinschaften, die nicht der Wohnort zusammenhält, sondern ein gemeinsames Interesse."
           },
           {
             "t": "h",
-            "text": "Vier Phasen"
+            "text": "Foren, Chats und ein vergessenes Netz"
+          },
+          {
+            "t": "p",
+            "text": "In den 1970er-Jahren wurde daraus Wirklichkeit, wenn auch für wenige. Die Lernplattform PLATO an der Universität von Illinois bekam Foren, Chaträume, Kurznachrichten und Spiele für mehrere Leute. Bastler richteten zu Hause Mailboxen ein, in die man sich per Telefonleitung einwählte. Sie gehörten Privatleuten, jede war ein bisschen anders. Frankreich baute mit Minitel sogar ein eigenes Netz aus kleinen Bildschirmgeräten auf, lange vor dem Internet für alle."
+          },
+          {
+            "t": "p",
+            "text": "Das zeigt, wie anders es hätte kommen können. Dass sich wenige Konzerne den Austausch von Milliarden Menschen teilen, war nicht vorherbestimmt."
+          },
+          {
+            "t": "h",
+            "text": "Vom Forum in die Hosentasche"
+          },
+          {
+            "t": "p",
+            "text": "Forschende teilen die Entwicklung danach in vier Phasen, die sich überlappen:"
           },
           {
             "t": "ol",
             "items": [
-              "**Vor den Plattformen:** Foren, Newsgroups, Mailinglisten, Chats.",
-              "**Mitmach-Netz:** Blogs, Wikis, Podcasts.",
-              "**Vielfalt:** eigene Netzwerke für Bilder, Videos, Musik, Beruf oder Liebe.",
-              "**Immer dabei:** Apps auf dem Smartphone, überall und jederzeit."
+              "Foren, Mailinglisten und Chats",
+              "Blogs, Wikis und Podcasts",
+              "Viele spezialisierte Netzwerke: für Bilder, Videos, Musik, den Beruf oder die Liebe",
+              "Alles auf dem Handy, jederzeit und überall"
             ]
           },
           {
+            "t": "p",
+            "text": "Etwa ab 2005 begann mit Facebook die Massenverbreitung, und mit ihr kam eine große Hoffnung zurück: Austausch auf Augenhöhe, ohne Türsteher. 2011, im Arabischen Frühling, sprach man von Facebook-Revolutionen. Die Soziologin Zeynep Tufekci war dabei und sah auch die Schwäche. Was sich in Tagen zusammenfindet, kann in Tagen zerfallen. Und Regierungen lernten, dass sie gar nicht zensieren müssen, wenn sie die Leute mit Falschmeldungen überschütten können."
+          },
+          {
             "t": "h",
-            "text": "Der wichtigste Wendepunkt"
+            "text": "Der unscheinbarste Einschnitt"
           },
           {
             "t": "p",
-            "text": "Anfangs zeigte die Timeline schlicht das Neueste von den Leuten, denen man folgte. Facebook rückte früh davon ab, Twitter und Instagram folgten 2016. Seitdem sortiert ein Algorithmus nach einer Schätzung, was dich interessiert. Technisch war das eine Kleinigkeit. Tatsächlich ging damit die Kontrolle von den Nutzern auf die Plattformen über."
+            "text": "Die wichtigste Veränderung fiel vielen kaum auf. Früher stand oben, was zuletzt geschrieben wurde. Du hast bestimmt, wem du folgst, und damit, was du siehst. Facebook löste diese Ordnung früh auf, Twitter und Instagram folgten 2016. Es gab Protest, er änderte nichts. Seitdem beruht deine Timeline auf einer Schätzung, was dich am längsten festhält."
           },
           {
             "t": "easy",
             "text": "Vorher war der Feed ein Briefkasten: Darin lag, was dir Leute geschickt hatten. Heute ist er ein Kellner, der ungefragt nachlegt, weil er gemerkt hat, wovon du viel isst."
           },
           {
-            "t": "h",
-            "text": "Was daran umstritten ist"
-          },
-          {
             "t": "p",
-            "text": "Einige Sorgen sind gut begründet, etwa die um das Geschäft mit Verhaltensdaten. Andere sind schwächer belegt, als man oft hört: Filterblasen sind wohl weniger dicht als gedacht. Und in einer großen Auswertung mit über 350.000 Jugendlichen hing die Zeit am Bildschirm nur sehr schwach mit dem Wohlbefinden zusammen."
+            "text": "Für alle, die etwas veröffentlichen, dreht sich damit die Angst um. Man fürchtet nicht mehr, beobachtet zu werden, sondern unsichtbar zu sein. So entstand ein ganzer Beruf, der darin besteht, Reichweite zu füttern: Influencer."
           },
           {
             "t": "h",
-            "text": "Es muss nicht so bleiben"
+            "text": "Was daran verdient wird"
           },
           {
             "t": "p",
-            "text": "Als Elon Musk 2022 Twitter kaufte, wurde sichtbar, dass sich die Regeln eines öffentlichen Orts kaufen lassen. Netzwerke wie Mastodon, die niemandem allein gehören, erinnern daran, dass es andere Wege gab und gibt."
+            "text": "Am Anfang war das Geschäft mit Werbung gar nicht der Kern. Erst als die Firmen Wachstum in Geld verwandeln mussten, wurden aus Diensten zum Austausch Werbeunternehmen. Shoshana Zuboff nennt das Überwachungskapitalismus: Unser Verhalten wird erst nebenbei aufgezeichnet, dann ausgewertet und schließlich gelenkt. Der Autor Cory Doctorow beschreibt den Verfall in drei Schritten. Zuerst sind Plattformen gut zu den Nutzern, dann zu den Werbekunden, am Ende nur noch zu sich selbst."
+          },
+          {
+            "t": "h",
+            "text": "Zwei Ängste, etwas nüchterner"
+          },
+          {
+            "t": "p",
+            "text": "Bei zwei beliebten Sorgen bremst der Text. Die Filterblase, in der wir angeblich nur noch unsere eigene Meinung hören, halten Studien für stark überschätzt. Und dass Smartphones eine ganze Generation psychisch krank gemacht hätten, gibt die Forschung so nicht her. Eine Untersuchung mit mehr als 350.000 Jugendlichen fand zwar einen negativen Zusammenhang, aber einen winzigen."
+          },
+          {
+            "t": "h",
+            "text": "Die Wege, die noch offen sind"
+          },
+          {
+            "t": "p",
+            "text": "2022 kaufte Elon Musk Twitter, entließ den Großteil der Belegschaft und machte X daraus. Viele merkten da erst, dass ein Ort, an dem ein guter Teil der politischen Debatte stattfindet, samt seinen Regeln verkäuflich ist. Manche zogen zu Mastodon, das zum Fediverse gehört: vielen kleinen Diensten, die miteinander verbunden sind und niemandem allein gehören. Gemessen an X sind das wenige. Aber es ist dieselbe Idee wie bei den Mailboxen der Bastler, fünfzig Jahre später."
           },
           {
             "t": "check",
@@ -1900,6 +2369,7 @@
           }
         ]
       },
+      "tell": "Chatten ist viel älter als das Smartphone: Auf einer Lernplattform namens PLATO an einer Universität in Illinois gab es schon in den 1970er-Jahren Foren, Chaträume und Spiele für mehrere Leute.",
       "terms": [
         {
           "term": "Timeline",
@@ -1907,8 +2377,7 @@
         },
         {
           "term": "Überwachungskapitalismus",
-          "text": "Ein Begriff von Shoshana Zuboff: Firmen sammeln Verhaltensdaten, sagen damit unser Verhalten voraus und verdienen daran.",
-          "wort": "Geschäft mit Verhaltensdaten"
+          "text": "Ein Begriff von Shoshana Zuboff: Firmen sammeln Verhaltensdaten, sagen damit unser Verhalten voraus und verdienen daran."
         },
         {
           "term": "Filterblase",
@@ -1916,8 +2385,7 @@
         },
         {
           "term": "Fediverse",
-          "text": "Viele unabhängige soziale Netzwerke, die miteinander verbunden sind, ähnlich wie E-Mail-Anbieter. Mastodon gehört dazu.",
-          "wort": "Netzwerke wie Mastodon"
+          "text": "Viele unabhängige soziale Netzwerke, die miteinander verbunden sind, ähnlich wie E-Mail-Anbieter. Mastodon gehört dazu."
         }
       ],
       "quiz": [
@@ -1986,19 +2454,27 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Schon wieder eine Panik?"
+            "text": "Die Angst vor dem Roman"
           },
           {
             "t": "p",
-            "text": "Im 18. Jahrhundert warnte man vor der „Lesesucht“. Der Vergleich mahnt zur Gelassenheit, passt aber nur halb: Ein Buch hat eine letzte Seite, und es beobachtet dich nicht dabei, wo du hängen bleibst."
+            "text": "Im 18. Jahrhundert sorgte man sich um die Jugend. Sie las. Stundenlang, vor allem Romane, und vergaß darüber Schlaf, Pflichten und Freunde. Kritiker sprachen von einer gefährlichen Leidenschaft. Heute wären viele Eltern froh, ihr Kind läse einmal zu lange."
+          },
+          {
+            "t": "p",
+            "text": "Ist die Angst vor Tiktok und Instagram also nur die nächste Aufregung über ein neues Medium? So einfach macht es sich die Autorin nicht, eine Professorin aus Potsdam. Ein Buch steht im Regal und wartet. Ein Feed schaut dir zu, merkt sich, wo du hängen bleibst, und sucht danach das Nächste aus."
           },
           {
             "t": "h",
-            "text": "Was die Zahlen sagen"
+            "text": "Eine Krankheit, die es offiziell nicht gibt"
           },
           {
             "t": "p",
-            "text": "Weder das Diagnosesystem der WHO noch das amerikanische DSM kennt eine Social-Media-Sucht. Eine Störung durch Computerspielen erkennt die WHO dagegen an. Weil eine gemeinsame Definition fehlt, schwanken die Schätzungen enorm: je nach Verfahren zwischen 5 und 25 Prozent, bei einer Skala zur Smartphone-Nutzung unter Studierenden sogar über 67 Prozent."
+            "text": "Viele reden von Sucht, von Entzug und Kontrollverlust. Eine medizinische Diagnose „Social-Media-Sucht“ steht aber weder im Verzeichnis der Weltgesundheitsorganisation noch im amerikanischen Handbuch der Psychiatrie. Anerkannt ist bei der WHO nur eine Störung durch Computerspielen."
+          },
+          {
+            "t": "p",
+            "text": "Entsprechend wild sind die Zahlen. Je nach Fragebogen gelten 5 bis 25 Prozent als betroffen, in manchen Studien zur Handynutzung sogar über zwei Drittel der befragten Studierenden. Das liegt weniger an den Menschen als an den Fragen. Ist es schon Entzug, wenn man unruhig wird, weil das Handy zu Hause liegt? Und wonach wäre man eigentlich süchtig: nach dem Gerät, nach der App oder nach den Freunden darin?"
           },
           {
             "t": "easy",
@@ -2006,35 +2482,63 @@
           },
           {
             "t": "h",
-            "text": "Was wir dort suchen"
-          },
-          {
-            "t": "ul",
-            "items": [
-              "**Dazugehören:** Wer hat geschrieben, wer war dabei?",
-              "**Etwas können:** Jemand reagiert auf das, was ich mache.",
-              "**Selbst bestimmen:** Ich wische, wohin ich will. Was zur Auswahl steht, ist allerdings schon vorsortiert."
-            ]
+            "text": "Ein Buch endet, ein Feed nicht"
           },
           {
             "t": "p",
-            "text": "Die Plattformen bedienen diese Bedürfnisse und verletzen sie zugleich. Eine unbeantwortete Nachricht oder ein Rauswurf aus dem Gruppenchat ist jeweils klein, summiert sich aber. Die Autorin spricht von Mikrobrüchen."
+            "text": "Unscharfe Zahlen machen das Problem nicht kleiner. Ein Kapitel ist irgendwann zu Ende, eine Sendung auch. Solche Haltepunkte haben die Plattformen abgeschafft. Das nächste Video startet von selbst, und Nachrichten holen dich zurück, wenn das Handy längst in der Tasche steckt. Weitermachen passiert von allein, aufhören musst du aktiv."
+          },
+          {
+            "t": "p",
+            "text": "Dahinter steht ein Geschäft. Je länger du bleibst, desto mehr Werbung lässt sich zeigen. Die Plattformen konkurrieren mit dir um das Einzige, was du nicht nachkaufen kannst: deine Zeit."
           },
           {
             "t": "h",
-            "text": "Henne und Ei"
+            "text": "Warum es trotzdem mit uns zu tun hat"
           },
           {
             "t": "p",
-            "text": "Eine Studie begleitete 1.419 Jugendliche vier Jahre lang. In der mittleren Jugend kam zuerst die Angst, etwas zu verpassen, und später die problematische Nutzung, nicht umgekehrt. Bloßes Nutzen hängt außerdem nur schwach mit Depressionen und Ängsten zusammen. Deutlicher wird es, wenn jemand die Kontrolle verliert und anderes darunter leidet. Was dabei Ursache ist und was Folge, bleibt offen."
+            "text": "Menschen wollen dazugehören, etwas können und selbst entscheiden. Diese drei Bedürfnisse gab es lange vor dem Internet, und soziale Medien bedienen sie alle. Dieselben Apps können sie aber auch verletzen, meist ganz leise: Eine Nachricht bleibt unbeantwortet, eine Gruppe chattet ohne dich weiter. Die Autorin nennt das Mikrobrüche. Einer allein ist kaum der Rede wert, viele zusammen schon."
+          },
+          {
+            "t": "p",
+            "text": "Dazu kommt, dass Anerkennung plötzlich Zahlen hat. Einen freundlichen Blick auf dem Schulhof konnte niemand nachzählen. 38 Likes kann man vergleichen."
+          },
+          {
+            "t": "p",
+            "text": "Die beliebte Geschichte vom Dopaminkick hält sie für zu schlicht. Dopamin ist keine Droge, sondern ein Botenstoff, der auch beim Essen oder beim Sport mitspielt. Ob ein Like überhaupt einen Schub davon auslöst, haben die meisten Studien gar nicht gemessen. Ein Like bedeutet uns etwas, weil dahinter ein Mensch steckt."
           },
           {
             "t": "h",
-            "text": "Wer ist verantwortlich?"
+            "text": "Erst die Angst, dann das Handy"
           },
           {
             "t": "p",
-            "text": "Altersgrenzen klingen einfach, schieben die Verantwortung aber zu den Jugendlichen. Die Autorin schaut lieber auf die Gestaltung: endloses Nachladen, automatisches Abspielen, Benachrichtigungen. Genau dort setzt auch die EU mit dem Digital Services Act an."
+            "text": "Was kommt zuerst, die Angst, etwas zu verpassen, oder das viele Scrollen? Eine Studie begleitete 1.419 Jugendliche vier Jahre lang. In der mittleren Jugend zeigte sich: Erst wuchs die FOMO, danach die problematische Nutzung. Umgekehrt fand man es nicht. Es muss also gar nichts klingeln. Der Gedanke, dass etwas passiert sein könnte, reicht."
+          },
+          {
+            "t": "h",
+            "text": "Wann es wirklich ein Problem ist"
+          },
+          {
+            "t": "p",
+            "text": "Drei Stunden am Tag sind noch keine Sucht. Schwierig wird es, wenn jemand nicht mehr steuern kann und anderes darunter leidet, der Schlaf, die Schule, die Freundschaften. Eine große Übersicht von 2024 stützt das: Bloße Nutzung hängt nur schwach mit Ängsten und Depressionen zusammen, problematische deutlich stärker."
+          },
+          {
+            "t": "p",
+            "text": "Hier lohnt die Unterscheidung von Korrelation und Kausalität. Wer nachts wach liegt, tut das vielleicht wegen Tiktok. Oder er öffnet Tiktok, weil er nicht schlafen kann. Vielleicht auch beides."
+          },
+          {
+            "t": "h",
+            "text": "Wer etwas ändern müsste"
+          },
+          {
+            "t": "p",
+            "text": "Altersgrenzen, wie es sie in Australien gibt, überzeugen die Autorin nicht. Sie lassen sich umgehen, und am 16. Geburtstag wäre der Feed noch derselbe. Vor allem verschieben sie die Verantwortung auf Kinder und Eltern. Ansetzen müsse man dort, wo das Weiterwischen gebaut wird. Die EU versucht das mit dem Digital Services Act und empfiehlt für Minderjährige zum Beispiel, Autoplay und Push-Nachrichten von vornherein abzuschalten."
+          },
+          {
+            "t": "p",
+            "text": "Ihr Schluss: Eine ganze süchtige Generation gibt es nicht, die Gefahr, die Kontrolle zu verlieren, aber schon. Und was Menschen gebaut haben, können Menschen auch anders bauen."
           },
           {
             "t": "check",
@@ -2043,11 +2547,11 @@
           }
         ]
       },
+      "tell": "Im 18. Jahrhundert warnte man vor der Lesesucht: Junge Leute würden sich in Romanen verlieren und darüber Schlaf und Pflichten vergessen. Der Unterschied zu heute: Ein Buch hat eine letzte Seite, ein Feed nicht.",
       "terms": [
         {
           "term": "FOMO",
-          "text": "Kurz für „fear of missing out“: die Sorge, dass andere gerade etwas erleben und man selbst nicht dabei ist.",
-          "wort": "Angst, etwas zu verpassen"
+          "text": "Kurz für „fear of missing out“: die Sorge, dass andere gerade etwas erleben und man selbst nicht dabei ist."
         },
         {
           "term": "Mikrobrüche",
@@ -2055,8 +2559,7 @@
         },
         {
           "term": "Korrelation und Kausalität",
-          "text": "Korrelation heißt: Zwei Dinge treten gemeinsam auf. Kausalität heißt: Das eine verursacht das andere. Aus dem ersten folgt nicht automatisch das zweite.",
-          "wort": "Was dabei Ursache ist und was Folge"
+          "text": "Korrelation heißt: Zwei Dinge treten gemeinsam auf. Kausalität heißt: Das eine verursacht das andere. Aus dem ersten folgt nicht automatisch das zweite."
         },
         {
           "term": "Digital Services Act",

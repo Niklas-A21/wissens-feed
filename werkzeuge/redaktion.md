@@ -1,10 +1,12 @@
-# Redaktion: neue Artikel und Fakten
+# Redaktion: neue Artikel, Fakten und Zeitpunkte
 
-Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut.
+Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut. Was hier steht, soll man abends jemandem erzählen wollen.
+
+**Das Wichtigste:** Meistens wird nur die Erklärung gelesen, nicht der Originalartikel. Sie muss für sich allein schön und vollständig sein. Wer sie gelesen hat, kennt den Gedankengang, die besten Beispiele und die Einwände.
 
 ## Menge pro Woche
 
-- 5 Artikel und 10 Fakten in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
+- 5 Artikel, 10 Fakten und 5 Zeitpunkte für das Zeitspiel in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
 - Findet sich weniger Gutes, dann weniger. Nie mit Mittelmaß auffüllen.
 
 ## Artikel auswählen
@@ -15,6 +17,7 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 - **Reizvoll:** eine überraschende These, eine gute Geschichte oder etwas, das man abends jemandem erzählt. Keine Ratgeber-Floskeln, keine Selbstoptimierung.
 - Themen: Psychologie, Sprache, Gesellschaft, Philosophie, Wissenschaft, Geschichte, Natur, Alltag.
 - Gibt es im Projektordner eine Datei `interessen.md`, bestimmt sie die Gewichtung. Trotzdem immer 1 Artikel außerhalb der üblichen Interessen.
+- **Kartenwünsche:** Stehen in `interessen.md` Wünsche mit `wish`, zuerst diese erfüllen, höchstens 3 pro Woche. Einen guten freien Artikel genau dazu suchen und der Karte `"wish": "<id des Wunsches>"` geben. Die App zeigt sie dann zuerst, mit dem Hinweis „Hat dich interessiert“. Schon erfüllte Wünsche (Suche nach der id in `inhalte/`) überspringen.
 - Kein Artikel, der schon in `inhalte/` vorkommt.
 
 ## Karten schreiben
@@ -25,8 +28,13 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 - Jede Aussage muss im Artikel stehen. Namen, Zahlen und Jahreszahlen am Text gegenprüfen. Nichts dazuerfinden.
 - `title` ist der deutsche Titel, `source.title` der Originaltitel. `source.paywall` ist `false`, `source.language` ist `en` oder `de`, `source.minutes` die Lesezeit.
 - `bullets`: 3 Stichpunkte, die neugierig machen. `blurb`: 40 bis 70 Wörter.
-- `explanation.blocks`: etwa 230 bis 320 Wörter, 3 bis 4 Zwischenüberschriften, genau ein `easy` mit einem Vergleich aus dem Alltag, am Ende immer `check` („Einordnung“, englisch „In context“): Was für ein Text ist das, was ist unsicher oder umstritten?
-- `terms`: 2 bis 4 Begriffe als `{ "term", "text" }`. Steht der Begriff im Text anders da, nennt `"wort"` die genaue Textstelle.
+- `explanation.blocks`: **500 bis 850 Wörter**, bei kurzen Artikeln eher 500, bei langen eher 700. 5 bis 7 Zwischenüberschriften, genau ein `easy` mit einem Vergleich aus dem Alltag, am Ende immer `check` („Einordnung“, englisch „In context“): Was für ein Text ist das, was ist unsicher oder umstritten?
+  - **Mit einer Szene, einer Person oder einer Frage anfangen**, nicht mit einer Zusammenfassung.
+  - **Vollständig:** alle tragenden Gedanken des Artikels, dazu die besten Beispiele, Namen und Zahlen. Lieber ein Beispiel richtig erzählen als drei antippen.
+  - **Schön zu lesen:** ganze Absätze, die aufeinander aufbauen. Listen nur, wo wirklich etwas aufgezählt wird. Fachwörter im selben Satz erklären. Überschriften machen neugierig.
+  - `explanation.minutes`: Wörter geteilt durch 200, in beiden Sprachen gleich.
+- `tell`: **Zum Weitererzählen**, 25 bis 60 Wörter. Das Verblüffendste aus dem Artikel, so wie man es Freunden beim Essen erzählen würde. Muss auch ohne den Rest verständlich sein und stimmen.
+- `terms`: 2 bis 4 Begriffe, die man im Leben wieder brauchen kann (die App fragt später spielerisch nach ihnen), als `{ "term", "text" }`. Steht der Begriff im Text anders da, nennt `"wort"` die genaue Textstelle.
 - `quiz`: 2 Fragen mit 3 Antworten, richtige Antwort nicht immer an derselben Stelle. `review`: 1 bis 2 Fragen zum Kern, nicht zu Kleinkram.
 - `related`: 1 bis 2 ids von Karten, die wirklich dazu passen, auch ältere.
 - `art`: das Bild, Namen stehen in `js/motive.js`.
@@ -41,6 +49,16 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 - Gesundheit, Sicherheit und Recht nur, wenn die Quelle eindeutig ist. Keine Ratschläge, die schaden könnten, wenn sie falsch verstanden werden.
 - Titel: der ganze Fakt in einem Satz, höchstens 95 Zeichen. Text: ein bis zwei Sätze dazu, höchstens 230 Zeichen.
 - Keine Wiederholung vorhandener Fakten, auch nicht anders formuliert. ids beginnen mit `fakt-`.
+
+## Zeitpunkte schreiben
+
+Für das tägliche Zeitspiel: berühmte Menschen und Ereignisse, die man zeitlich einordnet. Vorlage: `inhalte/2026-12-zeitspiel.json`, die Einträge stehen in `times`.
+
+- `id` beginnt mit `zeit-`, `kind` ist `ereignis` oder `person`. `year` ist das Jahr des Ereignisses oder der Geburt, vor Christus negativ. Bei Personen steht in `end` das Todesjahr, bei ungefähren Jahren `"circa": true`.
+- `title` höchstens 60 Zeichen, `hint` ein kurzer Hinweis auf Ort oder Bedeutung. Beide dürfen das Jahr nicht verraten.
+- `text` höchstens 300 Zeichen: das Überraschende daran, nicht das Lexikonwissen.
+- Nur, was man in Gesprächen wirklich braucht. Epochen, Erdteile und Themen mischen, auch Frauen, auch außerhalb Europas.
+- Jahr und Text in der Quelle nachlesen, meist im passenden Wikipedia-Artikel. Ist das Jahr umstritten, lieber etwas anderes nehmen.
 
 ## Prüfen und hochladen
 

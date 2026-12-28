@@ -2,6 +2,7 @@
 import { speichereFakten } from './fakten.js';
 import { pruefeDatei } from './kartenpruefung.js';
 import { liesAlle, speichere } from './speicher.js';
+import { speichereZeitpunkte } from './zeitpunkte.js';
 
 const ORDNER = 'inhalte/';
 
@@ -26,14 +27,16 @@ export async function ladeKartenVonDerSeite() {
   // Steht eine Karte in mehreren Dateien, gewinnt die weiter unten in der Liste.
   await speichere('karten', ergebnisse.flatMap((ergebnis) => ergebnis.karten));
   await speichereFakten(ergebnisse.flatMap((ergebnis) => ergebnis.fakten));
+  await speichereZeitpunkte(ergebnisse.flatMap((ergebnis) => ergebnis.zeitpunkte));
   return ergebnisse.flatMap((ergebnis, i) => ergebnis.fehler.map((text) => `${dateien[i]}: ${text}`));
 }
 
-// Für den Import von Hand. Gibt { karten, fakten, fehler } zurück.
+// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, fehler } zurück.
 export async function uebernimmDatei(daten) {
   const ergebnis = pruefeDatei(daten);
   await speichere('karten', ergebnis.karten);
   await speichereFakten(ergebnis.fakten);
+  await speichereZeitpunkte(ergebnis.zeitpunkte);
   return ergebnis;
 }
 
@@ -41,7 +44,7 @@ async function ladeDatei(name) {
   try {
     return pruefeDatei(await holeJson(name));
   } catch (fehler) {
-    return { karten: [], fakten: [], fehler: fehler instanceof KeineVerbindung ? [] : [fehler.message] };
+    return { karten: [], fakten: [], zeitpunkte: [], fehler: fehler instanceof KeineVerbindung ? [] : [fehler.message] };
   }
 }
 

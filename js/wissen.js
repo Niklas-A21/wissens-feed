@@ -5,10 +5,12 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
 import { baueRueckblick } from './rueckblick.js';
+import { kannSpielen } from './zeitpunkte.js';
+import { baueSpielknopf } from './zeitspiel.js';
 import { alleWiederholungen, dranSeiend, inhaltVon } from './wiederholungen.js';
 
 const bereich = document.querySelector('#bereich-wissen');
-const ANSICHTEN = { gelesen: 'Gelesen', rueckblick: 'Rückblick', fragen: 'Weißt du noch?' };
+const ANSICHTEN = { gelesen: 'Gelesen', rueckblick: 'Rückblick', fragen: 'Spielen' };
 let ansicht = 'gelesen';
 let zuletzt = null;
 
@@ -19,7 +21,7 @@ const buehne = baue('div', { class: 'buehne' });
 
 export function starteWissen() {
   bereich.append(reiter, inhalt);
-  for (const ereignis of ['bereichswechsel', 'sprachwechsel', 'kartenstand', 'leseansichtzu']) document.addEventListener(ereignis, () => zeichne());
+  for (const ereignis of ['bereichswechsel', 'sprachwechsel', 'kartenstand', 'leseansichtzu', 'spielzu']) document.addEventListener(ereignis, () => zeichne());
 }
 
 async function zeichne(thema) {
@@ -33,7 +35,7 @@ async function zeichne(thema) {
   } else if (ansicht === 'rueckblick') {
     inhalt.replaceChildren(...baueRueckblick(karten, (name) => wechsle('gelesen', name)));
   } else {
-    inhalt.replaceChildren(buehne);
+    inhalt.replaceChildren(...[kannSpielen() && baueSpielknopf(), buehne].filter(Boolean));
     zieheFrage(karten);
   }
 }

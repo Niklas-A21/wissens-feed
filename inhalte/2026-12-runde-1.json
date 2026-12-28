@@ -31,35 +31,63 @@
         "blocks": [
           {
             "t": "h",
-            "text": "Das Grundproblem"
+            "text": "Siebzehn offene Tabs"
           },
           {
             "t": "p",
-            "text": "Solange etwas nur möglich ist, kann es nicht schiefgehen. Die Version von dir, die irgendwann Gitarre spielt, ein Buch schreibt oder fließend Spanisch spricht, ist perfekt, weil sie nie auf die Probe gestellt wurde. Sobald du anfängst, triffst du auf die echte Welt: Fehler, Grenzen, Langeweile. Genau deshalb bleibt man gern beim Planen."
+            "text": "Es ist Mitternacht, siebzehn Tabs sind offen. Du liest, wie man eine Firma gründet, hast drei Philosophiebücher bestellt und ein Video zum Italienischlernen gespeichert. Irgendwo auf dem Laptop liegt ein ausgefeilter Plan für ein Leben, das noch nicht angefangen hat. Der Essay kennt diese Nächte aus eigener Erfahrung und hat eine Vermutung: Begabte Leute hält selten die Faulheit fest. Es ist der Genuss. Die Vorstellung, was man alles werden könnte, ist einfach zu schön."
           },
           {
             "t": "h",
-            "text": "Drei Gründe, warum Potenzial verführt"
+            "text": "Warum das Mögliche so glänzt"
           },
           {
-            "t": "ol",
-            "items": [
-              "**Vorfreude ist eine echte Belohnung.** Die Psychologie spricht von antizipatorischem Nutzen: Schon das Ausmalen einer schönen Zukunft fühlt sich gut an. Pläne schmieden, Tutorials schauen oder Ausrüstung vergleichen gibt deshalb das Gefühl, produktiv zu sein, obwohl der eigentliche Schritt fehlt.",
-              "**Was nie getestet wird, kann nicht scheitern.** Wer nicht anfängt, muss nie herausfinden, dass er noch nicht so gut ist, wie er hofft. Verwandt ist das Self-Handicapping: Man strengt sich unbewusst nicht voll an, damit ein Misserfolg an den Umständen liegen kann statt an einem selbst.",
-              "**Wir überschätzen Potenzial allgemein.** Tormala, Jia und Norton zeigten 2012 in Experimenten, dass Menschen jemanden mit Potenzial oft attraktiver finden als jemanden mit gleich guter, schon bewiesener Leistung. Bei uns selbst sind wir besonders großzügig: Uns messen wir an unserer besten Möglichkeit, andere an dem, was sie tatsächlich tun."
-            ]
+            "t": "p",
+            "text": "Denk an ein erstes Date. Du kennst diesen Menschen seit drei Stunden, und auf dem Heimweg malst du dir schon gemeinsame Urlaube aus. Das geht nur, weil du noch fast nichts über ihn weißt. Mit einem leeren Blatt ist es genauso: Es könnte das Beste werden, was du je geschrieben hast. Mit dem ersten Satz wird es ein bestimmter Text, und vielleicht kein besonders guter."
+          },
+          {
+            "t": "p",
+            "text": "Das lässt sich sogar messen. Tormala, Jia und Norton zeigten 2012 in acht Experimenten, dass wir Menschen mit Potenzial oft reizvoller finden als solche, die das Gleiche schon geschafft haben. In einem Versuch sollten Studierende das Gehalt eines Basketballprofis festlegen. Ein Neuling mit vorhergesagten Zahlen bekam fast eine Million Dollar mehr als ein Spieler, der genau diese Zahlen bereits erreicht hatte. Fragte man dagegen, wessen Lebenslauf objektiv stärker ist, gewann meist die bewiesene Leistung."
+          },
+          {
+            "t": "h",
+            "text": "Die Person, die es nicht gibt"
+          },
+          {
+            "t": "p",
+            "text": "Bei uns selbst sind wir besonders großzügig. Behauptet jemand, großartig zu schreiben, willst du etwas von ihm lesen. Von dir selbst verlangst du diesen Beweis selten. Auch das ist untersucht: Uns beurteilen wir gern nach dem, was wir im besten Fall könnten, andere nach dem, was sie tatsächlich tun."
+          },
+          {
+            "t": "p",
+            "text": "So lebt man mit einer Person zusammen, die nur in der Vorstellung existiert: dem Ich, das längst ein Buch geschrieben hat. Wer wirklich anfängt, setzt dieses Ich aufs Spiel. Deshalb muss man vorher immer noch etwas lesen, noch etwas lernen, sich noch etwas besser vorbereiten. Verwandt damit ist das Self-Handicapping: Wer für eine Prüfung kaum lernt und schlecht abschneidet, darf weiter glauben, dass er es mit mehr Einsatz geschafft hätte."
           },
           {
             "t": "easy",
-            "text": "Die Vorstellung „Ich könnte richtig gut Gitarre spielen“ ist angenehm. Die ersten drei Wochen mit wunden Fingern und schiefen Akkorden sind es nicht. Das Gehirn wählt lieber die angenehme Version und nennt das „Ich fange bald an“."
+            "text": "Die Vorstellung „Ich könnte richtig gut Gitarre spielen“ ist angenehm. Die ersten drei Wochen mit wunden Fingern und schiefen Akkorden sind es nicht. Also nimmt man lieber die angenehme Version und nennt sie „Ich fange bald an“."
           },
           {
             "t": "h",
-            "text": "Was Philosophen dazu sagen"
+            "text": "Vorfreude, die sich im Kreis dreht"
           },
           {
             "t": "p",
-            "text": "Aristoteles unterschied zwischen Möglichkeit und Wirklichkeit: Ein Samen ist der Möglichkeit nach ein Baum, aber erst das Wachsen macht ihn zu einem. Kierkegaard beschrieb, dass ein Mensch, der sich alles offenhält und nie wählt, niemand Bestimmtes wird. Jede echte Entscheidung schließt andere Türen, und das ist unangenehm. Die Angst davor nannte er den „Schwindel der Freiheit“."
+            "text": "Dass Träumen guttut, ist kein Irrtum. Die Psychologie spricht von antizipatorischem Nutzen: Die Freude auf den Urlaub ist schon am Dienstag im Büro echt. Das Gehirn baut dafür aus Bruchstücken der Erinnerung eine Szene, die es nie gab, und bewertet, wie schön sie wäre."
+          },
+          {
+            "t": "p",
+            "text": "Zur Falle wird das erst als Kreislauf. Du malst dir die Zukunft aus und fühlst dich gut. Du planst weiter und fühlst dich fleißig. Den riskanten Teil lässt du aus. Also passiert nichts, was den Traum stören könnte, und es geht von vorn los. Der Traum wird mit jeder Runde genauer, das Leben bleibt, wie es war."
+          },
+          {
+            "t": "h",
+            "text": "Ein Philosoph am Abgrund"
+          },
+          {
+            "t": "p",
+            "text": "Søren Kierkegaard beschrieb dieses Kreisen schon 1849. Wer sich nur noch im Möglichen aufhält, für den wird immer mehr denkbar, weil nichts davon wirklich wird, und am Ende verliert er sich selbst. Die Angst vor dem Wählen nannte er den „Schwindel der Freiheit“: An der Kante fürchtet man nicht nur den Sturz, sondern auch, dass einen nichts vom Schritt nach vorn abhält."
+          },
+          {
+            "t": "p",
+            "text": "Wer sich festlegt, verabschiedet sich von anderen Leben. Das tut weh. Dafür tauchen Möglichkeiten auf, die vorher nicht einmal vorstellbar waren: Menschen, Gespräche, Projekte, die es ohne den Anfang nie gegeben hätte."
           },
           {
             "t": "h",
@@ -68,9 +96,9 @@
           {
             "t": "ul",
             "items": [
-              "**Den Weg vorstellen, nicht das Ziel.** Nicht die Bühne, sondern das tägliche Üben. Das bereitet besser auf das Handeln vor.",
-              "**Mentales Kontrastieren (WOOP).** Die Psychologin Gabriele Oettingen empfiehlt vier Schritte: Wunsch, bestes Ergebnis, das innere Hindernis, dann ein Plan. Etwa: „Wenn ich nach der Uni heimkomme, übe ich 15 Minuten, bevor ich zum Handy greife.“ Solche Wenn-dann-Pläne erhöhen nachweislich, dass man etwas wirklich tut.",
-              "**Anfangen, um herauszufinden.** Manche Möglichkeiten entstehen erst beim Machen. Was dir liegt und was dir Spaß macht, merkst du nicht beim Planen, sondern beim Tun."
+              "**Den Weg ausmalen statt das Ziel.** Vor einer Prüfung stellten sich manche Studierende die gute Note vor, andere das Lernen selbst. Die zweite Gruppe plante besser, war ruhiger, lernte mehr und schnitt besser ab.",
+              "**Mentales Kontrastieren.** Erst das Ziel vorstellen, dann ehrlich das Hindernis im eigenen Leben benennen und einen Wenn-dann-Plan machen: „Wenn ich nach Hause komme, spiele ich eine Viertelstunde, bevor ich zum Handy greife.“",
+              "**Schlecht anfangen dürfen.** Wer drei Jahre lang mittelmäßige Bücher schreibt, ist einem guten viel näher als jemand, der drei Jahre lang von einem träumt."
             ]
           },
           {
@@ -80,6 +108,7 @@
           }
         ]
       },
+      "tell": "In einem Experiment sollten Leute das Gehalt eines Basketballprofis festlegen. Für einen Neuling, der gute Werte nur haben könnte, boten sie fast eine Million Dollar mehr als für einen, der genau diese Werte schon erreicht hatte. Wir zahlen für das Vielleicht mehr als für den Beweis.",
       "terms": [
         {
           "term": "Antizipatorischer Nutzen",
@@ -96,8 +125,7 @@
         },
         {
           "term": "Wenn-dann-Plan",
-          "text": "Ein Vorsatz mit festem Auslöser: „Wenn ich den Kaffee aufsetze, dann lese ich eine Seite.“ Man muss im entscheidenden Moment nicht mehr überlegen.",
-          "wort": "Wenn-dann-Pläne"
+          "text": "Ein Vorsatz mit festem Auslöser: „Wenn ich den Kaffee aufsetze, dann lese ich eine Seite.“ Man muss im entscheidenden Moment nicht mehr überlegen."
         }
       ],
       "quiz": [
@@ -148,35 +176,63 @@
           "blocks": [
             {
               "t": "h",
-              "text": "The basic problem"
+              "text": "Seventeen open tabs"
             },
             {
               "t": "p",
-              "text": "As long as something is only possible, it cannot go wrong. The version of you that will one day play guitar, write a book or speak fluent Spanish is perfect because it has never been tested. Once you start, you meet the real world: mistakes, limits, boredom. That is exactly why it is so tempting to keep planning."
+              "text": "It is midnight and seventeen tabs are open. You are reading about how to start a company, you have ordered three philosophy books and saved a video on learning Italian. Somewhere on the laptop sits an elaborate plan for a life that has not started yet. The essay knows these nights from experience and has a hunch: it is rarely laziness that keeps talented people stuck. It is pleasure. Imagining everything you could become is simply too enjoyable."
             },
             {
               "t": "h",
-              "text": "Three reasons potential is so seductive"
+              "text": "Why the possible shines"
             },
             {
-              "t": "ol",
-              "items": [
-                "**Anticipation is a real reward.** Psychologists speak of anticipatory utility: just picturing a good future feels good. Making plans, watching tutorials or comparing gear therefore feels productive, even though the actual step is missing.",
-                "**What is never tested cannot fail.** If you never begin, you never have to find out that you are not yet as good as you hope. A related idea is self-handicapping: unconsciously holding back effort so that failure can be blamed on circumstances rather than on yourself.",
-                "**We overrate potential in general.** In experiments published in 2012, Tormala, Jia and Norton showed that people often find someone with potential more appealing than someone with equally good, already proven achievements. We are especially generous with ourselves: we judge ourselves by our best possibility and others by what they actually do."
-              ]
+              "t": "p",
+              "text": "Think of a first date. You have known this person for three hours, and on the way home you are already picturing holidays together. That only works because you still know next to nothing about them. A blank page is the same: it could become the best thing you have ever written. With the first sentence it turns into one particular text, and perhaps not a very good one."
+            },
+            {
+              "t": "p",
+              "text": "You can even measure this. In eight experiments published in 2012, Tormala, Jia and Norton showed that we often find people with potential more appealing than people who have already done the same thing. In one of them, students had to set the salary of a basketball professional. A newcomer with predicted figures was offered almost a million dollars more than a player who had already achieved exactly those figures. Asked whose CV was objectively stronger, though, most people chose the proven achievement."
+            },
+            {
+              "t": "h",
+              "text": "The person who does not exist"
+            },
+            {
+              "t": "p",
+              "text": "We are especially generous with ourselves. If someone claims to be a brilliant writer, you want to read something of theirs. You rarely demand that proof from yourself. This has been studied too: we like to judge ourselves by what we could do at our best, and others by what they actually do."
+            },
+            {
+              "t": "p",
+              "text": "So we end up living with someone who exists only in the imagination: the self who finished that book long ago. Actually starting puts this self at risk. That is why there is always one more thing to read, one more skill to learn, a little more preparing to do. A close relative is self-handicapping: if you barely study for an exam and do badly, you can go on believing that you would have managed with more effort."
             },
             {
               "t": "easy",
-              "text": "The thought “I could be really good at guitar” is pleasant. The first three weeks of sore fingers and crooked chords are not. The brain prefers the pleasant version and calls it “I’ll start soon”."
+              "text": "The thought “I could be really good at guitar” is pleasant. The first three weeks of sore fingers and crooked chords are not. So you take the pleasant version and call it “I’ll start soon”."
             },
             {
               "t": "h",
-              "text": "What philosophers say"
+              "text": "Anticipation that goes in circles"
             },
             {
               "t": "p",
-              "text": "Aristotle distinguished between potentiality and actuality: a seed is potentially a tree, but only growing makes it one. Kierkegaard described how a person who keeps every option open and never chooses becomes no one in particular. Every real decision closes other doors, and that is uncomfortable. He called the anxiety behind it the “dizziness of freedom”."
+              "text": "That daydreaming feels good is no illusion. Psychologists speak of anticipatory utility: the joy of looking forward to a holiday is already real on a Tuesday at the office. The brain takes fragments of memory, builds a scene that never happened and judges how lovely it would be."
+            },
+            {
+              "t": "p",
+              "text": "It only becomes a trap when it turns into a loop. You picture the future and feel good. You keep planning and feel productive. You leave out the risky part. So nothing happens that could disturb the dream, and it starts all over again. With each lap the dream gets more detailed while life stays as it was."
+            },
+            {
+              "t": "h",
+              "text": "A philosopher at the edge"
+            },
+            {
+              "t": "p",
+              "text": "Søren Kierkegaard described this circling back in 1849. For someone who lives only in possibility, more and more seems conceivable because none of it becomes real, and in the end they lose themselves. He called the fear of choosing the “dizziness of freedom”: at the edge you are not only afraid of falling but also of the fact that nothing stops you from stepping forward."
+            },
+            {
+              "t": "p",
+              "text": "To commit is to say goodbye to other lives. That hurts. In return, possibilities turn up that you could not even have imagined before: people, conversations and projects that would never have existed without a beginning."
             },
             {
               "t": "h",
@@ -185,9 +241,9 @@
             {
               "t": "ul",
               "items": [
-                "**Picture the path, not the goal.** Not the stage, but the daily practice. That prepares you better for acting.",
-                "**Mental contrasting (WOOP).** Psychologist Gabriele Oettingen recommends four steps: wish, outcome, inner obstacle, plan. For example: “When I get home from university, I’ll practise for 15 minutes before I reach for my phone.” If-then plans like this have been shown to make follow-through more likely.",
-                "**Start in order to find out.** Some possibilities only appear while doing. You discover what suits you and what you enjoy by trying, not by planning."
+                "**Picture the path, not the goal.** Before an exam, some students imagined the good grade and others imagined the studying itself. The second group planned better, felt calmer, studied more and scored higher.",
+                "**Mental contrasting.** First picture the goal, then honestly name the obstacle in your own life and make an if-then plan: “When I get home, I’ll play for a quarter of an hour before I reach for my phone.”",
+                "**Permission to start badly.** Someone who writes mediocre books for three years is far closer to a good one than someone who spends three years dreaming of it."
               ]
             },
             {
@@ -197,6 +253,7 @@
             }
           ]
         },
+        "tell": "In one experiment people had to set a basketball player’s salary. They offered almost a million dollars more to a newcomer who might reach certain figures than to a player who had already reached exactly those figures. We pay more for the maybe than for the proof.",
         "terms": [
           {
             "term": "Anticipatory utility",
@@ -212,7 +269,8 @@
           },
           {
             "term": "If-then plan",
-            "text": "A resolution with a fixed trigger: “If I put the coffee on, then I’ll read a page.” You no longer have to decide in the moment."
+            "text": "A resolution with a fixed trigger: “If I put the coffee on, then I’ll read a page.” You no longer have to decide in the moment.",
+            "wort": "if-then plan"
           }
         ],
         "quiz": [
@@ -272,60 +330,83 @@
       ],
       "blurb": "Du weißt die Antwort, aber beim Sprechen kommt sie wackelig raus? Der Text argumentiert, dass das selten an fehlender Intelligenz liegt, sondern daran, wie schnell man die passenden Wörter abrufen kann. Und dass sich genau das trainieren lässt. Mit vielen Studien, Vorher-nachher-Sätzen und konkreten Übungen.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Passiver und aktiver Wortschatz"
+            "text": "Der Satz, der unter der Dusche kommt"
           },
           {
             "t": "p",
-            "text": "Jeder Mensch hat zwei Wortschätze: einen passiven mit allen Wörtern, die er versteht, und einen aktiven mit denen, die er selbst benutzt. Der passive ist um ein Vielfaches größer. Lesen füllt vor allem den passiven. In den aktiven kommt ein Wort erst, wenn du es selbst abrufst und verwendest. Deshalb kann man belesen sein und trotzdem beim Sprechen nach Worten suchen."
+            "text": "Abendessen mit Freunden. Jemand fragt, ob Banken wirklich Geld aus dem Nichts erschaffen, und alle schauen dich an. Du weißt es eigentlich. Heraus kommt: „Also, die machen das irgendwie, wenn sie es verleihen? So ein Zahlending?“ Gegenüber legt jemand die Gabel weg und sagt: Wenn die Bank dir einen Kredit gibt, tippt sie die Zahl einfach auf dein Konto, und so entsteht das Guthaben. Zwei Sätze, und alle haben es verstanden."
+          },
+          {
+            "t": "p",
+            "text": "Der Unterschied liegt nicht im Wissen. Er liegt auf dem kurzen Weg vom Kopf zum Mund. Der Essay weiß, wovon er spricht: Wer ihn geschrieben hat, hat als Teenager zwei Jahre lang gestottert."
           },
           {
             "t": "h",
-            "text": "Warum Abrufen so gut wirkt"
+            "text": "Ein volles Lager mit verschlossener Tür"
           },
           {
             "t": "p",
-            "text": "Zwei gut belegte Effekte aus der Lernforschung stecken dahinter:"
-          },
-          {
-            "t": "ul",
-            "items": [
-              "**Retrieval Practice:** Roediger und Karpicke zeigten 2006, dass Stoff, den man aktiv aus dem Gedächtnis holt, langfristig besser hängen bleibt als Stoff, den man nochmal liest.",
-              "**Generation Effect:** Was man selbst erzeugt, etwa ein Wort erraten oder einen eigenen Satz bilden, merkt man sich besser als Vorgegebenes (Slamecka und Graf, 1978)."
-            ]
+            "text": "Du hast zwei Wortschätze. Der passive umfasst alles, was du verstehst, der aktive das, was du selbst sagst. Der passive ist riesig: Mit zwanzig kennen Menschen mit englischer Muttersprache im Schnitt rund 42.000 Wörter. Für den Alltag reichen ein paar Tausend, und die erledigen fast das ganze Reden. Der Rest liegt im Lager."
           },
           {
             "t": "p",
-            "text": "Das gilt für Wörter genauso wie für Uni-Stoff."
+            "text": "Lesen füllt vor allem das Lager. Batia Laufer verfolgte 1998, was ein Schuljahr Englischunterricht mit dem Wortschatz von Jugendlichen macht. Sie erkannten viel mehr Wörter als vorher. In ihren eigenen Texten benutzten sie trotzdem kaum neue. So kann man „ambivalent“ hundertmal gelesen haben und auf die Frage nach dem Jobangebot doch nur sagen: „Weiß nicht, irgendwie gemischt.“"
           },
           {
             "t": "h",
-            "text": "Füllwörter als Warnsignal"
+            "text": "Wozu ein Wort gut ist"
           },
           {
             "t": "p",
-            "text": "Wörter wie „irgendwie“, „halt“ oder „so Sachen“ markieren oft eine Lücke: Das treffende Wort, Beispiel oder die genaue Ursache fehlt gerade. Ganz verteufeln muss man sie aber nicht. Ein „äh“ zeigt Zuhörern zum Beispiel eine kurze Denkpause an. Das Ziel ist nicht null Füllwörter, sondern weniger Unschärfe."
+            "text": "Ein genaues Wort ist wie ein Griff, an dem man einen Gedanken tragen kann. Forschende besuchten 2008 die Pirahã am Amazonas, deren Sprache keine genauen Zahlwörter hat. Solange eine Reihe Garnspulen vor ihnen lag, legten sie mühelos gleich viele Luftballons daneben. Wurden die Spulen verdeckt, stimmte es nur noch ungefähr. Ohne Wort für die Menge ließ sie sich schwer festhalten."
           },
           {
             "t": "easy",
-            "text": "Vorher: „Das ist halt irgendwie so ein Ding mit dem Gehirn und Lernen.“ Nachher: „Wer Wissen abruft, statt es nochmal zu lesen, behält es länger.“ Der zweite Satz ist kürzer, konkreter und passt in einen Atemzug."
+            "text": "„Das ist halt so ein Ding mit dem Projekt“ ist Nebel. „Das Projekt hängt zwei Wochen, weil uns eine Zusage fehlt“ ist ein Satz, auf den jemand antworten kann. Er ist nicht klüger. Er hat nur Griffe."
+          },
+          {
+            "t": "p",
+            "text": "Füllwörter verraten, wo gerade ein Griff fehlt. Schlimm sind sie nicht. Ein „äh“ sagt den anderen bloß, dass gleich etwas kommt. Teurer ist das schwammige Wort danach, denn das kostet den Sinn."
           },
           {
             "t": "h",
-            "text": "Übungen"
+            "text": "Wie ein Wort in den Mund kommt"
+          },
+          {
+            "t": "p",
+            "text": "Drei Wege sind gut untersucht. Alle fühlen sich mühsamer an als Lesen, und gerade die Mühe wirkt."
           },
           {
             "t": "ol",
             "items": [
-              "**Erst abrufen, dann nachschauen:** Bevor du ein Wort nachschlägst, rate die Bedeutung.",
-              "**Neues Wort sofort benutzen:** in einem Satz über deinen eigenen Tag.",
-              "**Ein-Atemzug-Test:** Kannst du einen Gedanken in einem Atemzug sagen? Wenn nicht, ist er noch nicht ganz klar.",
-              "**Franklin-Methode:** Benjamin Franklin zerlegte gute Texte in Stichpunkte, schrieb sie später daraus neu und verglich mit dem Original.",
-              "**Gefühle genau benennen:** statt „gestresst“ lieber „überfordert“, „nervös“ oder „enttäuscht“. Forschung zum sogenannten Affect Labeling deutet darauf hin, dass genaues Benennen beruhigt."
+              "**Retrieval Practice, also erst abrufen, dann nachsehen.** Roediger und Karpicke ließen 2006 Texte lernen. Nach fünf Minuten lagen die vorn, die noch einmal gelesen hatten. Nach einer Woche wussten sie noch 40 Prozent, die anderen, die aus dem Kopf aufgeschrieben hatten, 61.",
+              "**Generation Effect, also raten vor dem Nachschlagen.** Was du selbst hervorbringst, bleibt besser hängen als das, was man dir vorsetzt. Such erst eigene Wörter für „wütend“, bevor du ins Wörterbuch schaust.",
+              "**Einen Satz über den eigenen Tag bilden.** Ein Wort, das du einmal selbst gebraucht hast, gehört eher dir als eines, das du nur in fremden Sätzen triffst."
             ]
+          },
+          {
+            "t": "h",
+            "text": "Franklins Trick"
+          },
+          {
+            "t": "p",
+            "text": "Benjamin Franklin ging mit zehn von der Schule ab. Als Lehrling in einer Druckerei wollte er besser schreiben, also nahm er sich gelungene Aufsätze vor, notierte zu jedem Satz nur einen Hinweis, legte alles weg und baute den Text Tage später aus dem Kopf nach. Dann verglich er. Manchmal machte er sogar Gedichte daraus, weil der Reim ihn zwang, nach anderen Wörtern zu suchen."
+          },
+          {
+            "t": "h",
+            "text": "Klar, nicht kompliziert"
+          },
+          {
+            "t": "p",
+            "text": "Genau heißt nicht geschwollen. Daniel Oppenheimer zeigte 2006 in fünf Experimenten, dass unnötig lange Wörter ihre Verfasser weniger intelligent wirken lassen. Für die Arbeit gab es einen Ig-Nobelpreis. Eine Zahl schlägt fast immer ein Adjektiv: „40 Leute nutzen es jede Woche“ bleibt hängen, „sehr beliebt“ nicht."
+          },
+          {
+            "t": "p",
+            "text": "Auch Gefühle werden mit genauen Wörtern handlicher. Menschen mit Spinnenangst, die ihre Furcht vor einer lebenden Vogelspinne in Worte fassten, schwitzten eine Woche später weniger als andere. Dieses Affect Labeling macht die Angst nicht weg, der Körper wird aber etwas ruhiger."
           },
           {
             "t": "check",
@@ -334,6 +415,7 @@
           }
         ]
       },
+      "tell": "Unnötig komplizierte Wörter lassen einen dümmer wirken, nicht klüger. Der Forscher, der das nachwies, gab seiner Arbeit absichtlich einen völlig geschwollenen Titel und bekam dafür einen Ig-Nobelpreis.",
       "terms": [
         {
           "term": "Aktiver und passiver Wortschatz",
@@ -397,60 +479,83 @@
         ],
         "blurb": "You know the answer, but it comes out shaky when you speak? The piece argues that this is rarely about a lack of intelligence and more about how quickly you can retrieve the right words. And that this is exactly what you can train. With many studies, before-and-after sentences and concrete exercises.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
             {
               "t": "h",
-              "text": "Passive and active vocabulary"
+              "text": "The sentence that arrives in the shower"
             },
             {
               "t": "p",
-              "text": "Everyone has two vocabularies: a passive one with all the words they understand, and an active one with the words they use themselves. The passive one is many times larger. Reading mostly fills the passive one. A word only enters the active one when you retrieve it and use it yourself. That is why you can be well read and still search for words when speaking."
+              "text": "Dinner with friends. Someone asks whether banks really create money out of nothing, and everyone looks at you. You do actually know. What comes out is: “Well, they sort of make it when they lend it? It’s a numbers thing?” Across the table someone puts down their fork and says: when the bank gives you a loan, it simply types the number into your account, and that creates the deposit. Two sentences, and everyone has got it."
+            },
+            {
+              "t": "p",
+              "text": "The difference is not knowledge. It lies on the short road from head to mouth. The essay knows what it is talking about: the person who wrote it stuttered for two years as a teenager."
             },
             {
               "t": "h",
-              "text": "Why retrieval works so well"
+              "text": "A full warehouse with a locked door"
             },
             {
               "t": "p",
-              "text": "Two well-supported effects from learning research are behind this:"
-            },
-            {
-              "t": "ul",
-              "items": [
-                "**Retrieval practice:** In 2006, Roediger and Karpicke showed that material you actively pull from memory sticks better in the long run than material you simply reread.",
-                "**Generation effect:** Things you produce yourself, such as guessing a word or forming your own sentence, are remembered better than things you are given (Slamecka and Graf, 1978)."
-              ]
+              "text": "You have two vocabularies. The passive one holds everything you understand, the active one what you say yourself. The passive one is huge: at twenty, native speakers of American English know around 42,000 words on average. A few thousand are enough for daily life, and they do almost all the talking. The rest sits in the warehouse."
             },
             {
               "t": "p",
-              "text": "This applies to words just as it does to university material."
+              "text": "Reading mostly fills the warehouse. In 1998 Batia Laufer tracked what a school year of English lessons did to teenagers’ vocabulary. They recognised many more words than before. In their own writing they still hardly used any new ones. That is how you can have read “ambivalent” a hundred times and still answer a question about a job offer with: “Dunno, kind of mixed.”"
             },
             {
               "t": "h",
-              "text": "Filler words as a warning sign"
+              "text": "What a word is good for"
             },
             {
               "t": "p",
-              "text": "Words like “somehow”, “like” or “stuff” often mark a gap: the right word, example or exact cause is missing at that moment. There is no need to demonise them, though. An “uh”, for instance, signals a short pause for thought to listeners. The goal is not zero filler words but less blur."
+              "text": "A precise word is like a handle for carrying a thought. In 2008 researchers worked with the Pirahã in the Amazon, whose language has no exact number words. As long as a row of spools lay in front of them, they easily matched it with the same number of balloons. Once the spools were hidden, the result was only roughly right. Without a word for the amount, it was hard to hold on to."
             },
             {
               "t": "easy",
-              "text": "Before: “It’s like, somehow this thing with the brain and learning.” After: “If you retrieve knowledge instead of rereading it, you keep it longer.” The second sentence is more concrete and fits into one breath."
+              "text": "“It’s just this thing with the project” is fog. “The project is two weeks late because we’re missing one approval” is a sentence someone can answer. It is no cleverer. It just has handles."
+            },
+            {
+              "t": "p",
+              "text": "Filler words give away where a handle is missing. They are not a disaster. An “uh” merely tells others that something is on its way. The vague word that follows is more expensive, because it costs you the meaning."
             },
             {
               "t": "h",
-              "text": "Exercises"
+              "text": "How a word gets into your mouth"
+            },
+            {
+              "t": "p",
+              "text": "Three routes have been well studied. All of them feel harder than reading, and it is the effort that works."
             },
             {
               "t": "ol",
               "items": [
-                "**Retrieve first, then look it up:** Before you look up a word, guess its meaning.",
-                "**Use a new word right away:** in a sentence about your own day.",
-                "**One-breath test:** Can you say a thought in one breath? If not, it is not quite clear yet.",
-                "**Franklin’s method:** Benjamin Franklin broke good texts down into notes, later rewrote them from those notes and compared the result with the original.",
-                "**Name feelings precisely:** instead of “stressed”, try “overwhelmed”, “nervous” or “disappointed”. Research on affect labeling suggests that precise naming has a calming effect."
+                "**Retrieval practice, or recall first and check later.** In 2006 Roediger and Karpicke had people learn texts. After five minutes, those who had reread were ahead. After a week they still knew 40 per cent, while those who had written the text down from memory knew 61.",
+                "**The generation effect, or guess before you look it up.** What you produce yourself sticks better than what is served to you. Look for your own words for “angry” before you open the thesaurus.",
+                "**Make a sentence about your own day.** A word you have used once yourself is more likely to be yours than one you only meet in other people’s sentences."
               ]
+            },
+            {
+              "t": "h",
+              "text": "Franklin’s trick"
+            },
+            {
+              "t": "p",
+              "text": "Benjamin Franklin left school at ten. As an apprentice in a print shop he wanted to write better, so he took well-made essays, noted just a hint for each sentence, put everything away and rebuilt the text from memory days later. Then he compared. Sometimes he even turned the essays into verse, because rhyme forced him to search for other words."
+            },
+            {
+              "t": "h",
+              "text": "Clear, not complicated"
+            },
+            {
+              "t": "p",
+              "text": "Precise does not mean pompous. In five experiments published in 2006, Daniel Oppenheimer showed that needlessly long words make their authors seem less intelligent. The paper won an Ig Nobel Prize. A number almost always beats an adjective: “40 people use it every week” sticks, “very popular” does not."
+            },
+            {
+              "t": "p",
+              "text": "Feelings, too, become easier to handle with precise words. People afraid of spiders who put their fear of a live tarantula into words sweated less a week later than others did. This affect labeling does not make the fear disappear, but the body calms down a little."
             },
             {
               "t": "check",
@@ -459,6 +564,7 @@
             }
           ]
         },
+        "tell": "Needlessly complicated words make you look less clever, not more. The researcher who showed this gave his paper a deliberately pompous title and won an Ig Nobel Prize for it.",
         "terms": [
           {
             "term": "Active and passive vocabulary",
@@ -535,23 +641,27 @@
       ],
       "blurb": "Ein bewusst zugespitzter Essay aus marxistischer Sicht. Er argumentiert, dass passives Konsumieren kein Charakterfehler einzelner ist, sondern von einem profitorientierten System gefördert wird: über Plattformen, Medien und den Glauben, dass Technik alles löst. Anregend, aber einseitig und mit einigen unbelegten Zahlen.",
       "explanation": {
-        "minutes": 5,
+        "minutes": 3,
         "blocks": [
           {
             "t": "h",
-            "text": "Die Kernthese"
+            "text": "Eine unbequeme Umkehrung"
           },
           {
             "t": "p",
-            "text": "Der Essay dreht die übliche Kritik um: Nicht wir sind faul geworden, sondern das System belohnt Nicht-Denken. Das zeigt er an drei Bereichen: Konsum und Unterhaltung, Politik und Medien, Technik und KI."
+            "text": "Wer abends zwei Stunden durch Videos wischt, hält sich hinterher gern für willensschwach. Dieser Essay dreht das um. Nicht wir seien faul geworden, sagt er, sondern wir lebten in einer Ordnung, die am Nichtdenken verdient. Geschrieben ist er aus marxistischer Sicht, wütend und bewusst einseitig. Man muss ihm nicht zustimmen, um etwas mitzunehmen. Seine Argumente stehen hier zusammen mit dem, was man dagegenhalten kann."
           },
           {
             "t": "h",
-            "text": "Aufmerksamkeit als Ware"
+            "text": "Von der Fabrik zum Feed"
           },
           {
             "t": "p",
-            "text": "Dieser Teil steht auf festem Boden. Viele Plattformen verdienen ihr Geld mit Werbung, also letztlich mit deiner Zeit und Aufmerksamkeit. Die Idee einer Aufmerksamkeitsökonomie geht auf den Ökonomen Herbert Simon zurück: Wo es sehr viel Information gibt, wird Aufmerksamkeit knapp und damit wertvoll. Feeds, die auf möglichst lange Verweildauer optimiert sind, folgen direkt aus diesem Geschäftsmodell."
+            "text": "Die Erzählung beginnt mit der Industrialisierung. Fabriken brauchten Menschen, die eintönige Arbeit ertragen und keine großen Fragen stellen. Im 20. Jahrhundert kamen Werbung und Massenmedien dazu. Nun ging es dem Essay zufolge nicht mehr nur darum, wie Menschen arbeiten, sondern auch darum, was sie sich nach Feierabend wünschen. Freizeit fühlt sich dann frei an, ist aber längst Teil des Geschäfts."
+          },
+          {
+            "t": "p",
+            "text": "Am festesten steht dieser Teil dort, wo es um Plattformen geht. Viele verdienen ihr Geld mit Werbung und damit an deiner Zeit. Den Gedanken hinter dieser Aufmerksamkeitsökonomie formulierte schon der Ökonom Herbert Simon: Wo Information im Überfluss da ist, wird Aufmerksamkeit knapp und wertvoll. Was dabei verloren geht, sind laut Essay ausgerechnet die Zustände, in denen man nachdenkt: Stille, Langsamkeit, Langeweile. Auf dem Klo läuft ein Clip, im Bus ein Video, im Wartezimmer der Fernseher."
           },
           {
             "t": "h",
@@ -559,35 +669,55 @@
           },
           {
             "t": "p",
-            "text": "Der Gedanke ist älter als der Essay. Der Medienkritiker Neil Postman schrieb 1985 in „Wir amüsieren uns zu Tode“, dass die größere Gefahr nicht Überwachung und Unterdrückung sei wie bei Orwell, sondern Ablenkung durch Unterhaltung wie in Huxleys „Schöne neue Welt“. Der Essay führt diese Linie bis zu Streaming und TikTok weiter."
+            "text": "Zwei berühmte Romane malen eine unfreie Zukunft. Bei George Orwell überwacht und unterdrückt der Staat die Menschen. Bei Aldous Huxley muss er das gar nicht, weil alle mit Vergnügen beschäftigt sind. Der Essay ist sicher, dass Huxley recht behalten hat. Neu ist das nicht: Der Medienkritiker Neil Postman warnte schon 1985 in „Wir amüsieren uns zu Tode“ genau davor, damals mit Blick auf das Fernsehen."
           },
           {
             "t": "h",
-            "text": "Politik als Spektakel"
+            "text": "Politik als Karussell"
           },
           {
             "t": "p",
-            "text": "Hier wird es vor allem Meinung. Die Position des Essays: Politik und Medien setzen auf Empörung und schnelle Meinungen, und selbst betonte Neutralität („beide Seiten sind extrem“) sei eine Form, nicht nachzudenken. Kritiker würden einwenden, dass Ausgewogenheit oft gerade das Ergebnis von Nachdenken ist und dass sich nicht jeder politische Konflikt auf ein Klassenschema zurückführen lässt."
+            "text": "Am schärfsten wird der Text bei Politik und Nachrichten. Medien reichten Woche für Woche neue Aufreger herum, die auf Gruppen mit wenig Macht zielten. Nach einem langen Arbeitstag sei es leichter, sich über einen Sündenbock zu ärgern, als nach Ursachen zu fragen. Jedes Ereignis stehe dann für sich, und niemand verbinde die Punkte."
+          },
+          {
+            "t": "p",
+            "text": "Auch wer sich betont in die Mitte stellt, bekommt etwas ab: „Beide Seiten sind extrem“ sei oft keine Haltung, sondern ein Weg, sich das Nachlesen zu sparen. Hier ist der Essay vor allem Meinung. Einwenden lässt sich, dass Abwägen oft gerade das Ergebnis von Nachdenken ist und dass sich nicht jeder Konflikt aus dem Kapitalismus erklären lässt."
           },
           {
             "t": "h",
-            "text": "Denken auslagern"
+            "text": "Wenn die Maschine formuliert"
           },
           {
             "t": "p",
-            "text": "Die Forschung spricht von Cognitive Offloading: Wir lagern Gedächtnis und Denkarbeit an Werkzeuge aus, an Notizen, Navi, Suchmaschine oder KI. Das ist oft sinnvoll, kann aber dazu führen, dass wir selbst weniger behalten. Der Essay verweist auf eine MIT-Studie, in der Personen, die Aufsätze mit ChatGPT schrieben, im EEG schwächere Vernetzung im Gehirn zeigten. Wichtig dazu: Die Studie war klein (54 Teilnehmende), erschien zunächst als Preprint, und Fachleute warnen davor, zu viel hineinzulesen."
+            "text": "Als Endpunkt sieht der Text die künstliche Intelligenz. Sein stärkster Gedanke dazu: Schreiben ist nicht nur das Aufschreiben fertiger Gedanken, sondern der Ort, an dem sie entstehen. Wer den Aufsatz erzeugen lässt, überspringt also nicht die Tipparbeit, sondern das Denken."
+          },
+          {
+            "t": "p",
+            "text": "In der Forschung heißt dieses Auslagern Cognitive Offloading. Der Essay stützt sich auf eine Studie des MIT, in der Menschen, die mit ChatGPT schrieben, eine schwächere Vernetzung im Gehirn zeigten und sich schlechter erinnerten. Die Untersuchung war allerdings klein, mit 54 Teilnehmenden, und erschien zunächst als Vorabfassung. Fachleute warnen davor, zu viel hineinzulesen."
+          },
+          {
+            "t": "p",
+            "text": "Gegen Technik an sich ist der Text übrigens nicht. Er nennt KI sogar ein Wunderwerk. Ihn stört der Tech-Solutionismus: Armut wird zum Datenproblem, die Klimakrise zur Ingenieursaufgabe, und über Macht redet keiner mehr."
           },
           {
             "t": "easy",
-            "text": "Wer immer mit Navi fährt, kommt zuverlässig an, kennt sich in der eigenen Stadt aber oft schlechter aus. Werkzeuge nehmen uns Arbeit ab, und manchmal genau die, durch die wir etwas gelernt hätten."
+            "text": "Wer immer mit Navi fährt, kommt zuverlässig an, kennt sich in der eigenen Stadt aber oft schlechter aus. Werkzeuge nehmen uns Arbeit ab, und manchmal genau die, bei der wir etwas gelernt hätten."
           },
           {
             "t": "h",
-            "text": "Die Gegenposition"
+            "text": "Was dagegen spricht"
           },
           {
             "t": "p",
-            "text": "Die Kommunikationswissenschaft kennt eine wichtige Gegenstimme: Der Uses-and-Gratifications-Ansatz sieht Menschen nicht als passive Opfer von Medien, sondern als Nutzer, die Medien gezielt für Bedürfnisse einsetzen, etwa Entspannung, Flucht aus dem Alltag oder Kontakt. Andere betonen die eigene Verantwortung oder sehen in Technik vor allem Chancen. Außerdem sind einige Zahlen im Essay unbelegt oder stark vereinfacht, etwa dass der Durchschnittsmensch weniger als ein Buch pro Jahr lese. Umfragen, zum Beispiel von Pew in den USA, kommen im Mittel auf mehrere Bücher."
+            "text": "Die Kommunikationswissenschaft sieht das Publikum oft weniger hilflos. Der Uses-and-Gratifications-Ansatz fragt nicht, was Medien mit uns machen, sondern was wir mit ihnen machen: abschalten, lachen, mit anderen in Verbindung bleiben. Wer nach einem harten Tag eine Serie schaut, ist noch nicht betäubt."
+          },
+          {
+            "t": "p",
+            "text": "Auch einzelne Zahlen wackeln. Dass der Durchschnittsmensch weniger als ein Buch im Jahr lese, belegt der Essay nicht. Umfragen in den USA kommen auf mehrere."
+          },
+          {
+            "t": "p",
+            "text": "Eine Lösung hat er nach eigener Aussage nicht. Er endet mit einem Wunsch, dem man auch ohne Marx zustimmen kann: Technik, Unterhaltung und Politik muss man nicht ablehnen. Man sollte nur darauf bestehen, dabei selbst zu denken."
           },
           {
             "t": "check",
@@ -596,6 +726,7 @@
           }
         ]
       },
+      "tell": "Orwell fürchtete, dass man uns Bücher und Gedanken verbietet. Huxley beschrieb eine Welt, in der das niemand mehr nötig hat, weil alle gut unterhalten sind. Neil Postman fand schon 1985, dass Huxley recht behält, und da gab es noch nicht einmal das Web.",
       "terms": [
         {
           "term": "Aufmerksamkeitsökonomie",
@@ -661,23 +792,27 @@
         ],
         "blurb": "A deliberately pointed essay from a Marxist perspective. It argues that passive consumption is not a character flaw of individuals but is encouraged by a profit-driven system: through platforms, media and the belief that technology solves everything. Stimulating, but one-sided and with some unsupported figures.",
         "explanation": {
-          "minutes": 5,
+          "minutes": 3,
           "blocks": [
             {
               "t": "h",
-              "text": "The core claim"
+              "text": "An uncomfortable reversal"
             },
             {
               "t": "p",
-              "text": "The essay turns the usual criticism around: we have not become lazy, the system rewards not thinking. It shows this in three areas: consumption and entertainment, politics and media, technology and AI."
+              "text": "After two hours of swiping through videos in the evening, it is easy to think of yourself as weak-willed. This essay turns that around. We have not become lazy, it says; we live in an order that profits from not thinking. It is written from a Marxist point of view, angry and deliberately one-sided. You need not agree with it to take something away. Here are its arguments, together with what can be said against them."
             },
             {
               "t": "h",
-              "text": "Attention as a commodity"
+              "text": "From the factory to the feed"
             },
             {
               "t": "p",
-              "text": "This part is on solid ground. Many platforms earn their money with advertising, which ultimately means with your time and attention. The idea of an attention economy goes back to the economist Herbert Simon: where there is a great deal of information, attention becomes scarce and therefore valuable. Feeds optimised to keep you there as long as possible follow directly from this business model."
+              "text": "The story begins with industrialisation. Factories needed people who could bear monotonous work without asking big questions. In the 20th century, advertising and mass media joined in. From then on, according to the essay, it was no longer only about how people work but also about what they wish for after hours. Free time then feels free but has long been part of the business."
+            },
+            {
+              "t": "p",
+              "text": "This part stands most firmly where platforms are concerned. Many of them earn their money from advertising, and so from your time. The idea behind this attention economy was put forward long ago by the economist Herbert Simon: where information is abundant, attention becomes scarce and valuable. What gets lost, the essay argues, are the very states in which people reflect: silence, slowness, boredom. There is a clip in the bathroom, a video on the bus and a television in the waiting room."
             },
             {
               "t": "h",
@@ -685,23 +820,35 @@
             },
             {
               "t": "p",
-              "text": "The thought is older than the essay. In “Amusing Ourselves to Death” (1985), media critic Neil Postman wrote that the greater danger was not surveillance and oppression, as in Orwell, but distraction through entertainment, as in Huxley’s “Brave New World”. The essay continues this line up to streaming and TikTok."
+              "text": "Two famous novels paint an unfree future. In George Orwell’s, the state watches and oppresses people. In Aldous Huxley’s it does not even have to, because everyone is busy with pleasure. The essay is certain that Huxley was right. The thought is not new: back in 1985 the media critic Neil Postman warned of exactly this in “Amusing Ourselves to Death”, with television in mind."
             },
             {
               "t": "h",
-              "text": "Politics as spectacle"
+              "text": "Politics as a carousel"
             },
             {
               "t": "p",
-              "text": "Here it becomes mostly opinion. The essay’s position: politics and media rely on outrage and quick takes, and even emphatic neutrality (“both sides are extreme”) is a way of not thinking. Critics would object that balance is often precisely the result of thinking, and that not every political conflict can be reduced to a matter of class."
+              "text": "The text is at its sharpest on politics and the news. Week after week, it says, the media pass round new outrages aimed at groups with little power. After a long working day it is easier to be angry at a scapegoat than to ask about causes. Every event then stands alone, and nobody joins the dots."
+            },
+            {
+              "t": "p",
+              "text": "Those who pointedly place themselves in the middle get their share too: “both sides are extreme” is often not a position, the essay claims, but a way of avoiding the reading. Here it is mostly opinion. One can object that weighing things up is often precisely the result of thinking, and that not every conflict can be explained by capitalism."
             },
             {
               "t": "h",
-              "text": "Outsourcing thought"
+              "text": "When the machine does the wording"
             },
             {
               "t": "p",
-              "text": "Researchers speak of cognitive offloading: we outsource memory and mental work to tools such as notes, sat nav, search engines or AI. That often makes sense, but it can mean we retain less ourselves. The essay refers to an MIT study in which people who wrote essays with ChatGPT showed weaker connectivity between brain regions in the EEG. Important here: the study was small (54 participants), first appeared as a preprint, and experts warn against reading too much into it."
+              "text": "The text sees artificial intelligence as the end point. Its strongest thought here: writing is not just noting down finished ideas but the place where they come about. If you have an essay generated, you are not skipping the typing but the thinking."
+            },
+            {
+              "t": "p",
+              "text": "Researchers call this kind of outsourcing cognitive offloading. The essay leans on an MIT study in which people who wrote with ChatGPT showed weaker connectivity in the brain and remembered less. The study was small, however, with 54 participants, and first appeared as a preprint. Experts warn against reading too much into it."
+            },
+            {
+              "t": "p",
+              "text": "The text is not against technology as such, by the way. It even calls AI a marvel. What bothers it is tech solutionism: poverty becomes a data problem, the climate crisis an engineering task, and nobody talks about power any more."
             },
             {
               "t": "easy",
@@ -709,11 +856,19 @@
             },
             {
               "t": "h",
-              "text": "The opposing view"
+              "text": "What speaks against it"
             },
             {
               "t": "p",
-              "text": "Communication studies offers an important counterpoint: the uses and gratifications approach sees people not as passive victims of media but as users who choose media deliberately to meet needs such as relaxation, escape from everyday life or contact. Others stress personal responsibility or see technology mainly as an opportunity. Some figures in the essay are also unsupported or heavily simplified, for example that the average person reads less than one book a year. Surveys, such as those by Pew in the US, arrive at several books on average."
+              "text": "Communication studies often sees audiences as less helpless. The uses and gratifications approach asks not what media do to us but what we do with them: switch off, laugh, stay in touch with others. Watching a series after a hard day does not mean you have been sedated."
+            },
+            {
+              "t": "p",
+              "text": "Some of the figures are shaky as well. The essay offers no evidence that the average person reads less than one book a year. Surveys in the US arrive at several."
+            },
+            {
+              "t": "p",
+              "text": "By its own account it has no solution. It ends with a wish you can share even without Marx: there is no need to reject technology, entertainment or politics. We should just insist on doing our own thinking."
             },
             {
               "t": "check",
@@ -722,6 +877,7 @@
             }
           ]
         },
+        "tell": "Orwell feared that books and ideas would be banned. Huxley described a world where nobody needs to ban them because everyone is so well entertained. Neil Postman thought as early as 1985 that Huxley was the one who got it right, and that was before the web even existed.",
         "terms": [
           {
             "term": "Attention economy",

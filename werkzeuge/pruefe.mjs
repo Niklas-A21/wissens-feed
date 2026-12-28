@@ -1,7 +1,8 @@
-// Prüft alle Karten und Fakten: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
+// Prüft alle Karten, Fakten und Zeitpunkte: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
 // Mit --links wird auch nachgesehen, ob die Links dieser Datei erreichbar sind.
 // Endet mit einem Fehler, wenn etwas nicht stimmt. Dann nicht hochladen.
 import { readdir, readFile } from 'node:fs/promises';
+import { findeBegriff } from '../js/begriffsuche.js';
 import { pruefeDatei } from '../js/kartenpruefung.js';
 import { THEMEN } from '../js/konfiguration.js';
 import { MOTIVNAMEN } from '../js/motive.js';
@@ -16,11 +17,13 @@ for (const name of await readdir(ordner)) if (name !== 'index.json' && !namen.in
 
 const karten = [];
 const fakten = [];
+const zeitpunkte = [];
 for (const name of namen) {
   const ergebnis = pruefeDatei(await lies(name));
   ergebnis.fehler.forEach((fehler) => melde(name, fehler));
   karten.push(...ergebnis.karten.map((karte) => ({ ...karte, datei: name })));
   fakten.push(...ergebnis.fakten.map((fakt) => ({ ...fakt, datei: name })));
+  zeitpunkte.push(...ergebnis.zeitpunkte.map((punkt) => ({ ...punkt, datei: name })));
 }
 
 function doppelte(liste, was, wert) {
@@ -30,15 +33,17 @@ function doppelte(liste, was, wert) {
     gesehen.add(wert(eintrag));
   }
 }
-doppelte([...karten, ...fakten], 'Die id', ({ id }) => id);
+doppelte([...karten, ...fakten, ...zeitpunkte], 'Die id', ({ id }) => id);
 doppelte(karten.filter(({ source }) => source), 'Den Artikel', ({ source }) => source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
 doppelte(fakten, 'Den Titel', ({ title }) => title.toLowerCase());
+doppelte(zeitpunkte, 'Den Titel', ({ title }) => title.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
-const bauplan = ({ bullets, explanation, terms, quiz, review }) => JSON.stringify([
-  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), terms.length,
+const bauplan = ({ bullets, explanation, tell, terms, quiz, review }) => JSON.stringify([
+  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(tell), terms.length,
   quiz.map(({ answer, options }) => [answer, options.length]), review.length]);
 const woerter = (text) => text.split(/\s+/).length;
+const zeilen = (blocks) => blocks.flatMap(({ text, items }) => items ?? [text]);
 const ids = new Set(karten.map(({ id }) => id));
 
 for (const karte of karten) {
@@ -54,6 +59,13 @@ for (const karte of karten) {
     if (!texte) continue;
     if (woerter(texte.blurb) > 80) sage(`Klappentext ${sprache} ist länger als 80 Wörter`);
     if (texte.explanation.blocks.at(-1).t !== 'check') sage(`die Einordnung ${sprache} fehlt am Ende`);
+    const laenge = woerter(zeilen(texte.explanation.blocks).join(' '));
+    if (laenge < 450 || laenge > 900) sage(`die Erklärung ${sprache} hat ${laenge} Wörter, gedacht sind 500 bis 850`);
+    if (texte.explanation.blocks.filter(({ t }) => t === 'easy').length !== 1) sage(`es soll genau einen Vergleich ${sprache} geben`);
+    if (!texte.tell) sage(`„tell“ ${sprache} fehlt, der Satz zum Weitererzählen`);
+    else if (woerter(texte.tell) > 60) sage(`„tell“ ${sprache} ist länger als 60 Wörter`);
+    const klartext = zeilen(texte.explanation.blocks.filter(({ t }) => !['h', 'check'].includes(t))).map((zeile) => zeile.replaceAll('**', ''));
+    for (const begriff of texte.terms) if (!klartext.some((zeile) => findeBegriff(zeile, begriff))) sage(`der Begriff „${begriff.term}“ ${sprache} steht nicht im Text, „wort“ muss die Stelle nennen`);
     if (texte.terms.some((begriff) => !begriff.text)) sage(`ein Begriff ${sprache} hat keine Erklärung`);
   }
 }
@@ -63,9 +75,17 @@ for (const fakt of fakten) {
   if (fakt.title.length > 95 || fakt.text.length > 230) melde(fakt.id, 'ist zu lang für die Karte');
 }
 
+for (const punkt of zeitpunkte) {
+  if (!Object.hasOwn(THEMEN, punkt.topic)) melde(punkt.id, `das Thema „${punkt.topic}“ hat keine Farbe`);
+  if (!punkt.id.startsWith('zeit-')) melde(punkt.id, 'die id muss mit zeit- beginnen');
+  if (!punkt.hint) melde(punkt.id, '„hint“ fehlt');
+  if (punkt.title.length > 60 || punkt.text.length > 300) melde(punkt.id, 'ist zu lang für das Zeitspiel');
+  if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
+}
+
 const datei = process.argv[process.argv.indexOf('--links') + 1];
 if (process.argv.includes('--links')) {
-  const adressen = [...new Set([...karten, ...fakten].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
+  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
   if (adressen.length === 0) melde(datei, 'enthält keine Links');
   const pruefeLink = async (adresse) => {
     const antwort = await fetch(adresse, { signal: AbortSignal.timeout(20_000), headers: { 'user-agent': 'Mozilla/5.0' } }).catch(() => null);
@@ -75,6 +95,6 @@ if (process.argv.includes('--links')) {
   while (adressen.length > 0) await Promise.all(adressen.splice(0, 3).map(pruefeLink));
 }
 
-console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${probleme.length} Probleme`);
+console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${probleme.length} Probleme`);
 probleme.forEach((problem) => console.log(`- ${problem}`));
 if (probleme.length > 0) process.exitCode = 1;

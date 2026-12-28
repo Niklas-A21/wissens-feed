@@ -27,33 +27,123 @@
       ],
       "blurb": "London, 1704: Ein blonder junger Mann erklärt den klügsten Köpfen der Stadt, er sei ein Adliger aus Formosa, dem heutigen Taiwan. Nichts davon stimmt. Trotzdem wird er mit seinem Buch über die Insel berühmt. Ein Historiker erzählt von einer der dreistesten Erfindungen ihrer Zeit und fragt, warum sie so gut funktionierte.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
-          { "t": "h", "text": "Schlangenblut zum Frühstück" },
-          { "t": "p", "text": "Der Mann nannte sich George Psalmanazar. In seinem Buch von 1704 beschrieb er eine Insel, auf der vornehme Leute morgens Pfeife rauchen, Tee trinken und das Blut einer Viper saugen. Rund 102.000 Säuglinge würden dort jedes Jahr einem Gott in Ochsengestalt geopfert. Dazu lieferte er Bilder, Münzen und ein eigenes Alphabet." },
-          { "t": "h", "text": "Warum man ihm glaubte" },
-          { "t": "p", "text": "Er trat vor der Royal Society auf, als Isaac Newton am Kopf der Tafel saß. Ein Zuhörer fand, er sehe eher wie ein junger Holländer aus. Doch kaum jemand konnte nachprüfen, wie es in Formosa zuging. Damals erschienen immer mehr Reiseberichte, echte, geschönte und völlig erfundene. Auch Romane wie Robinson Crusoe gaben sich als Berichte aus." },
-          { "t": "easy", "text": "Stell dir vor, jemand erzählt auf einer Party vom Leben in einem winzigen Ort, in dem noch nie jemand von euch war. Je genauer die Einzelheiten, desto echter klingt es. Prüfen kann es niemand." },
-          { "t": "h", "text": "Vom Star zur Witzfigur" },
-          { "t": "p", "text": "Fachleute überführten ihn schließlich. 1711 machte sich die Zeitschrift The Spectator gleich in ihrer ersten Ausgabe über ihn lustig, und Jonathan Swift baute ihn in seine Satire „A Modest Proposal“ ein. Psalmanazar wurde fromm, schlug sich in London als namenloser Schreiber durch und nahm weiter täglich Laudanum. Seine Beichte erschien 1764, ein Jahr nach seinem Tod. Den echten Namen verriet er auch darin nicht." },
-          { "t": "h", "text": "Betrüger oder Künstler?" },
-          { "t": "p", "text": "Für den Autor ist er mehr als ein Scharlatan. Die erfundene Sprache war so stimmig, dass sie noch im 19. Jahrhundert Gelehrte täuschte. Sein größtes Werk war demnach die Figur, die er aus sich selbst machte." },
-          { "t": "check", "label": "Einordnung", "text": "Ein Essay des Historikers Benjamin Breen, gestützt auf Quellen aus der Zeit und einen eigenen Fachaufsatz. Vieles über Psalmanazar bleibt unsicher, auch seine Herkunft: Südfrankreich gilt nur als wahrscheinlich. Dass er eine Art Genie war, ist die Deutung des Autors." }
+          {
+            "t": "h",
+            "text": "Schlangenblut zum Frühstück"
+          },
+          {
+            "t": "p",
+            "text": "London, kurz nach 1700. Ein junger Mann mit langen blonden Haaren sitzt in einer Dachkammer und überlegt, was vornehme Leute auf Formosa frühstücken. So hieß damals in Europa die Insel Taiwan. Ihm fällt etwas ein: erst eine Pfeife Tabak, dann Tee, danach schneidet man einer Viper den Kopf ab und trinkt ihr Blut. Ein sehr gesundes Frühstück, schreibt er dazu."
+          },
+          {
+            "t": "p",
+            "text": "Der Mann war nie auf Formosa. Er kam vermutlich aus Südfrankreich. Sein Buch über die angebliche Heimat erschien 1704 und machte ihn berühmt."
+          },
+          {
+            "t": "h",
+            "text": "Ein ganzes Land aus dem Nichts"
+          },
+          {
+            "t": "p",
+            "text": "Er nannte sich George Psalmanazar und dachte sich nicht nur ein paar Geschichten aus, sondern eine komplette Kultur. Es gab eine Hauptstadt namens Xternetsa, Geldstücke, Kleidung, Begräbnisse und eine Religion, in der jedes Jahr über hunderttausend kleine Kinder geopfert wurden. Es gab sogar eine Sprache mit eigenem Alphabet. Sie war so stimmig gebaut, dass sie noch im 19. Jahrhundert Sprachforscher täuschte."
+          },
+          {
+            "t": "p",
+            "text": "Mit diesem Wissen trat er vor die Royal Society, die berühmteste Gelehrtenrunde der Stadt. Am Kopf des Tisches saß Isaac Newton. Einer der Zuhörer notierte sich still, der Fremde sehe eigentlich aus wie ein junger Holländer. Trotzdem glaubten ihm zunächst viele wichtige Leute, bis hin zum Bischof von London."
+          },
+          {
+            "t": "h",
+            "text": "Warum so kluge Leute darauf hereinfielen"
+          },
+          {
+            "t": "p",
+            "text": "An dem Abend wurden auch ein getrockneter Fuß aus Teneriffa und Treibholz mit rätselhaften Buchstaben herumgereicht. Ständig kam Unglaubliches aus fernen Ländern, und vieles davon stimmte. Nachprüfen konnte es fast niemand."
+          },
+          {
+            "t": "p",
+            "text": "Selbst echte Reiseberichte waren wackelig. Ein Franzose, der wirklich jahrelang auf den Malediven gefangen war, hatte seine Erlebnisse einem anderen diktiert. Der musste sie sich mehrmals erzählen lassen, weil der Reisende ständig betrunken war, und schrieb nur auf, was jedes Mal gleich klang. Dazu kamen Romane wie „Robinson Crusoe“, die sich als wahre Berichte ausgaben. Zwischen all dem fiel ein erfundener Formosaner nicht weiter auf."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir vor, jemand erzählt auf einer Party vom Leben in einem winzigen Ort, in dem noch nie jemand von euch war. Je genauer die Einzelheiten, desto echter klingt es. Prüfen kann es niemand."
+          },
+          {
+            "t": "h",
+            "text": "Der Ruhm kippt"
+          },
+          {
+            "t": "p",
+            "text": "Lange ging es nicht gut. Andere Kenner widersprachen, und 1711 machte sich die Zeitschrift „The Spectator“ schon in ihrer ersten Ausgabe über ihn lustig. Psalmanazar legte nach, mit immer grelleren Geschichten über Menschenfresser. Er rauchte riesige Pfeifen und trank vor Publikum Mengen von Laudanum, die andere umgebracht hätten. Später gab er zu, dass er damit nur auffallen wollte und nicht mehr davon loskam. Seine Schilderung gehört zu den frühesten persönlichen Berichten über Opiumsucht in der westlichen Literatur."
+          },
+          {
+            "t": "p",
+            "text": "Eine Spur hinterließ er sogar in der Weltliteratur. Jonathan Swift berief sich in seiner bitterbösen Satire über das Verspeisen armer Kinder ausdrücklich auf den berühmten Mann aus Formosa."
+          },
+          {
+            "t": "h",
+            "text": "Das letzte Geheimnis"
+          },
+          {
+            "t": "p",
+            "text": "Dann wurde Psalmanazar fromm und schrieb still und ohne Namen für Londoner Verlage. Der große Gelehrte Samuel Johnson soll ihn für den besten Menschen gehalten haben, den er je kannte. In seinen Memoiren, die erst nach seinem Tod erschienen, bereute er den Schwindel. Doch auch darin verriet er seinen richtigen Namen nicht. Bis heute kennt ihn niemand."
+          },
+          {
+            "t": "p",
+            "text": "Der Historiker Benjamin Breen sieht in ihm mehr als einen Betrüger. Als Schriftsteller war er kein Swift. Sein eigentliches Werk war er selbst."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Essay des Historikers Benjamin Breen, gestützt auf Quellen aus der Zeit und einen eigenen Fachaufsatz. Vieles über Psalmanazar bleibt unsicher, auch seine Herkunft: Südfrankreich gilt nur als wahrscheinlich. Dass er eine Art Genie war, ist die Deutung des Autors."
+          }
         ]
       },
+      "tell": "1704 überzeugte ein blonder Mann, vermutlich ein Südfranzose, halb London davon, er sei ein Adliger aus Taiwan. Er erfand dafür sogar eine Sprache mit eigenem Alphabet, und zwar so gut, dass Forscher noch hundert Jahre später darauf hereinfielen.",
       "terms": [
-        { "term": "Formosa", "text": "Alter europäischer Name für Taiwan. Um 1700 wussten in London nur sehr wenige etwas Genaues über die Insel." },
-        { "term": "Royal Society", "text": "Die berühmte Gelehrtengesellschaft in London. Bei ihren Treffen wurden Experimente gezeigt und Funde aus aller Welt begutachtet." },
-        { "term": "Laudanum", "text": "Eine Tinktur aus Opium. Psalmanazar nahm sie täglich und beschrieb die Abhängigkeit davon ungewöhnlich genau." }
+        {
+          "term": "Formosa",
+          "text": "Alter europäischer Name für Taiwan. Um 1700 wussten in London nur sehr wenige etwas Genaues über die Insel."
+        },
+        {
+          "term": "Royal Society",
+          "text": "Die berühmte Gelehrtengesellschaft in London. Bei ihren Treffen wurden Experimente gezeigt und Funde aus aller Welt begutachtet."
+        },
+        {
+          "term": "Laudanum",
+          "text": "Eine Tinktur aus Opium. Psalmanazar nahm sie täglich und beschrieb die Abhängigkeit davon ungewöhnlich genau."
+        }
       ],
       "quiz": [
-        { "q": "Was erfand Psalmanazar für seine angebliche Heimat?", "options": ["Eine Nationalhymne", "Ein eigenes Alphabet", "Eine Landkarte des Mondes"], "answer": 1 },
-        { "q": "Was enthüllte er selbst in seinen Memoiren nicht?", "options": ["Dass die Geschichte erlogen war", "Dass er Laudanum nahm", "Seinen richtigen Namen"], "answer": 2 }
+        {
+          "q": "Was erfand Psalmanazar für seine angebliche Heimat?",
+          "options": [
+            "Eine Nationalhymne",
+            "Ein eigenes Alphabet",
+            "Eine Landkarte des Mondes"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was enthüllte er selbst in seinen Memoiren nicht?",
+          "options": [
+            "Dass die Geschichte erlogen war",
+            "Dass er Laudanum nahm",
+            "Seinen richtigen Namen"
+          ],
+          "answer": 2
+        }
       ],
       "review": [
-        { "q": "Warum konnte Psalmanazar so viele kluge Leute täuschen?", "a": "Kaum jemand konnte seine Angaben prüfen, und echte Reiseberichte ließen sich von erfundenen nur schwer unterscheiden." }
+        {
+          "q": "Warum konnte Psalmanazar so viele kluge Leute täuschen?",
+          "a": "Kaum jemand konnte seine Angaben prüfen, und echte Reiseberichte ließen sich von erfundenen nur schwer unterscheiden."
+        }
       ],
-      "related": ["2026-12-teppich-an-der-wand"],
+      "related": [
+        "2026-12-teppich-an-der-wand"
+      ],
       "flags": [],
       "art": "schiff",
       "en": {
@@ -65,31 +155,119 @@
         ],
         "blurb": "London, 1704: a fair-haired young man tells the cleverest people in the city that he is a nobleman from Formosa, today’s Taiwan. None of it is true. Even so, his book about the island makes him famous. A historian tells the story of one of the boldest inventions of its time and asks why it worked so well.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
-            { "t": "h", "text": "Snake’s blood for breakfast" },
-            { "t": "p", "text": "The man called himself George Psalmanazar. In his book of 1704 he described an island where people of rank spend the morning smoking a pipe, drinking tea and sucking the blood of a viper. Around 102,000 babies a year, he claimed, were sacrificed there to a god in the shape of an ox. He supplied pictures, coins and an alphabet to go with it." },
-            { "t": "h", "text": "Why people believed him" },
-            { "t": "p", "text": "He appeared before the Royal Society with Isaac Newton at the head of the table. One listener thought he looked more like a young Dutchman. But hardly anyone could check what life in Formosa was like. More and more travel accounts were being printed, some genuine, some embellished and some made up entirely. Novels such as Robinson Crusoe posed as true reports too." },
-            { "t": "easy", "text": "Imagine someone at a party describing life in a tiny place none of you has ever visited. The more precise the details, the more real it sounds. And nobody can check." },
-            { "t": "h", "text": "From star to laughing stock" },
-            { "t": "p", "text": "Experts eventually exposed him. In 1711 The Spectator mocked him in its very first issue, and Jonathan Swift worked him into his satire “A Modest Proposal”. Psalmanazar turned to religion, became an anonymous writer in London and went on taking laudanum every day. His confession appeared in 1764, a year after his death. Even there he kept his real name to himself." },
-            { "t": "h", "text": "Fraud or artist?" },
-            { "t": "p", "text": "To the author he is more than a charlatan. The invented language was so consistent that it was still fooling scholars in the 19th century. On this view, his greatest work was the character he made of himself." },
-            { "t": "check", "label": "In context", "text": "An essay by the historian Benjamin Breen, based on sources from the period and a scholarly article of his own. Much about Psalmanazar remains uncertain, including where he came from: southern France is only the likely answer. That he was a kind of genius is the author’s reading." }
+            {
+              "t": "h",
+              "text": "Viper’s blood for breakfast"
+            },
+            {
+              "t": "p",
+              "text": "London, shortly after 1700. A young man with long blond hair sits in a garret and wonders what noble people on Formosa have for breakfast. That was the European name for the island of Taiwan at the time. Something occurs to him: first a pipe of tobacco, then tea, and after that you cut off a viper’s head and drink its blood. A very wholesome breakfast, he adds."
+            },
+            {
+              "t": "p",
+              "text": "The man had never been to Formosa. He probably came from the south of France. His book about his supposed homeland appeared in 1704 and made him famous."
+            },
+            {
+              "t": "h",
+              "text": "A whole country out of nothing"
+            },
+            {
+              "t": "p",
+              "text": "He called himself George Psalmanazar and invented not just a few stories but a complete culture. There was a capital named Xternetsa, there were coins, clothes, funerals and a religion in which more than a hundred thousand small children were sacrificed every year. There was even a language with an alphabet of its own. It was so consistently built that it still fooled linguists in the 19th century."
+            },
+            {
+              "t": "p",
+              "text": "Armed with this knowledge he appeared before the Royal Society, the most famous circle of scholars in the city. Isaac Newton sat at the head of the table. One listener quietly noted that the stranger actually looked like a young Dutchman. Even so, many important people believed him at first, up to and including the Bishop of London."
+            },
+            {
+              "t": "h",
+              "text": "Why such clever people fell for it"
+            },
+            {
+              "t": "p",
+              "text": "That same evening, a dried foot from Tenerife and a piece of driftwood with mysterious letters were passed round. Unbelievable things kept arriving from distant countries, and many of them were true. Hardly anyone could check."
+            },
+            {
+              "t": "p",
+              "text": "Even genuine travel reports were shaky. A Frenchman who really had been held captive in the Maldives for years told his adventures to someone else. That man had to hear them several times over, because the traveller was always drunk, and wrote down only what sounded the same each time. On top of that came novels like “Robinson Crusoe” that passed themselves off as true accounts. Among all this, an invented Formosan did not stand out."
+            },
+            {
+              "t": "easy",
+              "text": "Imagine someone at a party describing life in a tiny village none of you has ever been to. The more precise the details, the more real it sounds. Nobody can check."
+            },
+            {
+              "t": "h",
+              "text": "Fame turns sour"
+            },
+            {
+              "t": "p",
+              "text": "It did not go well for long. Other experts contradicted him, and in 1711 the magazine The Spectator made fun of him in its very first issue. Psalmanazar upped the stakes with ever more lurid tales of cannibals. He smoked enormous pipes and took quantities of laudanum in front of audiences that would have killed others. Later he admitted that he had only wanted to be noticed and could no longer stop. His description is among the earliest personal accounts of opium addiction in Western literature."
+            },
+            {
+              "t": "p",
+              "text": "He even left a trace in world literature. In his savage satire about eating poor children, Jonathan Swift expressly cited the famous man from Formosa."
+            },
+            {
+              "t": "h",
+              "text": "The last secret"
+            },
+            {
+              "t": "p",
+              "text": "Then Psalmanazar became devout and wrote quietly and namelessly for London publishers. The great scholar Samuel Johnson is said to have considered him the best man he had ever known. In his memoirs, published only after his death, he repented of the fraud. But even there he did not reveal his real name. To this day nobody knows it."
+            },
+            {
+              "t": "p",
+              "text": "The historian Benjamin Breen sees more in him than a swindler. As a writer he was no Swift. His real work was himself."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "An essay by the historian Benjamin Breen, based on sources from the period and a scholarly article of his own. Much about Psalmanazar remains uncertain, including where he came from: southern France is only the likely answer. That he was a kind of genius is the author’s reading."
+            }
           ]
         },
+        "tell": "In 1704 a blond man, probably from the south of France, convinced half of London that he was a nobleman from Taiwan. He even invented a language with its own alphabet, so well made that scholars were still falling for it a hundred years later.",
         "terms": [
-          { "term": "Formosa", "text": "The old European name for Taiwan. Around 1700, very few people in London knew anything definite about the island." },
-          { "term": "Royal Society", "text": "London’s famous society of scholars. Its meetings featured experiments and finds from all over the world." },
-          { "term": "Laudanum", "text": "A tincture of opium. Psalmanazar took it daily and described his dependence on it in unusual detail.", "wort": "laudanum" }
+          {
+            "term": "Formosa",
+            "text": "The old European name for Taiwan. Around 1700, very few people in London knew anything definite about the island."
+          },
+          {
+            "term": "Royal Society",
+            "text": "London’s famous society of scholars. Its meetings featured experiments and finds from all over the world."
+          },
+          {
+            "term": "Laudanum",
+            "text": "A tincture of opium. Psalmanazar took it daily and described his dependence on it in unusual detail."
+          }
         ],
         "quiz": [
-          { "q": "What did Psalmanazar invent for his supposed homeland?", "options": ["A national anthem", "Its own alphabet", "A map of the moon"], "answer": 1 },
-          { "q": "What did he not reveal, even in his memoirs?", "options": ["That the story was a lie", "That he took laudanum", "His real name"], "answer": 2 }
+          {
+            "q": "What did Psalmanazar invent for his supposed homeland?",
+            "options": [
+              "A national anthem",
+              "Its own alphabet",
+              "A map of the moon"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What did he not reveal, even in his memoirs?",
+            "options": [
+              "That the story was a lie",
+              "That he took laudanum",
+              "His real name"
+            ],
+            "answer": 2
+          }
         ],
         "review": [
-          { "q": "Why was Psalmanazar able to fool so many clever people?", "a": "Hardly anyone could check his claims, and genuine travel accounts were hard to tell from invented ones." }
+          {
+            "q": "Why was Psalmanazar able to fool so many clever people?",
+            "a": "Hardly anyone could check his claims, and genuine travel accounts were hard to tell from invented ones."
+          }
         ]
       }
     },
@@ -118,33 +296,131 @@
       ],
       "blurb": "„Hä?“ gilt als unhöflich, ist aber eine kleine Sensation. In Sprachen von Ecuador bis Laos gibt es ein Wort, das fast genauso klingt und dasselbe bewirkt. Für diese Entdeckung gab es einen Ig-Nobelpreis. Dahinter steckt eine größere Frage: Was haben alle Sprachen gemeinsam, wenn Menschen wirklich miteinander reden?",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
-          { "t": "h", "text": "Ein Verdacht beim Zuhören" },
-          { "t": "p", "text": "Eine Forschungsgruppe untersuchte, wie Menschen mit Missverständnissen umgehen. Dabei fiel ihr etwas auf: Ob in Ghana, Laos, Ecuador oder im indigenen Australien, überall gab es ein kurzes Wort, das ungefähr wie „Hä?“ klang. Also verglich sie Aufnahmen aus zehn Sprachen, Vokal für Vokal und Tonfall für Tonfall. Die Wörter waren sich verblüffend ähnlich. Dafür gab es den Ig-Nobelpreis." },
-          { "t": "h", "text": "Drei Arten nachzuhaken" },
-          { "t": "p", "text": "Für eine größere Studie wurden 48 Stunden Alltagsgespräche in zwölf Sprachen ausgewertet. In allen gab es dieselben drei Werkzeuge:" },
-          { "t": "ul", "items": ["**„Hä?“** Das Gegenüber wiederholt meist alles.", "**„Wer?“** Gefragt ist nur das fehlende Stück, zum Beispiel ein Name.", "**„Sie hat was?“** Du wiederholst, was du verstanden hast, und lässt es klären."] },
-          { "t": "p", "text": "Im Schnitt kam so eine Nachfrage alle 84 Sekunden. Dabei fragen Menschen so genau und so sparsam nach, wie sie können." },
-          { "t": "easy", "text": "Es ist wie beim Paketdienst: „Hä?“ heißt, bitte alles noch einmal liefern. „Wer?“ heißt, es fehlt nur ein Teil. Wer genau sagt, was fehlt, erspart dem anderen Arbeit." },
-          { "t": "h", "text": "Warum das keine Kleinigkeit ist" },
-          { "t": "p", "text": "Gemeinsamkeiten aller Sprachen sind selten. Gesucht wurden sie meist in Sätzen aus Büchern, kaum im unordentlichen Gespräch. Dort zeigt sich laut Text etwas, das kein Tier kann: über die Verständigung selbst reden, die Absicht des anderen einschätzen und darauf bauen, dass er mithilft." },
-          { "t": "check", "label": "Einordnung", "text": "Nick Enfield, Professur für Linguistik in Sydney, berichtet hier über eigene Forschung. Der Text räumt ein, dass zehn oder zwölf Sprachen wenig sind, bei rund 7.000 auf der Welt. Dass wirklich jede Sprache so ein „Hä?“ hat, ist also eine gut begründete Vermutung und nicht für jede geprüft." }
+          {
+            "t": "h",
+            "text": "Ein Preis für ein „Hä?“"
+          },
+          {
+            "t": "p",
+            "text": "Es gibt einen Preis für Forschung, die erst zum Lachen und dann zum Nachdenken bringt: den Ig-Nobelpreis. Der Sprachforscher Nick Enfield und sein Team bekamen ihn für ein einziges Wort. Es ist vermutlich das unhöflichste, das man uns als Kindern abgewöhnen wollte: „Hä?“"
+          },
+          {
+            "t": "p",
+            "text": "Dabei steckt Erstaunliches dahinter. In Ecuador, Ghana, Laos und bei Ureinwohnern Australiens sprechen die Menschen völlig verschiedene Sprachen. Wenn sie etwas nicht verstanden haben, sagen sie aber alle ungefähr dasselbe."
+          },
+          {
+            "t": "h",
+            "text": "Warum das vorher niemand wusste"
+          },
+          {
+            "t": "p",
+            "text": "Etwa 7.000 Sprachen gibt es auf der Welt. Wer sie vergleicht, schaut meist in Grammatikbücher. Dort steht viel über Sätze, aber nichts über „Hä?“, denn das kommt nur vor, wenn Menschen wirklich miteinander reden. Und solche Gespräche galten in der Forschung lange als zu chaotisch."
+          },
+          {
+            "t": "p",
+            "text": "Enfields Leute gingen deshalb hin. Sie verbrachten Monate, manchmal Jahre in den Dörfern, nahmen Unterhaltungen am Küchentisch auf und schrieben jedes Wort ab. Dann verglichen sie Aufnahmen aus zehn Sprachen, den Vokal und den Tonfall. Die kleinen Wörter ähnelten sich verblüffend."
+          },
+          {
+            "t": "p",
+            "text": "Gemeinsamkeiten aller Sprachen, sogenannte Universalien, sind äußerst selten. Ausgerechnet ein Zeichen von Verwirrung könnte eine sein."
+          },
+          {
+            "t": "h",
+            "text": "Alle 84 Sekunden"
+          },
+          {
+            "t": "p",
+            "text": "Das „Hä?“ war nur ein Nebenprodukt. In einer größeren Studie untersuchte das Team 48 Stunden Alltagsgespräche in zwölf Sprachen und fragte, wie Menschen überhaupt mit Missverständnissen umgehen. Im Schnitt hakte alle 84 Sekunden jemand nach. Reden ist also dauernd ein bisschen kaputt, und wir reparieren es im Vorbeigehen."
+          },
+          {
+            "t": "p",
+            "text": "Dafür gibt es überall dieselben drei Werkzeuge:"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**„Hä?“** heißt: Ich habe nichts mitbekommen. Meist wiederholt der andere dann alles.",
+              "**„Wer?“** heißt: Mir fehlt nur ein Stück. Es kommt eine gezielte Antwort, zum Beispiel ein Name.",
+              "**„Sie hat was gemacht?“** heißt: Ich glaube, ich habe es, aber stimmt das wirklich?"
+            ]
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie beim Paketdienst: „Hä?“ heißt, bitte alles noch einmal liefern. „Wer?“ heißt, es fehlt nur ein Teil. Wer genau sagt, was fehlt, erspart dem anderen Arbeit."
+          },
+          {
+            "t": "h",
+            "text": "Eine kleine Höflichkeit"
+          },
+          {
+            "t": "p",
+            "text": "Das Schönste an dem Befund: Menschen wählen dabei nicht einfach das Bequemste. Sie fragen so genau nach, wie sie können. Wer nur den Namen verpasst hat, sagt nicht „Hä?“, sondern „Wer?“, damit der andere nicht alles wiederholen muss. Wir helfen einander also ständig, ohne es zu bemerken, und zwar in allen untersuchten Sprachen."
+          },
+          {
+            "t": "h",
+            "text": "Was Tiere nicht können"
+          },
+          {
+            "t": "p",
+            "text": "So ein Reparaturdienst ist im Tierreich nicht bekannt. Enfield nennt drei Dinge, die es dafür braucht. Wir können mit Sprache über Sprache reden. Wir können uns vorstellen, was im anderen gerade vorgeht. Und wir verlassen uns darauf, dass er mitmacht, wenn wir ihn bitten, es noch einmal zu versuchen."
+          },
+          {
+            "t": "p",
+            "text": "Vielleicht, so der Gedanke dahinter, haben wir das Besondere der menschlichen Sprache an der falschen Stelle gesucht. Es liegt weniger im perfekten Satz als in der Art, wie wir uns gemeinsam durch die unperfekten helfen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Nick Enfield, Professur für Linguistik in Sydney, berichtet hier über eigene Forschung. Der Text räumt ein, dass zehn oder zwölf Sprachen wenig sind, bei rund 7.000 auf der Welt. Dass wirklich jede Sprache so ein „Hä?“ hat, ist also eine gut begründete Vermutung und nicht für jede geprüft."
+          }
         ]
       },
+      "tell": "Ein Wort wie „Hä?“ scheint es überall auf der Welt zu geben, von Ecuador bis Laos, und es klingt fast gleich. In normalen Gesprächen fragt im Schnitt alle 84 Sekunden jemand nach.",
       "terms": [
-        { "term": "Ig-Nobelpreis", "text": "Ein Preis für Forschung, die erst zum Lachen und dann zum Nachdenken bringt. Der Name spielt mit dem englischen Wort für unwürdig." },
-        { "term": "Universalie", "text": "Ein Merkmal, das alle Sprachen teilen. Solche Merkmale sind sehr selten.", "wort": "Gemeinsamkeiten aller Sprachen" },
-        { "term": "Tonfall", "text": "Wie die Stimme beim Sprechen steigt oder fällt. Er kann aus demselben Laut eine Frage machen." }
+        {
+          "term": "Ig-Nobelpreis",
+          "text": "Ein Preis für Forschung, die erst zum Lachen und dann zum Nachdenken bringt. Der Name spielt mit dem englischen Wort für unwürdig."
+        },
+        {
+          "term": "Universalie",
+          "text": "Ein Merkmal, das alle Sprachen teilen. Solche Merkmale sind sehr selten."
+        },
+        {
+          "term": "Tonfall",
+          "text": "Wie die Stimme beim Sprechen steigt oder fällt. Er kann aus demselben Laut eine Frage machen."
+        }
       ],
       "quiz": [
-        { "q": "Was bewirkt „Hä?“ meistens?", "options": ["Der andere wiederholt alles", "Der andere nennt nur einen Namen", "Das Gespräch endet"], "answer": 0 },
-        { "q": "Wie oft wurde in den Gesprächen im Schnitt nachgehakt?", "options": ["Alle 10 Sekunden", "Alle 84 Sekunden", "Alle 15 Minuten"], "answer": 1 }
+        {
+          "q": "Was bewirkt „Hä?“ meistens?",
+          "options": [
+            "Der andere wiederholt alles",
+            "Der andere nennt nur einen Namen",
+            "Das Gespräch endet"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wie oft wurde in den Gesprächen im Schnitt nachgehakt?",
+          "options": [
+            "Alle 10 Sekunden",
+            "Alle 84 Sekunden",
+            "Alle 15 Minuten"
+          ],
+          "answer": 1
+        }
       ],
       "review": [
-        { "q": "Was zeigt das kleine „Hä?“ über menschliche Sprache?", "a": "Wir können über die Verständigung selbst reden und verlassen uns darauf, dass der andere beim Klären mithilft." }
+        {
+          "q": "Was zeigt das kleine „Hä?“ über menschliche Sprache?",
+          "a": "Wir können über die Verständigung selbst reden und verlassen uns darauf, dass der andere beim Klären mithilft."
+        }
       ],
-      "related": ["2026-12-warum-fluchen-so-klingt"],
+      "related": [
+        "2026-12-warum-fluchen-so-klingt"
+      ],
       "flags": [],
       "art": "sprechblasen",
       "en": {
@@ -156,31 +432,129 @@
         ],
         "blurb": "“Huh?” may count as rude, but it is a small sensation. In languages from Ecuador to Laos there is a word that sounds almost the same and does the same job. The discovery won an Ig Nobel Prize. Behind it lies a bigger question: what do all languages share when people actually talk to each other?",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
-            { "t": "h", "text": "A hunch while listening" },
-            { "t": "p", "text": "A research group was studying how people deal with misunderstandings when it noticed something. In Ghana, Laos, Ecuador and Indigenous Australia alike, there was a short word that sounded roughly like “Huh?”. So the group compared recordings from ten languages, looking at vowels and intonation. The words were strikingly similar. That earned the group an Ig Nobel Prize." },
-            { "t": "h", "text": "Three ways to ask again" },
-            { "t": "p", "text": "For a larger study, 48 hours of everyday conversation in twelve languages were analysed. All of them had the same three tools:" },
-            { "t": "ul", "items": ["**“Huh?”** The other person usually repeats everything.", "**“Who?”** Only the missing piece is wanted, a name for example.", "**“She did what?”** You repeat what you understood and have it cleared up."] },
-            { "t": "p", "text": "On average, such a query came every 84 seconds. And people ask as precisely and as economically as they can." },
-            { "t": "easy", "text": "Think of a parcel service: “Huh?” means please deliver the whole thing again. “Who?” means only one part is missing. Saying exactly what is missing saves the other person work." },
-            { "t": "h", "text": "Why this is no small matter" },
-            { "t": "p", "text": "Features shared by all languages are rare. People have mostly looked for them in sentences from books and hardly ever in messy conversation. That, the article says, is where something no animal can do shows up: talking about communication itself, judging what the other person means and trusting them to help." },
-            { "t": "check", "label": "In context", "text": "Nick Enfield, a professor of linguistics in Sydney, is reporting on research they took part in. The article concedes that ten or twelve languages are few, given some 7,000 worldwide. That every single language has such a “Huh?” is therefore a well-founded assumption, not something tested for each one." }
+            {
+              "t": "h",
+              "text": "A prize for a “Huh?”"
+            },
+            {
+              "t": "p",
+              "text": "There is a prize for research that first makes people laugh and then makes them think: the Ig Nobel Prize. The linguist Nick Enfield and his team won it for a single word. It is probably the rudest one that adults tried to train out of us as children: “Huh?”"
+            },
+            {
+              "t": "p",
+              "text": "And yet there is something astonishing behind it. In Ecuador, Ghana, Laos and Indigenous Australia, people speak completely different languages. But when they have not understood something, they all say roughly the same thing."
+            },
+            {
+              "t": "h",
+              "text": "Why nobody knew this before"
+            },
+            {
+              "t": "p",
+              "text": "There are about 7,000 languages in the world. Anyone comparing them usually looks in grammar books. Those say a lot about sentences but nothing about “Huh?”, because it only turns up when people are really talking to each other. And for a long time, research regarded such conversations as too messy."
+            },
+            {
+              "t": "p",
+              "text": "So Enfield’s people went there. They spent months, sometimes years, in the villages, recorded chats at home and wrote down every word. Then they compared recordings from ten languages, the vowel and the intonation. The little words were strikingly similar."
+            },
+            {
+              "t": "p",
+              "text": "Features shared by all languages, known as universals, are extremely rare. A sign of confusion, of all things, might be one."
+            },
+            {
+              "t": "h",
+              "text": "Every 84 seconds"
+            },
+            {
+              "t": "p",
+              "text": "The “Huh?” was only a by-product. In a larger study, the team examined 48 hours of everyday conversation in twelve languages and asked how people deal with misunderstandings in general. On average someone checked back every 84 seconds. So talking is always slightly broken, and we mend it in passing."
+            },
+            {
+              "t": "p",
+              "text": "Everywhere there are the same three tools for this:"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**“Huh?”** means: I didn’t catch any of it. The other person usually repeats everything.",
+                "**“Who?”** means: I’m missing just one piece. What comes back is a specific answer, such as a name.",
+                "**“She did what?”** means: I think I’ve got it, but is that really right?"
+              ]
+            },
+            {
+              "t": "easy",
+              "text": "It is like a parcel service: “Huh?” means please deliver everything again. “Who?” means only one piece is missing. Say exactly what is missing and you save the other person work."
+            },
+            {
+              "t": "h",
+              "text": "A small courtesy"
+            },
+            {
+              "t": "p",
+              "text": "The loveliest part of the finding: people do not simply choose what is most convenient. They ask as precisely as they can. If you missed only the name, you say “Who?” rather than “Huh?”, so that the other person need not repeat it all. We are constantly helping each other without noticing, in every language studied."
+            },
+            {
+              "t": "h",
+              "text": "What animals cannot do"
+            },
+            {
+              "t": "p",
+              "text": "No repair service like this is known in the animal kingdom. Enfield names three things it requires. We can use language to talk about language. We can imagine what is going on inside the other person. And we rely on them to play along when we ask them to try again."
+            },
+            {
+              "t": "p",
+              "text": "Perhaps, the text suggests, we have been looking for what is special about human language in the wrong place. It lies less in the perfect sentence than in the way we help each other through the imperfect ones."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "Nick Enfield, a professor of linguistics in Sydney, is reporting on research they took part in. The article concedes that ten or twelve languages are few, given some 7,000 worldwide. That every single language has such a “Huh?” is therefore a well-founded assumption, not something tested for each one."
+            }
           ]
         },
+        "tell": "A word like “Huh?” seems to exist all over the world, from Ecuador to Laos, and it sounds almost the same. In ordinary conversation, someone checks back every 84 seconds on average.",
         "terms": [
-          { "term": "Ig Nobel Prize", "text": "An award for research that first makes people laugh and then makes them think. The name plays on the word ignoble." },
-          { "term": "Universal", "text": "A feature shared by all languages. Such features are very rare.", "wort": "Features shared by all languages" },
-          { "term": "Intonation", "text": "How the voice rises or falls while speaking. It can turn the same sound into a question.", "wort": "intonation" }
+          {
+            "term": "Ig Nobel Prize",
+            "text": "An award for research that first makes people laugh and then makes them think. The name plays on the word ignoble."
+          },
+          {
+            "term": "Universal",
+            "text": "A feature shared by all languages. Such features are very rare.",
+            "wort": "universals"
+          },
+          {
+            "term": "Intonation",
+            "text": "How the voice rises or falls while speaking. It can turn the same sound into a question.",
+            "wort": "intonation"
+          }
         ],
         "quiz": [
-          { "q": "What does “Huh?” usually lead to?", "options": ["The other person repeats everything", "The other person gives just a name", "The conversation ends"], "answer": 0 },
-          { "q": "How often did someone ask again on average?", "options": ["Every 10 seconds", "Every 84 seconds", "Every 15 minutes"], "answer": 1 }
+          {
+            "q": "What does “Huh?” usually lead to?",
+            "options": [
+              "The other person repeats everything",
+              "The other person gives just a name",
+              "The conversation ends"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "How often did someone ask again on average?",
+            "options": [
+              "Every 10 seconds",
+              "Every 84 seconds",
+              "Every 15 minutes"
+            ],
+            "answer": 1
+          }
         ],
         "review": [
-          { "q": "What does the little “Huh?” show about human language?", "a": "We can talk about communication itself, and we rely on the other person to help clear things up." }
+          {
+            "q": "What does the little “Huh?” show about human language?",
+            "a": "We can talk about communication itself, and we rely on the other person to help clear things up."
+          }
         ]
       }
     },
@@ -211,28 +585,110 @@
       "explanation": {
         "minutes": 3,
         "blocks": [
-          { "t": "h", "text": "Eine Mode aus dem Westen" },
-          { "t": "p", "text": "Was heute als typisch russisch gilt, hat zwei Wurzeln. Die eine ist ein alter russischer Brauch, Innenräume rundum mit Stoffen zu schmücken. Die andere ist der Orient-Boom des 19. Jahrhunderts, der in Westeuropa und den USA begann. Seit den 1860er-Jahren waren persische Teppiche dort heiß begehrt, und reiche Häuser leisteten sich ein orientalisches Zimmer oder wenigstens eine Ecke. Die Oberschicht des Zarenreichs machte mit und hängte über die Teppiche gern noch Waffen." },
-          { "t": "h", "text": "Luxus für alle" },
-          { "t": "p", "text": "Nach der Revolution übernahmen die neuen Eliten die Mode. Der Staat ließ in vielen Sowjetrepubliken Teppiche knüpfen, dazu kam billigere Ware aus der Fabrik. Richtig massenhaft hingen sie erst in den 1970er-Jahren. Teppiche waren teuer und schwer zu bekommen, also zeigte man sie. Ein echter aus Wolle konnte ein Jahresgehalt kosten. Einfacher waren Wandbehänge mit Hirschen, Bären oder Schwänen." },
-          { "t": "easy", "text": "Ein bisschen wie das gute Geschirr in der Vitrine: Es ist zum Benutzen da, aber vor allem sollen es die Gäste sehen." },
-          { "t": "h", "text": "Peinlich, dann wieder schön" },
-          { "t": "p", "text": "In den 1990er-Jahren stand der Wandteppich plötzlich für den schlechten Geschmack der Großeltern. Heute streiten sich die Leute im Netz darüber. Die einen sehen einen Staubfänger, die anderen denken an Feste, Wärme und Geborgenheit. Manche Einrichtungsratgeber feiern sogar seine Rückkehr." },
-          { "t": "check", "label": "Einordnung", "text": "Ein kurzer Hintergrundtext von Monica Rüthers für dekoder, einer Plattform, die Russland und Belarus erklärt. Er stützt sich auf Fachliteratur, für die Gegenwart aber auch auf Internetforen und Medienberichte. Woher der Brauch genau kommt, formuliert der Text vorsichtig. Die nostalgische Sicht auf die Sowjetzeit beschreibt er, ohne sie zu teilen." }
+          {
+            "t": "h",
+            "text": "Eine Frage, die auch Russen ratlos macht"
+          },
+          {
+            "t": "p",
+            "text": "Überall auf der Welt liegen Teppiche auf dem Boden. In sowjetischen Wohnungen hingen sie an der Wand, gern über dem Sofa oder neben dem Bett. In den 1970er- und 1980er-Jahren gehörte das zum Wohnzimmer wie die Schrankwand mit dem Kristall. Warum eigentlich? Die Historikerin Monica Rüthers hat nachgesehen und landet zuerst ganz woanders: in den Villen des Westens."
+          },
+          {
+            "t": "h",
+            "text": "Träumen im orientalischen Zimmer"
+          },
+          {
+            "t": "p",
+            "text": "Nach 1830, als Frankreich Algier erobert hatte, begeisterten sich Künstler und Reiche für alles, was sie für orientalisch hielten. Ein regelrechter Orient-Boom brach aus. Britische Adlige bauten sich Schlösser mit maurischen Bögen, Kaffeehäuser verkleideten sich als ferne Welt, und wer etwas auf sich hielt, richtete zumindest eine Ecke mit Polstern, Kissen und Teppichen ein, oft bis unter die Decke. Man wollte dort dem hektischen Alltag entkommen."
+          },
+          {
+            "t": "p",
+            "text": "Viele der günstigeren Teppiche kamen aus dem Kaukasus und aus Zentralasien, also aus dem Zarenreich. Dessen Oberschicht machte die Mode mit, und sie traf auf eine alte russische Vorliebe, Räume ringsum mit Stoffen zu schmücken. Über die Teppiche hängte man nach kaukasischem Vorbild gern noch Waffen."
+          },
+          {
+            "t": "h",
+            "text": "Die Revolution behält den Teppich"
+          },
+          {
+            "t": "p",
+            "text": "1917 war Schluss mit dem Adel, aber nicht mit seinem Geschmack. Die neue Führungsschicht übernahm ihn einfach. Staatliche Aufträge ließen in Turkmenistan, Aserbaidschan, Armenien und anderen Republiken feine handgeknüpfte Stücke entstehen, dazu kamen Teppiche aus der Maschine. Nach dem Krieg gab es für den kleineren Geldbeutel auch gefranste Wandbilder mit Rehen, Schwänen oder röhrenden Hirschen. Die hätte man gar nicht auf den Boden legen können."
+          },
+          {
+            "t": "h",
+            "text": "Ein Jahresgehalt an der Wand"
+          },
+          {
+            "t": "p",
+            "text": "In den 1960er-Jahren sollte es kurz modern und leer sein. Ratgeber rieten, den Kitsch wegzuwerfen. Dann siegte die Gemütlichkeit, und in den 1970er-Jahren wurde der Wandteppich zum Massenphänomen. Er war Defizit, also Mangelware, und ein echter Wollteppich konnte ein ganzes Jahresgehalt kosten. Weil Funktionäre und Gebildete damit angefangen hatten, stand er für Ansehen. So etwas tritt man nicht mit Füßen, so etwas hängt man dorthin, wo es jeder sieht. Vor dem Teppich ließ man sich auch fotografieren."
+          },
+          {
+            "t": "easy",
+            "text": "Ein bisschen wie das gute Geschirr in der Vitrine: Es ist zum Benutzen da, aber vor allem sollen es die Gäste sehen."
+          },
+          {
+            "t": "h",
+            "text": "Wie Geschmack umkippt"
+          },
+          {
+            "t": "p",
+            "text": "In den 1990er-Jahren war der Zauber vorbei. Jetzt stand der Teppich für die Wohnung der Großeltern, die vergessen hatten, ihn abzuhängen. In Internetforen gilt er den einen als Staubfänger und Versteck für Ungeziefer. Andere schreiben, neben einer kahlen Wand schlafe man wie in einer Gefängniszelle, und mit Teppich sei es auch für die Seele wärmer."
+          },
+          {
+            "t": "p",
+            "text": "Ganz verschwunden ist er nie. Brautpaare lassen sich im Park vor einem Teppich fotografieren, den Freunde hinter ihnen hochhalten. Und mit der Sehnsucht nach früher kehrt er auch in schicke Wohnungen zurück, mal ironisch gemeint, mal gar nicht."
+          },
+          {
+            "t": "p",
+            "text": "Für viele hängt da eben kein Stoff, sondern eine Erinnerung: an Feste, an volle Zimmer, an die eigene Kindheit. Dasselbe Ding war nacheinander Luxus, Stolz, Peinlichkeit und Kult. Verändert hat sich nur, wer darauf schaut."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein kurzer Hintergrundtext von Monica Rüthers für dekoder, einer Plattform, die Russland und Belarus erklärt. Er stützt sich auf Fachliteratur, für die Gegenwart aber auch auf Internetforen und Medienberichte. Woher der Brauch genau kommt, formuliert der Text vorsichtig. Die nostalgische Sicht auf die Sowjetzeit beschreibt er, ohne sie zu teilen."
+          }
         ]
       },
+      "tell": "In der Sowjetunion konnte ein echter Teppich ein ganzes Jahresgehalt kosten. Deshalb lag er nicht auf dem Boden, sondern hing an der Wand, wo ihn alle sehen konnten.",
       "terms": [
-        { "term": "Orient-Boom", "text": "Im 19. Jahrhundert begeisterten sich viele im Westen für alles, was nach islamischer Welt aussah, von Teppichen bis zu ganzen Villen." },
-        { "term": "Defizit", "text": "So hieß in der Sowjetunion Mangelware: Dinge, die es selten zu kaufen gab und die deshalb besonders begehrt waren.", "wort": "schwer zu bekommen" }
+        {
+          "term": "Orient-Boom",
+          "text": "Im 19. Jahrhundert begeisterten sich viele im Westen für alles, was nach islamischer Welt aussah, von Teppichen bis zu ganzen Villen."
+        },
+        {
+          "term": "Defizit",
+          "text": "So hieß in der Sowjetunion Mangelware: Dinge, die es selten zu kaufen gab und die deshalb besonders begehrt waren."
+        }
       ],
       "quiz": [
-        { "q": "Wann wurden Wandteppiche in der Sowjetunion zum Massenphänomen?", "options": ["In den 1920er-Jahren", "In den 1990er-Jahren", "In den 1970er-Jahren"], "answer": 2 },
-        { "q": "Was hängte man im Zarenreich gern noch über die Teppiche?", "options": ["Waffen", "Spiegel", "Familienfotos"], "answer": 0 }
+        {
+          "q": "Wann wurden Wandteppiche in der Sowjetunion zum Massenphänomen?",
+          "options": [
+            "In den 1920er-Jahren",
+            "In den 1990er-Jahren",
+            "In den 1970er-Jahren"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was hängte man im Zarenreich gern noch über die Teppiche?",
+          "options": [
+            "Waffen",
+            "Spiegel",
+            "Familienfotos"
+          ],
+          "answer": 0
+        }
       ],
       "review": [
-        { "q": "Warum hing der Teppich an der Wand, wo ihn jeder sah?", "a": "Er war teuer und schwer zu bekommen und damit ein Zeichen für Wohlstand und Ansehen." }
+        {
+          "q": "Warum hing der Teppich an der Wand, wo ihn jeder sah?",
+          "a": "Er war teuer und schwer zu bekommen und damit ein Zeichen für Wohlstand und Ansehen."
+        }
       ],
-      "related": ["2026-12-erfindung-des-supermarkts", "2026-12-falscher-formosaner"],
+      "related": [
+        "2026-12-erfindung-des-supermarkts",
+        "2026-12-falscher-formosaner"
+      ],
       "flags": [],
       "art": "formen"
     },
@@ -261,32 +717,135 @@
       ],
       "blurb": "Jeder ist schon einmal auf Eis ausgerutscht, aber warum eigentlich? Klar ist nur: Obenauf liegt ein hauchdünner, fast flüssiger Film. Woher er kommt, ist seit zwei Jahrhunderten umstritten. Drei Erklärungen gibt es schon, jetzt kommt aus dem Saarland eine vierte dazu, ganz ohne Schmelzen.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
-          { "t": "h", "text": "Drei alte Erklärungen" },
-          { "t": "ul", "items": ["**Druck:** Mitte des 19. Jahrhunderts vermutete James Thomson, dass unser Gewicht das Eis zum Schmelzen bringt. Später wurde nachgerechnet: Dafür müsste ein Mensch auf Skiern Tausende Kilo wiegen.", "**Reibung:** In den 1930er-Jahren machten zwei Forscher aus Cambridge die Wärme beim Gleiten verantwortlich. Das steht noch in Lehrbüchern. Nur ist Eis oft schon glatt, bevor sich etwas bewegt.", "**Vorschmelzen:** Michael Faraday bemerkte 1842, dass zwei Eiswürfel aneinander festfrieren. Er schloss daraus, dass Eis von selbst einen dünnen feuchten Film trägt."] },
-          { "t": "h", "text": "Die vierte Idee" },
-          { "t": "p", "text": "Ein Team der Universität des Saarlandes fand gegen alle drei Einwände. Sehr kaltes Eis etwa hat keinen solchen Film und ist trotzdem glatt. Die Anregung kam von Diamanten: Reiben zwei aneinander, werden Atome aus ihrer Ordnung gerissen, und es entsteht eine wirre, weiche Schicht. In Computersimulationen passierte mit Eis dasselbe. Das Gleiten zerstört das Kristallgitter, ohne dass etwas schmelzen muss." },
-          { "t": "easy", "text": "Stell dir ordentlich gestapelte Murmeln vor. Schiebst du etwas Schweres darüber, kullern die obersten los, und auf losen Murmeln steht niemand sicher. Geschmolzen ist dabei keine einzige." },
-          { "t": "h", "text": "Und wer hat nun recht?" },
-          { "t": "p", "text": "Eine Gruppe aus Madrid sah in ihren eigenen Simulationen alle drei klassischen Effekte zugleich am Werk, mal mehr, mal weniger. Andere stützen die neue Erklärung, sind sich aber uneins, ob sie auch bei langsamem Gleiten gilt. Dazu kommt, dass Forschende für Ähnliches verschiedene Wörter benutzen." },
-          { "t": "check", "label": "Einordnung", "text": "Ein Bericht des Wissenschaftsmagazins Quanta, in dem mehrere Fachleute mit verschiedenen Ansichten zu Wort kommen. Die Frage ist ausdrücklich offen. Die neue Idee stützt sich vor allem auf Simulationen. Experimente einer Gruppe in Amsterdam passen nach deren Ansicht dazu." }
+          {
+            "t": "h",
+            "text": "Eine Kinderfrage ohne Antwort"
+          },
+          {
+            "t": "p",
+            "text": "Warum rutscht man auf Eis aus? Man sollte meinen, das sei längst geklärt. Einig ist sich die Physik aber nur über eines: Auf dem Eis liegt ein hauchdünner Film, der sich fast wie Wasser verhält, und der macht es glatt. Woher er kommt, darüber wird seit rund zweihundert Jahren gestritten. Zu drei alten Erklärungen ist gerade eine vierte gekommen."
+          },
+          {
+            "t": "h",
+            "text": "Erster Versuch: der Druck"
+          },
+          {
+            "t": "p",
+            "text": "Mitte des 19. Jahrhunderts vermutete der Ingenieur James Thomson, dass wir das Eis mit unserem Gewicht zum Schmelzen bringen. Druck senkt nämlich den Schmelzpunkt. Sein jüngerer Bruder, der spätere Lord Kelvin, wies das im Experiment nach."
+          },
+          {
+            "t": "p",
+            "text": "Die Sache hat nur einen Haken. In den 1930er-Jahren rechneten zwei Forscher aus Cambridge nach, wie schwer man dafür sein müsste. Ein Mensch auf Skiern müsste mehrere Tausend Kilo wiegen."
+          },
+          {
+            "t": "h",
+            "text": "Zweiter Versuch: die Reibung"
+          },
+          {
+            "t": "p",
+            "text": "Die beiden schlugen etwas anderes vor: Beim Gleiten entsteht Wärme, und die schmilzt das Eis. Getestet haben sie das in einer künstlichen Eishöhle in den Schweizer Alpen. Materialien, die Wärme gut ableiten, rutschten dort tatsächlich schlechter. Diese Erklärung steht bis heute in Lehrbüchern."
+          },
+          {
+            "t": "p",
+            "text": "Doch auch sie wackelt. Wer auf einen vereisten Gehweg tritt, rutscht sofort, noch bevor sich etwas reiben konnte. Außerdem schmilzt man das Eis dann hinter sich, nicht unter sich. Eine Gruppe in Amsterdam baute eine winzige Eisbahn und ließ ein Stück Metall verschieden schnell darüber kreisen. Mehr Tempo bringt mehr Wärme, glatter wurde es trotzdem nicht."
+          },
+          {
+            "t": "h",
+            "text": "Dritter Versuch: Eis ist immer ein bisschen nass"
+          },
+          {
+            "t": "p",
+            "text": "Michael Faraday bemerkte 1842, dass zwei Eiswürfel aneinander festfrieren, wenn sie sich berühren. Er schloss daraus, dass Eis von sich aus eine dünne feuchte Haut trägt. Heute kennt man den Grund. Im Inneren hält jedes Wassermolekül seinen festen Platz im Kristallgitter. An der Oberfläche fehlen Nachbarn, an denen es sich festhalten kann, also ist es beweglicher. Vorschmelzen heißt das."
+          },
+          {
+            "t": "p",
+            "text": "Nur ist sehr kaltes Eis auch dann noch glatt, wenn es diese Haut gar nicht mehr hat."
+          },
+          {
+            "t": "h",
+            "text": "Die vierte Idee kommt vom Diamanten"
+          },
+          {
+            "t": "p",
+            "text": "Ein Team der Universität des Saarlandes suchte deshalb nach etwas ganz anderem und wurde bei Edelsteinen fündig. Wer Diamanten schleift, weiß, dass manche Seiten leichter nachgeben als andere. Beim Reiben werden Atome aus ihrer Ordnung gerissen, und es entsteht eine wirre, weiche Schicht, fachlich amorph genannt."
+          },
+          {
+            "t": "p",
+            "text": "Im Computer ließ das Team zwei Eisflächen übereinandergleiten, so kalt, dass nichts schmelzen konnte. Zuerst hafteten sie aneinander wie schwache Magnete, denn Wassermoleküle haben eine positive und eine negative Seite. Beim Gleiten rissen diese winzigen Verbindungen und bildeten sich neu, immer wieder. Dabei zerfiel die Ordnung, und die lose Schicht wurde dicker und dicker. Das Eis war glatt, ohne geschmolzen zu sein."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir ordentlich gestapelte Murmeln vor. Schiebst du etwas Schweres darüber, kullern die obersten los, und auf losen Murmeln steht niemand sicher. Geschmolzen ist dabei keine einzige."
+          },
+          {
+            "t": "h",
+            "text": "Und wer hat nun recht?"
+          },
+          {
+            "t": "p",
+            "text": "Vielleicht mehrere. Eine Gruppe aus Madrid sah in ihren Simulationen alle drei alten Effekte zugleich am Werk, je nach Temperatur mal stärker, mal schwächer. Ihr Leiter glaubt den neuen Ergebnissen, meint aber, sie gälten nur bei hohem Tempo. Der Kollege aus Amsterdam hält die neue Erklärung für richtig und beschreibt sie mit anderen Worten. Das Team aus dem Saarland findet wiederum, dass er etwas anderes meint."
+          },
+          {
+            "t": "p",
+            "text": "So liegt es am Ende auch an der Sprache, dass die Frage offen ist. Oder, wie der Forscher aus Amsterdam es sieht: Die Fachleute sind verschiedener Meinung, sagen es einander aber nicht."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Bericht des Wissenschaftsmagazins Quanta, in dem mehrere Fachleute mit verschiedenen Ansichten zu Wort kommen. Die Frage ist ausdrücklich offen. Die neue Idee stützt sich vor allem auf Simulationen. Experimente einer Gruppe in Amsterdam passen nach deren Ansicht dazu."
+          }
         ]
       },
+      "tell": "Warum Eis rutschig ist, weiß bis heute niemand ganz genau. Dass unser Gewicht das Eis schmilzt, kann nicht stimmen: Dafür müsste ein Mensch auf Skiern mehrere Tausend Kilo wiegen.",
       "terms": [
-        { "term": "Kristallgitter", "text": "Die regelmäßige Anordnung der Teilchen in einem festen Stoff. Im Eis hat jedes Wassermolekül seinen festen Platz." },
-        { "term": "Amorph", "text": "So nennt man Stoffe ohne regelmäßige innere Ordnung. Die Teilchen liegen kreuz und quer.", "wort": "wirre, weiche Schicht" },
-        { "term": "Vorschmelzen", "text": "Ganz außen haben Wassermoleküle weniger Nachbarn und sind deshalb beweglicher. So bildet sich schon unter null Grad ein hauchdünner Film." }
+        {
+          "term": "Kristallgitter",
+          "text": "Die regelmäßige Anordnung der Teilchen in einem festen Stoff. Im Eis hat jedes Wassermolekül seinen festen Platz."
+        },
+        {
+          "term": "Amorph",
+          "text": "So nennt man Stoffe ohne regelmäßige innere Ordnung. Die Teilchen liegen kreuz und quer."
+        },
+        {
+          "term": "Vorschmelzen",
+          "text": "Ganz außen haben Wassermoleküle weniger Nachbarn und sind deshalb beweglicher. So bildet sich schon unter null Grad ein hauchdünner Film."
+        }
       ],
       "quiz": [
-        { "q": "Was spricht gegen die Druck-Erklärung?", "options": ["Eis schmilzt nie unter Druck", "Ein Mensch auf Skiern ist dafür viel zu leicht", "Sie gilt nur für Salzwasser"], "answer": 1 },
-        { "q": "Was macht das Eis nach der neuen Idee glatt?", "options": ["Die oberste Schicht verliert beim Gleiten ihre Ordnung", "Die Schuhsohle gibt Wärme ab", "Salz aus der Luft löst das Eis"], "answer": 0 }
+        {
+          "q": "Was spricht gegen die Druck-Erklärung?",
+          "options": [
+            "Eis schmilzt nie unter Druck",
+            "Ein Mensch auf Skiern ist dafür viel zu leicht",
+            "Sie gilt nur für Salzwasser"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was macht das Eis nach der neuen Idee glatt?",
+          "options": [
+            "Die oberste Schicht verliert beim Gleiten ihre Ordnung",
+            "Die Schuhsohle gibt Wärme ab",
+            "Salz aus der Luft löst das Eis"
+          ],
+          "answer": 0
+        }
       ],
       "review": [
-        { "q": "Was ist neu an der vierten Erklärung?", "a": "Das Eis muss nicht schmelzen. Das Gleiten selbst bringt die oberste Schicht durcheinander, und auf ihr rutscht man." },
-        { "q": "Ist geklärt, warum Eis rutschig ist?", "a": "Nein. Einig ist man sich über den dünnen, fast flüssigen Film, nicht aber darüber, wie er entsteht." }
+        {
+          "q": "Was ist neu an der vierten Erklärung?",
+          "a": "Das Eis muss nicht schmelzen. Das Gleiten selbst bringt die oberste Schicht durcheinander, und auf ihr rutscht man."
+        },
+        {
+          "q": "Ist geklärt, warum Eis rutschig ist?",
+          "a": "Nein. Einig ist man sich über den dünnen, fast flüssigen Film, nicht aber darüber, wie er entsteht."
+        }
       ],
-      "related": ["2026-12-kein-gluecklicher-zufall"],
+      "related": [
+        "2026-12-kein-gluecklicher-zufall"
+      ],
       "flags": [],
       "art": "schichten",
       "en": {
@@ -298,30 +857,131 @@
         ],
         "blurb": "Everyone has slipped on ice at some point, but why does it happen? Only one thing is clear: on top lies a wafer-thin, almost liquid film. Where it comes from has been disputed for two centuries. There are three explanations already, and now a fourth has arrived from Saarland, with no melting at all.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
-            { "t": "h", "text": "Three old explanations" },
-            { "t": "ul", "items": ["**Pressure:** in the mid-19th century, James Thomson suspected that our weight makes the ice melt. Later someone did the sums: a skier would have to weigh thousands of kilos.", "**Friction:** in the 1930s, two Cambridge researchers put it down to the heat of sliding. Textbooks still say so. But ice is often slippery before anything moves.", "**Premelting:** in 1842 Michael Faraday noticed that two ice cubes freeze together. He concluded that ice carries a thin moist film all by itself."] },
-            { "t": "h", "text": "The fourth idea" },
-            { "t": "p", "text": "A team at Saarland University found objections to all three. Very cold ice, for instance, has no such film and is slippery all the same. The inspiration came from diamonds: when two of them rub together, atoms are torn out of their order and a jumbled, soft layer forms. In computer simulations the same thing happened to ice. Sliding destroys the crystal lattice without anything having to melt." },
-            { "t": "easy", "text": "Picture a neat stack of marbles. Push something heavy across it and the top ones start rolling, and nobody stands firmly on loose marbles. Not a single one has melted." },
-            { "t": "h", "text": "So who is right?" },
-            { "t": "p", "text": "In its own simulations, a group in Madrid saw all three classic effects at work at once, to varying degrees. Others support the new explanation but disagree on whether it also holds for slow sliding. On top of that, researchers use different words for similar things." },
-            { "t": "check", "label": "In context", "text": "A report by the science magazine Quanta in which several experts with differing views have their say. The question is explicitly open. The new idea rests mainly on simulations. Experiments by a group in Amsterdam fit it, in that group’s view." }
+            {
+              "t": "h",
+              "text": "A child’s question without an answer"
+            },
+            {
+              "t": "p",
+              "text": "Why do we slip on ice? You would think that had been settled long ago. But physics agrees on only one thing: on top of ice lies a wafer-thin film that behaves almost like water, and that is what makes it slippery. Where the film comes from has been disputed for some two hundred years. A fourth explanation has just joined the three old ones."
+            },
+            {
+              "t": "h",
+              "text": "First attempt: pressure"
+            },
+            {
+              "t": "p",
+              "text": "In the mid-19th century, the engineer James Thomson suspected that we melt the ice with our weight. Pressure does lower the melting point. His younger brother, later Lord Kelvin, proved it by experiment."
+            },
+            {
+              "t": "p",
+              "text": "There is just one catch. In the 1930s two researchers in Cambridge worked out how heavy you would have to be. A skier would need to weigh several thousand kilos."
+            },
+            {
+              "t": "h",
+              "text": "Second attempt: friction"
+            },
+            {
+              "t": "p",
+              "text": "The two suggested something else: sliding creates heat, and the heat melts the ice. They tested this in an artificial ice cave in the Swiss Alps. Materials that conduct heat well did indeed slide less easily there. This explanation is still found in textbooks."
+            },
+            {
+              "t": "p",
+              "text": "But it is shaky too. If you step onto an icy pavement, you slip at once, before anything has had time to rub. Besides, you would be melting the ice behind you, not beneath you. A group in Amsterdam built a tiny ice rink and made a piece of metal circle on it at different speeds. More speed means more heat, yet the ice became no more slippery."
+            },
+            {
+              "t": "h",
+              "text": "Third attempt: ice is always a little wet"
+            },
+            {
+              "t": "p",
+              "text": "In 1842 Michael Faraday noticed that two ice cubes freeze together when they touch. He concluded that ice carries a thin moist skin of its own accord. Today we know why. Deep inside, every water molecule keeps its fixed place in the crystal lattice. At the surface it lacks neighbours to hold on to, so it can move more freely. This is called premelting."
+            },
+            {
+              "t": "p",
+              "text": "The trouble is that very cold ice is still slippery even when it no longer has that skin."
+            },
+            {
+              "t": "h",
+              "text": "The fourth idea comes from diamonds"
+            },
+            {
+              "t": "p",
+              "text": "So a team at Saarland University looked for something quite different and found it in gemstones. Diamond polishers know that some sides give way more easily than others. Rubbing tears atoms out of their order, and a jumbled, soft layer forms, which experts call amorphous."
+            },
+            {
+              "t": "p",
+              "text": "On the computer, the team slid two ice surfaces across each other, at temperatures so low that nothing could melt. At first they clung together like weak magnets, because water molecules have a positive and a negative side. As they slid, these tiny bonds broke and formed again, over and over. The order fell apart, and the loose layer grew thicker and thicker. The ice was slippery without having melted."
+            },
+            {
+              "t": "easy",
+              "text": "Picture a neat stack of marbles. Push something heavy across it and the top ones start rolling, and nobody stands firmly on loose marbles. Not a single one has melted."
+            },
+            {
+              "t": "h",
+              "text": "So who is right?"
+            },
+            {
+              "t": "p",
+              "text": "Perhaps more than one of them. In its simulations, a group in Madrid saw all three old effects at work at once, stronger or weaker depending on the temperature. Its leader trusts the new results but thinks they apply only at high speed. The colleague in Amsterdam considers the new explanation right and describes it in different words. The Saarland team, in turn, feels that he means something else."
+            },
+            {
+              "t": "p",
+              "text": "So in the end, language is one reason why the question is still open. Or, as the researcher in Amsterdam sees it: the experts disagree, but do not tell each other so."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A report by the science magazine Quanta in which several experts with differing views have their say. The question is explicitly open. The new idea rests mainly on simulations. Experiments by a group in Amsterdam fit it, in that group’s view."
+            }
           ]
         },
+        "tell": "To this day nobody knows exactly why ice is slippery. It cannot be our weight melting the ice: for that, a skier would have to weigh several thousand kilos.",
         "terms": [
-          { "term": "Crystal lattice", "text": "The regular arrangement of particles in a solid. In ice, every water molecule has its fixed place.", "wort": "crystal lattice" },
-          { "term": "Amorphous", "text": "The word for materials with no regular inner order. The particles lie all over the place.", "wort": "jumbled, soft layer" },
-          { "term": "Premelting", "text": "At the very surface, water molecules have fewer neighbours and can move more freely. That lets a wafer-thin film form even below zero." }
+          {
+            "term": "Crystal lattice",
+            "text": "The regular arrangement of particles in a solid. In ice, every water molecule has its fixed place."
+          },
+          {
+            "term": "Amorphous",
+            "text": "The word for materials with no regular inner order. The particles lie all over the place."
+          },
+          {
+            "term": "Premelting",
+            "text": "At the very surface, water molecules have fewer neighbours and can move more freely. That lets a wafer-thin film form even below zero."
+          }
         ],
         "quiz": [
-          { "q": "What speaks against the pressure explanation?", "options": ["Ice never melts under pressure", "A skier is far too light for it", "It only works for salt water"], "answer": 1 },
-          { "q": "According to the new idea, what makes ice slippery?", "options": ["The top layer loses its order through sliding", "The sole of the shoe gives off heat", "Salt from the air dissolves the ice"], "answer": 0 }
+          {
+            "q": "What speaks against the pressure explanation?",
+            "options": [
+              "Ice never melts under pressure",
+              "A skier is far too light for it",
+              "It only works for salt water"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "According to the new idea, what makes ice slippery?",
+            "options": [
+              "The top layer loses its order through sliding",
+              "The sole of the shoe gives off heat",
+              "Salt from the air dissolves the ice"
+            ],
+            "answer": 0
+          }
         ],
         "review": [
-          { "q": "What is new about the fourth explanation?", "a": "The ice doesn’t have to melt. Sliding itself jumbles the top layer, and that is what you slip on." },
-          { "q": "Has it been settled why ice is slippery?", "a": "No. People agree on the thin, almost liquid film, but not on how it forms." }
+          {
+            "q": "What is new about the fourth explanation?",
+            "a": "The ice doesn’t have to melt. Sliding itself jumbles the top layer, and that is what you slip on."
+          },
+          {
+            "q": "Has it been settled why ice is slippery?",
+            "a": "No. People agree on the thin, almost liquid film, but not on how it forms."
+          }
         ]
       }
     },
@@ -350,33 +1010,136 @@
       ],
       "blurb": "Jemand rutscht aus, und wir lachen. Warum? Der Philosoph Henri Bergson nahm diese Frage im Jahr 1900 so ernst wie andere die Zeit oder den freien Willen. Seine Antwort: Wir lachen, wenn ein Mensch sich wie eine Maschine verhält. Der Essay erklärt das mit Monty Python, Grumpy Cat und Fleabag.",
       "explanation": {
-        "minutes": 4,
+        "minutes": 3,
         "blocks": [
-          { "t": "h", "text": "Drei Beobachtungen" },
-          { "t": "ol", "items": ["**Komisch ist nur Menschliches.** Über eine mürrische Katze lachen wir, weil sie dreinschaut wie einer von uns.", "**Lachen braucht Abstand.** Mitleid, Angst oder Wut lassen den Witz sterben. Für einen Moment muss das Herz betäubt sein.", "**Lachen braucht ein Echo.** Es gehört zu einer Gruppe, und sei sie nur vorgestellt."] },
-          { "t": "h", "text": "Die Maschine im Menschen" },
-          { "t": "p", "text": "Leben heißt für Bergson: sich verändern und anpassen. Komisch wird es, wo jemand das nicht tut und stur weiterläuft wie ein Uhrwerk. In „Moderne Zeiten“ zieht Charlie Chaplin auch nach der Schicht noch Schrauben fest, die es gar nicht gibt. Der zerstreute Professor, der Stolpernde, der Eitle: Sie alle merken nicht, was um sie herum geschieht." },
-          { "t": "easy", "text": "Es ist wie mit dem Navi, das dich unbeirrt in eine gesperrte Straße schicken will. Die Lage hat sich geändert, das Programm läuft weiter. Tut das ein Mensch, müssen wir lachen." },
-          { "t": "h", "text": "Ein kleiner Denkzettel" },
-          { "t": "p", "text": "Eine Gemeinschaft braucht Leute, die aufeinander eingehen können. Das Lachen erinnert daran. Es ist eine milde Strafe: Niemand wird verletzt, aber ausgelacht werden will auch keiner. Das trifft nicht nur Laster. Selbst Tugend wirkt lächerlich, wenn sie starr wird, wie bei Ned Flanders aus den Simpsons." },
-          { "t": "h", "text": "Lässt sich Humor erklären?" },
-          { "t": "p", "text": "Kritiker fanden, Bergson presse alles in eine einzige Formel, und das sei selbst ein wenig mechanisch. Er selbst wollte keine strenge Definition geben, sondern ein Leitmotiv, das in vielen Arten von Komik wiederkehrt." },
-          { "t": "check", "label": "Einordnung", "text": "Ein Essay der Autorin Emily Herring, die auch ein Buch über Bergson geschrieben hat und ihn mit Sympathie erklärt. Seine Theorie ist eine von mehreren: Andere erklären Lachen mit Überlegenheit, mit Widersprüchen oder mit Erleichterung. Dass Lachen auch grausam sein kann, räumt der Text ein." }
+          {
+            "t": "h",
+            "text": "Ein Name, den keiner kennt"
+          },
+          {
+            "t": "p",
+            "text": "In einem Sketch von Monty Python stellt der Moderator einer Quizshow eine unmögliche Frage über Philosophie. Die schlecht gelaunte Kandidatin rät ins Blaue: Henri Bergson. Richtig! Glück gehabt, meint sie, von dem habe sie noch nie gehört."
+          },
+          {
+            "t": "p",
+            "text": "Der Witz hat einen doppelten Boden. Bergson war Anfang des 20. Jahrhunderts einer der berühmtesten Denker der Welt. Und er hatte im Jahr 1900 ein Buch genau darüber geschrieben, womit die Pythons ihr Geld verdienten: das Lachen. Die meisten Philosophen hatten das Thema höchstens gestreift. Bergson wollte es nicht zerlegen wie einen toten Frosch. Er wollte es beobachten wie einen lebendigen."
+          },
+          {
+            "t": "h",
+            "text": "Drei Dinge, die immer dabei sind"
+          },
+          {
+            "t": "ul",
+            "items": [
+              "**Es geht um Menschen.** Über Tiere oder Gemüse lachen wir nur, wenn wir etwas Menschliches darin entdecken. Die Katze Grumpy Cat war komisch, weil sie guckte wie ein mürrischer Nachbar.",
+              "**Das Herz macht Pause.** Starke Gefühle sind der größte Feind des Lachens. Mitleid, Wut oder Trauer lassen den besten Witz abprallen. Ein Komiker scherzte wenige Wochen nach dem 11. September über Flugzeuge und Hochhäuser und verlor auf der Stelle seinen ganzen Saal.",
+              "**Es braucht ein Echo.** Wir lachen als Gruppe, über Insiderwitze zum Beispiel, und selbst allein stellen wir uns ein Publikum vor."
+            ]
+          },
+          {
+            "t": "h",
+            "text": "Wenn der Mensch zur Maschine wird"
+          },
+          {
+            "t": "p",
+            "text": "Aber worüber lachen wir? Bergsons Antwort passt in einen Satz: über etwas Mechanisches, das sich über das Lebendige legt. Leben heißt für ihn, sich anzupassen und beweglich zu bleiben. Eine Maschine macht stur weiter."
+          },
+          {
+            "t": "p",
+            "text": "Darum ist ein Sturz so oft komisch. Wo ein wacher Mensch ausgewichen wäre, läuft der Körper einfach geradeaus. Charlie Chaplin schraubt in „Moderne Zeiten“ am Fließband und kann nach Feierabend nicht mehr aufhören zu schrauben. Der zerstreute Professor fällt in den Brunnen, weil er zu den Sternen schaut."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie mit dem Navi, das dich unbeirrt in eine gesperrte Straße schicken will. Die Lage hat sich geändert, das Programm läuft weiter. Tut das ein Mensch, müssen wir lachen."
+          },
+          {
+            "t": "h",
+            "text": "Von Doppelgängern und Redepausen"
+          },
+          {
+            "t": "p",
+            "text": "Mit diesem Schlüssel gehen erstaunlich viele Türen auf. Wer einen anderen perfekt nachmacht, ist lustig, weil im Leben nichts genau zweimal vorkommt und eine Kopie nach Maschine riecht. Wer mitten in einer bewegenden Rede niesen muss, erinnert uns daran, dass auch der erhabenste Geist in einem Körper steckt. Und Wortspiele nehmen eine Redensart plötzlich wörtlich. Dabei merken wir, wie automatisch wir sonst sprechen."
+          },
+          {
+            "t": "p",
+            "text": "Bergson verstand das nicht als Formel, die alles erklärt. Er nannte es ein Leitmotiv, einen Faden, der sich durch viele Arten von Komik zieht."
+          },
+          {
+            "t": "h",
+            "text": "Ein kleiner Stups"
+          },
+          {
+            "t": "p",
+            "text": "Bleibt die Frage, wozu das gut ist. Zusammenleben klappt nur, wenn alle ein wenig nachgeben und sich aufeinander einstellen. Wer starr wird, eitel oder in seine Gewohnheiten vernarrt, stört dieses Spiel. Er ist nicht gefährlich genug für eine Strafe, also wird gelacht. Das ist unangenehm, aber mild, und es weckt auf."
+          },
+          {
+            "t": "p",
+            "text": "Es trifft übrigens nicht nur Schurken. Ned Flanders, der tadellose Nachbar der Simpsons, zeigt, dass sogar Tugend lächerlich wird, wenn sie steif daherkommt."
+          },
+          {
+            "t": "h",
+            "text": "Was andere sagen"
+          },
+          {
+            "t": "p",
+            "text": "Hobbes meinte, wir lachen, weil wir uns überlegen fühlen. Kant und Schopenhauer erklärten Lachen mit Widersprüchen, also damit, dass etwas nicht zusammenpasst. Freud sah darin eine Entlastung. Von den ersten beiden Gedanken hat Bergson etwas übernommen. Kritiker finden seine eigene Lösung zu eng, und manche spotten, ausgerechnet sie klinge etwas mechanisch."
+          },
+          {
+            "t": "p",
+            "text": "Er wusste auch, dass Lachen verletzen kann. Im Kern hielt er es aber für ein Zeichen von Freiheit: Es erinnert uns daran, dass wir keine Maschinen sind."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Essay der Autorin Emily Herring, die auch ein Buch über Bergson geschrieben hat und ihn mit Sympathie erklärt. Seine Theorie ist eine von mehreren: Andere erklären Lachen mit Überlegenheit, mit Widersprüchen oder mit Erleichterung. Dass Lachen auch grausam sein kann, räumt der Text ein."
+          }
         ]
       },
+      "tell": "Der Philosoph Henri Bergson meinte, wir lachen immer dann, wenn sich ein Mensch wie eine Maschine benimmt. Deshalb ist es komisch, wenn jemand ausrutscht: Der Körper macht einfach weiter, obwohl sich die Lage geändert hat.",
       "terms": [
-        { "term": "Leitmotiv", "text": "Ein Gedanke, der immer wiederkehrt und vieles verbindet, ohne alles zu erklären." },
-        { "term": "Henri Bergson", "text": "Französischer Philosoph, der über Zeit, Gedächtnis und freien Willen schrieb. Anfang des 20. Jahrhunderts war er einer der berühmtesten Denker der Welt.", "wort": "Bergson" },
-        { "term": "Inkongruenz", "text": "Etwas passt nicht zusammen, und genau das bringt uns zum Lachen. So erklärten es zum Beispiel Kant und Schopenhauer.", "wort": "mit Widersprüchen" }
+        {
+          "term": "Leitmotiv",
+          "text": "Ein Gedanke, der immer wiederkehrt und vieles verbindet, ohne alles zu erklären."
+        },
+        {
+          "term": "Henri Bergson",
+          "text": "Französischer Philosoph, der über Zeit, Gedächtnis und freien Willen schrieb. Anfang des 20. Jahrhunderts war er einer der berühmtesten Denker der Welt."
+        },
+        {
+          "term": "Inkongruenz",
+          "text": "Etwas passt nicht zusammen, und genau das bringt uns zum Lachen. So erklärten es zum Beispiel Kant und Schopenhauer.",
+          "wort": "mit Widersprüchen"
+        }
       ],
       "quiz": [
-        { "q": "Worüber lachen wir nach Bergson vor allem?", "options": ["Über alles, was neu ist", "Über kluge Wortspiele", "Über Menschen, die sich wie Maschinen verhalten"], "answer": 2 },
-        { "q": "Was ist laut Bergson der größte Feind des Lachens?", "options": ["Starke Gefühle", "Langeweile", "Wiederholung"], "answer": 0 }
+        {
+          "q": "Worüber lachen wir nach Bergson vor allem?",
+          "options": [
+            "Über alles, was neu ist",
+            "Über kluge Wortspiele",
+            "Über Menschen, die sich wie Maschinen verhalten"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Was ist laut Bergson der größte Feind des Lachens?",
+          "options": [
+            "Starke Gefühle",
+            "Langeweile",
+            "Wiederholung"
+          ],
+          "answer": 0
+        }
       ],
       "review": [
-        { "q": "Wozu ist Lachen nach Bergson gut?", "a": "Es stupst Menschen an, die zu starr geworden sind. So bleibt das Zusammenleben beweglich." }
+        {
+          "q": "Wozu ist Lachen nach Bergson gut?",
+          "a": "Es stupst Menschen an, die zu starr geworden sind. So bleibt das Zusammenleben beweglich."
+        }
       ],
-      "related": ["2026-12-schopenhauer-halb-zufrieden"],
+      "related": [
+        "2026-12-schopenhauer-halb-zufrieden"
+      ],
       "flags": [],
       "art": "menge",
       "en": {
@@ -388,31 +1151,131 @@
         ],
         "blurb": "Someone slips, and we laugh. Why? In 1900 the philosopher Henri Bergson took this question as seriously as others take time or free will. His answer: we laugh when a human being behaves like a machine. The essay explains it with the help of Monty Python, Grumpy Cat and Fleabag.",
         "explanation": {
-          "minutes": 4,
+          "minutes": 3,
           "blocks": [
-            { "t": "h", "text": "Three observations" },
-            { "t": "ol", "items": ["**Only human things are comic.** We laugh at a grumpy cat because it looks like one of us.", "**Laughter needs distance.** Pity, fear or rage make the joke die. For a moment, the heart has to be numbed.", "**Laughter needs an echo.** It belongs to a group, even if only an imagined one."] },
-            { "t": "h", "text": "The machine in the human" },
-            { "t": "p", "text": "To Bergson, living means changing and adapting. Things turn comic when someone fails to do so and stubbornly runs on like clockwork. In “Modern Times”, Charlie Chaplin goes on tightening bolts after his shift, bolts that aren’t there. The absent-minded professor, the person who stumbles, the vain one: none of them notices what is going on around them." },
-            { "t": "easy", "text": "It’s like a satnav that calmly insists on sending you down a closed road. The situation has changed, but the program keeps running. When a person does that, we can’t help laughing." },
-            { "t": "h", "text": "A small reminder" },
-            { "t": "p", "text": "A community needs people who can respond to one another. Laughter reminds us of that. It is a mild punishment: nobody is injured, but nobody wants to be laughed at either. It isn’t only vices that are targeted. Even virtue looks ridiculous once it turns rigid, as with Ned Flanders in The Simpsons." },
-            { "t": "h", "text": "Can humour be explained?" },
-            { "t": "p", "text": "Critics felt that Bergson squeezed everything into a single formula, which was itself a little mechanical. He said he was offering no strict definition, only a leitmotif that returns in many kinds of comedy." },
-            { "t": "check", "label": "In context", "text": "An essay by Emily Herring, who has also written a book about Bergson and explains him with sympathy. His theory is one of several: others explain laughter through superiority, through incongruity or through relief. The essay admits that laughter can be cruel too." }
+            {
+              "t": "h",
+              "text": "A name nobody knows"
+            },
+            {
+              "t": "p",
+              "text": "In a Monty Python sketch, a quiz show host asks an impossible question about philosophy. The bad-tempered contestant takes a wild guess: Henri Bergson. Correct! That was lucky, she says, she has never even heard of him."
+            },
+            {
+              "t": "p",
+              "text": "There is more to the joke than meets the eye. In the early 20th century, Bergson was one of the most famous thinkers in the world. And in 1900 he had written a book about the very thing the Pythons made their living from: laughter. Most philosophers had barely touched on the subject. Bergson did not want to dissect it like a dead frog. He wanted to watch it like a live one."
+            },
+            {
+              "t": "h",
+              "text": "Three things that are always there"
+            },
+            {
+              "t": "ul",
+              "items": [
+                "**It is about people.** We laugh at animals or vegetables only when we discover something human in them. Grumpy Cat was funny because she scowled like a sullen neighbour.",
+                "**The heart takes a break.** Strong emotions are laughter’s greatest foe. Pity, anger or grief make the best joke fall flat. A few weeks after 11 September, a comedian joked about planes and skyscrapers and lost his entire audience on the spot.",
+                "**It needs an echo.** We laugh as a group, at in-jokes for example, and even when we are alone we imagine an audience."
+              ]
+            },
+            {
+              "t": "h",
+              "text": "When a person turns into a machine"
+            },
+            {
+              "t": "p",
+              "text": "But what do we laugh at? Bergson’s answer fits into one sentence: at something mechanical laid over something living. To him, being alive means adapting and staying flexible. A machine stubbornly carries on."
+            },
+            {
+              "t": "p",
+              "text": "That is why a fall is so often funny. Where an alert person would have dodged, the body simply keeps going. In “Modern Times” Charlie Chaplin tightens bolts on the assembly line and cannot stop tightening once work is over. The absent-minded professor falls into the well because he is gazing at the stars."
+            },
+            {
+              "t": "easy",
+              "text": "It is like a sat nav that is determined to send you down a closed road. The situation has changed, the program keeps running. When a person does that, we have to laugh."
+            },
+            {
+              "t": "h",
+              "text": "Doubles and interrupted speeches"
+            },
+            {
+              "t": "p",
+              "text": "This key opens a surprising number of doors. A perfect impression is funny because nothing in life happens exactly twice, and a copy smells of machinery. Someone who has to sneeze in the middle of a moving speech reminds us that even the loftiest mind lives in a body. And puns suddenly take a figure of speech literally. In doing so they show us how automatically we normally talk."
+            },
+            {
+              "t": "p",
+              "text": "Bergson did not see this as a formula that explains everything. He called it a leitmotif, a thread running through many kinds of comedy."
+            },
+            {
+              "t": "h",
+              "text": "A little nudge"
+            },
+            {
+              "t": "p",
+              "text": "That leaves the question of what it is good for. Living together works only if everyone gives a little and adjusts to the others. Anyone who becomes rigid, vain or besotted with their own habits upsets the game. They are not dangerous enough to be punished, so people laugh. It is unpleasant but mild, and it wakes you up."
+            },
+            {
+              "t": "p",
+              "text": "It does not only hit villains, by the way. Ned Flanders, the impeccable neighbour of the Simpsons, shows that even virtue becomes ridiculous when it is stiff."
+            },
+            {
+              "t": "h",
+              "text": "What others say"
+            },
+            {
+              "t": "p",
+              "text": "Hobbes thought we laugh because we feel superior. Kant and Schopenhauer explained laughter by incongruity, meaning that something does not fit together. Freud saw it as relief. Bergson borrowed something from the first two ideas. Critics find his own solution too narrow, and some tease that it sounds a little mechanical itself."
+            },
+            {
+              "t": "p",
+              "text": "He knew, too, that laughter can hurt. At heart, though, he took it for a sign of freedom: it reminds us that we are not machines."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "An essay by Emily Herring, who has also written a book about Bergson and explains him with sympathy. His theory is one of several: others explain laughter through superiority, through incongruity or through relief. The essay admits that laughter can be cruel too."
+            }
           ]
         },
+        "tell": "The philosopher Henri Bergson believed that we laugh whenever a person behaves like a machine. That is why it is funny when someone slips: the body simply carries on although the situation has changed.",
         "terms": [
-          { "term": "Leitmotif", "text": "An idea that keeps returning and links many things without explaining everything.", "wort": "leitmotif" },
-          { "term": "Henri Bergson", "text": "A French philosopher who wrote about time, memory and free will. In the early 20th century he was one of the most famous thinkers in the world.", "wort": "Bergson" },
-          { "term": "Incongruity", "text": "Things don’t fit together, and that is just what makes us laugh. Kant and Schopenhauer, for example, explained it this way.", "wort": "incongruity" }
+          {
+            "term": "Leitmotif",
+            "text": "An idea that keeps returning and links many things without explaining everything."
+          },
+          {
+            "term": "Henri Bergson",
+            "text": "A French philosopher who wrote about time, memory and free will. In the early 20th century he was one of the most famous thinkers in the world."
+          },
+          {
+            "term": "Incongruity",
+            "text": "Things don’t fit together, and that is just what makes us laugh. Kant and Schopenhauer, for example, explained it this way."
+          }
         ],
         "quiz": [
-          { "q": "What do we mainly laugh at, according to Bergson?", "options": ["Anything new", "Clever wordplay", "People who behave like machines"], "answer": 2 },
-          { "q": "What is laughter’s greatest enemy, according to Bergson?", "options": ["Strong feelings", "Boredom", "Repetition"], "answer": 0 }
+          {
+            "q": "What do we mainly laugh at, according to Bergson?",
+            "options": [
+              "Anything new",
+              "Clever wordplay",
+              "People who behave like machines"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "What is laughter’s greatest enemy, according to Bergson?",
+            "options": [
+              "Strong feelings",
+              "Boredom",
+              "Repetition"
+            ],
+            "answer": 0
+          }
         ],
         "review": [
-          { "q": "What is laughter good for, according to Bergson?", "a": "It nudges people who have become too rigid. That keeps life together flexible." }
+          {
+            "q": "What is laughter good for, according to Bergson?",
+            "a": "It nudges people who have become too rigid. That keeps life together flexible."
+          }
         ]
       }
     }
@@ -423,14 +1286,20 @@
       "topic": "Alltag",
       "title": "Ein kleiner Pfeil an der Tankanzeige verrät, auf welcher Seite der Tankdeckel ist",
       "text": "Viele Autos haben ihn seit den frühen 1990ern neben dem Zapfsäulen-Symbol. Die Idee hatte 1986 Jim Moylan, ein Designer bei Ford. Praktisch vor allem im Mietwagen.",
-      "source": { "title": "Wikipedia: Fuel gauge", "url": "https://en.wikipedia.org/wiki/Fuel_gauge" }
+      "source": {
+        "title": "Wikipedia: Fuel gauge",
+        "url": "https://en.wikipedia.org/wiki/Fuel_gauge"
+      }
     },
     {
       "id": "fakt-tomaten-kuehlschrank",
       "topic": "Alltag",
       "title": "Tomaten gehören nicht in den Kühlschrank",
       "text": "Dort verlieren sie deutlich an Geschmack. Am wohlsten fühlen sie sich bei 13 bis 18 Grad und halten so bis zu zwei Wochen.",
-      "source": { "title": "Wikipedia: Tomate", "url": "https://de.wikipedia.org/wiki/Tomate" },
+      "source": {
+        "title": "Wikipedia: Tomate",
+        "url": "https://de.wikipedia.org/wiki/Tomate"
+      },
       "art": "schale"
     },
     {
@@ -438,14 +1307,20 @@
       "topic": "Wissenschaft",
       "title": "Unter minus 10 Grad hilft normales Streusalz kaum noch",
       "text": "Salz senkt den Gefrierpunkt von Wasser, deshalb taut das Eis. Je kälter es ist, desto mehr Salz braucht es dafür. In der Praxis ist bei etwa minus 10 Grad meist Schluss.",
-      "source": { "title": "Wikipedia: Streusalz", "url": "https://de.wikipedia.org/wiki/Streusalz" }
+      "source": {
+        "title": "Wikipedia: Streusalz",
+        "url": "https://de.wikipedia.org/wiki/Streusalz"
+      }
     },
     {
       "id": "fakt-din-papier",
       "topic": "Wissenschaft",
       "title": "Ein halbiertes A4-Blatt hat wieder genau dieselbe Form, nur kleiner",
       "text": "Das klappt, weil die lange Seite immer rund 1,41-mal so lang ist wie die kurze. Den Trick schlug Georg Christoph Lichtenberg schon 1786 vor. Ganz am Anfang der Reihe steht A0 mit einem Quadratmeter.",
-      "source": { "title": "Wikipedia: Papierformat", "url": "https://de.wikipedia.org/wiki/Papierformat" },
+      "source": {
+        "title": "Wikipedia: Papierformat",
+        "url": "https://de.wikipedia.org/wiki/Papierformat"
+      },
       "art": "formen"
     },
     {
@@ -453,7 +1328,10 @@
       "topic": "Psychologie",
       "title": "Vieles dauert länger, als wir denken, sogar wenn wir Pech einplanen",
       "text": "Studierende schätzten 1994, wie lange sie für ihre Abschlussarbeit brauchen: 34 Tage, im schlimmsten Fall 49. Im Schnitt wurden es 55,5 Tage.",
-      "source": { "title": "Wikipedia: Planning fallacy", "url": "https://en.wikipedia.org/wiki/Planning_fallacy" },
+      "source": {
+        "title": "Wikipedia: Planning fallacy",
+        "url": "https://en.wikipedia.org/wiki/Planning_fallacy"
+      },
       "art": "sanduhr"
     },
     {
@@ -461,7 +1339,10 @@
       "topic": "Sprache",
       "title": "Der „gute Rutsch“ hat vielleicht gar nichts mit Ausrutschen zu tun",
       "text": "„Rutsch“ war im 19. Jahrhundert ein Wort für eine kleine Reise. Der Gruß hieße dann: Gute Reise ins neue Jahr! Andere vermuten einen jiddischen Ursprung, sicher ist es nicht.",
-      "source": { "title": "Wikipedia: Guten Rutsch", "url": "https://de.wikipedia.org/wiki/Guter_Rutsch" },
+      "source": {
+        "title": "Wikipedia: Guten Rutsch",
+        "url": "https://de.wikipedia.org/wiki/Guter_Rutsch"
+      },
       "art": "treppe"
     },
     {
@@ -469,21 +1350,30 @@
       "topic": "Sprache",
       "title": "Dezember heißt eigentlich „der Zehnte“",
       "text": "Im alten römischen Kalender begann das Jahr im März, der Dezember war also Monat Nummer zehn. Der Jahresanfang wanderte später nach vorn, der Name blieb.",
-      "source": { "title": "Wikipedia: Neujahr", "url": "https://de.wikipedia.org/wiki/Neujahr" }
+      "source": {
+        "title": "Wikipedia: Neujahr",
+        "url": "https://de.wikipedia.org/wiki/Neujahr"
+      }
     },
     {
       "id": "fakt-mauersegler",
       "topic": "Natur",
       "title": "Mauersegler bleiben rund zehn Monate im Jahr fast ununterbrochen in der Luft",
       "text": "Forschende gaben Vögeln aus Schweden kleine Messgeräte mit. Ein Tier machte in 314 Tagen nur eine einzige Pause, und die dauerte zwei Stunden.",
-      "source": { "title": "Wikipedia: Mauersegler", "url": "https://de.wikipedia.org/wiki/Mauersegler" }
+      "source": {
+        "title": "Wikipedia: Mauersegler",
+        "url": "https://de.wikipedia.org/wiki/Mauersegler"
+      }
     },
     {
       "id": "fakt-manhattan-muskatnuss",
       "topic": "Geschichte",
       "title": "England behielt 1667 Manhattan und überließ den Niederlanden dafür eine Muskatnuss-Insel",
       "text": "Die Insel heißt Run und liegt im heutigen Indonesien. Im Frieden von Breda gab England sie endgültig auf. Aus Neu-Amsterdam war da schon New York geworden.",
-      "source": { "title": "Wikipedia: Run (island)", "url": "https://en.wikipedia.org/wiki/Run_(island)" },
+      "source": {
+        "title": "Wikipedia: Run (island)",
+        "url": "https://en.wikipedia.org/wiki/Run_(island)"
+      },
       "art": "schiff"
     },
     {
@@ -491,7 +1381,10 @@
       "topic": "Philosophie",
       "title": "Diogenes durfte sich von Alexander dem Großen etwas wünschen: Geh mir aus der Sonne",
       "text": "So erzählt es Plutarch. Alexander soll davon schwer beeindruckt gewesen sein. Den Winter verbrachte der Philosoph in Athen, in einem großen Tonkrug für Vorräte.",
-      "source": { "title": "Wikipedia: Diogenes", "url": "https://en.wikipedia.org/wiki/Diogenes" }
+      "source": {
+        "title": "Wikipedia: Diogenes",
+        "url": "https://en.wikipedia.org/wiki/Diogenes"
+      }
     }
   ]
 }
