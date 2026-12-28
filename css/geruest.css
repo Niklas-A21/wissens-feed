@@ -1,0 +1,83 @@
+/* Gerüst: Aufteilung in Inhalt (oben) und Leiste (unten). */
+
+body {
+  display: grid;
+  grid-template-rows: minmax(0, 1fr) auto;
+  height: 100dvh;
+  overflow: hidden; /* Nur die Bereiche scrollen, nie die ganze Seite. */
+}
+
+#bereiche { position: relative; min-height: 0; }
+
+.bereich {
+  position: absolute;
+  inset: 0;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: calc(var(--rand-oben) + 28px) max(22px, calc(50% - 300px)) 32px;
+}
+.bereich h1 { font-size: 38px; margin-bottom: 10px; }
+.bereich h2 { font-size: 23px; margin: 30px 0 8px; }
+
+/* Der Feed nutzt die ganze Fläche ohne Rand. */
+.bereich-voll { padding: 0; }
+
+.platzhalter-karte {
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: calc(var(--rand-oben) + 28px) 26px 40px;
+  background: var(--thema);
+  color: #fff;
+}
+.platzhalter-karte p { margin: 0; font-weight: 500; }
+.platzhalter-karte h1 { font-size: 46px; max-width: 11ch; margin: 0; }
+
+.themenliste { list-style: none; margin: 0; padding: 0; }
+.themenliste li {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  min-height: 52px;
+  border-bottom: 1px solid var(--linie);
+}
+.themenliste li::before {
+  content: "";
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: var(--thema);
+}
+
+.leiste {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: var(--papier);
+  border-top: 1px solid var(--linie);
+  padding-bottom: var(--rand-unten);
+}
+.leiste button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  min-height: 58px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--leise);
+  font-size: 12px;
+}
+.leiste button[aria-current] { color: var(--tinte); font-weight: 600; }
+.leiste svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.leiste button[aria-current] svg { stroke-width: 2.1; }

@@ -1,0 +1,59 @@
+/* Grundlagen: Farben, Schriften und Grundregeln für die ganze App. */
+
+:root {
+  color-scheme: light dark;
+
+  /* light-dark(hell, dunkel) wählt automatisch nach der Systemeinstellung. */
+  --papier: light-dark(#fbf9f5, #1b1815);
+  --tinte: light-dark(#191715, #f3eee6);
+  --leise: light-dark(#66605a, #ada59b);
+  --linie: light-dark(#e6e1d8, #35302a);
+
+  /* Die Themenfarbe setzt js/themen.js pro Karte. */
+  --thema: #4a4f57;
+
+  /* "ui-serif" ist auf dem iPhone die Magazinschrift New York. */
+  --schrift-titel: Newsreader, ui-serif, "New York", Georgia, serif;
+  --schrift-text: system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Abstände zu Notch und Home-Indikator, auf anderen Geräten 0. */
+  --rand-oben: env(safe-area-inset-top, 0px);
+  --rand-unten: env(safe-area-inset-bottom, 0px);
+}
+
+/* Für farbigen Text auf Papier: im Dark Mode aufgehellt, damit er lesbar bleibt.
+   Steht extra, weil jede Karte den Wert aus ihrer eigenen Themenfarbe berechnen muss. */
+:root, .hat-thema {
+  --thema-text: light-dark(var(--thema), color-mix(in oklab, var(--thema), white 50%));
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+html, body { height: 100%; margin: 0; }
+
+body {
+  background: var(--papier);
+  color: var(--tinte);
+  font: 17px/1.55 var(--schrift-text);
+  -webkit-text-size-adjust: 100%;
+}
+
+h1, h2, h3 {
+  margin: 0;
+  font-family: var(--schrift-titel);
+  font-weight: 600;
+  line-height: 1.12;
+  text-wrap: balance;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+
+:focus-visible { outline: 2px solid currentColor; outline-offset: -4px; border-radius: 8px; }
+
+.leise { color: var(--leise); }

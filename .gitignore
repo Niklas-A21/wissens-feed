@@ -1,0 +1,8 @@
+# Diese Dateien bleiben auf dem Laptop und werden nicht veröffentlicht.
+/projektbeschreibung.md
+/prototyp.html
+/karten-beispiel.json
+/.claude/
+
+# Backups enthalten persönliche Notizen.
+*backup*.json
