@@ -3,7 +3,7 @@
 import { baue } from './dom.js';
 import { faktenStand } from './fakten.js';
 import { oeffneKartenblatt } from './kartenliste.js';
-import { datenZu, istGelesen, lesungenVon } from './nutzerdaten.js';
+import { datenZu, istEigen, istGelesen, lesungenVon } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { alsZahl, zeigeSterne } from './sterne.js';
 import { faerbe } from './themen.js';
@@ -20,7 +20,7 @@ export function baueRueckblick(karten, beimThema) {
 
   return [
     baue('div', { class: 'kennzahlen' },
-      kennzahl(gelesene.length, 'Artikel'),
+      kennzahl(gelesene.length, gelesene.some(({ id }) => istEigen(datenZu(id))) ? 'Einträge' : 'Artikel'),
       kennzahl(minuten < 100 ? minuten : alsZahl(minuten / 60), minuten < 100 ? 'Minuten gelesen' : 'Stunden gelesen'),
       kennzahl(gelesene.filter((karte) => datenZu(karte.id).originalGelesen).length, 'davon im Original')),
     abschnitt('Dein Regal', 'Ein Buch pro Artikel. Je länger der Artikel, desto höher das Buch.', baueRegal(gelesene, beimThema)),

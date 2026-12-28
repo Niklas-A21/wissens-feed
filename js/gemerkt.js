@@ -5,7 +5,7 @@ import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { baueStelle, bearbeiteStelle } from './leseansicht.js';
 import { alleMarkierungen } from './markierungen.js';
 import { oeffneNotiz } from './notiz.js';
-import { datenZu, istGelesen } from './nutzerdaten.js';
+import { datenZu, istEigen, istGelesen } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 import { baueWunschknopf } from './wuensche.js';
@@ -83,7 +83,7 @@ const FACHINHALT = {
       const karte = nachId.get(stelle.karte);
       return { karte, zeit: stelle.am, text: `${stelle.text} ${stelle.notiz} ${suchtext(karte)}`, baue: () => rahme(karte, baueStelle(stelle, () => bearbeiteStelle(stelle, zeichne))) };
     });
-    const notizen = karten.filter((karte) => datenZu(karte.id).notiz?.trim()).map((karte) => ({
+    const notizen = karten.filter(({ id }) => datenZu(id).notiz?.trim() && !istEigen(datenZu(id))).map((karte) => ({
       karte, zeit: datenZu(karte.id).geaendert ?? 0, text: suchtext(karte),
       baue: () => rahme(karte, baue('button', { type: 'button', class: 'notizzettel', klick: () => oeffneNotiz(karte, zeichne) }, datenZu(karte.id).notiz)),
     }));

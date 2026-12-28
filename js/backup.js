@@ -41,15 +41,18 @@ export async function spieleBackupEin(backup) {
   if (backup.version !== 1 || typeof backup.daten !== 'object' || backup.daten === null) throw new Error('Dieses Backup kennt die App nicht.');
 
   const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [] });
-  for (const lager of INHALT) {
-    const vorhanden = new Set((await liesAlle(lager)).map(({ id }) => id));
-    await speichere(lager, geprueft[lager].filter(({ id }) => !vorhanden.has(id)));
-  }
-
+  const neuere = new Set(); // Eigene Einträge, bei denen das Backup den neueren Stand hat
   for (const lager of PERSOENLICH) {
     const vorhanden = new Map((await liesAlle(lager)).map((eintrag) => [eintrag.id, eintrag]));
     const gueltig = (backup.daten[lager] ?? []).filter((eintrag) => typeof eintrag?.id === 'string');
-    await speichere(lager, gueltig.filter((eintrag) => (eintrag.geaendert ?? 0) > (vorhanden.get(eintrag.id)?.geaendert ?? -1)));
+    const uebernommen = gueltig.filter((eintrag) => (eintrag.geaendert ?? 0) > (vorhanden.get(eintrag.id)?.geaendert ?? -1));
+    for (const { id, eigen } of uebernommen) if (eigen) neuere.add(id);
+    await speichere(lager, uebernommen);
+  }
+
+  for (const lager of INHALT) {
+    const vorhanden = new Set((await liesAlle(lager)).map(({ id }) => id));
+    await speichere(lager, geprueft[lager].filter(({ id }) => !vorhanden.has(id) || neuere.has(id)));
   }
 }
 

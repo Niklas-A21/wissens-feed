@@ -1,18 +1,18 @@
-// Bereich „Mein Wissen“: alles Gelesene, alles Gemerkte und der Rückblick mit Grafiken.
+// Bereich „Mein Wissen“: alles Gelesene, alles Gemerkte, dein Lexikon und der Rückblick mit Grafiken.
 import { baueBibliothek } from './bibliothek.js';
 import { baue } from './dom.js';
 import { baueGemerktes } from './gemerkt.js';
 import { alleKarten } from './karten.js';
+import { baueLexikon } from './lexikon.js';
 import { baueRueckblick } from './rueckblick.js';
 
 const bereich = document.querySelector('#bereich-wissen');
-const ANSICHTEN = { gelesen: 'Gelesen', gemerkt: 'Gemerkt', rueckblick: 'Rückblick' };
+const ANSICHTEN = { gelesen: 'Gelesen', gemerkt: 'Gemerkt', lexikon: 'Lexikon', rueckblick: 'Rückblick' };
 let ansicht = 'gelesen';
 
 const reiter = baue('div', { class: 'reiter', role: 'group', 'aria-label': 'Was möchtest du sehen?' });
 const inhalt = baue('div', {});
-const bibliothek = baueBibliothek();
-const gemerktes = baueGemerktes();
+const seiten = { gelesen: baueBibliothek(), gemerkt: baueGemerktes(), lexikon: baueLexikon() };
 
 export function starteWissen() {
   bereich.append(reiter, inhalt);
@@ -28,7 +28,7 @@ async function zeichne(thema) {
     inhalt.replaceChildren(...baueRueckblick(karten, (name) => wechsle('gelesen', name)));
     return;
   }
-  const seite = ansicht === 'gelesen' ? bibliothek : gemerktes;
+  const seite = seiten[ansicht];
   if (!seite.element.isConnected) inhalt.replaceChildren(seite.element);
   seite.zeige(karten, thema);
 }

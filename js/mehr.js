@@ -1,9 +1,9 @@
 // Bereich „Mehr“: Interessen, Einstellungen, Import und Backup.
-import { BACKUP_FORMAT, sichereBackup, spieleBackupEin } from './backup.js';
-import { oeffneBlatt } from './blatt.js';
+import { sichereBackup } from './backup.js';
 import { baue, melde } from './dom.js';
+import { kopiere, oeffneImport } from './einlesen.js';
 import { einstellungen, setze } from './einstellungen.js';
-import { alleKarten, uebernimmDatei } from './karten.js';
+import { alleKarten } from './karten.js';
 import { berechneProfil, profilText } from './profil.js';
 import { faerbe } from './themen.js';
 import { offeneWuensche, vergissWunsch, wunschText } from './wuensche.js';
@@ -35,7 +35,7 @@ async function zeichne() {
     abschnitt('Karten',
       baue('p', {}, karten.length === 1 ? '1 Karte auf diesem Gerät' : `${karten.length} Karten auf diesem Gerät`),
       ladeprobleme.length > 0 && baue('ul', { class: 'probleme' }, ...ladeprobleme.map((text) => baue('li', {}, text))),
-      baue('button', { type: 'button', class: 'gross', klick: oeffneImport }, 'Karten oder Backup einlesen')),
+      baue('button', { type: 'button', class: 'gross', klick: () => oeffneImport({ danach: zeichne }) }, 'Karten oder Backup einlesen')),
     abschnitt('Einstellungen',
       baueWahl('Karten pro Runde', { 5: '5', 8: '8', 12: '12' }, String(einstellungen.rundengroesse), (wert) => setze({ rundengroesse: Number(wert) })),
       baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),
@@ -77,18 +77,6 @@ function baueWahl(titel, moeglichkeiten, aktuell, waehle) {
   return baue('div', { class: 'einstellung', role: 'group', 'aria-label': titel }, baue('span', {}, titel), baue('div', { class: 'reiter' }, ...knoepfe));
 }
 
-async function kopiere(text) {
-  try {
-    await navigator.clipboard.writeText(text);
-    melde('Kopiert. Jetzt in den Chat mit Claude einfügen.');
-  } catch {
-    // Manche Browser verbieten das Kopieren. Dann zeigen wir den Text zum Selberkopieren.
-    const feld = baue('textarea', { class: 'notizfeld', rows: '10', readonly: '' });
-    feld.value = text;
-    oeffneBlatt({ titel: 'Dein Profil', text: 'Halte den Text gedrückt, um ihn zu kopieren.', inhalt: [feld] });
-  }
-}
-
 export async function startBackup() {
   try {
     if (await sichereBackup()) melde('Backup erstellt');
@@ -97,53 +85,4 @@ export async function startBackup() {
     melde('Das Backup hat leider nicht geklappt.');
   }
   zeichne();
-}
-
-function oeffneImport() {
-  const feld = baue('textarea', { class: 'notizfeld', rows: '6', 'aria-label': 'Karten als Text', placeholder: 'Text aus dem Chat mit Claude hier einfügen …', autocapitalize: 'off', spellcheck: 'false' });
-  const ergebnis = baue('ul', { class: 'probleme', role: 'status' });
-  const zeige = (zeilen) => ergebnis.replaceChildren(...zeilen.map((text) => baue('li', {}, text)));
-  const lies = async (text) => {
-    try {
-      const { meldung, fehler } = await importiere(text);
-      melde(meldung);
-      if (fehler.length === 0) schliesse();
-      else zeige(fehler);
-      zeichne();
-    } catch (fehler) {
-      zeige([fehler.message]);
-    }
-  };
-  const datei = baue('input', { type: 'file', accept: '.json,application/json', class: 'nur-vorlesen', id: 'importdatei' });
-  datei.addEventListener('change', async () => datei.files[0] && lies(await datei.files[0].text()));
-  const schliesse = oeffneBlatt({
-    titel: 'Einlesen',
-    text: 'Karten von Claude oder ein Backup. Vorhandene Notizen bleiben erhalten.',
-    inhalt: [datei, baue('label', { class: 'gross', for: 'importdatei' }, 'Datei auswählen'), feld,
-      baue('button', { type: 'button', class: 'gross voll', klick: () => lies(feld.value) }, 'Text einlesen'), ergebnis],
-  });
-}
-
-// Erkennt selbst, ob es Karten oder ein Backup sind.
-async function importiere(text) {
-  let daten;
-  try {
-    // Kopiert man aus einem Chat, stehen um das JSON oft noch ```-Zeichen.
-    daten = JSON.parse(text.trim().replace(/^```\w*\s*|\s*```$/g, ''));
-  } catch {
-    throw new Error('Das ist kein vollständiges JSON. Kopiere am besten den ganzen Block noch einmal.');
-  }
-  if (daten?.format === BACKUP_FORMAT) {
-    await spieleBackupEin(daten);
-    // Neu starten, damit alle Bereiche die eingelesenen Daten kennen.
-    setTimeout(() => location.reload(), 1200);
-    return { meldung: 'Backup eingelesen', fehler: [] };
-  }
-  const { karten, fakten, zeitpunkte, fehler } = await uebernimmDatei(daten);
-  const teile = [
-    karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
-    fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
-    zeitpunkte.length > 0 && `${zeitpunkte.length} für die Spiele`,
-  ].filter(Boolean);
-  return { meldung: teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };
 }

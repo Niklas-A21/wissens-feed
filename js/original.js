@@ -11,6 +11,13 @@ import { legeWiederholungenAn } from './wiederholungen.js';
 // Alle Stellen, die „Später lesen“ zeigen, hören auf dieses Ereignis.
 const meldeAenderung = (id) => document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
 
+// Eigene Einträge haben keinen Artikel zum Aufheben, nur einen Link zum Video oder zur Seite.
+export const hatArtikel = (karte) => Boolean(karte.source) && karte.kind !== 'wissen';
+
+export function baueQuellenlink({ source }, klasse = 'gross') {
+  return baue('a', { class: klasse, href: source.url, target: '_blank', rel: 'noopener noreferrer' }, source.publication === 'YouTube' ? 'Video ansehen' : `Zu ${source.publication}`, symbol('extern'));
+}
+
 export function baueOriginalLink(karte, klasse = 'gross', inhalt = null) {
   const dauer = karte.source.minutes ? ` · ${karte.source.minutes} Min` : '';
   return baue('a', {

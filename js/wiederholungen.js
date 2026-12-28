@@ -35,7 +35,8 @@ export function entferneWiederholungen(karte) {
 }
 
 export function beantworte(id, gewusst) {
-  const { stufe, dranAb } = sammlung.hole(id);
+  const { stufe, dranAb } = sammlung.hole(id) ?? {};
+  if (!stufe) return; // Der Eintrag wurde inzwischen gelöscht.
   // Beim freien Stöbern gewusst, obwohl sie noch gar nicht dran war: Der Plan bleibt.
   if (gewusst && dranAb > Date.now()) return;
   const neueStufe = gewusst ? stufe + 1 : 1;

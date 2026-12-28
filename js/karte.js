@@ -4,7 +4,7 @@ import { oeffneLeseansicht } from './leseansicht.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { oeffneNotiz } from './notiz.js';
 import { datenZu, merkeZurKarte } from './nutzerdaten.js';
-import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 
@@ -61,7 +61,7 @@ function baueVorderseite(karte, texte, anlass) {
 function baueRueckseite(karte, texte) {
   const { minutes } = texte.explanation;
   const erklaerung = baue('button', { type: 'button', class: 'gross', klick: () => oeffneLeseansicht(karte) }, `Ausführlich erklärt${minutes ? ` · ${minutes} Min` : ''}`);
-  const original = karte.source && baueOriginalLink(karte);
+  const original = hatArtikel(karte) ? baueOriginalLink(karte) : karte.source && baueQuellenlink(karte);
   // Hast du die Erklärung schon gelesen und das Original aufgehoben, ist jetzt das Original dran.
   const { spaeter, erklaerungGelesen } = datenZu(karte.id);
   const wege = original && spaeter && erklaerungGelesen ? [original, erklaerung] : [erklaerung, original];
@@ -77,7 +77,7 @@ function baueRueckseite(karte, texte) {
     baue('footer', { class: 'fuss' },
       baueBewertungsknopf(karte.id, 'weniger', 'Weniger davon'),
       baue('button', { type: 'button', class: 'klein', klick: () => oeffneNotiz(karte) }, symbol('notiz'), 'Notiz'),
-      karte.source && baueSpaeterKnopf(karte, 'klein'),
+      hatArtikel(karte) && baueSpaeterKnopf(karte, 'klein'),
       baueBewertungsknopf(karte.id, 'mehr', 'Mehr davon')));
 }
 

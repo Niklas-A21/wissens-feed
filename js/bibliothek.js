@@ -1,8 +1,9 @@
 // Alles, was du gelesen hast: durchsuchen, nach Thema filtern, sortieren.
-import { baue } from './dom.js';
+import { baue, symbol } from './dom.js';
+import { oeffneEintrag } from './eigenes.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { oeffneKartenblatt, suchtext } from './kartenliste.js';
-import { datenZu, istGelesen, lesungenVon } from './nutzerdaten.js';
+import { datenZu, istEigen, istGelesen, lesungenVon } from './nutzerdaten.js';
 import { baueZeile } from './zeile.js';
 
 const zuletzt = (karte) => Math.max(0, ...lesungenVon(datenZu(karte.id)).map(({ am }) => am));
@@ -17,6 +18,9 @@ const SORTIERUNGEN = {
   lang: ['Längste Artikel', (a, b) => (b.source?.minutes ?? 0) - (a.source?.minutes ?? 0)],
   alt: ['Zuerst gelesen', (a, b) => nachZeit(b, a)],
 };
+
+const EIGENE = 'Eigene Einträge'; // steht im Filter neben den Themen
+const gehoertZu = (karte, thema) => !thema || (thema === EIGENE ? istEigen(datenZu(karte.id)) : karte.topic === thema);
 
 export function baueBibliothek() {
   let karten = [];
@@ -36,6 +40,8 @@ export function baueBibliothek() {
   function zeichne() {
     const gelesene = karten.filter((karte) => istGelesen(datenZu(karte.id)));
     const themen = [...new Set(gelesene.map((karte) => karte.topic))].sort((a, b) => a.localeCompare(b, 'de'));
+    const mitEigenen = gelesene.some((karte) => istEigen(datenZu(karte.id)));
+    if (mitEigenen) themen.unshift(EIGENE);
     if (!themen.includes(thema)) thema = null;
     const sortierung = Object.hasOwn(SORTIERUNGEN, einstellungen.sortierung) ? einstellungen.sortierung : 'neu';
     auswahl.value = sortierung;
@@ -45,12 +51,13 @@ export function baueBibliothek() {
 
     const wort = suche.value.trim().toLowerCase();
     const sichtbar = gelesene
-      .filter((karte) => (!thema || karte.topic === thema) && (!wort || suchtext(karte).includes(wort)))
+      .filter((karte) => gehoertZu(karte, thema) && (!wort || suchtext(karte).includes(wort)))
       .sort(SORTIERUNGEN[sortierung][1]);
-    anzahl.textContent = sichtbar.length === 1 ? '1 Artikel' : `${sichtbar.length} Artikel`;
+    const wortFuer = mitEigenen ? (sichtbar.length === 1 ? 'Eintrag' : 'Einträge') : 'Artikel';
+    anzahl.textContent = `${sichtbar.length} ${wortFuer}`;
 
     liste.replaceChildren(...sichtbar.flatMap((karte, i) => [
-      sortierung === 'thema' && !thema && karte.topic !== sichtbar[i - 1]?.topic && baue('h2', { class: 'gruppe' }, karte.topic),
+      sortierung === 'thema' && (!thema || thema === EIGENE) && karte.topic !== sichtbar[i - 1]?.topic && baue('h2', { class: 'gruppe' }, karte.topic),
       baueZeile(karte, beschreibe(karte), () => oeffneKartenblatt(karte), sterne(karte)),
     ].filter(Boolean)));
     if (sichtbar.length === 0) {
@@ -60,7 +67,7 @@ export function baueBibliothek() {
   }
 
   return {
-    element: baue('div', {}, suche, filter, kopf, liste),
+    element: baue('div', {}, baue('button', { type: 'button', class: 'neuer-eintrag', klick: () => oeffneEintrag(null, oeffneKartenblatt) }, symbol('mehr'), baue('span', {}, baue('strong', {}, 'Eigener Eintrag'), baue('small', {}, 'Notizen zu einem Video, Podcast oder Buch'))), suche, filter, kopf, liste),
     zeige(neueKarten, neuesThema) {
       karten = neueKarten;
       if (neuesThema !== undefined) {
@@ -77,7 +84,7 @@ function beschreibe(karte) {
   const mal = lesungenVon(daten).length;
   return [
     new Date(zuletzt(karte)).toLocaleDateString('de-DE', { day: 'numeric', month: 'short', year: 'numeric' }),
-    daten.originalGelesen ? 'Original' : 'Erklärung',
+    istEigen(daten) ? 'Eigener Eintrag' : daten.originalGelesen ? 'Original' : 'Erklärung',
     mal > 1 && `${mal}× gelesen`,
   ];
 }

@@ -4,6 +4,7 @@
 // Zeitpunkte (oder leer): erklaerungGelesen, originalGeoeffnet, originalGelesen,
 // spaeter (Original für später aufgehoben)
 // lesungen: jedes Mal, wenn du etwas gelesen hast, [{ am, was: "erklaerung" oder "original" }]
+// eigen: nur bei eigenen Einträgen, { ausgebaut }. Die Notizen dazu stehen im Feld notiz.
 // sterne: deine Bewertung von 0,5 bis 5, sterneAm: wann du sie vergeben hast
 import { baueSammlung } from './sammlung.js';
 
@@ -44,5 +45,8 @@ export function lesungenVon({ lesungen, erklaerungGelesen, originalGelesen }) {
 
 export const vergissLesungen = (id) =>
   merkeZurKarte(id, { erklaerungGelesen: null, originalGelesen: null, lesungen: [], sterne: null, sterneAm: null });
+
+export const istEigen = (daten) => Boolean(daten.eigen);
+export const vergissKarte = sammlung.entferne;
 
 export const istGelesen = (daten) => Boolean(daten.erklaerungGelesen || daten.originalGelesen);

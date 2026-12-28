@@ -489,6 +489,58 @@ const MOTIVE = {
       pfad(`M0 0V${-hoch * 0.8}`, { l: 'tief', 'stroke-width': 5 }));
   }),
 
+  // Für eigene Einträge: ein Bildschirm mit Abspielknopf und ein Notizzettel.
+  video: () => [
+    kreis(330, 96, 44, { f: 'thema' }),
+    kasten(56, 84, 288, 186, 26, { f: 'hell' }),
+    kasten(76, 104, 248, 128, 12, { f: 'thema' }),
+    pfad('M180 136v64l56-32z', { f: 'akzent', l: 'akzent', 'stroke-width': 12 }),
+    pfad('M84 251h232', { l: 'tief', 'stroke-width': 7 }),
+    pfad('M84 251h96', { l: 'akzent', 'stroke-width': 9 }),
+    kreis(180, 251, 10, { f: 'akzent' }),
+  ],
+  zettel: (z) => [
+    form('g', { transform: `rotate(${z.zwischen(4, 9)} 200 200)` }, kasten(104, 76, 210, 230, 10, { f: 'thema' })),
+    form('g', { transform: `rotate(${z.zwischen(-7, -3)} 200 200)` },
+      pfad('M92 70h210v176l-52 52H92z', { f: 'hell' }), pfad('M302 246h-52v52z', { f: 'akzent' }),
+      pfad('M122 118h136M122 156h150M122 194h112M122 232h84', { l: 'tief', 'stroke-width': 9 }), kreis(196, 74, 13, { f: 'akzent' })),
+  ],
+
+  // Zwei Vögel auf einer Stange, einer singt.
+  vogel: () => {
+    const vogel = (x, seite, f) => form('g', { transform: `translate(${x} 0) scale(${seite} 1)` },
+      pfad('M-64 206l-46 62 62-28z', { f }), pfad('M-66 214c-4-62 30-104 74-104 32 0 54 22 54 52 0 54-38 84-84 84-28 0-43-12-44-32z', { f }),
+      pfad('M60 142l34 12-34 16z', { f: 'akzent' }), kreis(34, 148, 7, { f: 'tief' }), pfad('M-44 200c14 18 42 20 58-6', { l: 'tief', 'stroke-width': 7 }),
+      pfad('M-12 244v22M12 242v24', { l: 'akzent', 'stroke-width': 7 }));
+    return [pfad('M-10 290h420', { l: 'akzent', 'stroke-width': 11 }), form('g', { transform: 'translate(52 91) scale(0.72)' }, vogel(92, 1, 'hell'), vogel(326, -1, 'thema'),
+      pfad('M190 118v-44l26-8v40', { l: 'akzent', 'stroke-width': 7 }), kreis(181, 119, 11, { f: 'akzent' }), kreis(207, 107, 11, { f: 'akzent' }))];
+  },
+
+  // Eine Biene im Anflug, Pollen springt ihr entgegen.
+  biene: () => [
+    ...[0, 72, 144, 216, 288].map((grad) => form('g', { transform: `rotate(${grad} 92 254)` }, form('ellipse', { cx: 92, cy: 206, rx: 26, ry: 40, f: 'hell' }))),
+    kreis(92, 254, 28, { f: 'akzent' }),
+    ...[[140, 214, 6], [160, 196, 5], [152, 232, 5], [180, 206, 6], [186, 184, 4]].map(([x, y, r]) => kreis(x, y, r, { f: 'akzent' })),
+    form('g', { transform: 'rotate(14 280 160)' },
+      form('ellipse', { cx: 262, cy: 100, rx: 28, ry: 48, f: 'hell', transform: 'rotate(-24 262 100)' }), form('ellipse', { cx: 306, cy: 98, rx: 28, ry: 50, f: 'hell', transform: 'rotate(18 306 98)' }),
+      form('ellipse', { cx: 284, cy: 166, rx: 74, ry: 46, f: 'akzent' }), pfad('M264 124v84M294 122v88M322 132v68', { l: 'tief', 'stroke-width': 14 }),
+      kreis(222, 160, 8, { f: 'tief' }), pfad('M222 134c-8-16-20-20-30-18M236 126c-4-18-12-24-22-28', { l: 'hell', 'stroke-width': 6 })),
+  ],
+
+  // Türme, die immer höher werden wollen. Der höchste ist oben nur noch gestrichelt.
+  hochhaus: (z) => {
+    const haus = (x, breite, hoch, f, licht) => [kasten(x, 330 - hoch, breite, hoch, 4, { f }),
+      ...Array.from({ length: Math.floor((hoch - 30) / 28) }, (_, reihe) => [0.28, 0.72].map((teil) => kasten(x + breite * teil - 7, 346 - hoch + reihe * 28, 14, 14, 2, { f: z.zahl() < 0.4 ? 'akzent' : licht }))).flat()];
+    return [...haus(18, 72, 120, 'thema', 'tief'), ...haus(100, 66, 176, 'hell', 'thema'), pfad('M184 124V62h64v62M216 62V30', { l: 'akzent', 'stroke-width': 7, 'stroke-dasharray': '2 15' }), ...haus(180, 72, 206, 'thema', 'tief'), ...haus(264, 62, 146, 'hell', 'thema'), ...haus(338, 74, 98, 'thema', 'tief')];
+  },
+
+  // Ein klarer Eisblock in der Zange.
+  eisblock: () => [form('g', { transform: 'translate(42 74) scale(0.79)' },
+    kreis(200, 176, 118, { f: 'thema' }),
+    pfad('M112 176l88-40 88 40-88 42z', { f: 'hell' }), pfad('M112 176l88 42v96l-88-42z', { f: 'akzent' }), pfad('M288 176l-88 42v96l88-42z', { f: 'hell' }),
+    pfad('M132 204l22 11M132 232l46 23', { l: 'hell', 'stroke-width': 7 }), pfad('M264 208l-34 17', { l: 'thema', 'stroke-width': 7 }),
+    pfad('M92 214c-22-60 20-114 108-150 88 36 130 90 108 150M200 64V34', { l: 'hell', 'stroke-width': 11 }), kreis(200, 66, 12, { f: 'akzent' }))],
+
   // Für „Fertig für jetzt“: Die Sonne geht unter.
   feierabend: () => [
     kreis(200, 226, 104, { f: 'akzent' }),

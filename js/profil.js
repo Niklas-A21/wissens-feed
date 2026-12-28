@@ -3,7 +3,7 @@ import { beurteilteFakten } from './fakten.js';
 import { PUNKTE } from './konfiguration.js';
 import { alleMarkierungen } from './markierungen.js';
 import { MOTIVNAMEN } from './motive.js';
-import { datenZu } from './nutzerdaten.js';
+import { datenZu, istEigen } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { alsZahl } from './sterne.js';
 import { wunschText } from './wuensche.js';
@@ -85,7 +85,7 @@ export function profilText(karten) {
     `Dazu wünsche ich mir eine eigene Karte (Feld "wish" mit angeben):\n${wunschText(karten) || 'gerade nichts'}`,
     '',
     'Such mir bitte passende neue Artikel, dazu ein oder zwei aus Themen, die hier fehlen.',
-    `Diese Karten habe ich schon (ids): ${karten.map((karte) => karte.id).join(', ')}`,
+    `Diese Karten habe ich schon (ids): ${karten.filter(({ id }) => !istEigen(datenZu(id))).map((karte) => karte.id).join(', ')}`,
     '',
     ANLEITUNG,
   ].join('\n');

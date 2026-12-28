@@ -11,7 +11,7 @@ export function zeilenInhalt(karte, angaben, sterne = null) {
     baue('span', { class: 'bild' }, motivFuer(karte, 'YMid')),
     baue('span', {},
       baue('strong', { lang: texte.titelSprache }, texte.titel),
-      sterne && zeigeSterne(sterne),
+      sterne > 0 && zeigeSterne(sterne),
       baue('small', {}, angaben.filter(Boolean).join(' · ')))];
 }
 

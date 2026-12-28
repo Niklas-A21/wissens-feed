@@ -10,6 +10,7 @@ export const einstellungen = {
   sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
   rundenNr: 0,
   backupAm: null,
+  entwurf: null, // angefangener eigener Eintrag: { id, werte }, siehe eigenes.js
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist
 };
 

@@ -1,7 +1,10 @@
 // Holt Karten in die App und stellt sie den anderen Modulen bereit.
 import { speichereFakten } from './fakten.js';
 import { pruefeDatei } from './kartenpruefung.js';
+import { kenntMotiv } from './motive.js';
+import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { liesAlle, speichere } from './speicher.js';
+import { legeWiederholungenAn } from './wiederholungen.js';
 import { speichereZeitpunkte } from './zeitpunkte.js';
 
 const ORDNER = 'inhalte/';
@@ -34,10 +37,22 @@ export async function ladeKartenVonDerSeite() {
 // Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, fehler } zurück.
 export async function uebernimmDatei(daten) {
   const ergebnis = pruefeDatei(daten);
+  const vorhandene = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
+  ergebnis.karten = ergebnis.karten.map((karte) => behalteEigenes(karte, vorhandene.get(karte.id)));
   await speichere('karten', ergebnis.karten);
+  for (const karte of ergebnis.karten) {
+    if (istEigen(datenZu(karte.id))) await merkeZurKarte(karte.id, { eigen: { ausgebaut: true } });
+    if (istGelesen(datenZu(karte.id))) legeWiederholungenAn(karte);
+  }
   await speichereFakten(ergebnis.fakten);
   await speichereZeitpunkte(ergebnis.zeitpunkte);
   return ergebnis;
+}
+
+// Baut Claude einen eigenen Eintrag aus, bleiben dein Titel, dein Thema und dein Link.
+function behalteEigenes(karte, alte) {
+  if (!alte || !istEigen(datenZu(karte.id))) return karte;
+  return { ...karte, kind: 'wissen', created: alte.created, title: alte.title, topic: alte.topic, source: alte.source, art: kenntMotiv(karte.art) ? karte.art : alte.art };
 }
 
 async function ladeDatei(name) {

@@ -1,0 +1,1759 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2026-12-schoen-ist-anders",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Natur",
+   "subtopic": "Vögel",
+   "type": "reportage",
+   "typeLabel": "Wissenschaftsreportage",
+   "title": "Schön ist anders",
+   "source": {
+    "title": "Schön ist anders",
+    "publication": "Max-Planck-Gesellschaft",
+    "platform": "mpg.de",
+    "url": "https://www.mpg.de/25381126/schoen-ist-anders",
+    "minutes": 9,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "75 000 Vogel-Dates auf Video, und kein Schönheitsideal in Sicht",
+    "Wie sich manche Männchen als Weibchen tarnen und damit durchkommen",
+    "Warum die Natur Angeber, Mitläufer und Schwindler nebeneinander erhält"
+   ],
+   "blurb": "Prächtige Federn, rote Schnäbel, wilde Tänze: Natürlich gewinnt bei den Vögeln der Schönste, oder? Ein Biologe hat Zehntausende Begegnungen ausgewertet und fand etwas ganz anderes. Und beim Kampfläufer gibt es gleich drei Sorten Männchen. Eine davon kämpft nie und schleicht sich verkleidet ans Ziel.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Date auf der Holzstange"
+     },
+     {
+      "t": "p",
+      "text": "Ein kleiner grau-weißer Vogel sitzt auf einer Stange, der Schnabel leuchtend rot, die Wangen orange. Ein Weibchen landet gegenüber, und er legt los und singt, so gut er kann. Der Biologe Wolfgang Forstmeier hat solche Treffen von Zebrafinken am Max-Planck-Institut in Seewiesen gefilmt, mehr als 75 000 Mal. Dazu hat er die Männchen gewogen, ihre Schnabelfarbe bestimmt und ihre Wangenflecken vermessen. Er wollte wissen, was einen Finken schön macht."
+     },
+     {
+      "t": "h",
+      "text": "Die Weibchen sind sich nicht einig"
+     },
+     {
+      "t": "p",
+      "text": "Die Antwort: nichts Bestimmtes. Es gab kein Merkmal, mit dem ein Männchen allgemein gut ankam, denn jede Zebrafinkendame hatte ihren eigenen Geschmack. Zwischen einzelnen Vögeln entstanden regelrecht Zuneigung oder Abneigung. Die bunten Federn helfen nach Forstmeiers Ansicht eher dabei, die eigene Art zu erkennen."
+     },
+     {
+      "t": "p",
+      "text": "Warum glauben wir dann so fest an die Schönheit? Forstmeier vermutet einen Publication Bias. So heißt es, wenn vor allem Studien mit einem passenden Ergebnis veröffentlicht werden und die anderen in der Schublade bleiben. Wer nur die veröffentlichten liest, bekommt ein schiefes Bild."
+     },
+     {
+      "t": "p",
+      "text": "Eines zählt aber eindeutig: der Gesang. Zwei getrennt gehaltene Gruppen haben am Institut über die Jahre eigene Dialekte entwickelt. Die Weibchen mögen klar den lieber, den sie von zu Hause kennen."
+     },
+     {
+      "t": "h",
+      "text": "Eine Arena voller Angeber"
+     },
+     {
+      "t": "p",
+      "text": "Noch bunter treiben es die Kampfläufer, elstergroße Vögel aus Feuchtgebieten im Norden Europas und Russlands. Zur Balz, also der Werbung um die Weibchen, treffen sich die Männchen in einer Art Arena. Sie stellen ihre gewaltigen Halskrausen auf, springen in die Luft und hacken aufeinander ein. Auch hier entscheidet nicht das Gefieder. Es ist bei jedem anders und dient wohl dazu, einander wiederzuerkennen. Eindruck macht Stärke: Mehr als die Hälfte aller Paarungen gehen an das ranghöchste Männchen. Viele andere gehen leer aus."
+     },
+     {
+      "t": "h",
+      "text": "Der Mitläufer und der Verkleidete"
+     },
+     {
+      "t": "p",
+      "text": "Es gibt aber zwei Sorten Männchen, die bei diesem Spiel gar nicht mitmachen. Etwa 15 Prozent sind Satelliten. Sie tragen meist eine weiße Krause, sind friedlich und schließen sich einem Kämpfer an, der sie herumkommandieren darf. Sobald er in eine Prügelei gerät, nutzen sie die Gelegenheit."
+     },
+     {
+      "t": "p",
+      "text": "Nur etwa ein Prozent sind Faeder. Sie sehen aus wie zu groß geratene Weibchen und laufen unbemerkt durch die Arena. Ist ein Weibchen bereit, machen sie dessen Haltung nach, stiften Verwirrung und sind als Erste da."
+     },
+     {
+      "t": "easy",
+      "text": "Denk an eine Party, auf der sich zwei lautstark darum streiten, wer der Coolste ist. Währenddessen unterhält sich der nette Freund, der mitgekommen ist, längst mit der Person, um die es geht."
+     },
+     {
+      "t": "h",
+      "text": "Ein Unfall vor vier Millionen Jahren"
+     },
+     {
+      "t": "p",
+      "text": "Der ganze Unterschied steckt an einer einzigen Stelle im Erbgut. Vor rund vier Millionen Jahren wurde dort ein Abschnitt mit etwa 125 Genen herausgetrennt und verkehrt herum wieder eingebaut. Seitdem wird er als Paket vererbt, man nennt so etwas ein Supergen. Es wirkt bis in die Hormone: Faeder und Satelliten stellen sogar mehr Testosteron her als die Kämpfer. Ein übereifriges Enzym baut es im Blut aber sofort wieder ab. Deshalb sind sie so friedlich."
+     },
+     {
+      "t": "h",
+      "text": "Warum der Trick nicht ausstirbt"
+     },
+     {
+      "t": "p",
+      "text": "Für Weibchen ist das Faeder-Paket ein schlechtes Los. Sie legen weniger und kleinere Eier und haben achtmal weniger Nachkommen. Trotzdem verschwindet es nicht, weil die verkleideten Männchen so viel davon haben. In einer Arena, in der die meisten Kämpfer nie zum Zug kommen, lohnt sich ein anderer Weg. Das klappt allerdings nur, solange er selten bleibt. Werden es zu viele, fliegt der Schwindel auf, und sie werden verjagt."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Eine Reportage aus dem Forschungsmagazin der Max-Planck-Gesellschaft über Arbeiten aus dem eigenen Haus. Kritische Stimmen von außen kommen nicht vor. Untersucht wurden vor allem Vögel in Volieren. Dass Schönheit bei zwei Arten kaum zählt, heißt nicht, dass es bei allen Vögeln so ist."
+     }
+    ]
+   },
+   "tell": "Bei den Kampfläufern gibt es Männchen, die aussehen wie Weibchen. Während sich die anderen prügeln, spazieren sie unerkannt durch die Arena und paaren sich. Das klappt nur, weil sie so selten sind: ungefähr einer von hundert.",
+   "terms": [
+    {
+     "term": "Publication Bias",
+     "text": "Studien mit einem spannenden oder passenden Ergebnis werden eher veröffentlicht als solche, bei denen nichts herauskam. Dadurch wirkt eine These besser belegt, als sie ist."
+    },
+    {
+     "term": "Supergen",
+     "text": "Viele benachbarte Gene, die immer gemeinsam vererbt werden. So kann ein ganzes Bündel von Eigenschaften zusammenbleiben, etwa Aussehen und Verhalten."
+    },
+    {
+     "term": "Balz",
+     "text": "Das Werben um einen Partner im Tierreich, zum Beispiel mit Gesang, Tänzen oder Kämpfen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Worin waren sich die Zebrafinken-Weibchen einig?",
+     "options": [
+      "Je röter der Schnabel, desto besser",
+      "Sie mögen den vertrauten Gesangsdialekt lieber",
+      "Große Männchen sind am attraktivsten"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Warum bleibt der Trick der Faeder erfolgreich?",
+     "options": [
+      "Weil er selten ist",
+      "Weil sie die stärksten Kämpfer sind",
+      "Weil ihre Weibchen besonders viele Eier legen"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Entscheidet bei Zebrafinken und Kampfläufern die Schönheit?",
+     "a": "Kaum. Bei den einen zählen Gesang und Sympathie, bei den anderen Stärke oder eine schlaue Strategie."
+    },
+    {
+     "q": "Welche drei Sorten Kampfläufer-Männchen gibt es?",
+     "a": "Kämpfer, friedliche Satelliten, die sich an sie hängen, und Faeder, die wie Weibchen aussehen."
+    }
+   ],
+   "related": [
+    "2026-12-insekten-unter-strom"
+   ],
+   "flags": [],
+   "art": "vogel"
+  },
+  {
+   "id": "2026-12-insekten-unter-strom",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Natur",
+   "subtopic": "Insekten",
+   "type": "reportage",
+   "typeLabel": "Wissenschaftsjournalismus",
+   "title": "Die verborgene Welt der elektrischen Tiere",
+   "source": {
+    "title": "The Hidden World of Electrostatic Ecology",
+    "publication": "Quanta Magazine",
+    "platform": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/the-hidden-world-of-electrostatic-ecology-20240930/",
+    "minutes": 12,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum Pollen durch die Luft auf die Biene springt",
+    "Wie ein Spielzeug ein Geheimnis der Spinnennetze verriet",
+    "Was Raupen spüren, bevor die Wespe da ist"
+   ],
+   "blurb": "Du kennst statische Elektrizität vom Pullover, der knistert, und vom Schlag an der Türklinke. Für kleine Tiere ist sie viel mehr. Bienen spüren damit Blumen, Spinnen heben ab, Netze greifen nach ihrer Beute. Erst seit gut zehn Jahren erforscht man diese unsichtbare Welt, und sie wird immer größer.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Der Zauberstab im Garten"
+     },
+     {
+      "t": "p",
+      "text": "2012 spielte der Biologe Víctor Ortega-Jiménez mit seiner vierjährigen Tochter. Sie hatten einen Spielzeugstab, der sich elektrisch auflädt und leichte Dinge schweben lässt. Draußen hielt das Mädchen ihn neben ein Spinnennetz, und das Netz schnellte auf den Stab zu. Ihr Vater ahnte sofort, dass er da etwas gesehen hatte, das weit über das Spielzeug hinausging."
+     },
+     {
+      "t": "h",
+      "text": "Warum Fliegen auflädt"
+     },
+     {
+      "t": "p",
+      "text": "Statische Elektrizität kennst du vom Luftballon, den man an den Haaren reibt. Beim Reiben wechseln winzige negative Teilchen die Seite, und danach ziehen sich beide Dinge an. Etwas Ähnliches passiert einem Insekt beim Fliegen. Seine Flügel reiben an der Luft, geben negative Ladung ab, und das Tier wird positiv."
+     },
+     {
+      "t": "p",
+      "text": "Im Labor zeigte Ortega-Jiménez, was das bedeutet. Kamen aufgeladene Fliegen, Blattläuse oder Bienen in die Nähe eines Netzes, bog es sich ihnen entgegen. Ein Spinnennetz wartet also nicht nur. Es greift ein kleines bisschen zu."
+     },
+     {
+      "t": "h",
+      "text": "Zu groß für diese Welt"
+     },
+     {
+      "t": "p",
+      "text": "Dass wir davon nichts merken, liegt an unserer Größe. Unser Leben bestimmt vor allem die Schwerkraft. Je kleiner ein Tier ist, desto weniger zählt sein Gewicht und desto mehr zählen Kräfte, die uns gar nicht auffallen. Dieselbe Physik, aber andere Spielregeln."
+     },
+     {
+      "t": "easy",
+      "text": "Kippst du eine Tüte Styroporkügelchen aus, kleben sie dir am Pulli und lassen sich kaum abschütteln. Eine Bowlingkugel würde das nie tun. Für Insekten ist die halbe Welt aus Styropor."
+     },
+     {
+      "t": "h",
+      "text": "Pollen, der springt"
+     },
+     {
+      "t": "p",
+      "text": "Der Forscher Daniel Robert aus Bristol sammelt seit gut zehn Jahren solche Fälle. 2013 fand seine Gruppe heraus, dass Bienen elektrische Felder von Blumen wahrnehmen und unterscheiden können. Sie merken sogar, ob gerade eine andere Biene da war, denn die hat die Ladung der Blüte verändert. Und wenn eine Biene trinkt, muss sie den Pollen nicht berühren. Er ist negativ geladen und springt durch die Luft auf ihren Körper."
+     },
+     {
+      "t": "p",
+      "text": "Auch Spinnen nutzen das Prinzip. Beim Ballooning strecken sie einen Faden in die Luft, fangen damit Ladung ein und heben ab. Manche segeln so mit dem Wind Hunderte Kilometer weit. Zecken und winzige Würmer lassen sich vom elektrischen Feld größerer Tiere auf ihren Wirt ziehen."
+     },
+     {
+      "t": "h",
+      "text": "Schmetterlinge an der Leine"
+     },
+     {
+      "t": "p",
+      "text": "Sam England aus Roberts Gruppe wollte wissen, ob auch Schmetterlinge genug Ladung tragen. Er band ihnen Angelschnur um den Bauch und führte sie nach einem Flug von 30 Sekunden durch einen Metallring, der die Ladung misst. Alle elf Arten waren aufgeladen. Bei manchen reichte es rechnerisch, um Pollen aus sechs Millimetern Entfernung anzuziehen. Nachtfalter trugen weniger Ladung. Vielleicht, damit Jäger sie im Dunkeln schlechter bemerken."
+     },
+     {
+      "t": "p",
+      "text": "Raupen setzte er dann Feldern aus, wie sie eine heranfliegende Wespe erzeugt. Sie rollten sich ein, schlugen um sich oder bissen zu. Offenbar spüren sie den Feind mit ihren feinen Härchen, bevor er sie berührt. Fachleute nennen diesen Sinn Elektrorezeption. Von Haien und Aalen im Wasser war er schon bekannt, in der Luft überrascht er, weil sie Strom viel schlechter leitet."
+     },
+     {
+      "t": "h",
+      "text": "Zufall oder Absicht?"
+     },
+     {
+      "t": "p",
+      "text": "Offen ist, ob die Evolution diesen Sinn eigens geformt hat oder ob die Tiere eine Kraft nutzen, die ohnehin da ist. Elf Schmetterlingsarten sind wenig, es gibt rund 180 000. Auffällig ist aber, dass sogar Pflanzen mitspielen könnten: Petunien verströmten mehr Duft, wenn man ihnen ein Feld wie das einer Biene vorgaukelte. England macht sich auch Sorgen. Stromleitungen, Geräte und Dünger erzeugen ebenfalls Ladung, und niemand weiß, ob das die Tiere stört."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Bericht des Wissenschaftsmagazins Quanta. Viele Ergebnisse stammen aus wenigen Laboren und von Tieren in Gefangenschaft, und manche Fachleute sind beim Nutzen für die Tiere noch vorsichtig. Dass die Kräfte wirken, ist gut belegt. Wie wichtig sie draußen sind, weiß man noch nicht."
+     }
+    ]
+   },
+   "tell": "Bienen laden sich beim Fliegen elektrisch auf. Der Pollen springt dann von selbst durch die Luft auf sie, ohne Berührung. Und Spinnennetze biegen sich vorbeifliegenden Insekten sogar ein Stück entgegen.",
+   "terms": [
+    {
+     "term": "Statische Elektrizität",
+     "text": "Ladung, die sich an einem Körper sammelt, zum Beispiel durch Reibung. Sie lässt Haare zu Berge stehen und Wäsche aneinanderkleben."
+    },
+    {
+     "term": "Ballooning",
+     "text": "So reisen Spinnen durch die Luft: Sie strecken einen Faden aus und lassen sich von elektrischer Ladung und Wind davontragen."
+    },
+    {
+     "term": "Elektrorezeption",
+     "text": "Die Fähigkeit, elektrische Felder zu spüren. Haie und Aale können das im Wasser, einige Insekten und Spinnen offenbar auch in der Luft."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum spüren wir von diesen Kräften im Alltag so wenig?",
+     "options": [
+      "Wir laden uns nie auf",
+      "Für große Tiere zählt vor allem die Schwerkraft",
+      "Kleidung schirmt sie ab"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was taten Raupen in einem Feld wie dem einer Wespe?",
+     "options": [
+      "Sie fraßen schneller",
+      "Gar nichts",
+      "Sie rollten sich ein, schlugen um sich oder bissen"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum bleibt Pollen auch ohne Berührung an Bienen hängen?",
+     "a": "Bienen laden sich beim Fliegen positiv auf, Pollen ist negativ geladen. Er springt deshalb durch die Luft auf sie."
+    },
+    {
+     "q": "Was ist an der Forschung noch offen?",
+     "a": "Ob die Evolution den elektrischen Sinn eigens geformt hat und wie wichtig er in freier Natur ist."
+    }
+   ],
+   "related": [
+    "2026-12-schoen-ist-anders",
+    "2026-12-gehirn-filtert"
+   ],
+   "flags": [],
+   "art": "biene",
+   "en": {
+    "typeLabel": "Science journalism",
+    "bullets": [
+     "Why pollen jumps through the air onto the bee",
+     "How a toy gave away a secret of spiderwebs",
+     "What caterpillars sense before the wasp arrives"
+    ],
+    "blurb": "You know static electricity from crackling jumpers and the little shock at the door handle. For small animals it is much more than that. Bees use it to sense flowers, spiders take off with it, webs reach for their prey. People have only been exploring this invisible world for a decade or so, and it keeps growing.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The magic wand in the garden"
+      },
+      {
+       "t": "p",
+       "text": "In 2012 the biologist Víctor Ortega-Jiménez was playing with his four-year-old daughter. They had a toy wand that charges itself and makes light objects float. Outside, the girl held it next to a spiderweb, and the web darted towards the wand. Her father sensed at once that he had seen something that went far beyond the toy."
+      },
+      {
+       "t": "h",
+       "text": "Why flying charges you up"
+      },
+      {
+       "t": "p",
+       "text": "You know static electricity from the balloon you rub on your hair. Rubbing makes tiny negative particles change sides, and afterwards the two things attract each other. Something similar happens to an insect in flight. Its wings rub against the air, give off negative charge, and the animal becomes positive."
+      },
+      {
+       "t": "p",
+       "text": "In the lab, Ortega-Jiménez showed what that means. When charged flies, aphids or bees came close to a web, it bent towards them. So a spiderweb does not merely wait. It reaches out, just a little."
+      },
+      {
+       "t": "h",
+       "text": "Too big for this world"
+      },
+      {
+       "t": "p",
+       "text": "The reason we notice none of this is our size. Our lives are ruled mainly by gravity. The smaller an animal is, the less its weight matters, and the more it is governed by forces that never catch our attention. The same physics, but different rules of play."
+      },
+      {
+       "t": "easy",
+       "text": "Tip out a bag of polystyrene beads and they cling to your jumper and can hardly be shaken off. A bowling ball would never do that. To insects, half the world is made of polystyrene."
+      },
+      {
+       "t": "h",
+       "text": "Pollen that jumps"
+      },
+      {
+       "t": "p",
+       "text": "Daniel Robert, a researcher in Bristol, has been collecting cases like this for more than ten years. In 2013 his group found that bees can sense the electric fields of flowers and tell them apart. They even notice whether another bee has just been there, because it has changed the flower’s charge. And when a bee drinks, it does not have to touch the pollen. The pollen is negatively charged and leaps through the air onto its body."
+      },
+      {
+       "t": "p",
+       "text": "Spiders use the principle too. In ballooning, they stretch a thread into the air, catch charge with it and lift off. Some sail for hundreds of kilometres on the wind. Ticks and tiny worms let the electric field of larger animals pull them onto their host."
+      },
+      {
+       "t": "h",
+       "text": "Butterflies on a lead"
+      },
+      {
+       "t": "p",
+       "text": "Sam England, from Robert’s group, wanted to know whether butterflies carry enough charge as well. He tied fishing line around their waists and, after a flight of 30 seconds, led them through a metal ring that measures charge. All eleven species were charged. For some, by his calculation, it was enough to attract pollen from six millimetres away. Moths that fly at night carried less. Perhaps this makes them harder for hunters to notice in the dark."
+      },
+      {
+       "t": "p",
+       "text": "He then exposed caterpillars to fields like those of an approaching wasp. They curled up, thrashed about or bit. Apparently their fine hairs let them feel the enemy before it touches them. Experts call this sense electroreception. It was already known from sharks and eels in water. In air it comes as a surprise, because air is a far poorer conductor."
+      },
+      {
+       "t": "h",
+       "text": "Accident or design?"
+      },
+      {
+       "t": "p",
+       "text": "What remains open is whether evolution shaped this sense specially, or whether the animals are using a force that is there anyway. Eleven species of butterfly and moth are not many, given that there are around 180,000. What is striking, though, is that even plants may be playing along: petunias gave off more scent when they were presented with a field like that of a bee. England is worried as well. Power lines, appliances and fertiliser also create charge, and nobody knows whether that disturbs the animals."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A report by the science magazine Quanta. Many of the results come from a few labs and from captive animals, and some experts remain cautious about how much the animals gain. That the forces are at work is well established. How important they are outdoors is not yet known."
+      }
+     ]
+    },
+    "tell": "Bees charge themselves up electrically as they fly. Pollen then jumps through the air onto them all by itself, without any contact. And spiderwebs even bend a little towards insects flying past.",
+    "terms": [
+     {
+      "term": "Static electricity",
+      "text": "Charge that builds up on a body, for example through rubbing. It makes hair stand on end and laundry cling together."
+     },
+     {
+      "term": "Ballooning",
+      "text": "How spiders travel through the air: they stretch out a thread and let electric charge and wind carry them away."
+     },
+     {
+      "term": "Electroreception",
+      "text": "The ability to sense electric fields. Sharks and eels can do it in water, and some insects and spiders apparently in air as well."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why do we notice so little of these forces in daily life?",
+      "options": [
+       "We never become charged",
+       "For large animals, gravity matters most",
+       "Clothes shield us from them"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What did caterpillars do in a field like that of a wasp?",
+      "options": [
+       "They ate faster",
+       "Nothing at all",
+       "They curled up, thrashed about or bit"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "Why does pollen stick to bees even without contact?",
+      "a": "Bees become positively charged as they fly, and pollen is negatively charged. So it jumps through the air onto them."
+     },
+     {
+      "q": "What is still open in this research?",
+      "a": "Whether evolution shaped the electric sense specially, and how important it is in the wild."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-lob-der-nutzlosigkeit",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Philosophie",
+   "subtopic": "Daoismus",
+   "type": "essay",
+   "typeLabel": "Philosophischer Ratgeber",
+   "title": "Wie man frei und leicht durchs Leben wandert, indem man nutzlos ist",
+   "source": {
+    "title": "How to wander free and easy through life by being useless",
+    "publication": "Psyche",
+    "platform": "Psyche",
+    "url": "https://psyche.co/guides/how-to-wander-free-and-easy-through-life-by-being-useless",
+    "minutes": 15,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum der krummste Baum am ältesten wird",
+    "Wieso ein Philosoph ein hohes Amt für eine Schildkröte ausschlug",
+    "Was an der Frage „Und wozu ist das gut?“ nicht stimmt"
+   ],
+   "blurb": "Muss alles, was du tust, zu etwas gut sein? Der chinesische Denker Zhuangzi fand schon vor mehr als 2000 Jahren: nein. Er lobte krumme Bäume, faule Nachmittage und Menschen, die niemand gebrauchen kann. Seine Geschichten sind witzig und seltsam, und sie passen erstaunlich gut in eine Zeit, in der sich alles lohnen soll.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Baum, den keiner will"
+     },
+     {
+      "t": "p",
+      "text": "Ein riesiger Baum, voller Knoten und Warzen, die Äste so verdreht, dass kein Zimmermann etwas damit anfangen kann. Groß und nutzlos, schimpft der Logiker Huizi. Sein Freund Zhuangzi sieht das anders: Leg dich doch darunter und mach ein Schläfchen. Und überhaupt, gerade weil ihn niemand brauchen kann, wird ihn auch niemand fällen."
+     },
+     {
+      "t": "p",
+      "text": "Die Szene steht in einem Buch, das selbst Zhuangzi heißt und zu den großen Werken des Daoismus gehört. Das ist die chinesische Denkrichtung, in der es darum geht, im Einklang mit dem Dao zu leben, dem Weg, dem die Natur folgt. Zhuangzi lebte im 4. und 3. Jahrhundert vor Christus, in einer Zeit, in der viele Schulen darüber stritten, was ein gutes Leben ist."
+     },
+     {
+      "t": "h",
+      "text": "Die Gegner: nur kein Aufwand"
+     },
+     {
+      "t": "p",
+      "text": "Besonders weit weg von ihm standen die Mohisten, die Anhänger des Meisters Mo. Sie wollten, dass alle Menschen genug zum Leben haben, und hielten alles andere für Verschwendung: Kunst, Luxus, Rituale, sogar lange Trauer. Üblich waren damals mehrere Särge und jahrelange Trauerzeiten. Die Mohisten empfahlen eine Grube, tief genug gegen den Geruch. Weinen durfte man auf dem Hinweg und auf dem Rückweg, danach ging es zurück an die Arbeit."
+     },
+     {
+      "t": "p",
+      "text": "Die beiden Fachleute, die den Text geschrieben haben, finden, dass das ziemlich modern klingt. Auch heute müssen sich Kunst oder ein Studium der Philosophie oft dafür rechtfertigen, was sie der Wirtschaft bringen."
+     },
+     {
+      "t": "h",
+      "text": "Nützlich für wen?"
+     },
+     {
+      "t": "p",
+      "text": "Zhuangzis erster Einwand: Nützlich sein ist oft vor allem für andere gut. Die geraden, ordentlichen Bäume werden zu Brettern. Von einem Mann mit stark verkrümmtem Körper erzählt er, dass er von Näharbeiten und Wäsche lebt. Kommt das Heer, um Soldaten zu holen, steht er am Rand und winkt. Sein Leben ist gut, weil es ihm gehört und keinem fremden Zweck dient."
+     },
+     {
+      "t": "easy",
+      "text": "Das kennt jeder, der im Büro als Einziger den Drucker reparieren kann. Eine nützliche Fähigkeit, nur hat er seitdem keine ruhige Mittagspause mehr."
+     },
+     {
+      "t": "h",
+      "text": "Die Gans, die nicht schnatterte"
+     },
+     {
+      "t": "p",
+      "text": "Dann stellt Zhuangzi sich selbst ein Bein. Eine Gans, die laut schnattert, bleibt am Leben, weil sie den Hof bewacht. Die stille landet im Topf. Hier rettet also gerade der Nutzen. Was ist nun besser?"
+     },
+     {
+      "t": "p",
+      "text": "Weder noch, sagt er. Wer sein Leben danach ordnet, ob er gebraucht wird oder nicht, kommt aus dem Ärger nie heraus. Die ganze Messlatte taugt nichts. Besser sei es, sich treiben zu lassen, mal so und mal so, ohne auf Lob oder Tadel zu schielen."
+     },
+     {
+      "t": "p",
+      "text": "Dazu passt die Geschichte vom riesigen Kürbis. Huizi bekommt ihn geschenkt, findet ihn als Kelle zu groß und als Wassergefäß zu schwer und schlägt ihn kaputt. Zhuangzi fragt, warum er nicht einfach damit über Flüsse und Seen gegondelt ist."
+     },
+     {
+      "t": "h",
+      "text": "Lieber lebendig im Schlamm"
+     },
+     {
+      "t": "p",
+      "text": "Einmal bietet ihm ein König ein hohes Amt an. Zhuangzi angelt und dreht sich nicht einmal um. Er fragt die Boten nach der heiligen Schildkröte, die seit 3000 Jahren tot ist und in Tücher gehüllt im Tempel liegt. Wäre sie lieber dort verehrt oder lebendig und zöge ihren Schwanz durch den Schlamm? Lebendig, sagen sie. Na also, sagt er, dann geht nach Hause."
+     },
+     {
+      "t": "h",
+      "text": "Muss man jetzt kündigen?"
+     },
+     {
+      "t": "p",
+      "text": "Nein. Zhuangzi rät nicht zur Flucht in die Berge. Seine Vorbilder sind oft Leute mitten im Leben, ein Metzger, ein Tischler, ein Schwimmer, die ganz in dem aufgehen, was sie tun. Man soll in der Welt sein, sich aber nicht von ihr vereinnahmen lassen. Wer gern Ärztin ist, soll es bleiben. Wer es nur aus Pflicht tut und dabei unglücklich ist, darf etwas weniger Nützliches wählen. Im Westen sind solche Stimmen selten. Eine davon war Bertrand Russell, der 1932 ein Lob des Müßiggangs schrieb."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Ratgebertext zweier Fachleute für Philosophie, der Zhuangzi klar zugeneigt ist. Die Geschichten sind Gleichnisse, keine Berichte. Offen bleibt, wer sich so viel Nutzlosigkeit leisten kann, das sprechen auch die beiden an: Rechnungen müssen bezahlt werden."
+     }
+    ]
+   },
+   "tell": "Ein chinesischer König bot dem Philosophen Zhuangzi ein hohes Amt an. Der angelte gerade und fragte nur zurück: Wäre eine Schildkröte lieber tot und im Tempel verehrt oder lebendig im Schlamm? Dann schickte er die Boten nach Hause.",
+   "terms": [
+    {
+     "term": "Daoismus",
+     "text": "Chinesische Denkrichtung, die mehr als 2000 Jahre alt ist. Es geht darum, im Einklang mit dem Dao zu leben, dem Weg, und nichts zu erzwingen."
+    },
+    {
+     "term": "Mohisten",
+     "text": "Anhänger des chinesischen Meisters Mo. Sie beurteilten alles danach, ob es den Menschen nützt, und lehnten Luxus, Kunst und teure Rituale ab."
+    },
+    {
+     "term": "Müßiggang",
+     "wort": "Müßiggangs",
+     "text": "Zeit ohne Zweck und ohne schlechtes Gewissen. Lange galt er als Laster, Bertrand Russell hat ihn verteidigt."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum wird der krumme Baum so alt?",
+     "options": [
+      "Er steht auf heiligem Boden",
+      "Niemand kann sein Holz gebrauchen",
+      "Er bekommt besonders viel Wasser"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was zeigt die Geschichte mit den zwei Gänsen?",
+     "options": [
+      "Nutzlos sein rettet immer",
+      "Tiere sind klüger als Menschen",
+      "Auch Nutzlosigkeit taugt nicht als Lebensregel"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Was stört Zhuangzi an der Frage nach dem Nutzen?",
+     "a": "Sie macht Menschen und Dinge zu Werkzeugen für etwas anderes. Ein Leben ist aber auch ohne Zweck gut."
+    }
+   ],
+   "related": [
+    "2026-12-schopenhauer-halb-zufrieden",
+    "2026-12-reiz-des-potenzials"
+   ],
+   "flags": [],
+   "art": "blaetter",
+   "en": {
+    "typeLabel": "Philosophical guide",
+    "bullets": [
+     "Why the most crooked tree grows the oldest",
+     "Why a philosopher turned down high office for a tortoise",
+     "What is wrong with the question “And what is that good for?”"
+    ],
+    "blurb": "Does everything you do have to be good for something? More than 2,000 years ago the Chinese thinker Zhuangzi said no. He praised crooked trees, lazy afternoons and people nobody has a use for. His stories are funny and strange, and they fit surprisingly well into an age in which everything is supposed to pay off.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A tree that nobody wants"
+      },
+      {
+       "t": "p",
+       "text": "A gigantic tree, full of knots and warts, its branches so twisted that no carpenter can do anything with them. Big and useless, grumbles the logician Huizi. His friend Zhuangzi sees it differently: why not lie down under it and take a nap? And besides, precisely because nobody can use it, nobody will cut it down."
+      },
+      {
+       "t": "p",
+       "text": "The scene comes from a book that is itself called the Zhuangzi and is one of the great works of Daoism. That is the Chinese school of thought concerned with living in harmony with the Dao, the way that nature follows. Zhuangzi lived in the 4th and 3rd centuries BC, at a time when many schools were arguing about what makes a good life."
+      },
+      {
+       "t": "h",
+       "text": "The opponents: no fuss, please"
+      },
+      {
+       "t": "p",
+       "text": "Furthest from him were the Mohists, the followers of Master Mo. They wanted everyone to have enough to live on and regarded all else as waste: art, luxury, ritual, even long mourning. At the time, several coffins and years of mourning were customary. The Mohists recommended a pit, deep enough to keep the smell down. You were allowed to weep on the way there and on the way back, and then it was back to work."
+      },
+      {
+       "t": "p",
+       "text": "The two scholars who wrote the piece think this sounds rather modern. Even today, art or a philosophy degree often has to justify itself by what it does for the economy."
+      },
+      {
+       "t": "h",
+       "text": "Useful for whom?"
+      },
+      {
+       "t": "p",
+       "text": "Zhuangzi’s first objection: being useful is often good mainly for others. The straight, tidy trees are turned into planks. He tells of a man with a severely bent body who lives by sewing and washing. When the army comes to fetch soldiers, he stands at the side and waves. His life is good because it belongs to him and serves no one else’s purpose."
+      },
+      {
+       "t": "easy",
+       "text": "Anyone who is the only person in the office able to fix the printer knows this. It is a useful skill, but they have not had a quiet lunch break since."
+      },
+      {
+       "t": "h",
+       "text": "The goose that did not cackle"
+      },
+      {
+       "t": "p",
+       "text": "Then Zhuangzi trips himself up. A goose that cackles loudly stays alive, because it guards the yard. The silent one ends up in the pot. So here it is usefulness that saves a life. Which is better, then?"
+      },
+      {
+       "t": "p",
+       "text": "Neither, he says. Anyone who arranges their life by whether they are needed or not will never be free of trouble. The whole yardstick is no good. It is better to drift, now this way and now that, without an eye on praise or blame."
+      },
+      {
+       "t": "p",
+       "text": "The story of the giant gourd fits in here. Huizi is given one, finds it too big for a ladle and too heavy for a water jar, and smashes it. Zhuangzi asks why he did not simply go floating over rivers and lakes in it."
+      },
+      {
+       "t": "h",
+       "text": "Better alive in the mud"
+      },
+      {
+       "t": "p",
+       "text": "Once a king offers him high office. Zhuangzi is fishing and does not even turn round. He asks the messengers about the sacred tortoise that has been dead for 3,000 years and lies in the temple wrapped in cloth. Would it rather be revered there, or alive and dragging its tail through the mud? Alive, they say. Well then, he says, go home."
+      },
+      {
+       "t": "h",
+       "text": "Do you have to quit your job now?"
+      },
+      {
+       "t": "p",
+       "text": "No. Zhuangzi does not advise fleeing to the mountains. His models are often people in the thick of life, a butcher, a carpenter, a swimmer, who are completely absorbed in what they do. You should be in the world, but not let it take possession of you. If you enjoy being a doctor, stay one. If you do it only out of duty and are unhappy, you may choose something less useful. In the West such voices are rare. One of them was Bertrand Russell, who wrote in praise of idleness in 1932."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A guide by two philosophy scholars who are clearly fond of Zhuangzi. The stories are parables, not reports. Who can afford so much uselessness remains an open question, and the two of them raise it too: bills have to be paid."
+      }
+     ]
+    },
+    "tell": "A Chinese king offered the philosopher Zhuangzi high office. He was fishing and simply asked back: would a tortoise rather be dead and revered in a temple, or alive in the mud? Then he sent the messengers home.",
+    "terms": [
+     {
+      "term": "Daoism",
+      "text": "A Chinese school of thought more than 2,000 years old. It is about living in harmony with the Dao, the way, and forcing nothing."
+     },
+     {
+      "term": "Mohists",
+      "text": "Followers of the Chinese Master Mo. They judged everything by whether it benefits people and rejected luxury, art and costly rituals."
+     },
+     {
+      "term": "Idleness",
+      "text": "Time without a purpose and without a guilty conscience. It was long considered a vice, and Bertrand Russell defended it."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why does the crooked tree live so long?",
+      "options": [
+       "It stands on sacred ground",
+       "Nobody can use its wood",
+       "It gets a great deal of water"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does the story of the two geese show?",
+      "options": [
+       "Being useless always saves you",
+       "Animals are wiser than people",
+       "Uselessness is no rule for life either"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "What bothers Zhuangzi about asking what something is good for?",
+      "a": "It turns people and things into tools for something else. But a life is good even without a purpose."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-woerter-fuer-farben",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Sprache",
+   "subtopic": "Farben",
+   "type": "erklaerstueck",
+   "typeLabel": "Forschung, von Beteiligten erklärt",
+   "title": "Nicht jede Sprache hat gleich viele Wörter für Farben. Eine neue Idee, warum",
+   "source": {
+    "title": "Languages don’t all have the same number of terms for colors – scientists have a new theory why",
+    "publication": "The Conversation",
+    "platform": "The Conversation",
+    "url": "https://theconversation.com/languages-dont-all-have-the-same-number-of-terms-for-colors-scientists-have-a-new-theory-why-84117",
+    "minutes": 6,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum manche Sprachen mit drei Farbwörtern auskommen",
+    "Was Himmel und Beeren mit unserem Wortschatz zu tun haben",
+    "Weshalb Rot überall leichter zu erklären ist als Blau"
+   ],
+   "blurb": "Wir können Millionen Farben unterscheiden und kommen trotzdem mit etwa elf Wörtern aus. Andere Sprachen brauchen nur fünf oder drei. Liegt das an den Augen? Nein, sagt ein Forschungsteam aus den USA. Es liegt daran, worüber Menschen reden wollen. Und das ist fast überall auf der Welt eher rot als blau.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Drei Wörter für die ganze Welt"
+     },
+     {
+      "t": "p",
+      "text": "Menschen können Millionen Farbtöne unterscheiden. Im Englischen genügen den meisten trotzdem elf Wörter, von Schwarz und Weiß bis Rosa und Grau. In Papua-Neuguinea gibt es eine Sprache namens Berinmo, die mit fünf auskommt. Und bei den Tsimane’ im Amazonasgebiet Boliviens kennen nur drei Farbwörter wirklich alle, nämlich die für Schwarz, Weiß und Rot. Wie kann das sein, wenn alle dieselben Augen haben?"
+     },
+     {
+      "t": "h",
+      "text": "Die alte Antwort"
+     },
+     {
+      "t": "p",
+      "text": "In den 1960er-Jahren verglichen Brent Berlin und Paul Kay zwanzig Sprachen und stießen auf eine erstaunliche Reihenfolge. Hat eine Sprache nur zwei Farbwörter, dann für Schwarz und Weiß. Kommt ein drittes dazu, ist es Rot. Danach folgen Grün und Gelb, dann Blau, dann Braun. Die beiden schlossen daraus, dass manche Farben für das Auge einfach auffälliger sind. Zuerst bekommt einen Namen, was am meisten heraussticht."
+     },
+     {
+      "t": "p",
+      "text": "Als später Daten aus 110 Sprachen vorlagen, wurde das Bild unordentlicher, und es gab viele Ausnahmen. Außerdem erklärt die Idee eines nicht: Warum bekommen Sprachen mehr Farbwörter, sobald es Industrie gibt? Die Augen ändern sich dadurch ja nicht."
+     },
+     {
+      "t": "h",
+      "text": "Ein Ratespiel mit 80 Kärtchen"
+     },
+     {
+      "t": "p",
+      "text": "Ted Gibson, Bevil Conway und ihr Team versuchten es deshalb andersherum. Vielleicht kommt es nicht aufs Sehen an, sondern aufs Verständigen. Sie nahmen 80 Farbkärtchen und stellten sich ein Spiel vor: Ich denke an eines davon und nenne dir ein Farbwort. Wie oft musst du raten, bis du das richtige hast?"
+     },
+     {
+      "t": "easy",
+      "text": "Sagst du „Ich bin der mit der orangen Jacke“, findet man dich am Bahnhof sofort. Mit „Ich bin der mit der blauen Jacke“ muss dein Besuch wohl ein paar Leute mehr ansprechen."
+     },
+     {
+      "t": "p",
+      "text": "Je weniger Versuche nötig sind, desto besser taugt das Wort. So lässt sich für jede Sprache ausrechnen, welche Farben gut zu vermitteln sind und welche schlecht."
+     },
+     {
+      "t": "h",
+      "text": "Warm schlägt kalt, überall"
+     },
+     {
+      "t": "p",
+      "text": "Das Ergebnis war in allen untersuchten Sprachen gleich, den 110 aus der alten Sammlung und drei weiteren, die das Team selbst erforschte. Warme Farben wie Rot, Orange und Gelb lassen sich leichter vermitteln als kalte wie Blau und Grün. Das gilt für das Englische genauso wie für Sprachen mit ganz wenigen Farbwörtern. Etwas, das in allen Sprachen auftaucht, heißt in der Forschung eine sprachliche Universalie, und solche Funde sind selten."
+     },
+     {
+      "t": "h",
+      "text": "Worüber wir reden wollen"
+     },
+     {
+      "t": "p",
+      "text": "Aber warum? Das Team vermutete: Wir erfinden Wörter für das, worüber wir reden wollen. Also schaute es sich 20 000 Fotos an, auf denen Gegenstände vom Hintergrund getrennt waren. Tatsächlich waren die Dinge eher warm gefärbt und die Hintergründe eher kalt."
+     },
+     {
+      "t": "p",
+      "text": "Im Nachhinein wirkt das fast selbstverständlich. Himmel, Wasser, Gras und Bäume bilden die Kulisse, und die ist blau und grün. Menschen, Tiere, Beeren und Früchte heben sich davon ab. Über sie sprechen wir, und für sie brauchen wir genaue Wörter."
+     },
+     {
+      "t": "h",
+      "text": "Und dann kam das roségoldene Telefon"
+     },
+     {
+      "t": "p",
+      "text": "So erklärt sich auch, was die Industrie verändert. Eine Banane musste früher niemand über ihre Farbe beschreiben, ihr Name reichte. Seit es Farbstoffe und Fabriken gibt, liegen Dinge nebeneinander, die sich nur in der Farbe unterscheiden, zum Beispiel zwei Telefone in Gold und Roségold. Erst da lohnt sich ein eigenes Wort. Oft ist es dann der Name eines Gegenstands. Orange war zuerst die Frucht und wurde erst danach zur Farbe."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Zwei der Forschenden erklären hier ihre eigene Studie, Gegenstimmen fehlen also. Dass warme Farben leichter zu vermitteln sind, ist breit gemessen. Die Begründung mit den Fotos ist einleuchtend, aber die Bilder hatte eine Firma ausgesucht. Das Beispiel mit der Banane stammt von uns, zur Verdeutlichung."
+     }
+    ]
+   },
+   "tell": "Die Tsimane’ in Bolivien haben nur drei Farbwörter, die wirklich alle kennen: Schwarz, Weiß und Rot. Und in über hundert untersuchten Sprachen lassen sich warme Farben leichter beschreiben als kalte. Wohl, weil Himmel und Gras nur die Kulisse sind.",
+   "terms": [
+    {
+     "term": "Sprachliche Universalie",
+     "text": "Etwas, das in allen Sprachen vorkommt, egal wie verschieden sie sonst sind. Solche Gemeinsamkeiten sind selten und verraten viel über uns Menschen."
+    },
+    {
+     "term": "Berinmo",
+     "text": "Eine Sprache in Papua-Neuguinea mit nur fünf Farbwörtern. Forschende vergleichen sie gern mit dem Englischen, das elf hat."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Welche Farben lassen sich in allen untersuchten Sprachen leichter vermitteln?",
+     "options": [
+      "Warme wie Rot und Gelb",
+      "Kalte wie Blau und Grün",
+      "Das ist in jeder Sprache anders"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Warum entstehen mit der Industrie neue Farbwörter?",
+     "options": [
+      "Die Augen passen sich an",
+      "Farbwörter werden in der Schule gelehrt",
+      "Dinge unterscheiden sich plötzlich nur noch durch die Farbe"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum gibt es mehr treffende Wörter für warme Farben?",
+     "a": "Weil die Dinge, über die wir reden, oft warm gefärbt sind. Himmel, Wasser und Pflanzen sind meist nur Hintergrund."
+    }
+   ],
+   "related": [
+    "2026-12-hae-versteht-jeder",
+    "2026-12-warum-fluchen-so-klingt"
+   ],
+   "flags": [],
+   "art": "palette",
+   "en": {
+    "typeLabel": "Research explained by those involved",
+    "bullets": [
+     "Why some languages manage with three colour words",
+     "What sky and berries have to do with our vocabulary",
+     "Why red is easier to convey than blue everywhere"
+    ],
+    "blurb": "We can tell millions of colours apart and still get by with about eleven words. Other languages need only five or three. Is it down to the eyes? No, says a research team from the US. It depends on what people want to talk about. And almost everywhere in the world, that is more likely to be red than blue.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Three words for the whole world"
+      },
+      {
+       "t": "p",
+       "text": "People can distinguish millions of shades. Even so, eleven words are enough for most speakers of English, from black and white to pink and grey. In Papua New Guinea there is a language called Berinmo that manages with five. And among the Tsimane’ in the Bolivian Amazon, only three colour words are truly known to everyone, those for black, white and red. How can that be, if everybody has the same eyes?"
+      },
+      {
+       "t": "h",
+       "text": "The old answer"
+      },
+      {
+       "t": "p",
+       "text": "In the 1960s Brent Berlin and Paul Kay compared twenty languages and came across an astonishing order. If a language has only two colour words, they are for black and white. If a third is added, it is red. Then come green and yellow, then blue, then brown. The two concluded that some colours are simply more striking to the eye. Whatever stands out most gets a name first."
+      },
+      {
+       "t": "p",
+       "text": "When data from 110 languages later became available, the picture grew messier, and there were many exceptions. Besides, the idea leaves one thing unexplained: why do languages gain more colour words as soon as there is industry? That does not change anyone’s eyes, after all."
+      },
+      {
+       "t": "h",
+       "text": "A guessing game with 80 cards"
+      },
+      {
+       "t": "p",
+       "text": "So Ted Gibson, Bevil Conway and their team tried it the other way round. Perhaps it is not about seeing but about getting through to each other. They took 80 colour chips and imagined a game: I think of one of them and tell you a colour word. How many guesses do you need to find the right one?"
+      },
+      {
+       "t": "easy",
+       "text": "Say “I’m the one in the orange jacket” and you will be spotted at the station straight away. With “I’m the one in the blue jacket”, your visitor will probably have to ask a few more people."
+      },
+      {
+       "t": "p",
+       "text": "The fewer guesses it takes, the better the word does its job. In this way you can work out for every language which colours are easy to convey and which are hard."
+      },
+      {
+       "t": "h",
+       "text": "Warm beats cool, everywhere"
+      },
+      {
+       "t": "p",
+       "text": "The result was the same in every language examined, the 110 from the old collection and three more that the team studied itself. Warm colours such as red, orange and yellow are easier to convey than cool ones such as blue and green. That is as true of English as it is of languages with very few colour words. Something that turns up in all languages is known in research as a linguistic universal, and such finds are rare."
+      },
+      {
+       "t": "h",
+       "text": "What we want to talk about"
+      },
+      {
+       "t": "p",
+       "text": "But why? The team suspected that we invent words for what we want to talk about. So it looked at 20,000 photographs in which objects had been separated from the background. Sure enough, the things tended to be warm in colour and the backgrounds cool."
+      },
+      {
+       "t": "p",
+       "text": "With hindsight this seems almost obvious. Sky, water, grass and trees form the backdrop, and that is blue and green. People, animals, berries and fruit stand out against it. They are what we talk about, and they are what we need precise words for."
+      },
+      {
+       "t": "h",
+       "text": "And then came the rose gold phone"
+      },
+      {
+       "t": "p",
+       "text": "This also explains what industry changes. Nobody used to need to describe a banana by its colour, since its name was enough. Ever since there have been dyes and factories, things lie side by side that differ only in colour, two phones in gold and rose gold, for example. Only then is a separate word worth having. Often it is the name of an object. Orange was the fruit first and became the colour only afterwards."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "Two of the researchers explain their own study here, so there are no opposing voices. That warm colours are easier to convey has been measured widely. The explanation based on photographs is plausible, but the pictures had been chosen by a company. The banana example is ours, to make the point clearer."
+      }
+     ]
+    },
+    "tell": "The Tsimane’ in Bolivia have only three colour words that everyone really knows: black, white and red. And in more than a hundred languages studied, warm colours are easier to describe than cool ones. Probably because sky and grass are just the backdrop.",
+    "terms": [
+     {
+      "term": "Linguistic universal",
+      "text": "Something that occurs in all languages, however different they are otherwise. Such common ground is rare and says a lot about us as humans."
+     },
+     {
+      "term": "Berinmo",
+      "text": "A language in Papua New Guinea with only five colour words. Researchers like to compare it with English, which has eleven."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Which colours are easier to convey in all the languages studied?",
+      "options": [
+       "Warm ones such as red and yellow",
+       "Cool ones such as blue and green",
+       "It differs from language to language"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "Why does industry bring new colour words?",
+      "options": [
+       "Our eyes adapt",
+       "Colour words are taught at school",
+       "Things suddenly differ in nothing but colour"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "Why are there more precise words for warm colours?",
+      "a": "Because the things we talk about are often warm in colour. Sky, water and plants are mostly just background."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-kuenstliches-eis",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Geschichte",
+   "subtopic": "Technik",
+   "type": "essay",
+   "typeLabel": "Historischer Essay",
+   "title": "„Künstlich“ war einmal ein Kompliment",
+   "source": {
+    "title": "Artificial used to be a compliment",
+    "publication": "Works in Progress",
+    "platform": "Works in Progress",
+    "url": "https://worksinprogress.co/issue/whos-afraid-of-artificial-flavors/",
+    "minutes": 4,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Eine Geschichte, die im Fernsehen lief und trotzdem nicht stimmt",
+    "Warum gute Mütter um 1900 Eis aus der Fabrik wollten",
+    "Seit wann uns das Wort „künstlich“ misstrauisch macht"
+   ],
+   "blurb": "Eisbarone, die aus Angst um ihr Geschäft Gerüchte über gefährliches Kunsteis streuen: eine tolle Geschichte. Die Autorin Virginia Postrel hörte sie beim Sushi-Essen und schlug in alten Zeitungen nach. Dort fand sie das Gegenteil. Im 19. Jahrhundert klang „künstlich“ nach sauber, modern und gut.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Sushi ohne Fisch"
+     },
+     {
+      "t": "p",
+      "text": "In San Francisco züchtet eine Firma Lachs aus Zellen, ganz ohne Tier. Die Autorin Virginia Postrel durfte probieren und kam mit einem der Gründer ins Gespräch. Der Lachs sei sauberer als jeder andere, sagte er, ohne Quecksilber und ohne Parasiten. Als Postrel meinte, das liege doch daran, dass er künstlich ist, war ihm das Wort sichtlich unangenehm. Es klingt heute nach Ersatz und Chemie. Dann erzählte ein Sushikoch eine Geschichte über Eis."
+     },
+     {
+      "t": "h",
+      "text": "Die Legende vom Eisbaron"
+     },
+     {
+      "t": "p",
+      "text": "Im 19. Jahrhundert schnitt man im Norden der USA im Winter Eis aus Seen und verschiffte es in den warmen Süden. Damit wurden manche sehr reich. Um 1850 kam die Technik auf, Wasser mit Maschinen gefrieren zu lassen, und das Eis vom See bekam Konkurrenz. Der Erfinder John Gorrie fand trotzdem keine Geldgeber und starb arm. Schuld waren, so die Geschichte, die Eisbarone. Sie sollen das Wort „Kunsteis“ erfunden haben, damit es nach Fälschung klingt, und Angst vor Krankheiten geschürt haben."
+     },
+     {
+      "t": "p",
+      "text": "Die Geschichte lief sogar in einer Fernsehserie über große Erfindungen. Sie hat alles, was man gern weitererzählt: einen armen Erfinder, einen reichen Bösewicht und eine Lehre für heute."
+     },
+     {
+      "t": "h",
+      "text": "Der Blick ins Archiv"
+     },
+     {
+      "t": "p",
+      "text": "Postrel las in Zeitungen aus der Zeit nach und fand davon nichts. Über künstliches Eis wurde freundlich und oft begeistert geschrieben. Eine Zeitung aus Brooklyn klagte 1865 über das Monopol der Natureis-Händler und wünschte sich ausdrücklich eine billige Maschine."
+     },
+     {
+      "t": "p",
+      "text": "Genau daran haperte es nämlich, am Preis. Familien zahlten damals rund 20 Dollar für eine Tonne Eis vom See. Aus der Maschine hätte sie mindestens 110 Dollar gekostet. Es dauerte Jahrzehnte, bis die Technik billig genug war. Mit Angst hatte das wenig zu tun, dafür viel mit Rechnen."
+     },
+     {
+      "t": "easy",
+      "text": "Das kennt man von den ersten Flachbildfernsehern. Kaum jemand hatte etwas gegen sie. Sie waren nur so teuer, dass man lieber noch ein paar Jahre beim alten Kasten blieb."
+     },
+     {
+      "t": "h",
+      "text": "Als Natur nach Gefahr klang"
+     },
+     {
+      "t": "p",
+      "text": "In den 1890er-Jahren war es dann so weit. Ein Artikel von 1897, den viele Zeitungen nachdruckten, freute sich, dass der menschliche Erfindergeist die Natur bald aus dem Eisgeschäft verdrängen werde. Die nannte er schwerfällig und veraltet."
+     },
+     {
+      "t": "p",
+      "text": "Dazu kam die Gesundheit. In den schnell wachsenden Industriestädten machten schmutziges Wasser und verdorbene Lebensmittel viele Menschen krank. Eis aus einem Teich war da keine Idylle. Eine Zeitung aus Indiana schrieb 1900, eine pflichtbewusste Mutter gebe ihren Kindern nur reines Eis, und meinte damit das aus der Fabrik. Künstlich hieß: Jemand hat aufgepasst, was drin ist."
+     },
+     {
+      "t": "h",
+      "text": "Was die Legende über uns verrät"
+     },
+     {
+      "t": "p",
+      "text": "Durchgesetzt hat sich das Kunsteis am Ende, weil es billiger und zuverlässiger war. Sein guter Ruf half ihm beim Start. Postrels eigentliche Pointe ist aber eine andere. Dass wir die Geschichte vom gefürchteten Kunsteis so gern glauben, sagt mehr über uns als über die Menschen damals. Wir setzen Natur mit rein gleich und können uns kaum vorstellen, dass es einmal umgekehrt war. So etwas nennt man einen Anachronismus: Man legt der Vergangenheit die eigenen Gefühle in den Kopf."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein kurzer Essay mit klarer Haltung. Postrel ist eine Freundin des technischen Fortschritts, und die Zeitschrift ist es auch. Stark ist der Text dort, wo er alte Zeitungen zitiert. Ein paar Artikel beweisen nicht, dass niemand Bedenken hatte, aber die Legende widerlegen sie ziemlich gut. Das Beispiel mit den Fernsehern stammt von uns."
+     }
+    ]
+   },
+   "tell": "Um 1900 galt Eis aus der Fabrik als das gute, sichere Eis. Eine Zeitung schrieb, eine pflichtbewusste Mutter gebe ihren Kindern nichts anderes. Künstlich klang damals nach sauber, und Natur eher nach dreckigem Teich.",
+   "terms": [
+    {
+     "term": "Anachronismus",
+     "text": "Etwas, das nicht in die Zeit passt, in die man es steckt. Zum Beispiel, wenn man Menschen von früher heutige Gefühle oder Dinge unterstellt."
+    },
+    {
+     "term": "Monopol",
+     "text": "Wenn es für eine Ware nur einen Anbieter gibt oder sich wenige den Markt teilen. Sie können dann hohe Preise verlangen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was bremste das Kunsteis wirklich?",
+     "options": [
+      "Die Angst vor Krankheiten",
+      "Der hohe Preis",
+      "Ein Verbot der Regierung"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wie klang „künstlich“ für viele Menschen um 1900?",
+     "options": [
+      "Sauber und fortschrittlich",
+      "Billig und gefährlich",
+      "Altmodisch"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was stimmt an der Legende vom Eisbaron nicht?",
+     "a": "In den Zeitungen der Zeit wurde Kunsteis gelobt. Es kam erst so spät, weil es lange viel zu teuer war."
+    }
+   ],
+   "related": [
+    "2026-12-erfindung-des-supermarkts",
+    "2026-12-warum-ist-eis-rutschig"
+   ],
+   "flags": [],
+   "art": "eisblock",
+   "en": {
+    "typeLabel": "Historical essay",
+    "bullets": [
+     "A story that was on television and still is not true",
+     "Why good mothers around 1900 wanted ice from a factory",
+     "Since when the word “artificial” has made us suspicious"
+    ],
+    "blurb": "Ice barons who fear for their business and spread rumours about dangerous artificial ice: what a great story. The writer Virginia Postrel heard it over sushi and looked it up in old newspapers. There she found the opposite. In the 19th century, “artificial” sounded clean, modern and good.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Sushi without the fish"
+      },
+      {
+       "t": "p",
+       "text": "In San Francisco a company grows salmon from cells, with no animal involved. The writer Virginia Postrel was invited to taste it and got talking to one of the founders. The salmon was cleaner than any other, he said, with no mercury and no parasites. When Postrel remarked that this was because it was artificial, he was visibly uneasy about the word. Today it sounds like imitation and chemicals. Then a sushi chef told a story about ice."
+      },
+      {
+       "t": "h",
+       "text": "The legend of the ice baron"
+      },
+      {
+       "t": "p",
+       "text": "In the 19th century, people in the northern US cut ice from lakes in winter and shipped it to the warm South. It made some of them very rich. Around 1850 came the technology to freeze water by machine, and lake ice had a competitor. Yet the inventor John Gorrie found no backers and died poor. The ice barons were to blame, or so the story goes. They are said to have come up with the term “artificial ice” to make it sound fake, and to have stirred up fears of disease."
+      },
+      {
+       "t": "p",
+       "text": "The story even featured in a television series about great inventions. It has everything people love to pass on: a poor inventor, a rich villain and a lesson for today."
+      },
+      {
+       "t": "h",
+       "text": "A look in the archive"
+      },
+      {
+       "t": "p",
+       "text": "Postrel read newspapers from the period and found none of this. Artificial ice was written about kindly and often with enthusiasm. In 1865 a paper in Brooklyn complained about the monopoly of the natural ice dealers and expressly wished for a cheap machine."
+      },
+      {
+       "t": "p",
+       "text": "For that was exactly the sticking point, the price. Families at the time paid around 20 dollars for a ton of ice from a lake. From a machine it would have cost at least 110 dollars. It took decades for the technology to become cheap enough. That had little to do with fear and a lot to do with arithmetic."
+      },
+      {
+       "t": "easy",
+       "text": "It was the same with the first flat-screen televisions. Hardly anyone had anything against them. They were simply so expensive that people preferred to stick with the old box for a few more years."
+      },
+      {
+       "t": "h",
+       "text": "When nature sounded like danger"
+      },
+      {
+       "t": "p",
+       "text": "In the 1890s the time had come. An article from 1897, reprinted by many newspapers, was delighted that human inventiveness would soon drive nature out of the ice business. Nature, it said, was clumsy and antiquated."
+      },
+      {
+       "t": "p",
+       "text": "Then there was health. In the fast-growing industrial cities, dirty water and spoiled food made many people ill. Ice from a pond was no idyll. In 1900 a newspaper in Indiana wrote that a dutiful mother would give her children only pure ice, and it meant the kind from the factory. Artificial meant that somebody had paid attention to what was in it."
+      },
+      {
+       "t": "h",
+       "text": "What the legend says about us"
+      },
+      {
+       "t": "p",
+       "text": "In the end, artificial ice won because it was cheaper and more reliable. Its good reputation helped it get started. But Postrel’s real point is a different one. That we are so ready to believe the story of the dreaded artificial ice says more about us than about the people of that time. We equate nature with purity and can hardly imagine that it was once the other way round. This is called an anachronism: planting your own feelings in the heads of people in the past."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A short essay with a clear stance. Postrel is a friend of technological progress, and so is the magazine. The text is strong where it quotes old newspapers. A few articles do not prove that nobody had doubts, but they refute the legend rather well. The example with the televisions is ours."
+      }
+     ]
+    },
+    "tell": "Around 1900, ice from a factory was considered the good, safe kind. One newspaper wrote that a dutiful mother would give her children nothing else. Back then, artificial sounded clean, and nature sounded more like a dirty pond.",
+    "terms": [
+     {
+      "term": "Anachronism",
+      "text": "Something that does not fit the period it is placed in. For example, when people of the past are credited with today’s feelings or objects."
+     },
+     {
+      "term": "Monopoly",
+      "text": "When there is only one supplier of a product, or a few share the market between them. They can then charge high prices."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What really held artificial ice back?",
+      "options": [
+       "Fear of disease",
+       "The high price",
+       "A government ban"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How did “artificial” sound to many people around 1900?",
+      "options": [
+       "Clean and progressive",
+       "Cheap and dangerous",
+       "Old-fashioned"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What is wrong with the legend of the ice baron?",
+      "a": "Newspapers of the time praised artificial ice. It arrived so late because it was far too expensive for a long time."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2026-12-hochhaeuser-so-niedrig",
+   "kind": "artikel",
+   "created": "2026-12-28",
+   "topic": "Gesellschaft",
+   "subtopic": "Städte",
+   "type": "analyse",
+   "typeLabel": "Analyse",
+   "title": "Warum Wolkenkratzer so niedrig sind",
+   "source": {
+    "title": "Why skyscrapers are so short",
+    "publication": "Works in Progress",
+    "platform": "Works in Progress",
+    "url": "https://worksinprogress.co/issue/why-skyscrapers-are-so-short/",
+    "minutes": 15,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum es früher billig war, ganz oben zu wohnen",
+    "Weshalb jeder weitere Stock teurer ist als der letzte",
+    "Wieso die Spitze des höchsten Hauses der Welt leer steht"
+   ],
+   "blurb": "Technisch ginge es viel höher. Ein Turm von einem Kilometer und mehr wäre machbar, und trotzdem hören die meisten Hochhäuser weit darunter auf. Brian Potter, der über das Bauen schreibt, erklärt, wer sie bremst: der Wind, der Fahrstuhl und das Gesetz. Eine Reise vom alten Rom bis nach Dubai.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Kaiser Augustus und die Bauvorschrift"
+     },
+     {
+      "t": "p",
+      "text": "Rom war vor 2000 Jahren eine Stadt der Mietshäuser. Gewöhnlich hatten sie fünf oder sechs Stockwerke, manche sieben oder acht. Höher bauen konnte man durchaus, das Kolosseum misst 48 Meter. Aber Wohnhäuser stürzten immer wieder ein. Also begrenzte Kaiser Augustus ihre Höhe auf 70 römische Fuß, das sind gut 20 Meter, und Trajan später auf 60."
+     },
+     {
+      "t": "p",
+      "text": "Für Brian Potter steckt darin schon die ganze Geschichte. Jedes Gebäude stößt an drei Grenzen: was technisch geht, was sich lohnt und was erlaubt ist. Und meistens ist die technische die höchste."
+     },
+     {
+      "t": "h",
+      "text": "Fünf Stockwerke, fast zweitausend Jahre lang"
+     },
+     {
+      "t": "p",
+      "text": "Bis ins späte 19. Jahrhundert änderte sich daran wenig, und zwar aus zwei Gründen. Erstens mussten gemauerte Wände das ganze Haus tragen. Je höher, desto dicker wurden sie unten. Das Monadnock-Gebäude in Chicago mit seinen 16 Stockwerken hat am Boden fast zwei Meter dicke Mauern. So frisst jeder neue Stock Platz in den unteren."
+     },
+     {
+      "t": "p",
+      "text": "Zweitens musste man hinauf, und zwar zu Fuß. Oben zu wohnen war deshalb billig und unbeliebt."
+     },
+     {
+      "t": "h",
+      "text": "Zwei Erfindungen drehen alles um"
+     },
+     {
+      "t": "p",
+      "text": "Dann kam billiger Stahl. Ein Skelett aus Metall trägt das Haus, und die Wände müssen nur noch den Regen abhalten. Und 1853 entwickelte Elisha Otis eine Bremse, die den Fahrstuhl festhält, wenn das Seil reißt. Aufzüge gab es schon länger, nun traute man sich auch hinein."
+     },
+     {
+      "t": "p",
+      "text": "Damit kehrte sich der Wert der Stockwerke um. Oben war es jetzt hell und ruhig, mit schöner Aussicht, und so wurde das Dachgeschoss zum teuersten Platz. In New York wuchs das höchste Gebäude zwischen 1890 und 1930 von 85 auf 381 Meter."
+     },
+     {
+      "t": "h",
+      "text": "Der Wind ist schlimmer als das Gewicht"
+     },
+     {
+      "t": "p",
+      "text": "Was hält uns heute auf? Das Gewicht jedenfalls nicht so schnell. Ein Stahlturm könnte rechnerisch rund 3000 Meter hoch werden, bevor er unter sich selbst nachgibt. Mit Wind und Erdbeben bleibt davon noch etwa die Hälfte. Denn ist ein Turm doppelt so hoch und sonst gleich gebaut, schwankt er sechzehnmal so stark. Dagegen helfen steife Röhren als Bauform und riesige Schwingungsdämpfer. Das sind schwere Gewichte weit oben, die dem Schwanken entgegenwirken."
+     },
+     {
+      "t": "h",
+      "text": "Der Fahrstuhl frisst das Haus"
+     },
+     {
+      "t": "p",
+      "text": "Die eigentliche Bremse ist aber das Geld. Je mehr Menschen oben arbeiten, desto mehr Aufzüge braucht man. Deren Schächte laufen durch alle Stockwerke darunter, und dort fehlt dann die Fläche. Auch Wasserleitungen, Fundament und Bauzeit werden mit jedem Stock aufwendiger."
+     },
+     {
+      "t": "easy",
+      "text": "Das ist wie bei einer Wanderung, bei der du das ganze Trinkwasser selbst trägst. Für jeden weiteren Tag brauchst du mehr Wasser, und irgendwann schleppst du fast nur noch Wasser für das Schleppen."
+     },
+     {
+      "t": "p",
+      "text": "Für Bürotürme lag die beste Höhe deshalb lange bei 60 bis 70 Stockwerken. Beim Empire State Building rechnete man mit 75. Wer höher baut, tut es oft für den Ruhm. Beim Burj Khalifa in Dubai sind die obersten 29 Prozent unbewohnt, reine Spitze."
+     },
+     {
+      "t": "h",
+      "text": "Und dann kommt das Gesetz"
+     },
+     {
+      "t": "p",
+      "text": "In New York nahmen die neuen Türme den Nachbarn Licht und Luft. Seit 1916 mussten sie sich deshalb nach oben hin stufenweise verjüngen, so entstand der Look der Hochzeitstorte. Paris hält sich niedrig, um Paris zu bleiben. In London muss ein Hochhaus schräg zurückweichen, damit man die St.-Pauls-Kathedrale sieht. Solche Regeln heißen Bebauungsvorschriften, und sie formen Städte mindestens so sehr wie Architekten."
+     },
+     {
+      "t": "p",
+      "text": "Potter findet, dass sie oft zu streng sind. In Manhattan war die Miete nach einer Untersuchung etwa doppelt so hoch wie die Kosten für ein weiteres Stockwerk. Dürfte man höher bauen, meint er, wäre Wohnen und Arbeiten in Städten billiger."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Die Fakten zur Technik sind gut belegt, der Schluss ist eine Meinung. Potter und die Zeitschrift wünschen sich weniger Bauvorschriften. Was gegen höhere Häuser spricht, etwa Schatten, Energie oder das Stadtbild, kommt nur knapp vor. Die Untersuchung zu Manhattan ist von 2005."
+     }
+    ]
+   },
+   "tell": "Bis der sichere Fahrstuhl kam, waren die oberen Stockwerke die billigen, weil man zu Fuß hinaufmusste. Und beim höchsten Haus der Welt, dem Burj Khalifa, ist fast das obere Drittel gar nicht bewohnt. Das ist vor allem fürs Ansehen da.",
+   "terms": [
+    {
+     "term": "Schwingungsdämpfer",
+     "text": "Ein tonnenschweres Gewicht weit oben in einem Hochhaus. Schwankt der Turm im Wind, bewegt es sich dagegen und beruhigt ihn."
+    },
+    {
+     "term": "Bebauungsvorschriften",
+     "text": "Regeln, die festlegen, wie hoch, wie dicht und wie man an einem Ort bauen darf. Sie prägen, wie eine Stadt aussieht."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie veränderte der Fahrstuhl die Häuser?",
+     "options": [
+      "Die unteren Stockwerke wurden teurer",
+      "Die oberen Stockwerke wurden zu den begehrtesten",
+      "Die Mauern wurden dicker"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was passiert, wenn ein Turm bei gleicher Bauweise doppelt so hoch wird?",
+     "options": [
+      "Er schwankt sechzehnmal so stark",
+      "Er schwankt doppelt so stark",
+      "Er schwankt weniger"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Welche drei Grenzen bestimmen, wie hoch gebaut wird?",
+     "a": "Was technisch möglich ist, was sich finanziell lohnt und was das Gesetz erlaubt."
+    },
+    {
+     "q": "Warum lohnen sich extrem hohe Häuser selten?",
+     "a": "Jeder weitere Stock braucht mehr Aufzüge und Technik. Die nehmen den unteren Stockwerken Platz weg."
+    }
+   ],
+   "related": [
+    "2026-12-erfindung-des-supermarkts",
+    "2026-12-kuenstliches-eis"
+   ],
+   "flags": [],
+   "art": "hochhaus",
+   "en": {
+    "typeLabel": "Analysis",
+    "bullets": [
+     "Why living at the top used to be the cheap option",
+     "Why every extra storey costs more than the last",
+     "Why the top of the world’s tallest building stands empty"
+    ],
+    "blurb": "Technically, we could go much higher. A tower of a kilometre or more would be feasible, and yet most high-rises stop far below that. Brian Potter, who writes about construction, explains who is holding them back: the wind, the lift and the law. A journey from ancient Rome to Dubai.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Emperor Augustus and the building code"
+      },
+      {
+       "t": "p",
+       "text": "Two thousand years ago Rome was a city of apartment blocks. They usually had five or six storeys, some seven or eight. It was quite possible to build higher, and the Colosseum measures 48 metres. But blocks of flats kept collapsing. So Emperor Augustus limited their height to 70 Roman feet, a good 20 metres, and Trajan later to 60."
+      },
+      {
+       "t": "p",
+       "text": "For Brian Potter, the whole story is already there. Every building comes up against three limits: what is technically possible, what pays off and what is allowed. And the technical one is usually the highest."
+      },
+      {
+       "t": "h",
+       "text": "Five storeys for almost two thousand years"
+      },
+      {
+       "t": "p",
+       "text": "Until the late 19th century little changed, and for two reasons. First, masonry walls had to carry the entire building. The higher it went, the thicker they became at the bottom. The Monadnock Building in Chicago, with its 16 storeys, has walls almost two metres thick at ground level. So every new storey eats up space on the lower ones."
+      },
+      {
+       "t": "p",
+       "text": "Second, you had to get up there, and on foot. Living at the top was therefore cheap and unpopular."
+      },
+      {
+       "t": "h",
+       "text": "Two inventions turn everything upside down"
+      },
+      {
+       "t": "p",
+       "text": "Then came cheap steel. A metal skeleton carries the building, and the walls only have to keep the rain out. And in 1853 Elisha Otis developed a brake that holds the lift if the cable snaps. Lifts had existed for some time, but now people dared to get in."
+      },
+      {
+       "t": "p",
+       "text": "That reversed the value of the storeys. The top was now bright and quiet, with a fine view, and so the upper floor became the most expensive spot. In New York the tallest building grew from 85 to 381 metres between 1890 and 1930."
+      },
+      {
+       "t": "h",
+       "text": "The wind is worse than the weight"
+      },
+      {
+       "t": "p",
+       "text": "What stops us today? Not weight, or not for a long while. By calculation, a steel tower could reach about 3,000 metres before giving way under itself. With wind and earthquakes, about half of that remains. For if a tower is twice as high and otherwise built the same, it sways sixteen times as much. Stiff tubes as a building form help against this, and so do huge tuned mass dampers. These are heavy weights far up that counteract the swaying."
+      },
+      {
+       "t": "h",
+       "text": "The lift eats the building"
+      },
+      {
+       "t": "p",
+       "text": "But the real brake is money. The more people work at the top, the more lifts you need. Their shafts run through all the storeys below, and the floor space is missing there. Water pipes, foundations and construction time also become more demanding with every storey."
+      },
+      {
+       "t": "easy",
+       "text": "It is like a hike on which you carry all your own drinking water. For every extra day you need more water, and at some point you are lugging little else but water for the lugging."
+      },
+      {
+       "t": "p",
+       "text": "For office towers, the best height was therefore long put at 60 to 70 storeys. For the Empire State Building the calculation came to 75. Those who build higher often do it for glory. In the Burj Khalifa in Dubai, the top 29 per cent is unoccupied, nothing but spire."
+      },
+      {
+       "t": "h",
+       "text": "And then comes the law"
+      },
+      {
+       "t": "p",
+       "text": "In New York the new towers took light and air from their neighbours. So from 1916 they had to taper in steps towards the top, which gave rise to the wedding cake look. Paris stays low in order to remain Paris. In London one high-rise has to lean back so that St Paul’s Cathedral stays in view. Such rules are called zoning laws, and they shape cities at least as much as architects do."
+      },
+      {
+       "t": "p",
+       "text": "Potter thinks they are often too strict. In Manhattan, one study found, rents were about twice the cost of adding another storey. If people were allowed to build higher, he argues, living and working in cities would be cheaper."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "The technical facts are well supported, the conclusion is an opinion. Potter and the magazine would like to see fewer building restrictions. What speaks against taller buildings, such as shade, energy use or the look of a city, gets little space. The study on Manhattan dates from 2005."
+      }
+     ]
+    },
+    "tell": "Until the safe lift came along, the upper floors were the cheap ones, because you had to climb up on foot. And in the world’s tallest building, the Burj Khalifa, almost the top third is not occupied at all. It is mostly there for prestige.",
+    "terms": [
+     {
+      "term": "Tuned mass damper",
+      "wort": "tuned mass dampers",
+      "text": "A weight of many tonnes far up in a high-rise. When the tower sways in the wind, it moves the other way and steadies it."
+     },
+     {
+      "term": "Zoning laws",
+      "text": "Rules that set how high, how densely and in what way you may build in a place. They shape what a city looks like."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How did the lift change buildings?",
+      "options": [
+       "The lower floors became more expensive",
+       "The upper floors became the most sought after",
+       "The walls became thicker"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What happens if a tower built the same way becomes twice as high?",
+      "options": [
+       "It sways sixteen times as much",
+       "It sways twice as much",
+       "It sways less"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "Which three limits decide how high people build?",
+      "a": "What is technically possible, what pays off financially and what the law allows."
+     },
+     {
+      "q": "Why do extremely tall buildings rarely pay off?",
+      "a": "Every extra storey needs more lifts and services. These take space away from the storeys below."
+     }
+    ]
+   }
+  }
+ ],
+ "facts": [
+  {
+   "id": "fakt-daumensprung",
+   "topic": "Alltag",
+   "title": "Mit deinem Daumen kannst du Entfernungen schätzen",
+   "text": "Arm ausstrecken, Daumen hoch und abwechselnd ein Auge schließen. Der Daumen springt. Schätze, wie viele Meter er am Ziel springt, und nimm das mal zehn. So weit ist es ungefähr weg.",
+   "source": {
+    "title": "Wikipedia: Daumensprung",
+    "url": "https://de.wikipedia.org/wiki/Daumensprung"
+   }
+  },
+  {
+   "id": "fakt-frisches-ei",
+   "topic": "Alltag",
+   "title": "Ein Glas Wasser verrät dir, wie frisch ein Ei ist",
+   "text": "Ein frisches Ei sinkt und liegt flach am Boden. Mit der Zeit verdunstet Wasser durch die Schale, und die Luftblase innen wächst. Deshalb richtet sich ein älteres Ei auf, und ein altes schwimmt.",
+   "source": {
+    "title": "Wikipedia: Hühnerei",
+    "url": "https://de.wikipedia.org/wiki/H%C3%BChnerei"
+   }
+  },
+  {
+   "id": "fakt-zwiebel-traenen",
+   "topic": "Alltag",
+   "title": "Zwiebeln bringen dich erst zum Weinen, wenn du sie schneidest",
+   "text": "Der Reizstoff steckt nicht fertig in der Zwiebel. Er entsteht erst durch eine Reaktion, wenn das Messer die Zellen verletzt. Dann verdunstet er und gelangt in deine Augen.",
+   "source": {
+    "title": "Wikipedia: Zwiebel",
+    "url": "https://de.wikipedia.org/wiki/Zwiebel"
+   }
+  },
+  {
+   "id": "fakt-abendrot",
+   "topic": "Alltag",
+   "title": "„Abendrot, gut Wetterbot“ stimmt bei uns oft wirklich",
+   "text": "Unser Wetter kommt meistens aus dem Westen, und dort geht die Sonne unter. Ist der Himmel abends rot, ist im Westen freie Sicht. Dann bleibt es wahrscheinlich auch in den nächsten Stunden schön.",
+   "source": {
+    "title": "Wikipedia: Abendrot",
+    "url": "https://de.wikipedia.org/wiki/Abendrot"
+   }
+  },
+  {
+   "id": "fakt-ankereffekt",
+   "topic": "Psychologie",
+   "title": "Die erste Zahl im Raum lenkt jede Schätzung danach",
+   "text": "Menschen drehten ein Glücksrad und schätzten danach, wie viel Prozent der UNO-Staaten in Afrika liegen. Zeigte das Rad 65, tippten sie im Schnitt auf 45. Bei 10 waren es nur 25.",
+   "source": {
+    "title": "Wikipedia: Ankereffekt",
+    "url": "https://de.wikipedia.org/wiki/Ankereffekt"
+   }
+  },
+  {
+   "id": "fakt-zuschauereffekt",
+   "topic": "Psychologie",
+   "title": "Bitte immer eine bestimmte Person um Hilfe, nie alle",
+   "text": "Am Strand ließen Forscher vor Zeugen ein Radio stehlen. Wer vorher ausdrücklich gebeten worden war, aufzupassen, griff in etwa 94 Prozent der Fälle ein. Ohne Bitte waren es nur 20 Prozent.",
+   "source": {
+    "title": "Wikipedia: Zuschauereffekt",
+    "url": "https://de.wikipedia.org/wiki/Zuschauereffekt"
+   }
+  },
+  {
+   "id": "fakt-loci-methode",
+   "topic": "Psychologie",
+   "title": "Fast alle Gedächtnissportler nutzen denselben uralten Trick",
+   "text": "Sie gehen in Gedanken einen vertrauten Weg ab und legen an jeder Station ein Bild ab. Die Sage schreibt die Idee dem Dichter Simonides zu, der um 500 v. Chr. lebte. Klappt auch mit der Einkaufsliste.",
+   "source": {
+    "title": "Wikipedia: Loci-Methode",
+    "url": "https://de.wikipedia.org/wiki/Loci-Methode"
+   }
+  },
+  {
+   "id": "fakt-pareto",
+   "topic": "Gesellschaft",
+   "title": "Hinter der 80-zu-20-Regel stecken italienische Grundstücke",
+   "text": "Vilfredo Pareto fand 1906 heraus, dass rund 20 Prozent der Italiener etwa 80 Prozent des Bodens besaßen. Heute heißt es oft, 20 Prozent der Arbeit brächten 80 Prozent des Ergebnisses. Das ist nur eine Faustregel.",
+   "source": {
+    "title": "Wikipedia: Paretoprinzip",
+    "url": "https://de.wikipedia.org/wiki/Paretoprinzip"
+   }
+  },
+  {
+   "id": "fakt-kobra-effekt",
+   "topic": "Gesellschaft",
+   "title": "Eine Prämie für tote Ratten sorgte in Hanoi für Betrug",
+   "text": "Zur Kolonialzeit gab es dort Geld für jeden abgelieferten Rattenschwanz. Bald liefen Ratten ohne Schwanz herum. Belohnungen, die ein Problem verschlimmern, nennt man Kobra-Effekt, nach einer ähnlichen Legende aus Indien.",
+   "source": {
+    "title": "Wikipedia: Kobra-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Kobra-Effekt"
+   }
+  },
+  {
+   "id": "fakt-streisand-effekt",
+   "topic": "Gesellschaft",
+   "title": "Wer etwas verbieten will, macht es manchmal erst berühmt",
+   "text": "Barbra Streisand klagte 2003 gegen ein Luftbild, auf dem ihr Haus zu sehen war. Bis dahin war es sechsmal heruntergeladen worden, zweimal von ihren Anwälten. Danach ging es um die Welt. Das heißt nun Streisand-Effekt.",
+   "source": {
+    "title": "Wikipedia: Streisand-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Streisand-Effekt"
+   }
+  },
+  {
+   "id": "fakt-parkinson",
+   "topic": "Gesellschaft",
+   "title": "Arbeit dehnt sich aus, bis die Zeit dafür voll ist",
+   "text": "Das ist das Parkinsonsche Gesetz von 1955. Sein Beispiel: Eine ältere Dame braucht für eine Postkarte einen halben Tag, ein vielbeschäftigter Mann drei Minuten. Eigentlich ging es ihm um Behörden, die immer weiter wachsen.",
+   "source": {
+    "title": "Wikipedia: Parkinsonsche Gesetze",
+    "url": "https://de.wikipedia.org/wiki/Parkinsonsche_Gesetze"
+   }
+  },
+  {
+   "id": "fakt-island-telefonbuch",
+   "topic": "Gesellschaft",
+   "title": "Islands Telefonbuch ist nach Vornamen sortiert",
+   "text": "Die meisten Menschen dort haben keinen Familiennamen, sondern heißen nach dem Vater oder der Mutter. Ólafur, der Sohn von Jón, heißt Ólafur Jónsson, seine Schwester Jónsdóttir. Auch förmlich spricht man sich mit Vornamen an.",
+   "source": {
+    "title": "Wikipedia: Isländischer Personenname",
+    "url": "https://de.wikipedia.org/wiki/Isl%C3%A4ndischer_Personenname"
+   }
+  },
+  {
+   "id": "fakt-ockham",
+   "topic": "Philosophie",
+   "title": "Ockhams Rasiermesser: Nimm zuerst die einfachste Erklärung",
+   "text": "Erklären mehrere Theorien dasselbe gleich gut, soll man die mit den wenigsten Annahmen vorziehen. Der Rest wird wegrasiert. Wilhelm von Ockham selbst hat den Satz so übrigens nie geschrieben.",
+   "source": {
+    "title": "Wikipedia: Ockhams Rasiermesser",
+    "url": "https://de.wikipedia.org/wiki/Ockhams_Rasiermesser"
+   }
+  },
+  {
+   "id": "fakt-buridans-esel",
+   "topic": "Philosophie",
+   "title": "Buridans Esel kommt bei Buridan gar nicht vor",
+   "text": "Zwischen zwei gleichen Heuhaufen kann er sich nicht entscheiden und verhungert, so das berühmte Gleichnis. In den Schriften des Philosophen steht aber kein Esel, höchstens ein Hund. Vermutlich wollten Gegner ihn lächerlich machen.",
+   "source": {
+    "title": "Wikipedia: Buridans Esel",
+    "url": "https://de.wikipedia.org/wiki/Buridans_Esel"
+   }
+  },
+  {
+   "id": "fakt-haengematte",
+   "topic": "Sprache",
+   "title": "Die Hängematte hat ihren Namen nicht vom Hängen",
+   "text": "Kolumbus hörte in der Karibik das Wort hamaca. Im Deutschen klang das fremd, also machte man daraus nach und nach Hängematte. Das passte zufällig auch noch perfekt zur Sache.",
+   "source": {
+    "title": "Wikipedia: Hängematte",
+    "url": "https://de.wikipedia.org/wiki/H%C3%A4ngematte"
+   }
+  },
+  {
+   "id": "fakt-maulwurf",
+   "topic": "Sprache",
+   "title": "Der Maulwurf wirft die Erde nicht mit dem Maul",
+   "text": "Sein alter Name bedeutete vermutlich Haufenwerfer. Als niemand mehr den ersten Teil verstand, wurde daraus mit der Zeit das vertraute Maul. Gegraben wird mit den schaufelartigen Vorderbeinen.",
+   "source": {
+    "title": "Wikipedia: Maulwürfe",
+    "url": "https://de.wikipedia.org/wiki/Maulw%C3%BCrfe"
+   }
+  },
+  {
+   "id": "fakt-tollpatsch",
+   "topic": "Sprache",
+   "title": "Ein Tollpatsch war ursprünglich ein ungarischer Fußsoldat",
+   "text": "Das ungarische talpas heißt breitfüßig. Erst als man bei dem Wort an toll und patschen dachte, wurde daraus ein ungeschickter Mensch. Mit toll hat es also eigentlich nichts zu tun.",
+   "source": {
+    "title": "Wikipedia: Tollpatsch",
+    "url": "https://de.wikipedia.org/wiki/Tollpatsch"
+   }
+  },
+  {
+   "id": "fakt-eisbaer-haut",
+   "topic": "Natur",
+   "title": "Unter dem weißen Fell hat der Eisbär schwarze Haut",
+   "text": "Auch weiß sind die Haare genau genommen nicht. Die äußeren sind hohl und durchsichtig. Bei Babys ist die Haut noch rosa, dunkel wird sie erst später.",
+   "source": {
+    "title": "Wikipedia: Eisbär",
+    "url": "https://de.wikipedia.org/wiki/Eisb%C3%A4r"
+   }
+  },
+  {
+   "id": "fakt-groesster-pilz",
+   "topic": "Natur",
+   "title": "Eines der größten Lebewesen der Erde ist ein Pilz",
+   "text": "In einem Wald in Oregon durchzieht ein einziger Hallimasch rund neun Quadratkilometer Boden. Geschätzt ist er mindestens 1900 Jahre alt und Tausende Tonnen schwer.",
+   "source": {
+    "title": "Wikipedia: Hallimasche",
+    "url": "https://de.wikipedia.org/wiki/Hallimasche"
+   }
+  },
+  {
+   "id": "fakt-seepferdchen",
+   "topic": "Natur",
+   "title": "Bei den Seepferdchen werden die Männchen schwanger",
+   "text": "Das Weibchen legt seine Eier in eine Bruttasche am Bauch des Männchens. Dort wachsen sie heran, und er bringt die Jungen zur Welt.",
+   "source": {
+    "title": "Wikipedia: Seepferdchen",
+    "url": "https://de.wikipedia.org/wiki/Seepferdchen"
+   }
+  },
+  {
+   "id": "fakt-geburtstag-23",
+   "topic": "Wissenschaft",
+   "title": "Schon bei 23 Leuten teilen sich wohl zwei den Geburtstag",
+   "text": "Die Wahrscheinlichkeit liegt knapp über 50 Prozent. Das fühlt sich falsch an, weil man an den eigenen Geburtstag denkt. Es zählt aber jedes mögliche Paar, und davon gibt es 253.",
+   "source": {
+    "title": "Wikipedia: Geburtstagsparadoxon",
+    "url": "https://de.wikipedia.org/wiki/Geburtstagsparadoxon"
+   }
+  },
+  {
+   "id": "fakt-iss-sonnenaufgang",
+   "topic": "Wissenschaft",
+   "title": "Auf der Raumstation geht am Tag etwa 16 Mal die Sonne auf",
+   "text": "Die ISS braucht für eine Runde um die Erde nur rund 93 Minuten. Zur Schlafenszeit werden deshalb Fenster abgedeckt, damit es sich nach Nacht anfühlt.",
+   "source": {
+    "title": "Wikipedia: Internationale Raumstation",
+    "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation"
+   }
+  },
+  {
+   "id": "fakt-fehlende-tage",
+   "topic": "Geschichte",
+   "title": "Vom 5. bis zum 14. Oktober 1582 ist in Rom nichts passiert",
+   "text": "Diese Tage gab es nicht. Beim Wechsel zum gregorianischen Kalender folgte auf Donnerstag, den 4. Oktober, gleich Freitag, der 15. Protestantische Länder machten erst viel später mit.",
+   "source": {
+    "title": "Wikipedia: Gregorianischer Kalender",
+    "url": "https://de.wikipedia.org/wiki/Gregorianischer_Kalender"
+   }
+  },
+  {
+   "id": "fakt-emu-krieg",
+   "topic": "Geschichte",
+   "title": "1932 zog Australiens Armee gegen Vögel ins Feld",
+   "text": "Emus fielen über die Felder her, also rückten Soldaten mit Maschinengewehren an. Die Vögel rennen bis zu 50 Kilometer pro Stunde, und getroffen wurde anfangs kaum einer. Später half man sich lieber mit einem langen Zaun.",
+   "source": {
+    "title": "Wikipedia: Emu War",
+    "url": "https://de.wikipedia.org/wiki/Emu_War"
+   }
+  },
+  {
+   "id": "fakt-guillotine-1977",
+   "topic": "Geschichte",
+   "title": "Die letzte Guillotine fiel im Jahr des ersten Star-Wars-Films",
+   "text": "Am 10. September 1977 wurde in Frankreich zum letzten Mal ein Mensch mit dem Fallbeil hingerichtet. Vier Jahre später schaffte das Land die Todesstrafe ab.",
+   "source": {
+    "title": "Wikipedia: Guillotine",
+    "url": "https://de.wikipedia.org/wiki/Guillotine"
+   }
+  }
+ ]
+}

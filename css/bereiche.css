@@ -86,3 +86,27 @@
 .fakt .fakt-thema { color: var(--thema-text); font-size: 14px; font-weight: 600; }
 .fakt-fuss { display: flex; justify-content: space-between; align-items: center; }
 .fakt-fuss a { display: flex; align-items: center; }
+
+/* Eigene Einträge */
+.neuer-eintrag { display: flex; align-items: center; gap: 14px; width: 100%; margin-top: 14px; padding: 13px 16px; border: 1.5px dashed var(--leise); border-radius: 16px; background: none; text-align: left; }
+.neuer-eintrag:active { opacity: 0.7; }
+.neuer-eintrag .symbol { flex: none; width: 26px; height: 26px; }
+.neuer-eintrag strong { display: block; font-family: var(--schrift-titel); font-size: 19px; font-weight: 600; line-height: 1.2; }
+.neuer-eintrag small { color: var(--leise); font-size: 14px; }
+.feld { display: grid; gap: 6px; }
+.feld > span { font-weight: 600; }
+.feld small { color: var(--leise); font-size: 14px; line-height: 1.4; }
+.feld select { min-height: 52px; -webkit-appearance: none; appearance: none; }
+.feld option { background: var(--papier); }
+.fehlertext { color: light-dark(#b3370a, #ff9a6b); font-weight: 600; }
+.fehlertext:empty { display: none; }
+.schritte { display: grid; gap: 8px; margin: 0; padding-left: 22px; }
+.eintragsknoepfe { display: grid; gap: 12px; }
+.notiztext { white-space: pre-line; }
+
+/* Lexikon */
+.lexikon-zahl { margin: 14px 0 0; font-size: 15px; }
+.lexikon-eintrag { padding: 14px 0 6px; border-bottom: 1px solid var(--linie); }
+.lexikon-eintrag h3 { color: var(--thema-text); font-size: 21px; }
+.lexikon-eintrag p { margin: 5px 0 0; }
+.lexikon-eintrag .textknopf { font-size: 14px; }

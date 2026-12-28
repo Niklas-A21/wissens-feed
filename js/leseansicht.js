@@ -2,12 +2,13 @@
 import { baueBegriffsliste, oeffneBegriff } from './begriffe.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
+import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
 import { alleKarten } from './karten.js';
 import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
-import { datenZu, istGelesen, merkeLesung } from './nutzerdaten.js';
-import { baueOriginalLink, baueSpaeterKnopf } from './original.js';
+import { datenZu, istEigen, istGelesen, merkeLesung } from './nutzerdaten.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
 import { faerbe } from './themen.js';
@@ -65,8 +66,8 @@ export function oeffneLeseansicht(karte) {
     const texte = texteVon(karte);
     kopf.replaceChildren(
       baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
-      ...[hatEnglisch(karte) && baueSprachknopf(karte), vorleser?.knopf, karte.source && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
-    zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig });
+      ...[hatEnglisch(karte) && baueSprachknopf(karte), vorleser?.knopf, hatArtikel(karte) && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
+    zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse });
   };
   zeichne();
 
@@ -92,6 +93,7 @@ function merkeGelesen(karte) {
 }
 
 function zeigeFertigknopf(rolle, karte) {
+  if (istEigen(datenZu(karte.id))) return; // Was du selbst geschrieben hast, kennst du schon.
   const gelesen = Boolean(datenZu(karte.id).erklaerungGelesen);
   rolle.querySelector('[data-fertig]').textContent = gelesen ? 'Fertig' : 'Fertig gelesen';
   rolle.querySelector('[data-fertig-hinweis]').textContent = gelesen
@@ -99,7 +101,9 @@ function zeigeFertigknopf(rolle, karte) {
     : 'Erst damit oder mit deinen Sternen zählt es als gelesen. Gehst du einfach zurück, kommt die Karte später nochmal vorbei.';
 }
 
-function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig }) {
+function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
+  const daten = datenZu(karte.id);
+  const eigen = istEigen(daten);
   const text = baue('div', { class: 'lese-text', lang: texte.sprache }, ...texte.explanation.blocks.map(baueBlock));
   const passend = baue('section', { class: 'lese-teil', hidden: '' });
   const stellen = baue('section', { class: 'lese-teil', 'data-stellenliste': '' });
@@ -110,25 +114,27 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig }) {
       baue('p', { class: 'lese-art' }, `${karte.topic} · ${texte.typeLabel}`),
       baue('h1', { lang: texte.titelSprache }, texte.titel),
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
-      baue('p', { class: 'leise' }, karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
+      baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
       text,
       texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       baueBegriffsliste(texte.terms, texte.sprache),
-      baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
+      !eigen && baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
         baueBewertung(karte.id, (wert) => {
           if (wert) merkeGelesen(karte);
           zeigeFertigknopf(rolle, karte);
         }),
         baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
-      karte.source && baue('section', { class: 'lese-teil original-kasten' },
+      hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
         baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
         baueOriginalLink(karte),
         baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
-      baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
+      !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
       texte.quiz.length > 0 && baueCheck(karte, texte),
+      eigen && daten.eigen.ausgebaut && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Deine Notizen'), baue('p', { class: 'notiztext' }, daten.notiz)),
+      eigen && baue('section', { class: 'lese-teil eintragsknoepfe' }, karte.source && baueQuellenlink(karte), ...baueEintragsknoepfe(karte, { vorher: schliesse, danach: oeffneLeseansicht })),
       passend));
 
   zeigeMarkierungen(karte, texte, rolle);

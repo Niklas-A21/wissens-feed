@@ -12,7 +12,7 @@ import { alleKarten } from './karten.js';
 import { FAKTEN_PRO_RUNDE, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
-import { datenZu, istGelesen, merkeZurKarte } from './nutzerdaten.js';
+import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { waehleRunde } from './runde.js';
@@ -90,7 +90,7 @@ function waehle(rundenNr) {
   const karten = [...nachId.values()];
   const profil = berechneProfil(karten);
   return waehleRunde({
-    karten, datenZu,
+    karten: karten.filter(({ id }) => !istEigen(datenZu(id))), datenZu, // Deine eigenen Einträge kennst du schon.
     gewichtVon: (thema) => profil.get(thema)?.gewicht ?? 1,
     groesse: einstellungen.rundengroesse,
     gewuenscht: ({ wish }) => Boolean(wish) && istGewuenscht(wish),
