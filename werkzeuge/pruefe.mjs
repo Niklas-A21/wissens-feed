@@ -4,7 +4,7 @@
 import { readdir, readFile } from 'node:fs/promises';
 import { findeBegriff } from '../js/begriffsuche.js';
 import { pruefeDatei } from '../js/kartenpruefung.js';
-import { THEMEN } from '../js/konfiguration.js';
+import { STIMMUNGEN, THEMEN } from '../js/konfiguration.js';
 import { MOTIVNAMEN } from '../js/motive.js';
 
 const ordner = new URL('../inhalte/', import.meta.url);
@@ -53,6 +53,7 @@ for (const karte of karten) {
   const sage = (was) => melde(karte.id, was);
   if (!Object.hasOwn(THEMEN, karte.topic)) sage(`das Thema „${karte.topic}“ hat keine Farbe`);
   if (!MOTIVNAMEN.includes(karte.art)) sage(`das Bild „${karte.art}“ gibt es nicht`);
+  if (karte.mood.length < 1 || karte.mood.length > 2 || !karte.mood.every((stimmung) => Object.hasOwn(STIMMUNGEN, stimmung))) sage(`„mood“ braucht eine oder zwei von: ${Object.keys(STIMMUNGEN).join(', ')}`);
   if (karte.source?.paywall) sage('der Artikel ist nicht frei lesbar');
   if (karte.source && !karte.source.minutes) sage('die Lesezeit fehlt');
   if (karte.source?.language === 'en' && !karte.en) sage('die englische Fassung fehlt');

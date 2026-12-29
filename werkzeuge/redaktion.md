@@ -40,6 +40,7 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 - `quiz`: 2 Fragen mit 3 Antworten, richtige Antwort nicht immer an derselben Stelle. `review`: 1 bis 2 Fragen zum Kern, nicht zu Kleinkram.
 - `related`: 1 bis 2 ids von Karten, die wirklich dazu passen, auch ältere.
 - `art`: das Bild, Namen stehen in `js/motive.js`.
+- `mood`: die Stimmung für „Worauf hast du Lust?“, eine oder zwei von `staunen` (verblüffend), `nachdenken` (eine Frage, die bleibt), `schmunzeln` (skurril oder komisch) und `nuetzlich` (hilft im Leben). Nur, was wirklich passt.
 - Englische Artikel: `en` enthält dieselben Texte auf Englisch, gleich aufgebaut, mit natürlichem britischem Englisch.
 - Sprache: „du“, klar, warm, konkret. Keine Gedankenstriche, keine Werbesprache, keine Gendersternchen.
 

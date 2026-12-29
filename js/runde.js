@@ -1,5 +1,5 @@
 // Entscheidet, welche Karten in eine Runde kommen. Reine Rechenlogik ohne Anzeige.
-import { WIEDER_NACH_TAGEN } from './konfiguration.js';
+import { VORBEI, WIEDER_NACH_TAGEN } from './konfiguration.js';
 import { istGelesen } from './nutzerdaten.js';
 
 export const WUNSCHHINWEIS = 'Das wolltest du wissen';
@@ -17,6 +17,24 @@ export function wiederAb(daten) {
   if (istGelesen(daten)) return Infinity;
   if (daten.bewertung === 'mehr') return nach(WIEDER_NACH_TAGEN.mehr);
   return nach(daten.umgedreht ? WIEDER_NACH_TAGEN.umgedreht : WIEDER_NACH_TAGEN.gewischt);
+}
+
+// Wie sehr spricht das Vorbeiwischen gegen die Karte? 0 = gar nicht, 1 = so sehr es überhaupt kann.
+export const vorbeiAnteil = ({ vorbei = 0, bewertung, spaeter }) => (bewertung === 'mehr' || spaeter ? 0 : Math.min(vorbei, VORBEI.voll) / VORBEI.voll);
+
+// Zufall mit Gewicht: Je höher das Gewicht, desto eher landet die Karte vorne. Neue haben Vorrang.
+function lose(karten, datenZu, gewichtVon) {
+  const gewicht = (karte, daten) => gewichtVon(karte.topic) * (daten.zuletztGezeigt ? 1 : NEU_BONUS) * (1 - VORBEI.karte * vorbeiAnteil(daten));
+  return karten
+    .map((karte) => ({ karte, los: Math.random() ** (1 / gewicht(karte, datenZu(karte.id))) }))
+    .sort((a, b) => b.los - a.los)
+    .map(({ karte }) => karte);
+}
+
+// Alles Ungelesene, das zu deiner Lust passt, auch wenn es erst heute schon einmal zu sehen war.
+export function nachLust({ karten, datenZu, passt, groesse, gewichtVon = () => 1 }) {
+  const passende = karten.filter((karte) => passt(karte) && !istGelesen(datenZu(karte.id)) && datenZu(karte.id).bewertung !== 'weniger');
+  return wechsleThemenAb(lose(passende, datenZu, gewichtVon).slice(0, groesse));
 }
 
 // gewichtVon(thema): wie gern du das Thema magst, siehe profil.js.
@@ -51,13 +69,7 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
     if (!besondere.has(karte)) besondere.set(karte, 'Überraschung');
   }
 
-  const rest = normale
-    .filter((karte) => !besondere.has(karte))
-    // Zufall mit Gewicht: Je höher das Gewicht, desto eher landet die Karte vorne.
-    .map((karte) => ({ karte, los: Math.random() ** (1 / (gewichtVon(karte.topic) * (datenZu(karte.id).zuletztGezeigt ? 1 : NEU_BONUS))) }))
-    .sort((a, b) => b.los - a.los)
-    .slice(0, groesse - besondere.size)
-    .map(({ karte }) => karte);
+  const rest = lose(normale.filter((karte) => !besondere.has(karte)), datenZu, gewichtVon).slice(0, groesse - besondere.size);
 
   // Wer die App oft öffnet, ist schnell durch. Dann füllen die Karten auf, die am längsten nicht zu sehen waren.
   const fehlen = groesse - rest.length - besondere.size;

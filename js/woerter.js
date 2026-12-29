@@ -31,10 +31,12 @@ export const merkeGezeigt = (id) => daten.aendere(id, { zuletztGezeigt: Date.now
 
 export const istFachwort = ({ topic }) => Boolean(topic);
 
+export const offeneWoerter = () => alleWoerter().filter(({ id }) => !standVon(id));
+
 // Für eine Runde: lauter Fachwörter, dazu ein schönes Wort oder in jeder dritten Runde eine Redewendung.
 // Was noch nie da war, kommt zuerst. Übergangene kommen später wieder, bis du dich entscheidest.
 export function waehleWoerter(rundenNr, anzahl) {
-  const offen = mische(alleWoerter().filter(({ id }) => !standVon(id)))
+  const offen = mische(offeneWoerter())
     .sort((a, b) => (daten.hole(a.id)?.zuletztGezeigt ?? 0) - (daten.hole(b.id)?.zuletztGezeigt ?? 0));
   const redewendung = ({ kind }) => kind === 'redewendung';
   const fachwoerter = offen.filter(istFachwort).slice(0, Math.max(1, anzahl - 1));

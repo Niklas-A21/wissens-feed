@@ -1,6 +1,7 @@
 // Was du mit einer Karte gemacht hast.
 //
-// Felder: zuletztGezeigt, umgedreht, bewertung ("mehr"/"weniger"), notiz.
+// Felder: zuletztGezeigt, umgedreht, bewertung ("mehr"/"weniger"), notiz,
+// vorbei: an wie vielen Tagen du die Karte weggewischt hast, ohne sie umzudrehen
 // Zeitpunkte (oder leer): erklaerungGelesen, originalGeoeffnet, originalGelesen,
 // spaeter (Original für später aufgehoben)
 // lesungen: jedes Mal, wenn du etwas gelesen hast, [{ am, was: "erklaerung" oder "original" }]

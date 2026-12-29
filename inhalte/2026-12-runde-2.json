@@ -7,6 +7,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Geschichte",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
       "subtopic": "Aufmerksamkeit",
       "type": "essay",
       "typeLabel": "Historischer Essay",
@@ -295,6 +299,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Psychologie",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
       "subtopic": "Langeweile",
       "type": "essay",
       "typeLabel": "Erfahrungsbericht",
@@ -583,6 +591,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Philosophie",
+      "mood": [
+        "nachdenken"
+      ],
       "subtopic": "Glück",
       "type": "essay",
       "typeLabel": "Philosophischer Essay",
@@ -881,6 +892,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Psychologie",
+      "mood": [
+        "nuetzlich"
+      ],
       "subtopic": "Freundschaft",
       "type": "studie",
       "typeLabel": "Forscherinnen berichten",
@@ -1162,6 +1176,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Wissenschaft",
+      "mood": [
+        "staunen"
+      ],
       "subtopic": "Wahrnehmung",
       "type": "reportage",
       "typeLabel": "Wissenschaftsjournalismus",
@@ -1435,6 +1452,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Geschichte",
+      "mood": [
+        "staunen"
+      ],
       "subtopic": "Alltag",
       "type": "essay",
       "typeLabel": "Technikgeschichte",
@@ -1704,6 +1724,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Wissenschaft",
+      "mood": [
+        "staunen"
+      ],
       "subtopic": "Forschung",
       "type": "essay",
       "typeLabel": "Wissenschaftsgeschichte",
@@ -1976,6 +1999,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Sprache",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
       "subtopic": "Klang",
       "type": "studie",
       "typeLabel": "Forschende berichten",
@@ -2255,6 +2282,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Gesellschaft",
+      "mood": [
+        "nachdenken"
+      ],
       "subtopic": "Medien",
       "type": "ueberblick",
       "typeLabel": "Überblick aus der Medienwissenschaft",
@@ -2430,6 +2460,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Gesellschaft",
+      "mood": [
+        "nachdenken",
+        "nuetzlich"
+      ],
       "subtopic": "Medien",
       "type": "analyse",
       "typeLabel": "Analyse aus der Forschung",

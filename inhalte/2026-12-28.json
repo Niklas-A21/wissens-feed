@@ -7,6 +7,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Geschichte",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
       "subtopic": "Hochstapler",
       "type": "essay",
       "typeLabel": "Historischer Essay",
@@ -276,6 +280,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Sprache",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
       "subtopic": "Gespräche",
       "type": "studie",
       "typeLabel": "Aus der Forschung berichtet",
@@ -563,6 +571,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Alltag",
+      "mood": [
+        "schmunzeln"
+      ],
       "subtopic": "Wohnen",
       "type": "ueberblick",
       "typeLabel": "Kleine Kulturgeschichte",
@@ -697,6 +708,9 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Wissenschaft",
+      "mood": [
+        "staunen"
+      ],
       "subtopic": "Physik",
       "type": "reportage",
       "typeLabel": "Wissenschaftsjournalismus",
@@ -990,6 +1004,10 @@
       "kind": "artikel",
       "created": "2026-12-28",
       "topic": "Philosophie",
+      "mood": [
+        "nachdenken",
+        "schmunzeln"
+      ],
       "subtopic": "Humor",
       "type": "essay",
       "typeLabel": "Philosophischer Essay",

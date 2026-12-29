@@ -9,13 +9,14 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
-import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_WORT, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { oeffneLustwahl } from './lust.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
-import { mitFrischemAnfang, waehleRunde } from './runde.js';
+import { mitFrischemAnfang, nachLust, waehleRunde } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { offenesSpiel } from './spiel.js';
 import { setzeQuizkarten } from './spiel-quiz.js';
@@ -35,7 +36,8 @@ const fortschritt = document.querySelector('#fortschritt');
 
 // Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
 // Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
-// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "wuensche" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "wuensche" oder "spiel", id, anlass, ids }]), position,
+// gezeigt (ids), umgedreht (ids der Karten, die du in dieser Runde umgedreht hast), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -103,28 +105,75 @@ const gibtEs = ({ typ, id, ids }) => {
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
 };
 
+// Deine eigenen Einträge kennst du schon.
+const wahlkarten = () => [...nachId.values()].filter(({ id }) => !istEigen(datenZu(id)));
+
+function gewichte() {
+  const profil = berechneProfil([...nachId.values()]);
+  return (thema) => profil.get(thema)?.gewicht ?? 1;
+}
+
 function waehle(rundenNr) {
-  const karten = [...nachId.values()];
-  const profil = berechneProfil(karten);
   return waehleRunde({
-    karten: karten.filter(({ id }) => !istEigen(datenZu(id))), datenZu, // Deine eigenen Einträge kennst du schon.
-    gewichtVon: (thema) => profil.get(thema)?.gewicht ?? 1,
+    karten: wahlkarten(), datenZu,
+    gewichtVon: gewichte(),
     groesse: einstellungen.kartenProRunde,
     gewuenscht: ({ wish }) => Boolean(wish) && istGewuenscht(wish),
     ueberraschung: rundenNr % UEBERRASCHUNG_JEDE === 0,
   });
 }
 
-async function neueRunde() {
+// Erst alles, was zu deiner Lust passt, danach geht es bunt weiter.
+function waehleNachLust({ passt, anlass = '' }, rundenNr) {
+  const groesse = einstellungen.kartenProRunde;
+  const passende = nachLust({ karten: wahlkarten(), datenZu, passt, groesse, gewichtVon: gewichte() });
+  const danach = waehle(rundenNr).auswahl.filter(({ karte }) => !passende.includes(karte)).slice(0, groesse - passende.length);
+  return [
+    ...mitFrischemAnfang(passende.map((karte) => ({ karte, anlass })), einstellungen.letzteErste),
+    ...danach.map((platz, i) => (i === 0 ? { ...platz, anlass: 'Ab hier wieder gemischt' } : platz)),
+  ];
+}
+
+// Nur Fakten und Wörter, für wenig Zeit oder einen müden Kopf.
+function baueHaeppchen(rundenNr) {
+  const fakten = waehleFakten(FAKTEN_PRO_RUNDE * 2, gewichte());
+  const plaetze = waehleWoerter(rundenNr, 8).map((id) => ({ typ: 'wort', id }));
+  [fakten.slice(0, FAKTEN_PRO_RUNDE), fakten.slice(FAKTEN_PRO_RUNDE)].forEach((ids, i) => {
+    if (ids.length > 0) plaetze.splice(2 + i * 4, 0, { typ: 'fakten', id: 'fakten', ids });
+  });
+  return plaetze;
+}
+
+const waehleLust = () => oeffneLustwahl(wahlkarten(), (lust) => sichere(neueRunde(lust)));
+
+// lust: was du unter „Worauf hast du Lust?“ angetippt hast, sonst leer. Siehe lust.js.
+async function neueRunde(lust = null) {
   await merkeKarten();
   const rundenNr = einstellungen.rundenNr + 1;
-  const auswahl = mitFrischemAnfang(waehle(rundenNr).auswahl, einstellungen.letzteErste);
-  const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
+  const auswahl = lust?.haeppchen ? [] : lust ? waehleNachLust(lust, rundenNr) : mitFrischemAnfang(waehle(rundenNr).auswahl, einstellungen.letzteErste);
+  const plaetze = lust?.haeppchen ? baueHaeppchen(rundenNr) : baueMischung(auswahl, rundenNr, lust?.thema);
   if (plaetze.length === 0) {
     runde = null;
     zeigeSeiten([baueRuheseite(true)]);
     return;
   }
+
+  // Haben sich Wünsche angesammelt, die noch nicht bei Claude waren? Ein Hinweis, dann ein paar Tage Ruhe.
+  if (erinnerungFaellig([...nachId.values()])) plaetze.splice(Math.min(3, plaetze.length), 0, { typ: 'wuensche', id: 'wuensche' });
+
+  // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
+  if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
+
+  const erste = auswahl.slice(0, 1).map(({ karte }) => karte.id);
+  sichere(setze({ rundenNr, letzteErste: [...erste, ...einstellungen.letzteErste].slice(0, 5) }));
+  runde = { name: 'runde', plaetze, position: 0, gezeigt: [], umgedreht: [], fertig: false };
+  zeigeRunde();
+}
+
+// Die Karten, dazwischen Fragen, Fakten und Wörter.
+function baueMischung(auswahl, rundenNr, thema) {
+  const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
+  if (plaetze.length === 0) return [];
   // „Weißt du noch?“: eine Karte ungefähr in der Mitte, die zweite gegen Ende.
   const fragen = einstellungen.wiederholungen ? fuerDieRunde(({ id }) => gibtEs({ typ: 'frage', id })) : [];
   const mitte = Math.ceil(plaetze.length / 2);
@@ -132,8 +181,8 @@ async function neueRunde() {
 
   // Ein kleiner Stapel Fakten als Abwechslung, nach der dritten Karte.
   if (einstellungen.fakten) {
-    const profil = berechneProfil([...nachId.values()]);
-    const ids = waehleFakten(FAKTEN_PRO_RUNDE, (thema) => profil.get(thema)?.gewicht ?? 1);
+    const gewichtVon = gewichte();
+    const ids = waehleFakten(FAKTEN_PRO_RUNDE, (eins) => gewichtVon(eins) * (eins === thema ? 20 : 1)); // Zur Lust auf ein Thema passen auch die Fakten.
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
 
@@ -143,16 +192,7 @@ async function neueRunde() {
     const abstand = Math.floor(plaetze.length / ids.length);
     ids.map((id, i) => [2 + i * abstand, id]).reverse().forEach(([stelle, id]) => plaetze.splice(stelle, 0, { typ: 'wort', id }));
   }
-
-  // Haben sich Wünsche angesammelt, die noch nicht bei Claude waren? Ein Hinweis, dann ein paar Tage Ruhe.
-  if (erinnerungFaellig([...nachId.values()])) plaetze.splice(Math.min(3, plaetze.length), 0, { typ: 'wuensche', id: 'wuensche' });
-
-  // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
-  if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
-
-  sichere(setze({ rundenNr, letzteErste: [auswahl[0].karte.id, ...einstellungen.letzteErste].slice(0, 5) }));
-  runde = { name: 'runde', plaetze, position: 0, gezeigt: [], fertig: false };
-  zeigeRunde();
+  return plaetze;
 }
 
 function zeigeRunde() {
@@ -177,7 +217,10 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   return baueKarte(nachId.get(id), {
     anlass, umgedreht,
     beimDrehen: (hinten) => {
-      if (hinten && !datenZu(id).umgedreht) sichere(merkeZurKarte(id, { umgedreht: true }));
+      if (!hinten || !runde || istUmgedreht(id)) return;
+      runde.umgedreht = [...(runde.umgedreht ?? []), id];
+      sichere(speichere('einstellungen', [runde]));
+      sichere(merkeZurKarte(id, { umgedreht: true, vorbei: 0 })); // Doch interessant: Früheres Vorbeiwischen ist vergessen.
     },
   });
 }
@@ -236,11 +279,29 @@ function seiteErreicht(position) {
   sichere(speichere('einstellungen', [runde]));
 }
 
+const istUmgedreht = (id) => Boolean(runde.umgedreht?.includes(id));
+
 function merkeGesehen({ typ, id }) {
   if (!['karte', 'wort'].includes(typ) || runde.gezeigt.includes(id)) return;
   runde.gezeigt.push(id);
   if (typ === 'wort') sichere(merkeGezeigt(id));
-  else sichere(merkeZurKarte(id, { zuletztGezeigt: Date.now() }));
+  else {
+    const { zuletztGezeigt = 0, vorbei = 0 } = datenZu(id);
+    // Wer die App oft öffnet, wischt dieselbe Karte mehrmals weg. Das zählt nur einmal am Tag.
+    const zaehlt = !istUmgedreht(id) && new Date(zuletztGezeigt).toDateString() !== new Date().toDateString();
+    sichere(merkeZurKarte(id, { zuletztGezeigt: Date.now(), ...(zaehlt && { vorbei: vorbei + 1 }) }));
+  }
+}
+
+// Der Knopf „Worauf hast du Lust?“ steht auf der ersten Karte und dann wieder, wenn länger nichts dabei war.
+function zeigeLustknopf(position) {
+  if (istPause() || runde.plaetze[position]?.typ !== 'karte') return;
+  const vorher = runde.plaetze.slice(0, position).filter(({ typ }) => typ === 'karte');
+  const inFolge = vorher.length - 1 - vorher.findLastIndex(({ id }) => istUmgedreht(id));
+  if (position > 0 && (inFolge === 0 || inFolge % NICHTS_DABEI_NACH !== 0)) return;
+  const bild = feed.children[position].querySelector('.vorne .bild');
+  if (bild.querySelector('.lustknopf')) return;
+  bild.append(baue('button', { type: 'button', class: 'lustknopf', klick: waehleLust }, position === 0 ? 'Worauf hast du Lust?' : 'Nichts dabei?'));
 }
 
 // Die sichtbare Karte bekommt "aktiv" (dann bewegt sich ihr Bild) und färbt die Statusleiste.
@@ -250,6 +311,7 @@ function hebeHervor(position) {
     seite.querySelector('.bild, .wort-kopf')?.toggleAttribute('data-statusfarbe', i === position);
   });
   [...fortschritt.children].forEach((strich, i) => strich.classList.toggle('voll', i <= position));
+  zeigeLustknopf(position);
   faerbeStatusleiste();
 }
 
@@ -275,7 +337,9 @@ function fuelleRuheseite(seite, amAnfang) {
     baueLesetipp(),
     nachId.size > 0 && baueZeitwahl([...nachId.values()]),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.
-    auswahl.length > 0 && baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Karten nochmal ansehen' : 'Neue Runde'),
+    auswahl.length > 0 && baue('div', { class: 'nebeneinander' },
+      baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Nochmal ansehen' : 'Neue Runde'),
+      baue('button', { type: 'button', class: 'gross', klick: waehleLust }, 'Nach Laune')),
     baue('button', { type: 'button', class: 'textknopf', klick: oeffneWunschfeld }, 'Worüber willst du mehr wissen?'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),
   ].filter(Boolean));

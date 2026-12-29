@@ -174,6 +174,7 @@ function pruefeKarte(roh) {
     wish: typeof roh.wish === 'string' ? roh.wish : '', // Der Kartenwunsch, aus dem die Karte entstanden ist
     flags: liste(roh.flags, 'flags', text),
     art: typeof roh.art === 'string' ? roh.art : '', // Name eines Motivs, freiwillig
+    mood: Array.isArray(roh.mood) ? roh.mood.filter((stimmung) => typeof stimmung === 'string') : [], // Für „Worauf hast du Lust?“, freiwillig
     en: istObjekt(roh.en) ? texte(roh.en, 'en.') : null, // Englische Fassung, freiwillig
   };
   return { eintrag: karte, probleme: [...new Set(probleme)] };

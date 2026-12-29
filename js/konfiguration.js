@@ -20,7 +20,7 @@ export const THEMEN = {
 export const STANDARDTHEMA = { farbe: '#4a4f57', tief: ['#22262c', '#1f3038'], akzent: '#f2a65e', hell: '#dbe0e8', motive: ['formen', 'schichten', 'umlauf'] };
 
 // Nach wie vielen Tagen taucht eine Karte frühestens wieder auf?
-// Weiterwischen heißt nur „gerade nicht“, egal wie oft. Aussortieren kann allein „Weniger davon“.
+// Weiterwischen heißt vor allem „gerade nicht“, siehe VORBEI. Aussortieren kann allein „Weniger davon“.
 export const WIEDER_NACH_TAGEN = {
   mehr: 1, // „Mehr davon“ gedrückt
   gewischt: 1, // nur weitergewischt
@@ -28,6 +28,23 @@ export const WIEDER_NACH_TAGEN = {
   umgedreht: 2, // Klappentext angesehen, sonst nichts
   weniger: 90, // „Weniger davon“ gedrückt
 };
+
+// Vorbeiwischen zählt nur ein bisschen, höchstens einmal am Tag. Nach so vielen Malen ist das Höchste erreicht:
+// Die Karte wird dann um 30 % seltener ausgewählt, das ganze Thema um höchstens 15 %. Umdrehen setzt die Karte zurück.
+export const VORBEI = { voll: 3, karte: 0.3, thema: 0.15 };
+
+// „Worauf hast du Lust?“: Die Kacheln. Karten nennen ihre Stimmung im Feld „mood“, farben ist ein Thema von oben.
+export const STIMMUNGEN = {
+  staunen: { name: 'Zum Staunen', farben: 'Wissenschaft', motiv: 'planet' },
+  nachdenken: { name: 'Zum Nachdenken', farben: 'Philosophie', motiv: 'lampe' },
+  schmunzeln: { name: 'Zum Schmunzeln', farben: 'Alltag', motiv: 'sprechblasen' },
+  nuetzlich: { name: 'Nützliches', farben: 'Natur', motiv: 'kompass' },
+};
+export const KURZ_BIS = 6; // Minuten für den Originalartikel
+export const LANG_AB = 14;
+
+// Nach so vielen Karten in Folge, die du nicht umgedreht hast, fragt der Feed noch einmal, worauf du Lust hast.
+export const NICHTS_DABEI_NACH = 5;
 
 // Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
 export const UEBERRASCHUNG_JEDE = 3;
@@ -58,7 +75,7 @@ export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
 // Nach so vielen Tagen erinnert die App leise an ein Backup.
 export const BACKUP_NACH_TAGEN = 21;
 
-// So viel zählt es fürs Interessenprofil, was du mit einer Karte machst. Weiterwischen zählt gar nicht.
+// So viel zählt es fürs Interessenprofil, was du mit einer Karte machst. Vorbeiwischen steht oben bei VORBEI.
 export const PUNKTE = {
   umgedreht: 1,
   originalGeoeffnet: 2,

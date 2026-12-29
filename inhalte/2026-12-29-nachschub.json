@@ -7,6 +7,10 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Sprache",
+   "mood": [
+    "nuetzlich",
+    "nachdenken"
+   ],
    "subtopic": "Gespräche",
    "type": "essay",
    "typeLabel": "Philosophischer Essay",
@@ -297,6 +301,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Gesellschaft",
+   "mood": [
+    "nachdenken"
+   ],
    "subtopic": "Städte",
    "type": "essay",
    "typeLabel": "Essay eines Hirnforschers",
@@ -579,6 +586,10 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Natur",
+   "mood": [
+    "staunen",
+    "schmunzeln"
+   ],
    "subtopic": "Tiere in der Stadt",
    "type": "essay",
    "typeLabel": "Essay eines Biologen",
@@ -851,6 +862,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Philosophie",
+   "mood": [
+    "nachdenken"
+   ],
    "subtopic": "Freiheit",
    "type": "essay",
    "typeLabel": "Ideengeschichte",
@@ -1141,6 +1155,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Philosophie",
+   "mood": [
+    "nachdenken"
+   ],
    "subtopic": "Selbst",
    "type": "meinung",
    "typeLabel": "Streitschrift eines Philosophen",
@@ -1406,6 +1423,10 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Geschichte",
+   "mood": [
+    "staunen",
+    "nuetzlich"
+   ],
    "subtopic": "Gedächtnis",
    "type": "essay",
    "typeLabel": "Kulturgeschichte",
@@ -1695,6 +1716,10 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Geschichte",
+   "mood": [
+    "schmunzeln",
+    "staunen"
+   ],
    "subtopic": "Erfindungen",
    "type": "essay",
    "typeLabel": "Technikgeschichte",
@@ -1976,6 +2001,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Alltag",
+   "mood": [
+    "schmunzeln"
+   ],
    "subtopic": "Essen",
    "type": "essay",
    "typeLabel": "Legende auf dem Prüfstand",
@@ -2226,6 +2254,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Psychologie",
+   "mood": [
+    "staunen"
+   ],
    "subtopic": "Erinnerung",
    "type": "wissenschaft",
    "typeLabel": "Forscherin erklärt",
@@ -2516,6 +2547,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Wissenschaft",
+   "mood": [
+    "nuetzlich"
+   ],
    "subtopic": "Gehirn",
    "type": "wissenschaft",
    "typeLabel": "Forscher erklärt",
@@ -2806,6 +2840,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Natur",
+   "mood": [
+    "staunen"
+   ],
    "subtopic": "Heilpflanzen",
    "type": "essay",
    "typeLabel": "Historikerin erklärt",
@@ -3063,6 +3100,9 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Alltag",
+   "mood": [
+    "staunen"
+   ],
    "subtopic": "Wohnen",
    "type": "essay",
    "typeLabel": "Kleine Kulturgeschichte",
@@ -3214,6 +3254,10 @@
    "kind": "artikel",
    "created": "2026-12-29",
    "topic": "Gesellschaft",
+   "mood": [
+    "staunen",
+    "nachdenken"
+   ],
    "subtopic": "Müll",
    "type": "essay",
    "typeLabel": "Essay eines Historikers",

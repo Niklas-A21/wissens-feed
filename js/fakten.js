@@ -32,11 +32,12 @@ export function faktenStand() {
   return { gesamt: alle.length, interessant: anzahl('interessant'), gewusst: anzahl('gewusst') };
 }
 
+export const neueFakten = () => [...fakten.values()].filter(({ id }) => !urteilZu(id));
+
 // Ein paar neue Fakten für eine Runde, höchstens zwei pro Thema. Jeder kommt nur einmal.
 export function waehleFakten(anzahl, gewichtVon) {
   const proThema = new Map();
-  return [...fakten.values()]
-    .filter(({ id }) => !urteilZu(id))
+  return neueFakten()
     .map((fakt) => ({ fakt, los: Math.random() ** (1 / gewichtVon(fakt.topic)) }))
     .sort((a, b) => b.los - a.los)
     .filter(({ fakt: { topic } }) => {
