@@ -35,7 +35,7 @@ async function zeichne() {
       ladeprobleme.length > 0 && baue('ul', { class: 'probleme' }, ...ladeprobleme.map((text) => baue('li', {}, text))),
       baue('button', { type: 'button', class: 'gross', klick: () => oeffneImport({ danach: zeichne }) }, 'Karten oder Backup einlesen')),
     abschnitt('Einstellungen',
-      baueWahl('Karten pro Runde', { 5: '5', 8: '8', 12: '12' }, String(einstellungen.rundengroesse), (wert) => setze({ rundengroesse: Number(wert) })),
+      baueWahl('Karten pro Runde', { 8: '8', 14: '14', 20: '20' }, String(einstellungen.kartenProRunde), (wert) => setze({ kartenProRunde: Number(wert) })),
       baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),
       baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('Wörter im Feed', { an: 'An', aus: 'Aus' }, einstellungen.woerter ? 'an' : 'aus', (wert) => setze({ woerter: wert === 'an' })),

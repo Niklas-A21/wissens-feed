@@ -23,22 +23,24 @@ export function berechneProfil(karten) {
   const markierte = new Set(alleMarkierungen().map((stelle) => stelle.karte));
   const themen = new Map();
   for (const karte of karten) {
-    const stand = themen.get(karte.topic) ?? { punkte: 0, gezeigt: 0 };
-    stand.punkte += punkteFuer(karte, markierte);
-    stand.gezeigt += datenZu(karte.id).zuletztGezeigt ? 1 : 0;
+    const stand = themen.get(karte.topic) ?? { punkte: 0, reaktionen: 0 };
+    const punkte = punkteFuer(karte, markierte);
+    stand.punkte += punkte;
+    stand.reaktionen += punkte === 0 ? 0 : 1; // Nur vorbeigewischt sagt nichts aus.
     themen.set(karte.topic, stand);
   }
   for (const { fakt, urteil } of beurteilteFakten()) {
-    const stand = themen.get(fakt.topic) ?? { punkte: 0, gezeigt: 0 };
-    stand.punkte += { interessant: PUNKTE.faktInteressant, weiter: PUNKTE.faktWeiter }[urteil] ?? 0;
-    stand.gezeigt += 0.25; // Ein Fakt sagt weniger aus als ein ganzer Artikel.
+    if (urteil !== 'interessant') continue; // „Weiter“ kann auch heißen, dass du es schon wusstest.
+    const stand = themen.get(fakt.topic) ?? { punkte: 0, reaktionen: 0 };
+    stand.punkte += PUNKTE.faktInteressant;
+    stand.reaktionen += 0.25; // Ein Fakt sagt weniger aus als ein ganzer Artikel.
     themen.set(fakt.topic, stand);
   }
   const summe = [...themen.values()].reduce((bisher, { punkte }) => bisher + Math.max(0, punkte), 0);
   for (const stand of themen.values()) {
-    // Durchschnitt pro gezeigter Karte. Die +2 bremst, solange es erst wenige Karten gab.
+    // Durchschnitt pro Karte, mit der du etwas gemacht hast. Die +2 bremst, solange es erst wenige waren.
     // Die Grenzen sorgen dafür, dass kein Thema ganz verschwindet oder alles verdrängt.
-    stand.gewicht = Math.min(3, Math.max(0.35, 1 + stand.punkte / (stand.gezeigt + 2) / 4));
+    stand.gewicht = Math.min(3, Math.max(0.35, 1 + stand.punkte / (stand.reaktionen + 2) / 4));
     stand.anteil = summe > 0 ? Math.round((Math.max(0, stand.punkte) / summe) * 100) : 0;
   }
   return themen;

@@ -1,12 +1,11 @@
 // Entscheidet, welche Karten in eine Runde kommen. Reine Rechenlogik ohne Anzeige.
-import { HOECHSTENS_TAGE, WIEDER_NACH_TAGEN } from './konfiguration.js';
+import { WIEDER_NACH_TAGEN } from './konfiguration.js';
 import { istGelesen } from './nutzerdaten.js';
 
 export const WUNSCHHINWEIS = 'Das wolltest du wissen';
 
 const TAG = 24 * 60 * 60 * 1000;
 const NEU_BONUS = 5; // Neue Karten haben Vorrang vor bekannten.
-const MINDESTENS = 5; // Kleiner soll eine Runde nicht werden, solange es noch Ungelesenes gibt.
 const WENIGE_THEMEN = 4; // Darunter wäre jede Karte eine „Überraschung“.
 
 // Ab wann darf die Karte wieder erscheinen? 0 = sofort, Infinity = nicht mehr von selbst.
@@ -17,8 +16,7 @@ export function wiederAb(daten) {
   if (daten.spaeter) return nach(WIEDER_NACH_TAGEN.spaeter);
   if (istGelesen(daten)) return Infinity;
   if (daten.bewertung === 'mehr') return nach(WIEDER_NACH_TAGEN.mehr);
-  const grundabstand = daten.umgedreht ? WIEDER_NACH_TAGEN.umgedreht : WIEDER_NACH_TAGEN.gewischt;
-  return nach(Math.min(grundabstand * 2 ** ((daten.anzahlGezeigt ?? 1) - 1), HOECHSTENS_TAGE));
+  return nach(daten.umgedreht ? WIEDER_NACH_TAGEN.umgedreht : WIEDER_NACH_TAGEN.gewischt);
 }
 
 // gewichtVon(thema): wie gern du das Thema magst, siehe profil.js.
@@ -62,7 +60,7 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
     .map(({ karte }) => karte);
 
   // Wer die App oft öffnet, ist schnell durch. Dann füllen die Karten auf, die am längsten nicht zu sehen waren.
-  const fehlen = Math.max(0, Math.min(MINDESTENS, groesse) - rest.length - besondere.size);
+  const fehlen = groesse - rest.length - besondere.size;
   const auffueller = karten
     .filter((karte) => !dran.includes(karte) && !istAufgehoben(karte) && !istGelesen(datenZu(karte.id)) && datenZu(karte.id).bewertung !== 'weniger')
     .sort((a, b) => zuletzt(a) - zuletzt(b))

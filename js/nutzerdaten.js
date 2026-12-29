@@ -1,6 +1,6 @@
 // Was du mit einer Karte gemacht hast.
 //
-// Felder: zuletztGezeigt, anzahlGezeigt, umgedreht, bewertung ("mehr"/"weniger"), notiz.
+// Felder: zuletztGezeigt, umgedreht, bewertung ("mehr"/"weniger"), notiz.
 // Zeitpunkte (oder leer): erklaerungGelesen, originalGeoeffnet, originalGelesen,
 // spaeter (Original für später aufgehoben)
 // lesungen: jedes Mal, wenn du etwas gelesen hast, [{ am, was: "erklaerung" oder "original" }]

@@ -1,0 +1,571 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "words": [
+    {
+      "id": "wort-reaktanz",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Reaktanz",
+      "meaning": "innerer Widerstand, sobald uns jemand etwas verbieten oder aufdrängen will",
+      "example": "Kaum hieß es „Finger weg“, wollte er es erst recht. Reine Reaktanz.",
+      "origin": "Der Psychologe Jack W. Brehm beschrieb sie 1966. Sie steckt hinter dem Reiz des Verbotenen und ist mit dem Trotz verwandt.",
+      "source": {
+        "title": "Wikipedia: Reaktanz (Psychologie)",
+        "url": "https://de.wikipedia.org/wiki/Reaktanz_(Psychologie)"
+      }
+    },
+    {
+      "id": "wort-determinismus",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Determinismus",
+      "meaning": "die Ansicht, dass alles, was geschieht, durch Früheres festgelegt ist",
+      "example": "Er kann nichts für die Chips, sagt er, und beruft sich auf den Determinismus.",
+      "origin": "Vom lateinischen „determinare“, festlegen und begrenzen. Die spannende Folgefrage: Gibt es dann noch einen freien Willen?",
+      "source": {
+        "title": "Wikipedia: Determinismus",
+        "url": "https://de.wikipedia.org/wiki/Determinismus"
+      }
+    },
+    {
+      "id": "wort-overton-fenster",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Overton-Fenster",
+      "meaning": "der Bereich an Meinungen, die gerade als sagbar gelten",
+      "example": "Vor zehn Jahren undenkbar, heute im Programm: Das Overton-Fenster hat sich verschoben.",
+      "origin": "Benannt nach dem Amerikaner Joseph P. Overton. Seine Idee: Politiker setzen selten durch, was sie wollen, sondern was die Öffentlichkeit schon erträgt.",
+      "source": {
+        "title": "Wikipedia: Overton-Fenster",
+        "url": "https://de.wikipedia.org/wiki/Overton-Fenster"
+      }
+    },
+    {
+      "id": "wort-entropie",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Entropie",
+      "meaning": "ein Maß dafür, wie ungeordnet etwas ist",
+      "example": "Auf meinem Schreibtisch nimmt die Entropie jeden Tag zu.",
+      "origin": "Aus dem Griechischen, darin steckt „tropé“, die Wende. In der Physik ist es genauer: Von allein wird es unordentlich, fürs Aufräumen braucht man Energie.",
+      "source": {
+        "title": "Wiktionary: Entropie",
+        "url": "https://de.wiktionary.org/wiki/Entropie"
+      }
+    },
+    {
+      "id": "wort-tautologie",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Tautologie",
+      "meaning": "eine Aussage, die nichts verrät, weil sie immer stimmt",
+      "example": "„Es ist, wie es ist.“ Die beliebteste Tautologie der Welt.",
+      "origin": "Griechisch, etwa: dasselbe sagen. Auch Doppelungen wie „immer und ewig“ nennt man so.",
+      "source": {
+        "title": "Wiktionary: Tautologie",
+        "url": "https://de.wiktionary.org/wiki/Tautologie"
+      }
+    },
+    {
+      "id": "wort-damnatio-memoriae",
+      "kind": "wort",
+      "topic": "Geschichte",
+      "word": "Damnatio memoriae",
+      "meaning": "jemanden aus der Erinnerung löschen",
+      "example": "Nach der Trennung verschwanden alle Fotos von ihm, eine Damnatio memoriae.",
+      "origin": "Lateinisch, etwa Verdammung des Andenkens. In Rom zerschlug man Statuen verhasster Kaiser und meißelte ihre Gesichter und Namen weg.",
+      "source": {
+        "title": "Wikipedia: Damnatio memoriae",
+        "url": "https://de.wikipedia.org/wiki/Damnatio_memoriae"
+      }
+    },
+    {
+      "id": "wort-rueckschaufehler",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Rückschaufehler",
+      "meaning": "hinterher glauben, man habe es die ganze Zeit gewusst",
+      "example": "Nach dem Spiel waren alle sicher, dass wir verlieren. Klarer Rückschaufehler.",
+      "origin": "Übersetzt aus dem Englischen, dort „hindsight bias“. Wir überschätzen im Nachhinein, wie vorhersehbar etwas war, und erinnern uns sogar falsch an unsere Tipps.",
+      "source": {
+        "title": "Wikipedia: Rückschaufehler",
+        "url": "https://de.wikipedia.org/wiki/R%C3%BCckschaufehler"
+      }
+    },
+    {
+      "id": "wort-nihilismus",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Nihilismus",
+      "meaning": "die Haltung, dass es weder Sinn noch gültige Werte gibt",
+      "example": "Sein Montagmorgen beginnt mit Kaffee und leichtem Nihilismus.",
+      "origin": "Vom lateinischen „nihil“, nichts. Das Wort gibt es seit dem 18. Jahrhundert, berühmt gemacht hat es Friedrich Nietzsche.",
+      "source": {
+        "title": "Wiktionary: Nihilismus",
+        "url": "https://de.wiktionary.org/wiki/Nihilismus"
+      }
+    },
+    {
+      "id": "wort-sankt-florian-prinzip",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Sankt-Florian-Prinzip",
+      "meaning": "Ja zu einer Sache, solange sie andere trifft und nicht einen selbst",
+      "example": "Für Windräder sind alle, nur nicht hier. Das reine Sankt-Florian-Prinzip.",
+      "origin": "Aus einem spöttischen Gebet an den Schutzheiligen gegen Feuer: „Verschon mein Haus, zünd andre an.“ Auf Englisch heißt es NIMBY, not in my backyard.",
+      "source": {
+        "title": "Wikipedia: Sankt-Florian-Prinzip",
+        "url": "https://de.wikipedia.org/wiki/Sankt-Florian-Prinzip"
+      }
+    },
+    {
+      "id": "wort-regression-zur-mitte",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Regression zur Mitte",
+      "meaning": "nach etwas Extremem folgt meist wieder etwas Durchschnittliches",
+      "example": "Auf die beste Saison folgte eine normale. Kein Fluch, nur Regression zur Mitte.",
+      "origin": "Der Forscher Francis Galton bemerkte im 19. Jahrhundert, dass sehr große Eltern im Schnitt kleinere Kinder haben, als sie selbst sind.",
+      "source": {
+        "title": "Wikipedia: Regression zur Mitte",
+        "url": "https://de.wikipedia.org/wiki/Regression_zur_Mitte"
+      }
+    },
+    {
+      "id": "wort-litotes",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Litotes",
+      "meaning": "etwas betonen, indem man das Gegenteil verneint",
+      "example": "„Nicht schlecht“ ist in Norddeutschland höchstes Lob und außerdem eine Litotes.",
+      "origin": "Vom griechischen Wort für Schlichtheit und Zurückhaltung. Im Deutschen beliebt seit dem 17. Jahrhundert, etwa in „nicht unüblich“.",
+      "source": {
+        "title": "Wikipedia: Litotes",
+        "url": "https://de.wikipedia.org/wiki/Litotes"
+      }
+    },
+    {
+      "id": "wort-cui-bono",
+      "kind": "wort",
+      "topic": "Geschichte",
+      "word": "Cui bono",
+      "meaning": "die Frage, wer etwas davon hat",
+      "example": "Woher kommt dieses Gerücht? Erst mal fragen: Cui bono?",
+      "origin": "Lateinisch für „wem zum Vorteil?“. Cicero stellte die Frage 80 v. Chr. vor Gericht, um den Verdacht vom Angeklagten wegzulenken.",
+      "source": {
+        "title": "Wikipedia: Cui bono",
+        "url": "https://de.wikipedia.org/wiki/Cui_bono"
+      }
+    },
+    {
+      "id": "wort-attributionsfehler",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Attributionsfehler",
+      "meaning": "das Verhalten anderer auf den Charakter schieben statt auf die Umstände",
+      "example": "Sie ist nicht unfreundlich, ihr Zug fiel aus. Vorsicht, Attributionsfehler.",
+      "origin": "Vom lateinischen „attribuere“, zuschreiben. Der Psychologe Lee Ross nannte ihn 1977 den fundamentalen, weil er so verbreitet ist.",
+      "source": {
+        "title": "Wikipedia: Attributionsfehler",
+        "url": "https://de.wikipedia.org/wiki/Attributionsfehler"
+      }
+    },
+    {
+      "id": "wort-kategorischer-imperativ",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "kategorischer Imperativ",
+      "meaning": "Kants Regel: Handle so, dass es alle immer so machen könnten",
+      "example": "Wenn jeder seinen Müll liegen ließe? Genau dafür gibt es den kategorischen Imperativ.",
+      "origin": "„Kategorisch“ heißt hier: ohne Wenn und Aber. Kant formulierte die Regel im 18. Jahrhundert. Sie fragt nicht nach dem Ergebnis, sondern nach dem Prinzip.",
+      "source": {
+        "title": "Wikipedia: Kategorischer Imperativ",
+        "url": "https://de.wikipedia.org/wiki/Kategorischer_Imperativ"
+      }
+    },
+    {
+      "id": "wort-plutokratie",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Plutokratie",
+      "meaning": "eine Ordnung, in der die Reichen das Sagen haben",
+      "example": "Wenn nur gewinnt, wer Millionen für Werbung hat, riecht das nach Plutokratie.",
+      "origin": "Griechisch: „plutos“ heißt Reichtum, „kratein“ herrschen. Dasselbe Ende steckt auch in Demokratie.",
+      "source": {
+        "title": "Wiktionary: Plutokratie",
+        "url": "https://de.wiktionary.org/wiki/Plutokratie"
+      }
+    },
+    {
+      "id": "wort-mimikry",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Mimikry",
+      "meaning": "Täuschung durch Nachahmen, etwa wenn harmlose Tiere gefährlich aussehen",
+      "example": "Mit Anzug und Klemmbrett kommt man überall rein. Mimikry funktioniert.",
+      "origin": "Vom englischen „mimic“, nachahmen. Schwebfliegen sehen aus wie Wespen, haben aber keinen Stachel. Vögel lassen sie trotzdem in Ruhe.",
+      "source": {
+        "title": "Wiktionary: Mimikry",
+        "url": "https://de.wiktionary.org/wiki/Mimikry"
+      }
+    },
+    {
+      "id": "wort-metonymie",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Metonymie",
+      "meaning": "ein Wort durch ein anderes ersetzen, das eng dazugehört",
+      "example": "„Berlin schweigt dazu“: Natürlich schweigt nicht die Stadt, das ist eine Metonymie.",
+      "origin": "Griechisch für das Vertauschen von Namen. Wer Goethe liest oder ein Glas trinkt, benutzt sie, ohne es zu merken.",
+      "source": {
+        "title": "Wikipedia: Metonymie",
+        "url": "https://de.wikipedia.org/wiki/Metonymie"
+      }
+    },
+    {
+      "id": "wort-gaslighting",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Gaslighting",
+      "meaning": "jemanden so manipulieren, dass er an der eigenen Wahrnehmung zweifelt",
+      "example": "„Das hast du dir nur eingebildet“, jedes Mal. Das ist Gaslighting.",
+      "origin": "Nach dem Theaterstück „Gas Light“ von 1938. Darin redet ein Mann seiner Frau ein, sie bilde sich Dinge ein, um sie zu verunsichern.",
+      "source": {
+        "title": "Wikipedia: Gaslighting",
+        "url": "https://de.wikipedia.org/wiki/Gaslighting"
+      }
+    },
+    {
+      "id": "wort-qualia",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Qualia",
+      "meaning": "wie sich ein Erlebnis von innen anfühlt",
+      "example": "Ob dein Rot so aussieht wie mein Rot? Die Frage nach den Qualia.",
+      "origin": "Mehrzahl vom lateinischen „qualis“, wie beschaffen. Man kann alles über Farben wissen und trotzdem nicht erklären, wie Rot aussieht.",
+      "source": {
+        "title": "Wikipedia: Qualia",
+        "url": "https://de.wikipedia.org/wiki/Qualia"
+      }
+    },
+    {
+      "id": "wort-nullsummenspiel",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Nullsummenspiel",
+      "meaning": "was der eine gewinnt, muss ein anderer verlieren",
+      "example": "Freundschaft ist kein Nullsummenspiel, es können beide mehr davon haben.",
+      "origin": "Aus der Spieltheorie. Beim Pokern ist es so: Zählt man alle Gewinne und Verluste zusammen, kommt null heraus.",
+      "source": {
+        "title": "Wikipedia: Nullsummenspiel",
+        "url": "https://de.wikipedia.org/wiki/Nullsummenspiel"
+      }
+    },
+    {
+      "id": "wort-rekursion",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Rekursion",
+      "meaning": "etwas, das sich selbst enthält oder sich selbst aufruft",
+      "example": "Ein Traum in einem Traum in einem Traum: Willkommen in der Rekursion.",
+      "origin": "Vom lateinischen „recurrere“, zurücklaufen. Stell dich zwischen zwei Spiegel, dann siehst du, wie das gemeint ist.",
+      "source": {
+        "title": "Wikipedia: Rekursion",
+        "url": "https://de.wikipedia.org/wiki/Rekursion"
+      }
+    },
+    {
+      "id": "wort-palimpsest",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Palimpsest",
+      "meaning": "etwas, bei dem Älteres unter dem Neuen noch durchscheint",
+      "example": "Rom ist ein Palimpsest, unter jeder Straße liegt noch eine.",
+      "origin": "Griechisch für wieder abgekratzt. Pergament war teuer, also schabte man alte Texte ab und schrieb darüber. Manche lassen sich heute wieder lesen.",
+      "source": {
+        "title": "Wikipedia: Palimpsest",
+        "url": "https://de.wikipedia.org/wiki/Palimpsest"
+      }
+    },
+    {
+      "id": "wort-projektion",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Projektion",
+      "meaning": "eigene Gefühle oder Schwächen anderen zuschreiben",
+      "example": "Er nennt alle anderen neidisch. Klingt sehr nach Projektion.",
+      "origin": "Vom lateinischen „proicere“, hinwerfen. In der Psychoanalyse ein Schutz: Was man an sich nicht sehen will, entdeckt man bei anderen.",
+      "source": {
+        "title": "Wikipedia: Projektion (Psychoanalyse)",
+        "url": "https://de.wikipedia.org/wiki/Projektion_(Psychoanalyse)"
+      }
+    },
+    {
+      "id": "wort-theodizee",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Theodizee",
+      "meaning": "die Frage, warum ein guter Gott Leid zulässt",
+      "example": "Nach dem Erdbeben von Lissabon wurde die Theodizee zum großen Thema.",
+      "origin": "Aus „theos“, Gott, und „dike“, Gerechtigkeit. Gottfried Wilhelm Leibniz erfand das Wort und schrieb 1710 ein ganzes Buch dazu.",
+      "source": {
+        "title": "Wiktionary: Theodizee",
+        "url": "https://de.wiktionary.org/wiki/Theodizee"
+      }
+    },
+    {
+      "id": "wort-kulturelles-kapital",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "kulturelles Kapital",
+      "meaning": "Wissen, Geschmack und Umgangsformen, die einem Türen öffnen",
+      "example": "Er wusste, welches Glas für den Wein ist. Auch das ist kulturelles Kapital.",
+      "origin": "Von den französischen Soziologen Pierre Bourdieu und Jean-Claude Passeron. Es wird vor allem in der Familie weitergegeben und lässt sich nicht einfach kaufen.",
+      "source": {
+        "title": "Wikipedia: Kulturelles Kapital",
+        "url": "https://de.wikipedia.org/wiki/Kulturelles_Kapital"
+      }
+    },
+    {
+      "id": "wort-apodiktisch",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "apodiktisch",
+      "meaning": "so bestimmt gesagt, dass kein Widerspruch erlaubt ist",
+      "example": "„Ananas gehört nicht auf Pizza“, erklärte er apodiktisch.",
+      "origin": "Vom griechischen Wort für beweiskräftig. In der Philosophie ist es ein Lob, im Alltag eher eine Rüge.",
+      "source": {
+        "title": "Wiktionary: apodiktisch",
+        "url": "https://de.wiktionary.org/wiki/apodiktisch"
+      }
+    },
+    {
+      "id": "wort-selbstwirksamkeit",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Selbstwirksamkeit",
+      "meaning": "das Vertrauen, aus eigener Kraft etwas schaffen zu können",
+      "example": "Seit sie allein durch Peru gereist ist, strotzt sie vor Selbstwirksamkeit.",
+      "origin": "Der Psychologe Albert Bandura prägte den Begriff in den 1970er-Jahren. Gemeint ist der Glaube an das eigene Können, nicht das Können selbst.",
+      "source": {
+        "title": "Wikipedia: Selbstwirksamkeitserwartung",
+        "url": "https://de.wikipedia.org/wiki/Selbstwirksamkeitserwartung"
+      }
+    },
+    {
+      "id": "wort-tabula-rasa",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Tabula rasa",
+      "meaning": "ein völliger Neuanfang, wie ein leeres Blatt",
+      "example": "Neue Stadt, neue Wohnung, neue Nummer: Sie machte Tabula rasa.",
+      "origin": "Lateinisch für geschabte Tafel. Auf Wachstafeln konnte man die Schrift abschaben und neu beginnen. Philosophen meinten damit die Seele vor jeder Erfahrung.",
+      "source": {
+        "title": "Wikipedia: Tabula rasa",
+        "url": "https://de.wikipedia.org/wiki/Tabula_rasa"
+      }
+    },
+    {
+      "id": "wort-goodharts-gesetz",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Goodharts Gesetz",
+      "meaning": "sobald eine Messzahl zum Ziel wird, taugt sie nichts mehr",
+      "example": "Alle jagen Schritte und wackeln dafür mit dem Handy. Goodharts Gesetz.",
+      "origin": "Nach dem Ökonomen Charles Goodhart, der den Gedanken 1975 beschrieb. Wer nach Seiten bezahlt wird, schreibt lange Bücher, nicht gute.",
+      "source": {
+        "title": "Wikipedia: Goodharts Gesetz",
+        "url": "https://de.wikipedia.org/wiki/Goodharts_Gesetz"
+      }
+    },
+    {
+      "id": "wort-kohaerent",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "kohärent",
+      "meaning": "in sich stimmig und zusammenhängend",
+      "example": "Müde, aber erstaunlich kohärent erzählte sie die ganze Geschichte.",
+      "origin": "Vom lateinischen „cohaerere“, zusammenhängen. In der Physik nennt man auch Wellen so, die im gleichen Takt schwingen.",
+      "source": {
+        "title": "Wiktionary: kohärent",
+        "url": "https://de.wiktionary.org/wiki/koh%C3%A4rent"
+      }
+    },
+    {
+      "id": "wort-gruppendenken",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Gruppendenken",
+      "meaning": "wenn alle zustimmen, weil jeder denkt, die anderen seien dafür",
+      "example": "Niemand wollte dieses Logo, und trotzdem kam es durch. Gruppendenken eben.",
+      "origin": "Bekannt wurde der Begriff durch den Psychologen Irving Janis. Das englische „groupthink“ klingt absichtlich nach der Kunstsprache in Orwells „1984“.",
+      "source": {
+        "title": "Wikipedia: Gruppendenken",
+        "url": "https://de.wikipedia.org/wiki/Gruppendenken"
+      }
+    },
+    {
+      "id": "wort-a-priori",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "a priori",
+      "meaning": "von vornherein, ohne es erst ausprobieren zu müssen",
+      "example": "Dass ein Junggeselle nicht verheiratet ist, weiß man a priori.",
+      "origin": "Lateinisch, etwa vom Früheren her. Das Gegenteil heißt „a posteriori“, also erst durch Erfahrung. Groß gemacht hat das Paar Immanuel Kant.",
+      "source": {
+        "title": "Wikipedia: A priori",
+        "url": "https://de.wikipedia.org/wiki/A_priori"
+      }
+    },
+    {
+      "id": "wort-potemkinsches-dorf",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Potemkinsches Dorf",
+      "meaning": "eine schöne Fassade, hinter der nichts ist",
+      "example": "Die neue Website sieht toll aus, ist aber ein Potemkinsches Dorf.",
+      "origin": "Fürst Potjomkin soll für Katharina die Große Kulissen von Dörfern aufgestellt haben. Belegt ist das nicht, vermutlich haben es Gegner am Hof verbreitet.",
+      "source": {
+        "title": "Wikipedia: Potemkinsches Dorf",
+        "url": "https://de.wikipedia.org/wiki/Potemkinsches_Dorf"
+      }
+    },
+    {
+      "id": "wort-nocebo-effekt",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Nocebo-Effekt",
+      "meaning": "krank werden, weil man es erwartet",
+      "example": "Erst als er den Beipackzettel las, wurde ihm übel. Nocebo-Effekt.",
+      "origin": "Das Gegenstück zum Placebo. „Placebo“ heißt auf Latein „ich werde gefallen“, „nocebo“ dagegen „ich werde schaden“.",
+      "source": {
+        "title": "Wikipedia: Nocebo-Effekt",
+        "url": "https://de.wikipedia.org/wiki/Nocebo-Effekt"
+      }
+    },
+    {
+      "id": "wort-kontingent",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "kontingent",
+      "meaning": "so, wie es ist, aber es könnte genauso gut anders sein",
+      "example": "Dass wir uns kennen, ist völlig kontingent. Ein Zug später, und nichts wäre passiert.",
+      "origin": "Vom lateinischen „contingere“, sich berühren und sich ereignen. Kontingent ist, was weder notwendig noch unmöglich ist.",
+      "source": {
+        "title": "Wiktionary: kontingent",
+        "url": "https://de.wiktionary.org/wiki/kontingent"
+      }
+    },
+    {
+      "id": "wort-kobra-effekt",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Kobra-Effekt",
+      "meaning": "eine Lösung, die das Problem erst richtig groß macht",
+      "example": "Geld für jede gefangene Ratte, also züchten alle Ratten: der Kobra-Effekt.",
+      "origin": "Nach einer Anekdote aus Indien: Ein Gouverneur soll Geld für tote Kobras gezahlt haben, und die Leute begannen, welche zu züchten.",
+      "source": {
+        "title": "Wikipedia: Kobra-Effekt",
+        "url": "https://de.wikipedia.org/wiki/Kobra-Effekt"
+      }
+    },
+    {
+      "id": "wort-whataboutism",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Whataboutism",
+      "meaning": "auf Kritik mit „Und was ist mit …?“ antworten",
+      "example": "„Und du hast letzte Woche auch nicht gespült!“ Whataboutism in Reinform.",
+      "origin": "Vom englischen „What about …?“. Laut einem Wortforscher tauchte der Ausdruck 1974 in Nordirland auf. Die Kritik bleibt dabei unbeantwortet.",
+      "source": {
+        "title": "Wikipedia: Whataboutism",
+        "url": "https://de.wikipedia.org/wiki/Whataboutism"
+      }
+    },
+    {
+      "id": "wort-lappalie",
+      "kind": "wort",
+      "word": "Lappalie",
+      "meaning": "eine völlig unwichtige Kleinigkeit",
+      "example": "Und wegen dieser Lappalie redet ihr seit März nicht mehr?",
+      "origin": "Ein Studentenscherz aus dem 17. Jahrhundert: An das deutsche Wort „Lappen“ hängte man eine lateinische Endung, damit es gelehrt klingt.",
+      "source": {
+        "title": "Wiktionary: Lappalie",
+        "url": "https://de.wiktionary.org/wiki/Lappalie"
+      }
+    },
+    {
+      "id": "wort-maeandern",
+      "kind": "wort",
+      "word": "mäandern",
+      "meaning": "sich in vielen Windungen dahinschlängeln, auch im Gespräch",
+      "example": "Das Gespräch mäanderte von der Steuer über Delfine bis zu seiner Exfreundin.",
+      "origin": "Nach dem Mäander, einem Fluss in der heutigen Türkei, der schon in der Antike für seine vielen Schleifen bekannt war.",
+      "source": {
+        "title": "Wiktionary: mäandern",
+        "url": "https://de.wiktionary.org/wiki/m%C3%A4andern"
+      }
+    },
+    {
+      "id": "wort-sammelsurium",
+      "kind": "wort",
+      "word": "Sammelsurium",
+      "meaning": "ein buntes Durcheinander von Dingen, die nicht zusammengehören",
+      "example": "In der Schublade lag ein Sammelsurium aus Batterien, Schnüren und alten Schlüsseln.",
+      "origin": "Wieder ein Studentenscherz: Das niederdeutsche „Sammelsūr“ war ein saures Gericht aus allerlei Resten. Mit lateinischer Endung klang es gleich vornehmer.",
+      "source": {
+        "title": "Wiktionary: Sammelsurium",
+        "url": "https://de.wiktionary.org/wiki/Sammelsurium"
+      }
+    },
+    {
+      "id": "wort-firlefanz",
+      "kind": "wort",
+      "word": "Firlefanz",
+      "meaning": "überflüssiges Zeug oder alberner Unsinn",
+      "example": "Ein Fahrrad, bitte. Ohne App, ohne Licht am Lenkerband, ohne Firlefanz.",
+      "origin": "Im Mittelalter hieß ein Tanz „firlifanz“. Belegt ist das Wort seit dem 14. Jahrhundert.",
+      "source": {
+        "title": "Wiktionary: Firlefanz",
+        "url": "https://de.wiktionary.org/wiki/Firlefanz"
+      }
+    },
+    {
+      "id": "wort-tausendsassa",
+      "kind": "wort",
+      "word": "Tausendsassa",
+      "meaning": "jemand, der einfach alles kann",
+      "example": "Sie kocht, klettert und repariert Kaffeemaschinen, ein echter Tausendsassa.",
+      "origin": "Mit „sa sa!“ feuerte man früher Jagdhunde an, der Ruf kam aus dem Französischen. Das „tausend“ davor verstärkt ihn nur.",
+      "source": {
+        "title": "Wiktionary: Tausendsassa",
+        "url": "https://de.wiktionary.org/wiki/Tausendsassa"
+      }
+    },
+    {
+      "id": "wort-kinkerlitzchen",
+      "kind": "wort",
+      "word": "Kinkerlitzchen",
+      "meaning": "Kleinkram, der die Aufregung nicht wert ist",
+      "example": "Lass uns über das Wichtige reden und nicht über Kinkerlitzchen.",
+      "origin": "Vermutlich ein verballhorntes „quincaillerie“, so heißen im Französischen Haushaltswaren und Kurzwaren.",
+      "source": {
+        "title": "Wiktionary: Kinkerlitzchen",
+        "url": "https://de.wiktionary.org/wiki/Kinkerlitzchen"
+      }
+    },
+    {
+      "id": "rede-etwas-aus-dem-effeff-koennen",
+      "kind": "redewendung",
+      "word": "etwas aus dem Effeff können",
+      "meaning": "etwas so gut beherrschen, dass man nicht mehr nachdenken muss",
+      "example": "Das Rezept kann ich aus dem Effeff, das hat meine Oma mir beigebracht.",
+      "origin": "Ganz geklärt ist es nicht. Eine Spur: Kaufleute schrieben „f“ auf feine Ware und „ff“ auf besonders feine.",
+      "source": {
+        "title": "Wiktionary: aus dem Effeff",
+        "url": "https://de.wiktionary.org/wiki/aus_dem_Effeff"
+      }
+    }
+  ]
+}

@@ -20,17 +20,14 @@ export const THEMEN = {
 export const STANDARDTHEMA = { farbe: '#4a4f57', tief: ['#22262c', '#1f3038'], akzent: '#f2a65e', hell: '#dbe0e8', motive: ['formen', 'schichten', 'umlauf'] };
 
 // Nach wie vielen Tagen taucht eine Karte frühestens wieder auf?
+// Weiterwischen heißt nur „gerade nicht“, egal wie oft. Aussortieren kann allein „Weniger davon“.
 export const WIEDER_NACH_TAGEN = {
   mehr: 1, // „Mehr davon“ gedrückt
-  gewischt: 2, // nur weitergewischt
+  gewischt: 1, // nur weitergewischt
   spaeter: 4, // für später aufgehoben
-  umgedreht: 3, // Klappentext angesehen, sonst nichts
+  umgedreht: 2, // Klappentext angesehen, sonst nichts
   weniger: 90, // „Weniger davon“ gedrückt
 };
-
-// Ohne Reaktion verdoppelt sich der Abstand jedes Mal, aber höchstens bis hierhin.
-// Wegwischen heißt nur „gerade nicht“. Ganz aussortieren kann allein „Weniger davon“.
-export const HOECHSTENS_TAGE = 10;
 
 // Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
 export const UEBERRASCHUNG_JEDE = 3;
@@ -41,6 +38,9 @@ export const FRISCH_NACH_MINUTEN = 10;
 // Wann der Feed an Wünsche erinnert, die noch nicht bei Claude waren: ab so vielen oder nach so vielen Tagen.
 // Danach ist erst einmal wieder Ruhe.
 export const WUNSCHERINNERUNG = { abAnzahl: 4, nachTagen: 5, pauseTage: 3 };
+
+// Auf so viele Karten kommt in einer Runde ein Wort.
+export const KARTEN_PRO_WORT = 5;
 
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
@@ -58,7 +58,7 @@ export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
 // Nach so vielen Tagen erinnert die App leise an ein Backup.
 export const BACKUP_NACH_TAGEN = 21;
 
-// So viel zählt es fürs Interessenprofil, was du mit einer Karte machst.
+// So viel zählt es fürs Interessenprofil, was du mit einer Karte machst. Weiterwischen zählt gar nicht.
 export const PUNKTE = {
   umgedreht: 1,
   originalGeoeffnet: 2,
@@ -72,5 +72,4 @@ export const PUNKTE = {
   // Sterne: 2,5 ist neutral, jeder Stern darüber oder darunter zählt so viel.
   stern: 2,
   faktInteressant: 1,
-  faktWeiter: -0.5,
 };

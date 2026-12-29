@@ -3,7 +3,7 @@ import { lies, speichere } from './speicher.js';
 
 export const einstellungen = {
   name: 'app',
-  rundengroesse: 8,
+  kartenProRunde: 14,
   wiederholungen: true, // „Weißt du noch?“ im Feed
   fakten: true, // Faktenstapel im Feed
   woerter: true, // Wörter und Redewendungen im Feed

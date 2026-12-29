@@ -3,9 +3,8 @@ import { baueSammlung } from './sammlung.js';
 import { liesAlle, speichere } from './speicher.js';
 import { mische } from './spielplan.js';
 
-const HOECHSTENS_GEZEIGT = 3; // Wer ein Wort dreimal übergeht, will es wohl nicht.
 let woerter = new Map(); // Inhalt aus den JSON-Dateien, nach id
-const daten = baueSammlung('wortdaten'); // Felder: stand ("behalten" oder "bekannt"), zuletztGezeigt, anzahlGezeigt
+const daten = baueSammlung('wortdaten'); // Felder: stand ("behalten" oder "bekannt"), zuletztGezeigt
 
 export async function ladeWoerter() {
   await daten.lade();
@@ -28,17 +27,17 @@ export async function setzeStand(id, stand) {
   await gespeichert;
 }
 
-export const merkeGezeigt = (id) => daten.aendere(id, { zuletztGezeigt: Date.now(), anzahlGezeigt: (daten.hole(id)?.anzahlGezeigt ?? 0) + 1 });
+export const merkeGezeigt = (id) => daten.aendere(id, { zuletztGezeigt: Date.now() });
 
 export const istFachwort = ({ topic }) => Boolean(topic);
 
-// Zwei für eine Runde: immer ein Fachwort, dazu ein schönes Wort oder in jeder dritten Runde eine Redewendung.
-// Was noch nie da war, kommt zuerst.
-export function waehleWoerter(rundenNr) {
-  const offen = mische(alleWoerter().filter(({ id }) => !standVon(id) && (daten.hole(id)?.anzahlGezeigt ?? 0) < HOECHSTENS_GEZEIGT))
+// Für eine Runde: lauter Fachwörter, dazu ein schönes Wort oder in jeder dritten Runde eine Redewendung.
+// Was noch nie da war, kommt zuerst. Übergangene kommen später wieder, bis du dich entscheidest.
+export function waehleWoerter(rundenNr, anzahl) {
+  const offen = mische(alleWoerter().filter(({ id }) => !standVon(id)))
     .sort((a, b) => (daten.hole(a.id)?.zuletztGezeigt ?? 0) - (daten.hole(b.id)?.zuletztGezeigt ?? 0));
   const redewendung = ({ kind }) => kind === 'redewendung';
-  const fachwort = offen.find(istFachwort);
-  const zweites = offen.find((wort) => (rundenNr % 3 === 0 ? redewendung(wort) : !redewendung(wort) && !istFachwort(wort))) ?? offen.find((wort) => wort !== fachwort);
-  return [fachwort, zweites].filter(Boolean).map(({ id }) => id);
+  const fachwoerter = offen.filter(istFachwort).slice(0, Math.max(1, anzahl - 1));
+  const anderes = offen.find((wort) => (rundenNr % 3 === 0 ? redewendung(wort) : !redewendung(wort) && !istFachwort(wort))) ?? offen.find((wort) => !fachwoerter.includes(wort));
+  return [...fachwoerter, anderes].filter(Boolean).map(({ id }) => id);
 }

@@ -1,0 +1,292 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "facts": [
+    {
+      "id": "fakt-kaffee-halbwertszeit",
+      "topic": "Alltag",
+      "title": "Der Kaffee von 16 Uhr ist um 20 Uhr noch ungefähr zur Hälfte da",
+      "text": "Nach etwa zweieinhalb bis viereinhalb Stunden hat der Körper die Hälfte des Koffeins abgebaut. Der Rest wirkt weiter. Wer schlecht einschläft, trinkt die letzte Tasse also besser am Mittag.",
+      "source": {
+        "title": "Wikipedia: Coffein",
+        "url": "https://de.wikipedia.org/wiki/Coffein"
+      },
+      "art": "schale"
+    },
+    {
+      "id": "fakt-groenlandhai",
+      "topic": "Natur",
+      "title": "Manche Haie sind älter als Goethe",
+      "text": "Den größten untersuchten Grönlandhai schätzten Forscher auf 392 Jahre, mit 120 Jahren Spielraum nach oben und unten. Selbst im vorsichtigsten Fall kam er vor Goethe zur Welt. Kein bekanntes Wirbeltier wird älter.",
+      "source": {
+        "title": "Wikipedia: Grönlandhai",
+        "url": "https://de.wikipedia.org/wiki/Gr%C3%B6nlandhai"
+      },
+      "art": "eisblock"
+    },
+    {
+      "id": "fakt-rettungsgasse",
+      "topic": "Alltag",
+      "title": "Dein rechter Handrücken zeigt dir, wie die Rettungsgasse geht",
+      "text": "Der Daumen ist die linke Spur und weicht nach links. Alle anderen Finger rücken nach rechts. Frei wird die Lücke gleich neben der linken Spur, und zwar schon, wenn es stockt, nicht erst beim Blaulicht.",
+      "source": {
+        "title": "Wikipedia: Rettungsgasse",
+        "url": "https://de.wikipedia.org/wiki/Rettungsgasse"
+      },
+      "art": "hand"
+    },
+    {
+      "id": "fakt-fax-telefon",
+      "topic": "Geschichte",
+      "title": "Der Vorläufer des Faxgeräts ist älter als das Telefon",
+      "text": "Der schottische Uhrmacher Alexander Bain meldete seinen Kopiertelegrafen schon 1843 zum Patent an. 1865 schickte man zwischen Paris und Lyon Dokumente als Bild durch die Leitung. Bells Telefon kam 1876.",
+      "source": {
+        "title": "Wikipedia: Alexander Bain (Uhrmacher)",
+        "url": "https://de.wikipedia.org/wiki/Alexander_Bain_(Uhrmacher)"
+      },
+      "art": "draht"
+    },
+    {
+      "id": "fakt-knoechel-monate",
+      "topic": "Alltag",
+      "title": "An den Knöcheln deiner Faust zählst du ab, welche Monate 31 Tage haben",
+      "text": "Januar auf den ersten Knöchel, Februar in die Mulde daneben und so weiter. Knöchel heißt 31 Tage, Mulde weniger. Nach dem Juli fängst du vorn wieder an, deshalb ist auch der August lang.",
+      "source": {
+        "title": "The Public Domain Review: Handy Mnemonics",
+        "url": "https://publicdomainreview.org/essay/handy-mnemonics"
+      },
+      "art": "hand"
+    },
+    {
+      "id": "fakt-spotlight-effekt",
+      "topic": "Psychologie",
+      "title": "Den Fleck auf deinem Hemd bemerken viel weniger Leute, als du denkst",
+      "text": "Wir überschätzen ständig, wie sehr andere auf uns achten. Forscher prüften das unter anderem mit peinlichen T-Shirts. Der Grund: Für dich bist du die Hauptfigur, für die anderen sind sie es selbst.",
+      "source": {
+        "title": "Wikipedia: Spotlight-Effekt",
+        "url": "https://de.wikipedia.org/wiki/Spotlight-Effekt"
+      },
+      "art": "auge"
+    },
+    {
+      "id": "fakt-napoleon-groesse",
+      "topic": "Geschichte",
+      "title": "Napoleon war gar nicht klein",
+      "text": "Er maß gut 1,68 Meter und war damit für einen Mann seiner Zeit ganz normal groß. Ein Grund für den Irrtum: Der französische Fuß war länger als der englische. In fünf Fuß steckten zehn Zentimeter Unterschied.",
+      "source": {
+        "title": "Wikipedia: Napoleon Bonaparte",
+        "url": "https://de.wikipedia.org/wiki/Napoleon_Bonaparte"
+      },
+      "art": "krone"
+    },
+    {
+      "id": "fakt-mond-schreibschrift",
+      "topic": "Alltag",
+      "title": "An der Sichel erkennst du, ob der Mond zu- oder abnimmt",
+      "text": "Ist sie links rund wie ein kleines a, nimmt er ab. Ist sie rechts rund wie das z in der alten Schreibschrift, nimmt er zu. Das gilt bei uns auf der Nordhalbkugel.",
+      "source": {
+        "title": "Wikipedia: Mondphase",
+        "url": "https://de.wikipedia.org/wiki/Mondphase"
+      },
+      "art": "mond"
+    },
+    {
+      "id": "fakt-kirchenfenster",
+      "topic": "Wissenschaft",
+      "title": "Alte Kirchenfenster sind nicht nach unten geflossen",
+      "text": "Oft heißt es, Glas sei eine zähe Flüssigkeit und deshalb unten dicker. Bei Zimmertemperatur würde das aber Millionen Jahre dauern. Die Scheiben wurden damals einfach ungleich dick hergestellt.",
+      "source": {
+        "title": "Wikipedia: Glas",
+        "url": "https://de.wikipedia.org/wiki/Glas"
+      },
+      "art": "fenster"
+    },
+    {
+      "id": "fakt-bohnen-roh",
+      "topic": "Alltag",
+      "title": "Grüne Bohnen darfst du nicht roh essen",
+      "text": "In ihnen steckt Phasin, ein Eiweiß, das Erbrechen und Durchfall auslöst und schwer krank machen kann. Durch Kochen wird es zerstört. Im Salat landen sie also bitte nur gegart.",
+      "source": {
+        "title": "Wikipedia: Gartenbohne",
+        "url": "https://de.wikipedia.org/wiki/Gartenbohne"
+      },
+      "art": "samen"
+    },
+    {
+      "id": "fakt-muskel-maeuschen",
+      "topic": "Sprache",
+      "title": "In deinem Arm sitzt ein Mäuschen, jedenfalls auf Latein",
+      "text": "„Musculus“ heißt kleine Maus. Spannst du den Oberarm an, sieht es aus, als liefe unter der Haut eine Maus entlang. Auch im Mittelhochdeutschen konnte „mūs“ den Muskel meinen.",
+      "source": {
+        "title": "Wikipedia: Muskulatur",
+        "url": "https://de.wikipedia.org/wiki/Muskulatur"
+      },
+      "art": "kurve"
+    },
+    {
+      "id": "fakt-ei-ziffer",
+      "topic": "Alltag",
+      "title": "Die erste Ziffer auf dem Ei verrät, wie das Huhn gelebt hat",
+      "text": "0 steht für Bio, 1 für Freiland, 2 für Bodenhaltung und 3 für Käfig. Dahinter kommt das Land, zum Beispiel DE. Bei gefärbten Eiern und in fertigen Kuchen siehst du davon leider nichts.",
+      "source": {
+        "title": "Wikipedia: Eierkennzeichnung",
+        "url": "https://de.wikipedia.org/wiki/Eierkennzeichnung"
+      },
+      "art": "feder"
+    },
+    {
+      "id": "fakt-liechtenstein-haiti",
+      "topic": "Geschichte",
+      "title": "Bei Olympia merkte Liechtenstein, dass Haiti dieselbe Flagge hat",
+      "text": "Das war 1936 in Berlin. Beide Flaggen waren blau und rot und sahen genau gleich aus. Seit 1937 trägt die von Liechtenstein deshalb zusätzlich einen goldenen Fürstenhut.",
+      "source": {
+        "title": "Wikipedia: Flagge Liechtensteins",
+        "url": "https://de.wikipedia.org/wiki/Flagge_Liechtensteins"
+      },
+      "art": "fahne"
+    },
+    {
+      "id": "fakt-polarstern-finden",
+      "topic": "Natur",
+      "title": "Den Polarstern findest du mit dem Großen Wagen",
+      "text": "Nimm die beiden hinteren Sterne des Kastens und verlängere ihre Linie ungefähr fünfmal nach oben. Dort steht er. Wenn du auf ihn zugehst, läufst du ziemlich genau nach Norden.",
+      "source": {
+        "title": "Wikipedia: Polarstern",
+        "url": "https://de.wikipedia.org/wiki/Polarstern"
+      },
+      "art": "kompass"
+    },
+    {
+      "id": "fakt-bentham-vitrine",
+      "topic": "Philosophie",
+      "title": "Ein Philosoph sitzt seit fast 200 Jahren als Ausstellungsstück in London",
+      "text": "Jeremy Bentham wollte es so. Nach seinem Tod 1832 wurde sein Skelett ausgestopft, angezogen und in eine Vitrine des University College gesetzt. Der Kopf ist aus Wachs, der echte liegt im Archiv.",
+      "source": {
+        "title": "Wikipedia: Jeremy Bentham",
+        "url": "https://de.wikipedia.org/wiki/Jeremy_Bentham"
+      },
+      "art": "rahmen"
+    },
+    {
+      "id": "fakt-tiefkuehl-vitamine",
+      "topic": "Alltag",
+      "title": "Gemüse aus der Tiefkühltruhe schlägt oft das „frische“ von vorgestern",
+      "text": "Beim Einfrieren bleiben die meisten Vitamine erhalten, auch über Monate. Liegt Gemüse dagegen ein paar Tage bei Zimmertemperatur herum, verliert es deutlich mehr.",
+      "source": {
+        "title": "Wikipedia: Tiefkühlkost",
+        "url": "https://de.wikipedia.org/wiki/Tiefk%C3%BChlkost"
+      },
+      "art": "eisblock"
+    },
+    {
+      "id": "fakt-pinguin-knie",
+      "topic": "Natur",
+      "title": "Pinguine haben Knie",
+      "text": "Man sieht sie nur nicht. Der Oberschenkel ist sehr kurz, das Gelenk starr, und beides steckt weit oben am Körper. Unten schauen nur die Füße heraus. Zum Ausruhen stellen sie sich gern auf die Fersen.",
+      "source": {
+        "title": "Wikipedia: Pinguine",
+        "url": "https://de.wikipedia.org/wiki/Pinguine"
+      },
+      "art": "vogel"
+    },
+    {
+      "id": "fakt-kartoffel-gruen",
+      "topic": "Alltag",
+      "title": "Grüne Stellen an Kartoffeln schneidest du besser großzügig weg",
+      "text": "Dort sitzt besonders viel Solanin, ein natürliches Gift. Es wird mehr, wenn die Knollen lange im Licht liegen, und steckt auch in den Trieben. Deshalb gehören Kartoffeln ins Dunkle.",
+      "source": {
+        "title": "Wikipedia: Solanin",
+        "url": "https://de.wikipedia.org/wiki/Solanin"
+      },
+      "art": "schichten"
+    },
+    {
+      "id": "fakt-feuerzeug-streichholz",
+      "topic": "Geschichte",
+      "title": "Das Feuerzeug ist älter als das Streichholz zum Anreißen",
+      "text": "Der Chemiker Johann Wolfgang Döbereiner baute sein Gasfeuerzeug 1823 in Jena, gefördert von Goethe. Das erste Zündholz, das man durch Reiben anzündet, erfand William Congreve ein Jahr später.",
+      "source": {
+        "title": "Wikipedia: Feuerzeug",
+        "url": "https://de.wikipedia.org/wiki/Feuerzeug"
+      },
+      "art": "kerze"
+    },
+    {
+      "id": "fakt-auto-gewitter",
+      "topic": "Wissenschaft",
+      "title": "Im Auto bist du bei Gewitter gut geschützt",
+      "text": "Eine Karosserie aus Metall wirkt wie ein Käfig: Der Strom fließt außen herum, innen passiert fast nichts. Nach dem Physiker Michael Faraday heißt das Faradayscher Käfig. Im Flugzeug funktioniert es genauso.",
+      "source": {
+        "title": "Wikipedia: Faradayscher Käfig",
+        "url": "https://de.wikipedia.org/wiki/Faradayscher_K%C3%A4fig"
+      },
+      "art": "auto"
+    },
+    {
+      "id": "fakt-olympia-kunst",
+      "topic": "Gesellschaft",
+      "title": "Bei Olympia gab es früher Medaillen für Gedichte",
+      "text": "Von 1912 bis 1948 kämpften auch Architekten, Schriftsteller, Musiker, Maler und Bildhauer um Gold. Die Werke mussten nur etwas mit Sport zu tun haben. 1954 wurde das endgültig abgeschafft.",
+      "source": {
+        "title": "Wikipedia: Kunstwettbewerbe bei den Olympischen Spielen",
+        "url": "https://de.wikipedia.org/wiki/Kunstwettbewerbe_bei_den_Olympischen_Spielen"
+      },
+      "art": "lorbeer"
+    },
+    {
+      "id": "fakt-dunbar-zahl",
+      "topic": "Gesellschaft",
+      "title": "Mehr als rund 150 Menschen kannst du angeblich nicht wirklich kennen",
+      "text": "Das schloss der Forscher Robin Dunbar aus der Größe unseres Gehirns. Die Zahl ist berühmt, aber umstritten. Eine Nachrechnung mit mehr Daten kam auf irgendetwas zwischen 2 und 520.",
+      "source": {
+        "title": "Wikipedia: Dunbar-Zahl",
+        "url": "https://de.wikipedia.org/wiki/Dunbar-Zahl"
+      },
+      "art": "menge"
+    },
+    {
+      "id": "fakt-saturn-schwimmt",
+      "topic": "Wissenschaft",
+      "title": "Der Saturn würde schwimmen, wenn es eine passende Badewanne gäbe",
+      "text": "Er besteht fast nur aus Wasserstoff und Helium und ist im Durchschnitt leichter als Wasser. Das schafft kein anderer Planet im Sonnensystem.",
+      "source": {
+        "title": "Wikipedia: Saturn (Planet)",
+        "url": "https://de.wikipedia.org/wiki/Saturn_(Planet)"
+      },
+      "art": "planet"
+    },
+    {
+      "id": "fakt-kakao-truthahn",
+      "topic": "Geschichte",
+      "title": "Bei den Azteken bezahlte man mit Kakaobohnen",
+      "text": "Ein Truthahn kostete zum Beispiel 200 Stück. Getrunken wurden sie auch, und zwar bitter. Aus dem aztekischen Wort für „Bitterwasser“ ist unser Wort Schokolade geworden.",
+      "source": {
+        "title": "Wikipedia: Kakao",
+        "url": "https://de.wikipedia.org/wiki/Kakao"
+      },
+      "art": "muenze"
+    },
+    {
+      "id": "fakt-gettier-drei-seiten",
+      "topic": "Philosophie",
+      "title": "Drei Seiten reichten, um 1963 eine uralte Definition zu erschüttern",
+      "text": "Wissen galt als wahre, gut begründete Überzeugung. Edmund Gettier zeigte: Man kann auch durch Zufall recht haben. Wer um drei auf eine stehen gebliebene Uhr schaut, die drei zeigt, weiß es nicht wirklich.",
+      "source": {
+        "title": "Wikipedia: Gettier-Problem",
+        "url": "https://de.wikipedia.org/wiki/Gettier-Problem"
+      },
+      "art": "sanduhr"
+    },
+    {
+      "id": "fakt-marmelade-quitte",
+      "topic": "Sprache",
+      "title": "Marmelade war ursprünglich nur aus Quitten",
+      "text": "Das portugiesische „marmelo“ heißt Quitte. Jahrzehntelang durfte im Laden nur so heißen, was aus Zitrusfrüchten war, alles andere hieß Konfitüre. Seit 2026 ist der Name wieder für viele Früchte erlaubt.",
+      "source": {
+        "title": "Wikipedia: Marmelade",
+        "url": "https://de.wikipedia.org/wiki/Marmelade"
+      },
+      "art": "apfel"
+    }
+  ]
+}

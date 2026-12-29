@@ -534,6 +534,44 @@ const MOTIVE = {
     return [...haus(18, 72, 120, 'thema', 'tief'), ...haus(100, 66, 176, 'hell', 'thema'), pfad('M184 124V62h64v62M216 62V30', { l: 'akzent', 'stroke-width': 7, 'stroke-dasharray': '2 15' }), ...haus(180, 72, 206, 'thema', 'tief'), ...haus(264, 62, 146, 'hell', 'thema'), ...haus(338, 74, 98, 'thema', 'tief')];
   },
 
+  // Eine offene Hand, auf jedem Fingerglied ein Merkpunkt.
+  hand: () => {
+    const finger = (x, y, laenge, winkel) => form('g', { transform: `translate(${x} ${y}) rotate(${winkel})` },
+      kasten(-19, -laenge, 38, laenge + 40, 19, { f: 'hell' }), ...[20, laenge / 2 + 6, laenge - 6].map((hoch, i) => kreis(0, -hoch + 4, 8, { f: i === 1 ? 'thema' : 'akzent' })));
+    return [kreis(206, 176, 136, { f: 'thema' }), finger(148, 196, 98, -14), finger(186, 180, 122, -4), finger(226, 182, 112, 6), finger(262, 200, 82, 17),
+      form('g', { transform: 'translate(142 268) rotate(-56)' }, kasten(-20, -78, 40, 110, 20, { f: 'hell' }), kreis(0, -56, 8, { f: 'akzent' }), kreis(0, -20, 8, { f: 'thema' })),
+      pfad('M126 200c0-22 154-26 156 2 2 44-10 78-34 98v40h-84v-40c-24-20-38-52-38-100z', { f: 'hell' }), pfad('M156 236c34-14 70-12 98 4M160 268c26-6 42-24 46-44', { l: 'thema', 'stroke-width': 7 })];
+  },
+
+  // Gewellte Chips, die aus der Luft fallen.
+  chips: (z) => [
+    kreis(200, 160, 128, { f: 'thema' }),
+    ...[[118, 92, -24, 'akzent'], [272, 104, 18, 'hell'], [176, 196, 9, 'akzent'], [318, 224, -16, 'akzent'], [70, 236, 22, 'hell']].map(([x, y, winkel, f]) =>
+      form('g', { transform: `translate(${x} ${y}) rotate(${winkel + z.zwischen(-6, 6)})` },
+        pfad('M-66 4c4-40 40-50 70-42 36 8 66 18 62 46-4 34-44 40-76 36-34-4-60-14-56-40z', { f }),
+        pfad('M-40-8c12-12 20 12 32 0s20 12 32 0 18 8 24 2M-44 16c12-12 20 12 32 0s20 12 32 0 18 8 24 2', { l: f === 'hell' ? 'akzent' : 'hell', 'stroke-width': 6 }))),
+    ...Array.from({ length: 9 }, () => kreis(z.zwischen(30, 370), z.zwischen(30, 290), z.zwischen(3, 5), { f: 'hell' })),
+  ],
+
+  // Eine Mülltonne, aus der Schätze schauen.
+  tonne: () => [
+    kreis(200, 178, 122, { f: 'thema' }), form('g', { transform: 'translate(52 78) scale(0.74)' },
+    kreis(246, 96, 30, { f: 'akzent' }), kreis(246, 96, 17, { l: 'hell', 'stroke-width': 6 }),
+    form('g', { transform: 'rotate(-14 160 90)' }, kasten(132, 44, 62, 90, 5, { f: 'hell' }), pfad('M146 64h34M146 82h34M146 100h20', { l: 'thema', 'stroke-width': 6 })),
+    pfad('M118 126h164l-16 170H134z', { f: 'hell' }), pfad('M160 158l6 108M200 158v108M240 158l-6 108', { l: 'thema', 'stroke-width': 9 }),
+    kasten(104, 116, 192, 24, 12, { f: 'akzent' }),
+    form('g', { transform: 'rotate(24 322 250)' }, kasten(238, 262, 128, 20, 10, { f: 'akzent' }))), kasten(-10, 296, 420, 40, 0, { f: 'thema' }),
+  ],
+
+  // Ein Holzhaus mit Veranda zwischen Birken.
+  huette: () => [
+    kreis(312, 76, 34, { f: 'akzent' }), kasten(-10, 268, 420, 70, 0, { f: 'thema' }),
+    ...[[52, 118], [92, 150], [352, 134]].flatMap(([x, y]) => [kasten(x - 6, y, 12, 156, 3, { f: 'hell' }), kreis(x, y - 6, 38, { f: 'thema' }), pfad(`M${x - 5} ${y + 62}h7M${x - 2} ${y + 92}h7`, { l: 'tief', 'stroke-width': 4 })]),
+    kasten(130, 162, 176, 112, 0, { f: 'hell' }), pfad('M130 184h176M130 206h176M130 228h176M130 250h176', { l: 'thema', 'stroke-width': 4 }),
+    pfad('M108 168l110-92 110 92z', { f: 'akzent' }), kreis(218, 134, 13, { f: 'hell' }), kasten(262, 72, 20, 44, 2, { f: 'hell' }),
+    ...[148, 188].map((x) => kasten(x, 192, 30, 38, 3, { f: 'tief' })), kasten(244, 194, 38, 80, 3, { f: 'tief' }), kasten(120, 268, 196, 14, 3, { f: 'akzent' }),
+  ],
+
   // Ein klarer Eisblock in der Zange.
   eisblock: () => [form('g', { transform: 'translate(42 74) scale(0.79)' },
     kreis(200, 176, 118, { f: 'thema' }),

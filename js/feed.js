@@ -9,7 +9,7 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
-import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_WORT, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
@@ -109,7 +109,7 @@ function waehle(rundenNr) {
   return waehleRunde({
     karten: karten.filter(({ id }) => !istEigen(datenZu(id))), datenZu, // Deine eigenen Einträge kennst du schon.
     gewichtVon: (thema) => profil.get(thema)?.gewicht ?? 1,
-    groesse: einstellungen.rundengroesse,
+    groesse: einstellungen.kartenProRunde,
     gewuenscht: ({ wish }) => Boolean(wish) && istGewuenscht(wish),
     ueberraschung: rundenNr % UEBERRASCHUNG_JEDE === 0,
   });
@@ -137,11 +137,11 @@ async function neueRunde() {
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
 
-  // Ein Fachwort nach der zweiten Karte, ein Wort oder eine Redewendung in der zweiten Hälfte.
+  // Das erste Wort nach der zweiten Karte, die anderen gleichmäßig über die Runde verteilt.
   if (einstellungen.woerter) {
-    const [erstes, zweites] = waehleWoerter(rundenNr);
-    if (zweites) plaetze.splice(Math.max(3, plaetze.length - 2), 0, { typ: 'wort', id: zweites });
-    if (erstes) plaetze.splice(2, 0, { typ: 'wort', id: erstes });
+    const ids = waehleWoerter(rundenNr, Math.ceil(auswahl.length / KARTEN_PRO_WORT));
+    const abstand = Math.floor(plaetze.length / ids.length);
+    ids.map((id, i) => [2 + i * abstand, id]).reverse().forEach(([stelle, id]) => plaetze.splice(stelle, 0, { typ: 'wort', id }));
   }
 
   // Haben sich Wünsche angesammelt, die noch nicht bei Claude waren? Ein Hinweis, dann ein paar Tage Ruhe.
@@ -240,7 +240,7 @@ function merkeGesehen({ typ, id }) {
   if (!['karte', 'wort'].includes(typ) || runde.gezeigt.includes(id)) return;
   runde.gezeigt.push(id);
   if (typ === 'wort') sichere(merkeGezeigt(id));
-  else sichere(merkeZurKarte(id, { zuletztGezeigt: Date.now(), anzahlGezeigt: (datenZu(id).anzahlGezeigt ?? 0) + 1 }));
+  else sichere(merkeZurKarte(id, { zuletztGezeigt: Date.now() }));
 }
 
 // Die sichtbare Karte bekommt "aktiv" (dann bewegt sich ihr Bild) und färbt die Statusleiste.
@@ -264,7 +264,7 @@ function baueRuheseite(amAnfang) {
 
 function fuelleRuheseite(seite, amAnfang) {
   const { auswahl, nochmal } = waehle(1);
-  const text = !amAnfang ? 'Das war deine Runde. Leg das Handy ruhig weg. Was du weggewischt hast, kommt in ein paar Tagen wieder.'
+  const text = !amAnfang ? 'Das war deine Runde. Leg das Handy ruhig weg. Was du weggewischt hast, kommt bald wieder.'
     : auswahl.length === 0 ? 'Gerade gibt es keine Karten für dich.'
     : nochmal ? 'Neue Karten gibt es gerade nicht. Du kannst dir die bekannten nochmal ansehen.'
     : 'Lust auf eine Runde? Danach ist wieder Schluss.';
