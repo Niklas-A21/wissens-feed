@@ -18,7 +18,7 @@ export const setzeQuizkarten = (neue) => (karten = neue);
 const begriffeVon = (karte) => karte.terms.map(alsBegriff).filter(({ text }) => text);
 
 // Wörter spielen mit, sobald du sie behältst. Dafür sehen sie hier aus wie kleine Karten.
-const alsKarte = ({ id, kind, word, meaning, example }) => ({ id, topic: kind, thema: 'Sprache', title: 'Deine Wörter', tell: `So klingt es: ${example}`, terms: [{ term: word, text: meaning }], quiz: [] });
+const alsKarte = ({ id, kind, topic, word, meaning, example }) => ({ id, topic: topic || kind, thema: topic || 'Sprache', beispiel: example, title: 'Deine Wörter', tell: `So klingt es: ${example}`, terms: [{ term: word, text: meaning }], quiz: [] });
 
 function alleFragen() {
   const gelernt = [...karten.filter((karte) => istGelesen(datenZu(karte.id))), ...alleWoerter().filter(({ id }) => istBehalten(id)).map(alsKarte)];
@@ -38,12 +38,26 @@ function baueFrage({ id, karte, art, nr }) {
   }
   const begriff = begriffeVon(karte)[nr];
   const { term, text } = begriff;
+  const luecke = karte.beispiel && Math.random() < 0.5 && mitLuecke(karte.beispiel, term);
   // Falsche Antworten: am liebsten aus demselben Artikel oder Thema, sonst wäre es zu leicht.
   const andere = mische([...karten, ...alleWoerter().map(alsKarte)]).sort((a, b) => naehe(b, karte) - naehe(a, karte)).flatMap(begriffeVon).filter((eintrag) => eintrag.term !== term);
+  // In einem Satz verrät sonst schon die Groß- oder Kleinschreibung, was passt.
+  const passt = (eintrag) => Number(istGross(eintrag.term) === istGross(term));
+  if (luecke) andere.sort((a, b) => passt(b) - passt(a));
   const falsche = [...new Map(andere.map((eintrag) => [eintrag.term, eintrag])).values()].slice(0, ANTWORTEN - 1);
   const verraet = text.toLowerCase().includes(term.toLowerCase().slice(0, 7));
   const auswahl = mische([begriff, ...falsche]);
+  if (luecke) return { ...rest, zusatz: luecke, frage: 'Welches Wort fehlt?', optionen: auswahl.map((eintrag) => eintrag.term), loesung: auswahl.indexOf(begriff), merksatz: `${term}: ${text}`, tell: `${term}: ${text}` };
   return { ...rest, zusatz: verraet ? '' : text, frage: verraet ? `Was bedeutet „${term}“?` : 'Wie heißt das?', optionen: auswahl.map((eintrag) => (verraet ? eintrag.text : eintrag.term)), loesung: auswahl.indexOf(begriff), merksatz: `${term}: ${text}` };
+}
+const istGross = (wort) => wort[0] !== wort[0].toLowerCase();
+
+// Der Beispielsatz ohne das Wort, auch wenn es darin gebeugt ist. Sonst null.
+function mitLuecke(satz, wort) {
+  if (/\s/.test(wort)) return null;
+  const stamm = wort.length > 5 ? wort.slice(0, -1) : wort;
+  const fund = new RegExp(`(?<![\\p{L}])${stamm}\\p{L}*`, 'iu');
+  return fund.test(satz) ? satz.replace(fund, '_____') : null;
 }
 const naehe = (a, b) => (a.id === b.id ? 2 : a.topic === b.topic ? 1 : 0);
 

@@ -6,7 +6,7 @@ import { oeffneBlatt } from './blatt.js';
 import { baue, melde } from './dom.js';
 import { kopiere, oeffneImport } from './einlesen.js';
 import { einstellungen, setze } from './einstellungen.js';
-import { ausbauText, karteAus, linkAus } from './eintrag.js';
+import { ausbauText, karteAus, linkAus, papierText } from './eintrag.js';
 import { THEMEN } from './konfiguration.js';
 import { entferneMarkierung, markierungenZu } from './markierungen.js';
 import { datenZu, istEigen, merkeLesung, merkeZurKarte, vergissKarte } from './nutzerdaten.js';
@@ -76,6 +76,7 @@ export function oeffneEintrag(karte, danach = () => {}) {
     titel: karte ? 'Eintrag bearbeiten' : 'Eigener Eintrag',
     text: entwurf ? 'Hier ist dein Entwurf von vorhin.' : karte ? '' : 'Aus einem Video, einem Podcast, einem Buch oder einem Gespräch.',
     inhalt: [
+      !karte && !entwurf && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffnePapier(); } }, 'Notizen vom Papier abfotografieren'),
       baueFeld('Worum ging es?', titel),
       baueFeld('Deine Notizen', notizen, karte && istAusgebaut(karte)
         ? 'Der ausgebaute Text bleibt, wie er ist. Zum Auffrischen gibst du die Notizen noch einmal an Claude.'
@@ -121,6 +122,34 @@ export function baueEintragsknoepfe(karte, { vorher, danach }) {
     baue('button', { type: 'button', class: 'gross', klick: () => { vorher(); oeffneAusbau(karte); } }, istAusgebaut(karte) ? 'Nochmal mit Claude ausbauen' : 'Mit Claude ausbauen'),
     loeschknopf,
   ];
+}
+
+// Eine Karte aus fotografierten Notizen gehört ab jetzt zu deinen eigenen Einträgen.
+export async function merkeAlsEigenen(karte, notiz) {
+  const schonDa = istEigen(datenZu(karte.id));
+  await merkeZurKarte(karte.id, { notiz, eigen: { ausgebaut: true } });
+  if (!schonDa) await merkeLesung(karte.id, 'erklaerung');
+  legeWiederholungenAn(karte);
+}
+
+// Handschrift liest Claude besser als jede Texterkennung im Browser, und die App bleibt ohne fremde Dienste.
+function oeffnePapier() {
+  const link = baue('input', { class: 'notizfeld', type: 'text', inputmode: 'url', autocapitalize: 'off', autocomplete: 'off', spellcheck: 'false', placeholder: 'https://youtu.be/…' });
+  const id = `eigen-${Date.now()}`;
+  const anleitung = () => papierText({ id, created: new Date().toLocaleDateString('sv'), link: linkAus(link.value) });
+  const schliesse = oeffneBlatt({
+    titel: 'Notizen vom Papier',
+    text: 'Claude liest deine Handschrift und macht daraus einen Eintrag. Deine Notizen stehen wörtlich daneben.',
+    inhalt: [
+      baueFeld('Link zum Video, wenn du magst', link),
+      baue('ol', { class: 'schritte' },
+        baue('li', {}, 'Kopiere die Anleitung.'),
+        baue('li', {}, 'Mach in einem Chat mit Claude ein Foto von deinem Blatt und füge die Anleitung dazu ein. Mehrere Seiten gehen auch.'),
+        baue('li', {}, 'Kopiere die Antwort und füge sie hier ein.')),
+      baue('button', { type: 'button', class: 'gross voll', klick: () => kopiere(anleitung()) }, 'Anleitung kopieren'),
+      baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport({ antwort: true }); } }, 'Antwort einfügen'),
+    ],
+  });
 }
 
 async function loescheEintrag(id) {

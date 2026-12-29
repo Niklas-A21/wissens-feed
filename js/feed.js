@@ -26,7 +26,7 @@ import { faerbe } from './themen.js';
 import { fuerDieRunde, holeWiederholung, inhaltVon, legeWiederholungenAn } from './wiederholungen.js';
 import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
 import { baueWortseite } from './wortseite.js';
-import { istGewuenscht } from './wuensche.js';
+import { erinnerungFaellig, istGewuenscht, neueWuensche } from './wuensche.js';
 import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeitwahl } from './zeit.js';
 
@@ -35,7 +35,7 @@ const fortschritt = document.querySelector('#fortschritt');
 
 // Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
 // Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
-// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "wuensche" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -96,7 +96,7 @@ async function merkeKarten() {
 
 const gibtEs = ({ typ, id, ids }) => {
   if (typ === 'fakten') return ids.some(holeFakt);
-  if (typ === 'spiel') return true;
+  if (['spiel', 'wuensche'].includes(typ)) return true;
   if (typ === 'wort') return Boolean(holeWort(id));
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
@@ -137,12 +137,15 @@ async function neueRunde() {
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
 
-  // Ein Wort nach der zweiten Karte, eine Redewendung in der zweiten Hälfte.
+  // Ein Fachwort nach der zweiten Karte, ein Wort oder eine Redewendung in der zweiten Hälfte.
   if (einstellungen.woerter) {
-    const [wort, redewendung] = waehleWoerter();
-    if (redewendung) plaetze.splice(Math.max(3, plaetze.length - 2), 0, { typ: 'wort', id: redewendung });
-    if (wort) plaetze.splice(2, 0, { typ: 'wort', id: wort });
+    const [erstes, zweites] = waehleWoerter(rundenNr);
+    if (zweites) plaetze.splice(Math.max(3, plaetze.length - 2), 0, { typ: 'wort', id: zweites });
+    if (erstes) plaetze.splice(2, 0, { typ: 'wort', id: erstes });
   }
+
+  // Haben sich Wünsche angesammelt, die noch nicht bei Claude waren? Ein Hinweis, dann ein paar Tage Ruhe.
+  if (erinnerungFaellig([...nachId.values()])) plaetze.splice(Math.min(3, plaetze.length), 0, { typ: 'wuensche', id: 'wuensche' });
 
   // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
   if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
@@ -165,6 +168,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
     return seite;
   }
   if (typ === 'spiel') return baueSpielseite();
+  if (typ === 'wuensche') return baueErinnerung();
   if (typ === 'wort') return baueWortseite(id, () => setTimeout(weiter, 700));
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
@@ -224,6 +228,7 @@ function seiteErreicht(position) {
   const platz = runde.plaetze[position];
   // Gesehen ist eine Karte erst, wenn du weiterwischst. Kurz die App zu öffnen, verbraucht also nichts.
   runde.plaetze.slice(0, position).forEach(merkeGesehen);
+  if (platz?.typ === 'wuensche') sichere(setze({ wunschErinnertAm: Date.now() }));
   if (!platz) {
     runde.fertig = true;
     fuelleRuheseite(feed.lastElementChild, false);
@@ -274,6 +279,18 @@ function fuelleRuheseite(seite, amAnfang) {
     baue('button', { type: 'button', class: 'textknopf', klick: oeffneWunschfeld }, 'Worüber willst du mehr wissen?'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),
   ].filter(Boolean));
+}
+
+function baueErinnerung() {
+  const wuensche = neueWuensche([...nachId.values()]);
+  const weitere = wuensche.length - 3;
+  const seite = baue('section', { class: 'platz ruhe' }, baue('div', { class: 'bild' }, zeichneMotiv('lampe')), baue('div', { class: 'ruhe-text' },
+    baue('h2', {}, 'Noch neugierig?'),
+    baue('ul', { class: 'erinnerung' }, ...wuensche.slice(0, 3).map(({ titel }) => baue('li', {}, titel)), weitere > 0 && baue('li', { class: 'leise' }, weitere === 1 ? 'und 1 weiterer Wunsch' : `und ${weitere} weitere`)),
+    baue('p', {}, 'Das wolltest du wissen. Schick die Liste an Claude, dann werden Karten daraus. Oder wisch einfach weiter.'),
+    baue('button', { type: 'button', class: 'gross voll', klick: oeffneWunschfeld }, 'Ansehen und schicken')));
+  faerbe(seite, 'Wissenschaft');
+  return seite;
 }
 
 // Doch neugierig auf etwas von eben? Hier geht es zurück, ohne bis zur nächsten Runde zu warten.

@@ -16,6 +16,20 @@ function waehleStimme(sprache) {
   return stimme ? { voice: stimme, lang: stimme.lang } : {};
 }
 
+// Spricht ein einzelnes Wort, etwas langsamer als normal. null, wenn das Gerät keine Stimme hat.
+export function baueAussprache(wort) {
+  if (!sprecher || !window.SpeechSynthesisUtterance) return null;
+  let aeusserung; // Ohne Verweis räumt der Browser sie manchmal zu früh weg.
+  return baue('button', { type: 'button', class: 'nur-symbol', 'aria-label': `„${wort}“ anhören`, klick: () => {
+    const stimme = waehleStimme('de');
+    if (!stimme) return melde('Auf diesem Gerät fehlt dafür eine Stimme.');
+    sprecher.cancel();
+    aeusserung = new SpeechSynthesisUtterance(wort);
+    Object.assign(aeusserung, { lang: 'de-DE', rate: 0.85, ...stimme });
+    sprecher.speak(aeusserung);
+  } }, symbol('hoeren'));
+}
+
 // rolle: das scrollende Element mit dem Text. beimEnde() wird aufgerufen, wenn alles vorgelesen ist.
 // Gibt null zurück, wenn das Gerät nicht vorlesen kann.
 export function baueVorleser(rolle, beimEnde) {

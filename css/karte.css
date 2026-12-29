@@ -377,9 +377,11 @@
 }
 .wort-kopf[data-zeichen="„"]::before { top: calc(var(--rand-oben) - 0.52em); }
 .wort-kopf > * { position: relative; }
-.wort-kopf p { margin: 0 0 auto; font-size: 15px; font-weight: 600; }
+.wort-zeile { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin: -10px -10px auto 0; }
+.wort-zeile p { margin: 0; font-size: 15px; font-weight: 600; }
+.wort-zeile .nur-symbol { color: #fff; }
 /* Das längste Wort soll die Zeile füllen, ohne umzubrechen. */
-.wort { --schrift: calc((min(100vw, 560px) - 48px) / var(--zeichen) * 1.6); margin: 20px 0 0; color: var(--akzent); font-size: clamp(28px, min(var(--schrift), 15dvh), 96px); line-height: 1; letter-spacing: -0.02em; }
+.wort { --schrift: calc((min(100vw, 560px) - 48px) / var(--zeichen) * 1.6); margin: 20px 0 0; color: var(--akzent); font-size: clamp(22px, min(var(--schrift), 15dvh), 96px); line-height: 1; letter-spacing: -0.02em; }
 .wort-lang { font-size: clamp(30px, min(var(--schrift), 6.5dvh), 62px); line-height: 1.02; }
 .wort-text { position: relative; flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: none; padding: 24px 24px 6px; border-radius: 28px 28px 0 0; background: var(--thema); }
 .wort-text p { margin: 0; font-size: 16px; line-height: 1.45; }

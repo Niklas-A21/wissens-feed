@@ -1,9 +1,11 @@
 // Kartenwünsche: Was dich neugierig macht oder was du selbst einträgst, kann eine eigene Karte werden.
 // Die App schreibt selbst keine Karten. Sie merkt sich den Wunsch, und du gibst die Liste an Claude weiter.
 import { baue, melde, symbol } from './dom.js';
+import { einstellungen } from './einstellungen.js';
+import { WUNSCHERINNERUNG } from './konfiguration.js';
 import { baueSammlung } from './sammlung.js';
 
-const sammlung = baueSammlung('wuensche'); // Felder: titel, seit, link. Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
+const sammlung = baueSammlung('wuensche'); // Felder: titel, seit, link, geschicktAm. Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
 
 export const ladeWuensche = sammlung.lade;
 export const istGewuenscht = (id) => Boolean(sammlung.hole(id));
@@ -13,6 +15,21 @@ export const vergissWunsch = sammlung.entferne;
 export function offeneWuensche(karten) {
   const erfuellt = new Set(karten.map(({ wish }) => wish));
   return sammlung.alle().filter(({ id }) => !erfuellt.has(id)).sort((a, b) => a.seit - b.seit);
+}
+
+// Wünsche, die Claude noch nicht kennt.
+export const neueWuensche = (karten) => offeneWuensche(karten).filter(({ geschicktAm }) => !geschicktAm);
+
+export async function merkeGeschickt(wuensche) {
+  for (const { id } of wuensche) await sammlung.aendere(id, { geschicktAm: Date.now() });
+}
+
+// Hat sich genug angesammelt, um freundlich daran zu erinnern?
+export function erinnerungFaellig(karten, jetzt = Date.now()) {
+  const vorTagen = (tage) => jetzt - tage * 24 * 60 * 60 * 1000;
+  if (einstellungen.wunschErinnertAm > vorTagen(WUNSCHERINNERUNG.pauseTage)) return false;
+  const neue = neueWuensche(karten);
+  return neue.length >= WUNSCHERINNERUNG.abAnzahl || neue[0]?.seit < vorTagen(WUNSCHERINNERUNG.nachTagen);
 }
 
 // Ein eigener Wunsch: ein Thema, ein Wort, eine Person oder nur ein Link.
@@ -44,4 +61,4 @@ export function baueWunschknopf({ id, title }) {
   return knopf;
 }
 
-export const wunschText = (karten) => offeneWuensche(karten).map(({ id, titel, link }) => `- ${titel}${link && link !== titel ? ` ${link}` : ''} ("wish":"${id}")`).join('\n');
+export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link }) => `- ${titel}${link && link !== titel ? ` ${link}` : ''} ("wish":"${id}")`).join('\n');

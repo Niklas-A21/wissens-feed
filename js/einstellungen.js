@@ -12,6 +12,7 @@ export const einstellungen = {
   rundenNr: 0,
   letzteErste: [], // ids der Karten, mit denen die letzten Runden begonnen haben
   backupAm: null,
+  wunschErinnertAm: null, // wann der Feed zuletzt an offene Wünsche erinnert hat
   entwurf: null, // angefangener eigener Eintrag: { id, werte }, siehe eigenes.js
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist
 };

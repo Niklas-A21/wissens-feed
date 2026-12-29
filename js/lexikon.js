@@ -4,7 +4,8 @@ import { oeffneKartenblatt } from './kartenliste.js';
 import { datenZu, istGelesen } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
-import { alleWoerter, istBehalten, setzeStand } from './woerter.js';
+import { baueAussprache } from './vorlesen.js';
+import { alleWoerter, istBehalten, istFachwort, setzeStand } from './woerter.js';
 
 const ARTEN = { begriff: 'Fachbegriffe', wort: 'Wörter', redewendung: 'Redewendungen' };
 
@@ -41,7 +42,7 @@ export function baueLexikon() {
     zeige(karten) {
       const begriffe = karten.filter((karte) => istGelesen(datenZu(karte.id)))
         .flatMap((karte) => texteVon(karte).terms.filter(({ text }) => text).map((begriff) => ({ ...begriff, art: 'begriff', karte })));
-      const woerter = alleWoerter().filter(({ id }) => istBehalten(id)).map((eintrag) => ({ term: eintrag.word, text: eintrag.meaning, art: eintrag.kind, eintrag }));
+      const woerter = alleWoerter().filter(({ id }) => istBehalten(id)).map((eintrag) => ({ term: eintrag.word, text: eintrag.meaning, art: istFachwort(eintrag) ? 'begriff' : eintrag.kind, eintrag }));
       eintraege = [...begriffe, ...woerter]
         .sort((a, b) => a.term.localeCompare(b.term, 'de'));
       zeichne();
@@ -55,11 +56,11 @@ function buchstabe({ term }) {
   return /\p{L}/u.test(zeichen) ? zeichen : '#';
 }
 
-function baueWort({ id, word, meaning, example, origin }) {
+function baueWort({ id, topic, word, meaning, example, origin }) {
   const element = baue('article', { class: 'lexikon-eintrag' },
-    baue('h3', {}, word), baue('p', {}, meaning), baue('p', { class: 'lexikon-beispiel' }, `„${example}“`), baue('p', { class: 'leise' }, origin),
+    baue('div', { class: 'lexikon-kopf' }, baue('h3', {}, word), baueAussprache(word)), baue('p', {}, meaning), baue('p', { class: 'lexikon-beispiel' }, `„${example}“`), baue('p', { class: 'leise' }, origin),
     baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${word}“ entfernen`, klick: () => setzeStand(id, 'bekannt').catch(console.error) }, 'Entfernen'));
-  faerbe(element, 'Sprache');
+  faerbe(element, topic || 'Sprache');
   return element;
 }
 

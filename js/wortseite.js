@@ -2,6 +2,7 @@
 import { baue, melde, symbol } from './dom.js';
 import { THEMEN } from './konfiguration.js';
 import { faerbe } from './themen.js';
+import { baueAussprache } from './vorlesen.js';
 import { holeWort, setzeStand, standVon } from './woerter.js';
 
 const FARBEN = Object.keys(THEMEN);
@@ -12,10 +13,10 @@ const breiteVon = (teil) => teil.length + (teil.match(/[mw]/gi)?.length ?? 0) * 
 
 // danach() wird aufgerufen, sobald du dich entschieden hast.
 export function baueWortseite(id, danach) {
-  const { kind, word, meaning, example, origin, source } = holeWort(id);
+  const { kind, topic, word, meaning, example, origin, source } = holeWort(id);
   const istWort = kind === 'wort';
-  const plakat = baue('h2', { class: istWort ? 'wort' : 'wort wort-lang' }, word);
-  plakat.style.setProperty('--zeichen', Math.max(...word.split(/\s+/).map(breiteVon)));
+  const plakat = baue('h2', { class: /[\s-]/.test(word) ? 'wort wort-lang' : 'wort' }, word);
+  plakat.style.setProperty('--zeichen', Math.max(...word.split(/\s+|(?<=-)/).map(breiteVon)));
 
   const knopf = (stand, zeichen, text) => baue('button', { type: 'button', class: `klein wahl-${stand}`, klick: () => waehle(stand) }, symbol(zeichen), text);
   const knoepfe = { bekannt: knopf('bekannt', 'haken', 'Kannte ich'), behalten: knopf('behalten', 'herz', 'Behalten') };
@@ -35,7 +36,7 @@ export function baueWortseite(id, danach) {
 
   zeige();
   const seite = baue('article', { class: 'platz wortseite', 'aria-label': `${istWort ? 'Wort' : 'Redewendung'}: ${word}` },
-    baue('header', { class: 'wort-kopf', 'data-zeichen': istWort ? word[0] : '„' }, baue('p', {}, istWort ? 'Ein Wort für dich' : 'Eine Redewendung für dich'), plakat),
+    baue('header', { class: 'wort-kopf', 'data-zeichen': istWort ? word[0] : '„' }, baue('div', { class: 'wort-zeile' }, baue('p', {}, topic ? `Fachwort · ${topic}` : istWort ? 'Ein schönes Wort' : 'Eine Redewendung'), baueAussprache(word)), plakat),
     baue('div', { class: 'wort-text' },
       baue('p', { class: 'wort-bedeutung' }, meaning),
       baue('p', { class: 'wort-beispiel' }, `„${example}“`),
@@ -43,6 +44,6 @@ export function baueWortseite(id, danach) {
       baue('p', {}, origin),
       baue('a', { class: 'fakt-quelle', href: source.url, target: '_blank', rel: 'noopener noreferrer' }, `Quelle: ${source.title}`)),
     baue('footer', { class: 'fuss' }, knoepfe.bekannt, knoepfe.behalten));
-  faerbe(seite, farbeVon(id));
+  faerbe(seite, topic || farbeVon(id));
   return seite;
 }

@@ -38,6 +38,10 @@ export const UEBERRASCHUNG_JEDE = 3;
 // Beim Öffnen beginnt immer eine frische Runde. Lag die App nur im Hintergrund, erst nach so vielen Minuten.
 export const FRISCH_NACH_MINUTEN = 10;
 
+// Wann der Feed an Wünsche erinnert, die noch nicht bei Claude waren: ab so vielen oder nach so vielen Tagen.
+// Danach ist erst einmal wieder Ruhe.
+export const WUNSCHERINNERUNG = { abAnzahl: 4, nachTagen: 5, pauseTage: 3 };
+
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
 

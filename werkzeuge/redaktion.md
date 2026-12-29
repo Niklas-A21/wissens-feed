@@ -6,7 +6,7 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 
 ## Menge pro Woche
 
-- 5 Artikel, 10 Fakten, 10 Zeitpunkte für die Spiele, 4 Wörter und 3 Redewendungen in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
+- 5 Artikel, 10 Fakten, 10 Zeitpunkte für die Spiele, 8 Wörter (davon mindestens 6 Fachwörter) und 1 Redewendung in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
 - Findet sich weniger Gutes, dann weniger. Nie mit Mittelmaß auffüllen.
 
 ## Artikel auswählen
@@ -67,7 +67,9 @@ Für die Spiele „Welches Jahr?“ und „Der Reihe nach“: berühmte Menschen
 Für einen größeren Wortschatz und zum Nachsprechen. Vorlage: `inhalte/2026-12-woerter.json`, die Einträge stehen in `words`.
 
 - `kind` ist `wort` oder `redewendung`, die `id` beginnt mit `wort-` oder `rede-`.
-- Wörter, die man wirklich sagen kann, ohne geschwollen zu wirken: treffende Fachwörter und schöne, halb vergessene Wörter gemischt. Bei Redewendungen nur solche mit einer guten Geschichte.
+- **Der Schwerpunkt liegt auf Fachwörtern:** Begriffe aus Psychologie, Philosophie, Gesellschaft, Wissenschaft und so weiter, mit denen man in Gesprächen etwas auf den Punkt bringt. Sie bekommen ein `topic` (eins der acht Themen). Vorlage: `inhalte/2026-12-fachwoerter.json`. Nicht nehmen: was ohnehin jeder kennt, und was außerhalb des Fachs niemand braucht.
+- Dazu ab und zu ein schönes, halb vergessenes Wort (ohne `topic`) und Redewendungen nur mit einer guten Geschichte.
+- Keine Wörter, die schon als Begriff (`terms`) in einer Karte vorkommen.
 - `meaning`: die Bedeutung ohne das Wort selbst, höchstens 90 Zeichen. `example`: ein Satz, den man heute so sagen würde, gern mit Humor, höchstens 110 Zeichen. `origin`: woher es kommt, höchstens 220 Zeichen.
 - Herkunft in Wiktionary oder Wikipedia nachlesen. Steht dort „unbelegt“ oder gibt es mehrere Erklärungen, das Wort weglassen oder die Unsicherheit offen sagen.
 

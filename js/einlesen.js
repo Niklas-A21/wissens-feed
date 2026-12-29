@@ -2,6 +2,8 @@
 import { BACKUP_FORMAT, spieleBackupEin } from './backup.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde } from './dom.js';
+import { merkeAlsEigenen } from './eigenes.js';
+import { quelleAus } from './eintrag.js';
 import { uebernimmDatei } from './karten.js';
 
 export async function kopiere(text) {
@@ -14,20 +16,24 @@ export async function kopiere(text) {
     feld.value = text;
     oeffneBlatt({ titel: 'Text für Claude', text: 'Halte den Text gedrückt, um ihn zu kopieren.', inhalt: [feld] });
   }
+  return true;
 }
 
 // Auf dem iPhone öffnet sich das Teilen-Menü, dort lässt sich gleich die Claude-App wählen.
+// Gibt false zurück, wenn du das Teilen abbrichst, sonst true.
 export async function schickeAnClaude(text) {
   if (!matchMedia('(pointer: coarse)').matches || !navigator.share) return kopiere(text);
   try {
     await navigator.share({ text });
+    return true;
   } catch (fehler) {
-    if (fehler.name !== 'AbortError') await kopiere(text);
+    return fehler.name === 'AbortError' ? false : kopiere(text);
   }
 }
 
-// fuer: id eines eigenen Eintrags, für den die Antwort gedacht ist. danach() folgt auf jeden Versuch.
-export function oeffneImport({ fuer = null, danach = () => {} } = {}) {
+// fuer: id eines eigenen Eintrags, für den die Antwort gedacht ist. antwort: Es geht um eine Antwort von Claude,
+// nicht um ein Backup. danach() folgt auf jeden Versuch.
+export function oeffneImport({ fuer = null, antwort = Boolean(fuer), danach = () => {} } = {}) {
   const feld = baue('textarea', { class: 'notizfeld', rows: '6', 'aria-label': 'Karten als Text', placeholder: 'Text aus dem Chat mit Claude hier einfügen …', autocapitalize: 'off', spellcheck: 'false' });
   const ergebnis = baue('ul', { class: 'probleme', role: 'status' });
   const zeige = (zeilen) => ergebnis.replaceChildren(...zeilen.map((text) => baue('li', {}, text)));
@@ -42,14 +48,36 @@ export function oeffneImport({ fuer = null, danach = () => {} } = {}) {
       zeige([fehler.message]);
     }
   };
+  // Ein Tipp statt Gedrückthalten. Das iPhone fragt kurz nach, ob die App die Zwischenablage lesen darf.
+  const ausZwischenablage = async () => {
+    const text = await navigator.clipboard.readText().catch(() => '');
+    if (text.trim()) return lies(text);
+    zeige(['Da war nichts zum Einfügen. Kopiere die Antwort noch einmal oder füge sie unten von Hand ein.']);
+  };
   const datei = baue('input', { type: 'file', accept: '.json,application/json', class: 'nur-vorlesen', id: 'importdatei' });
   datei.addEventListener('change', async () => datei.files[0] && lies(await datei.files[0].text()));
   const schliesse = oeffneBlatt({
-    titel: fuer ? 'Antwort einfügen' : 'Einlesen',
-    text: fuer ? 'Kopiere im Chat den ganzen Block und füge ihn hier ein.' : 'Karten von Claude oder ein Backup. Vorhandene Notizen bleiben erhalten.',
-    inhalt: [...(fuer ? [] : [datei, baue('label', { class: 'gross', for: 'importdatei' }, 'Datei auswählen')]), feld,
-      baue('button', { type: 'button', class: 'gross voll', klick: () => lies(feld.value) }, 'Text einlesen'), ergebnis],
+    titel: antwort ? 'Antwort einfügen' : 'Einlesen',
+    text: antwort ? 'Kopiere im Chat den ganzen Block und tippe dann hier auf „Einfügen“.' : 'Karten von Claude oder ein Backup. Vorhandene Notizen bleiben erhalten.',
+    inhalt: [
+      navigator.clipboard?.readText && baue('button', { type: 'button', class: 'gross voll', klick: ausZwischenablage }, 'Einfügen'),
+      ergebnis,
+      ...(antwort ? [] : [datei, baue('label', { class: 'gross', for: 'importdatei' }, 'Datei auswählen')]),
+      feld, baue('button', { type: 'button', class: 'gross', klick: () => lies(feld.value) }, 'Text einlesen'),
+    ].filter(Boolean),
   });
+}
+
+// Karten aus fotografierten Notizen erkennt man am Feld „notes“ mit der Abschrift. Gibt id → Abschrift zurück.
+function bereitePapierVor(daten) {
+  const papier = new Map();
+  if (!Array.isArray(daten?.cards)) return papier;
+  for (const karte of daten.cards) {
+    if (typeof karte?.notes !== 'string' || !/^eigen-\d+$/.test(karte.id)) continue;
+    papier.set(karte.id, karte.notes);
+    Object.assign(karte, { kind: 'wissen', source: quelleAus(karte.link, karte.title) });
+  }
+  return papier;
 }
 
 // Erkennt selbst, ob es Karten oder ein Backup sind.
@@ -70,7 +98,9 @@ async function importiere(text, fuer) {
     setTimeout(() => location.reload(), 1200);
     return { meldung: 'Backup eingelesen', fehler: [] };
   }
+  const papier = fuer ? new Map() : bereitePapierVor(daten);
   const { karten, fakten, zeitpunkte, woerter, fehler } = await uebernimmDatei(daten);
+  for (const karte of karten) if (papier.has(karte.id)) await merkeAlsEigenen(karte, papier.get(karte.id));
   for (const { id } of karten) document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
   const teile = [
     karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
@@ -78,5 +108,6 @@ async function importiere(text, fuer) {
     woerter.length > 0 && (woerter.length === 1 ? '1 Wort' : `${woerter.length} Wörter`),
     zeitpunkte.length > 0 && `${zeitpunkte.length} für die Spiele`,
   ].filter(Boolean);
+  if (papier.size > 0 && karten.length === 1 && papier.has(karten[0].id)) return { meldung: 'Deine Notizen stehen jetzt in deinem Wissen.', fehler };
   return { meldung: fuer && karten.length === 1 ? 'Dein Eintrag ist ausgebaut.' : teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };
 }

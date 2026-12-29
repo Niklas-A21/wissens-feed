@@ -87,9 +87,10 @@ for (const punkt of zeitpunkte) {
   if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
 }
 
-for (const { id, kind, word, meaning, example, origin } of ausdruecke) {
+for (const { id, kind, topic, word, meaning, example, origin } of ausdruecke) {
+  if (topic && (kind !== 'wort' || !Object.hasOwn(THEMEN, topic))) melde(id, `das Thema „${topic}“ passt nicht`);
   if (!id.startsWith(kind === 'wort' ? 'wort-' : 'rede-')) melde(id, 'die id muss mit wort- oder rede- beginnen');
-  if (kind === 'wort' && /\s/.test(word)) melde(id, 'ein Wort darf kein Leerzeichen haben');
+  if (kind === 'wort' && !topic && /\s/.test(word)) melde(id, 'ein Wort darf kein Leerzeichen haben');
   if (word.length > 45 || meaning.length > 90 || example.length > 110 || origin.length > 220) melde(id, 'ist zu lang für die Seite');
   if (meaning.toLowerCase().includes(word.toLowerCase())) melde(id, 'die Bedeutung verrät das Wort im Quiz');
 }

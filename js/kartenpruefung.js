@@ -75,7 +75,8 @@ function pruefeWort(roh) {
   };
   if (!istWebadresse(roh.source?.url)) probleme.push('„source.url“ ist keine gültige Webadresse');
   const eintrag = {
-    id: text(roh.id, 'id'), kind: roh.kind === 'redewendung' ? 'redewendung' : 'wort', word: text(roh.word, 'word'), meaning: text(roh.meaning, 'meaning'),
+    id: text(roh.id, 'id'), kind: roh.kind === 'redewendung' ? 'redewendung' : 'wort', topic: typeof roh.topic === 'string' ? roh.topic : '', // Nur Fachwörter haben ein Thema.
+    word: text(roh.word, 'word'), meaning: text(roh.meaning, 'meaning'),
     example: text(roh.example, 'example'), origin: text(roh.origin, 'origin'), source: { title: text(roh.source?.title, 'source.title'), url: roh.source?.url },
   };
   return { eintrag, probleme };

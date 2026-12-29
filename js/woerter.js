@@ -30,9 +30,15 @@ export async function setzeStand(id, stand) {
 
 export const merkeGezeigt = (id) => daten.aendere(id, { zuletztGezeigt: Date.now(), anzahlGezeigt: (daten.hole(id)?.anzahlGezeigt ?? 0) + 1 });
 
-// Für eine Runde: [id eines Wortes, id einer Redewendung]. Was noch nie da war, kommt zuerst.
-export function waehleWoerter() {
+export const istFachwort = ({ topic }) => Boolean(topic);
+
+// Zwei für eine Runde: immer ein Fachwort, dazu ein schönes Wort oder in jeder dritten Runde eine Redewendung.
+// Was noch nie da war, kommt zuerst.
+export function waehleWoerter(rundenNr) {
   const offen = mische(alleWoerter().filter(({ id }) => !standVon(id) && (daten.hole(id)?.anzahlGezeigt ?? 0) < HOECHSTENS_GEZEIGT))
     .sort((a, b) => (daten.hole(a.id)?.zuletztGezeigt ?? 0) - (daten.hole(b.id)?.zuletztGezeigt ?? 0));
-  return ['wort', 'redewendung'].map((art) => offen.find(({ kind }) => kind === art)?.id);
+  const redewendung = ({ kind }) => kind === 'redewendung';
+  const fachwort = offen.find(istFachwort);
+  const zweites = offen.find((wort) => (rundenNr % 3 === 0 ? redewendung(wort) : !redewendung(wort) && !istFachwort(wort))) ?? offen.find((wort) => wort !== fachwort);
+  return [fachwort, zweites].filter(Boolean).map(({ id }) => id);
 }

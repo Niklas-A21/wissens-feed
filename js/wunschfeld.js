@@ -7,7 +7,7 @@ import { alleKarten } from './karten.js';
 import { oeffneKartenblatt } from './kartenliste.js';
 import { ANLEITUNG } from './profil.js';
 import { texteVon } from './sprache.js';
-import { erfuellteWuensche, merkeWunsch, offeneWuensche, vergissWunsch, wunschText } from './wuensche.js';
+import { erfuellteWuensche, merkeGeschickt, merkeWunsch, neueWuensche, offeneWuensche, vergissWunsch, wunschText } from './wuensche.js';
 
 export async function oeffneWunschfeld() {
   const karten = await alleKarten();
@@ -31,16 +31,24 @@ export async function oeffneWunschfeld() {
     }
   });
 
+  // Was schon bei Claude war, wird nicht noch einmal mitgeschickt.
+  async function schicke(wuensche) {
+    if (!await schickeAnClaude(auftrag(wunschText(karten, wuensche)))) return;
+    await merkeGeschickt(wuensche);
+    zeichne();
+  }
+
   function zeichne() {
     const offene = offeneWuensche(karten);
+    const neue = neueWuensche(karten);
     const fertige = erfuellteWuensche(karten);
     listen.replaceChildren(...[
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
-      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel }) => baue('li', {}, baue('span', {}, titel),
+      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, geschicktAm }) => baue('li', {}, baue('span', {}, titel, geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
         baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ entfernen`, klick: () => vergissWunsch(id).then(zeichne) }, 'Entfernen')))),
-      offene.length > 0 && baue('p', { class: 'leise' }, 'Schick die Liste an Claude. Die Antwort fügst du hier ein, dann stehen die neuen Karten ganz vorn in deinem Feed.'),
-      offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => schickeAnClaude(auftrag(karten)) }, 'An Claude schicken'),
-      offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport(); } }, 'Antwort einfügen'),
+      offene.length > 0 && baue('p', { class: 'leise' }, 'Schick die Liste in irgendeinen Chat mit Claude und füge die Antwort hier ein. Die neuen Karten stehen dann ganz vorn in deinem Feed.'),
+      offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => schicke(neue.length > 0 ? neue : offene) }, neue.length > 0 ? 'An Claude schicken' : 'Nochmal schicken'),
+      offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport({ antwort: true }); } }, 'Antwort einfügen'),
       fertige.length > 0 && baue('h3', {}, 'Deine Karte ist da'),
       fertige.length > 0 && baue('ul', { class: 'wunschliste' }, ...fertige.map(({ karte }) => baue('li', {}, baue('span', {}, texteVon(karte).titel),
         baue('button', { type: 'button', class: 'textknopf', klick: () => { schliesse(); oeffneKartenblatt(karte); } }, 'Ansehen')))),
@@ -55,8 +63,8 @@ export async function oeffneWunschfeld() {
   zeichne();
 }
 
-const auftrag = (karten) => `Diese Dinge möchte ich gern wissen:
-${wunschText(karten)}
+const auftrag = (liste) => `Diese Dinge möchte ich gern wissen:
+${liste}
 
 Such mir zu jedem Punkt einen guten Artikel oder eine andere verlässliche Quelle und schreib daraus eine Karte. Trag bei jeder Karte das angegebene Feld "wish" ein.
 Steht dort ein Link zu einem Video: Nimm Titel, Beschreibung und Transkript, wenn du sie öffnen kannst, und gib das Video als "source" an, bei YouTube mit "platform":"YouTube". Kommst du nicht an den Inhalt, nimm einen freien Artikel zum selben Thema und schreib das in die Einordnung. Tu nie so, als hättest du das Video gesehen.

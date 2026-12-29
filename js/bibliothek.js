@@ -4,6 +4,7 @@ import { oeffneEintrag } from './eigenes.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { datenZu, istEigen, istGelesen, lesungenVon } from './nutzerdaten.js';
+import { neueWuensche } from './wuensche.js';
 import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeile } from './zeile.js';
 
@@ -32,6 +33,7 @@ export function baueBibliothek() {
   const kopf = baue('div', { class: 'sortierung' }, anzahl, auswahl);
   const filter = baue('div', { class: 'filter', role: 'group', 'aria-label': 'Nach Thema filtern' });
   const liste = baue('div', { class: 'liste' });
+  const wunschkachel = baueNeu('lupe', 'Will ich wissen', '', oeffneWunschfeld);
   suche.addEventListener('input', zeichne);
   auswahl.addEventListener('change', () => {
     setze({ sortierung: auswahl.value });
@@ -39,6 +41,8 @@ export function baueBibliothek() {
   });
 
   function zeichne() {
+    const wartend = neueWuensche(karten).length;
+    wunschkachel.querySelector('small').textContent = wartend === 0 ? 'Thema, Wort, Person oder Videolink' : wartend === 1 ? '1 Wunsch noch nicht verschickt' : `${wartend} Wünsche noch nicht verschickt`;
     const gelesene = karten.filter((karte) => istGelesen(datenZu(karte.id)));
     const themen = [...new Set(gelesene.map((karte) => karte.topic))].sort((a, b) => a.localeCompare(b, 'de'));
     const mitEigenen = gelesene.some((karte) => istEigen(datenZu(karte.id)));
@@ -69,7 +73,7 @@ export function baueBibliothek() {
 
   return {
     element: baue('div', {}, baue('div', { class: 'neues' },
-      baueNeu('lupe', 'Will ich wissen', 'Thema, Wort, Person oder Videolink', oeffneWunschfeld),
+      wunschkachel,
       baueNeu('notiz', 'Eigener Eintrag', 'Deine Notizen zu Video oder Buch', () => oeffneEintrag(null, oeffneKartenblatt))), suche, filter, kopf, liste),
     zeige(neueKarten, neuesThema) {
       karten = neueKarten;

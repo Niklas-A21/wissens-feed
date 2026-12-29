@@ -121,3 +121,10 @@
 .wuensche h3 { margin-top: 10px; font-size: 21px; }
 .wuensche .leise { margin: 0; font-size: 15px; }
 .wunschliste span { min-width: 0; padding: 10px 0; overflow-wrap: anywhere; }
+.wunschliste small { display: block; color: var(--leise); font-size: 14px; }
+.erinnerung { display: grid; grid-template-columns: minmax(0, 1fr); gap: 6px; margin: 0; padding: 0; list-style: none; font-family: var(--schrift-titel); font-size: 20px; line-height: 1.3; }
+.erinnerung li { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ruhe-text:has(.erinnerung) { min-width: 0; grid-template-columns: minmax(0, 1fr); }
+.erinnerung .leise { font: 15px var(--schrift-text); }
+.lexikon-kopf { display: flex; align-items: center; justify-content: space-between; margin: -8px -10px -8px 0; }
+.lexikon-kopf .nur-symbol { color: var(--thema-text); }

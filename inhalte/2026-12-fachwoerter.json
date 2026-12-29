@@ -1,0 +1,695 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "words": [
+    {
+      "id": "wort-ambiguitaetstoleranz",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Ambiguitätstoleranz",
+      "meaning": "die Fähigkeit, Widersprüche und Unklarheit auszuhalten",
+      "example": "Für eine Gruppenreise ohne Plan braucht man viel Ambiguitätstoleranz.",
+      "origin": "Aus dem Lateinischen: „ambiguitas“ heißt Mehrdeutigkeit, „tolerare“ ertragen.",
+      "source": {
+        "title": "Wikipedia: Ambiguitätstoleranz",
+        "url": "https://de.wikipedia.org/wiki/Ambiguit%C3%A4tstoleranz"
+      }
+    },
+    {
+      "id": "wort-paradigma",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Paradigma",
+      "meaning": "eine grundsätzliche Denkweise, die lange niemand infrage stellt",
+      "example": "Homeoffice hat das Paradigma vom festen Arbeitsplatz erschüttert.",
+      "origin": "Griechisch für Beispiel, Vorbild und Muster. Ändert sich so ein Denkmuster grundlegend, spricht man von einem Paradigmenwechsel.",
+      "source": {
+        "title": "Wikipedia: Paradigma",
+        "url": "https://de.wikipedia.org/wiki/Paradigma"
+      }
+    },
+    {
+      "id": "wort-opportunitaetskosten",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Opportunitätskosten",
+      "meaning": "der Nutzen, der entgeht, weil man sich für etwas anderes entscheidet",
+      "example": "Die Opportunitätskosten der Serie: ein Abend mit Freunden.",
+      "origin": "Aus der Wirtschaft. Es sind keine echten Kosten auf einer Rechnung, sondern der Wert der besten Möglichkeit, die man nicht gewählt hat.",
+      "source": {
+        "title": "Wikipedia: Opportunitätskosten",
+        "url": "https://de.wikipedia.org/wiki/Opportunit%C3%A4tskosten"
+      }
+    },
+    {
+      "id": "wort-korrelation",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Korrelation",
+      "meaning": "zwei Dinge treten gemeinsam auf, aber nicht unbedingt wegen einander",
+      "example": "Störche und Geburten, das ist eine Korrelation und kein Beweis.",
+      "origin": "Vom lateinischen „correlatio“, Wechselbeziehung. Ob das eine das andere verursacht, sagt sie nicht. Das wäre Kausalität.",
+      "source": {
+        "title": "Wikipedia: Korrelation",
+        "url": "https://de.wikipedia.org/wiki/Korrelation"
+      }
+    },
+    {
+      "id": "wort-oxymoron",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Oxymoron",
+      "meaning": "ein Ausdruck, der sich selbst widerspricht",
+      "example": "Ein schnelles Meeting? Das ist doch ein Oxymoron.",
+      "origin": "Das Wort ist selbst eines: Im Griechischen heißt „oxys“ scharfsinnig und „moros“ dumm.",
+      "source": {
+        "title": "Wikipedia: Oxymoron",
+        "url": "https://de.wikipedia.org/wiki/Oxymoron"
+      }
+    },
+    {
+      "id": "wort-zaesur",
+      "kind": "wort",
+      "topic": "Geschichte",
+      "word": "Zäsur",
+      "meaning": "ein tiefer Einschnitt, nach dem es deutlich anders weitergeht",
+      "example": "Der Umzug nach Lissabon war die große Zäsur in ihrem Leben.",
+      "origin": "Vom lateinischen „caesura“, wörtlich das Hauen und Fällen.",
+      "source": {
+        "title": "Wiktionary: Zäsur",
+        "url": "https://de.wiktionary.org/wiki/Z%C3%A4sur"
+      }
+    },
+    {
+      "id": "wort-kognitive-dissonanz",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "kognitive Dissonanz",
+      "meaning": "das unangenehme Gefühl, wenn Gedanken oder Wünsche nicht zusammenpassen",
+      "example": "Er liebt Tiere und Schnitzel und lebt gut mit seiner kognitiven Dissonanz.",
+      "origin": "Geprägt hat den Begriff der Psychologe Leon Festinger. Kognitionen sind Gedanken, Meinungen und Wahrnehmungen, eine Dissonanz ist der Konflikt zwischen ihnen.",
+      "source": {
+        "title": "Wikipedia: Kognitive Dissonanz",
+        "url": "https://de.wikipedia.org/wiki/Kognitive_Dissonanz"
+      }
+    },
+    {
+      "id": "wort-utilitarismus",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Utilitarismus",
+      "meaning": "die Lehre, dass richtig ist, was allen zusammen am meisten nützt",
+      "example": "Pizza für alle statt Sushi für zwei ist gelebter Utilitarismus.",
+      "origin": "Vom lateinischen „utilitas“, der Nutzen. Gemeint ist nicht der eigene Vorteil, sondern das Wohlergehen aller Betroffenen zusammengerechnet.",
+      "source": {
+        "title": "Wikipedia: Utilitarismus",
+        "url": "https://de.wikipedia.org/wiki/Utilitarismus"
+      }
+    },
+    {
+      "id": "wort-meritokratie",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Meritokratie",
+      "meaning": "eine Ordnung, in der Leistung über den Aufstieg entscheidet",
+      "example": "Wenn nur Erben nach oben kommen, ist das keine Meritokratie.",
+      "origin": "Aus dem lateinischen „meritum“, Verdienst, und dem griechischen Wort für herrschen. 1958 prägte es der Brite Michael Young, und zwar in einer Satire.",
+      "source": {
+        "title": "Wiktionary: Meritokratie",
+        "url": "https://de.wiktionary.org/wiki/Meritokratie"
+      }
+    },
+    {
+      "id": "wort-emergenz",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Emergenz",
+      "meaning": "aus dem Zusammenspiel vieler Teile entsteht etwas ganz Neues",
+      "example": "Kein Vogel plant den Schwarm, seine Form ist Emergenz.",
+      "origin": "Vom lateinischen „emergere“, auftauchen und emporsteigen. Manche Philosophen halten auch das Bewusstsein für so ein Phänomen.",
+      "source": {
+        "title": "Wikipedia: Emergenz",
+        "url": "https://de.wikipedia.org/wiki/Emergenz"
+      }
+    },
+    {
+      "id": "wort-pleonasmus",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Pleonasmus",
+      "meaning": "ein Ausdruck, der dasselbe doppelt sagt, wie „weißer Schimmel“",
+      "example": "Eine „kleine Kleinigkeit“ ist ein schöner Pleonasmus.",
+      "origin": "Griechisch für Überfluss.",
+      "source": {
+        "title": "Wiktionary: Pleonasmus",
+        "url": "https://de.wiktionary.org/wiki/Pleonasmus"
+      }
+    },
+    {
+      "id": "wort-deus-ex-machina",
+      "kind": "wort",
+      "topic": "Geschichte",
+      "word": "Deus ex Machina",
+      "meaning": "eine Lösung, die plötzlich und ohne Vorbereitung vom Himmel fällt",
+      "example": "Dann rief seine Tante mit dem Geld an, ein echter Deus ex Machina.",
+      "origin": "Lateinisch für Gott aus der Maschine. Im antiken Theater erschien eine Gottheit mithilfe einer Bühnenmaschine und löste den Konflikt.",
+      "source": {
+        "title": "Wikipedia: Deus ex Machina",
+        "url": "https://de.wikipedia.org/wiki/Deus_ex_Machina"
+      }
+    },
+    {
+      "id": "wort-halo-effekt",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Halo-Effekt",
+      "meaning": "von einer auffälligen Eigenschaft auf alle anderen schließen",
+      "example": "Nur weil er gut aussieht, ist er noch nicht klug. Das ist der Halo-Effekt.",
+      "origin": "„Halo“ ist das englische Wort für Heiligenschein: Eine gute Eigenschaft überstrahlt den Rest. Ins Negative gedreht heißt es auch Teufelshörner-Effekt.",
+      "source": {
+        "title": "Wikipedia: Halo-Effekt",
+        "url": "https://de.wikipedia.org/wiki/Halo-Effekt"
+      }
+    },
+    {
+      "id": "wort-hedonismus",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Hedonismus",
+      "meaning": "das Leben nach Genuss und Freude ausrichten",
+      "example": "Frühstück im Bett bis elf, ein Hoch auf den Hedonismus.",
+      "origin": "Vom griechischen „hedoné“, Lust und Freude. In der Philosophie ist es die Lehre, dass Genuss der höchste Wert im Leben ist.",
+      "source": {
+        "title": "Wiktionary: Hedonismus",
+        "url": "https://de.wiktionary.org/wiki/Hedonismus"
+      }
+    },
+    {
+      "id": "wort-narrativ",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Narrativ",
+      "meaning": "eine Erzählung, die prägt, wie eine Gruppe die Welt sieht",
+      "example": "Vom Tellerwäscher zum Millionär ist ein sehr zähes Narrativ.",
+      "origin": "Aus dem Englischen. Seit den 1990er-Jahren meint es Erzählungen, die Sinn stiften und Werte und Gefühle transportieren.",
+      "source": {
+        "title": "Wikipedia: Narrativ (Sozialwissenschaften)",
+        "url": "https://de.wikipedia.org/wiki/Narrativ_(Sozialwissenschaften)"
+      }
+    },
+    {
+      "id": "wort-heuristik",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Heuristik",
+      "meaning": "eine Faustregel, die schnell zu einer brauchbaren Lösung führt",
+      "example": "Volles Restaurant, gutes Essen: keine schlechte Heuristik.",
+      "origin": "Vom griechischen Wort für finden und entdecken. Man kommt mit wenig Wissen zu einem Ergebnis, das meistens gut genug ist.",
+      "source": {
+        "title": "Wikipedia: Heuristik",
+        "url": "https://de.wikipedia.org/wiki/Heuristik"
+      }
+    },
+    {
+      "id": "wort-neologismus",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Neologismus",
+      "meaning": "ein neu gebildetes Wort",
+      "example": "„Handynacken“ ist ein Neologismus, den jeder sofort versteht.",
+      "origin": "Aus dem Griechischen: „neos“, neu, und „logos“, Wort.",
+      "source": {
+        "title": "Wiktionary: Neologismus",
+        "url": "https://de.wiktionary.org/wiki/Neologismus"
+      }
+    },
+    {
+      "id": "wort-bestaetigungsfehler",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Bestätigungsfehler",
+      "meaning": "nur das wahrnehmen, was zur eigenen Meinung passt",
+      "example": "Du suchst nur Artikel, die dir recht geben. Klassischer Bestätigungsfehler.",
+      "origin": "Übersetzt aus dem Englischen, dort „confirmation bias“. Die erste Theorie dazu stammt vom Psychologen Peter Wason aus den 1960er-Jahren.",
+      "source": {
+        "title": "Wikipedia: Bestätigungsfehler",
+        "url": "https://de.wikipedia.org/wiki/Best%C3%A4tigungsfehler"
+      }
+    },
+    {
+      "id": "wort-solipsismus",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Solipsismus",
+      "meaning": "der Gedanke, dass nur das eigene Ich sicher existiert",
+      "example": "Er redet, als gäbe es nur ihn, das grenzt an Solipsismus.",
+      "origin": "Aus zwei lateinischen Wörtern: „solus“, allein, und „ipse“, selbst.",
+      "source": {
+        "title": "Wikipedia: Solipsismus",
+        "url": "https://de.wikipedia.org/wiki/Solipsismus"
+      }
+    },
+    {
+      "id": "wort-hegemonie",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Hegemonie",
+      "meaning": "die Vormachtstellung gegenüber allen anderen",
+      "example": "In der Küche verteidigt mein Vater seine Hegemonie.",
+      "origin": "Vom griechischen „hegemon“, Führer. Im antiken Griechenland war das der Anführer eines Bundes.",
+      "source": {
+        "title": "Wiktionary: Hegemonie",
+        "url": "https://de.wiktionary.org/wiki/Hegemonie"
+      }
+    },
+    {
+      "id": "wort-redundant",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "redundant",
+      "meaning": "mehrfach vorhanden und deshalb verzichtbar",
+      "example": "Der zweite Absatz ist redundant, das steht oben schon.",
+      "origin": "Verwandt mit dem lateinischen „redundare“, überlaufen. In der Technik ist es oft Absicht: Fällt ein Teil aus, übernimmt das andere.",
+      "source": {
+        "title": "Wikipedia: Redundanz (Informationstheorie)",
+        "url": "https://de.wikipedia.org/wiki/Redundanz_(Informationstheorie)"
+      }
+    },
+    {
+      "id": "wort-strohmann-argument",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Strohmann-Argument",
+      "meaning": "etwas widerlegen, das der andere so nie gesagt hat",
+      "example": "Ich will weniger Fleisch, kein Verbot. Das ist ein Strohmann-Argument.",
+      "origin": "Englisch „straw man“. Man baut sich einen Gegner aus Stroh, weil er leichter umzuwerfen ist als der echte.",
+      "source": {
+        "title": "Wikipedia: Strohmann-Argument",
+        "url": "https://de.wikipedia.org/wiki/Strohmann-Argument"
+      }
+    },
+    {
+      "id": "wort-dunning-kruger-effekt",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Dunning-Kruger-Effekt",
+      "meaning": "wer wenig kann, überschätzt sich, weil er es selbst nicht merkt",
+      "example": "Nach zwei Skistunden wollte er auf die schwarze Piste, Dunning-Kruger-Effekt.",
+      "origin": "Benannt nach David Dunning und Justin Kruger, die ihn 1999 beschrieben. Um die eigenen Lücken zu sehen, bräuchte man genau das Wissen, das fehlt.",
+      "source": {
+        "title": "Wikipedia: Dunning-Kruger-Effekt",
+        "url": "https://de.wikipedia.org/wiki/Dunning-Kruger-Effekt"
+      }
+    },
+    {
+      "id": "wort-hybris",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Hybris",
+      "meaning": "Übermut, bei dem jemand sich maßlos überschätzt",
+      "example": "Ohne Training zum Marathon, das war schon ein bisschen Hybris.",
+      "origin": "Griechisch für Übermut und Anmaßung. Heute fällt das Wort oft, wenn Menschen in Machtpositionen den Bezug zur Realität verlieren.",
+      "source": {
+        "title": "Wikipedia: Hybris",
+        "url": "https://de.wikipedia.org/wiki/Hybris"
+      }
+    },
+    {
+      "id": "wort-paternalismus",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Paternalismus",
+      "meaning": "Bevormundung, die es angeblich gut meint",
+      "example": "Mir das Dessert auszureden ist Paternalismus, keine Fürsorge.",
+      "origin": "Vom lateinischen „paternalis“, väterlich. Gemeint ist, dass jemand über Erwachsene entscheidet wie ein Vater über seine Kinder.",
+      "source": {
+        "title": "Wiktionary: Paternalismus",
+        "url": "https://de.wiktionary.org/wiki/Paternalismus"
+      }
+    },
+    {
+      "id": "wort-empirisch",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "empirisch",
+      "meaning": "aus Beobachtung und Erfahrung gewonnen, nicht nur ausgedacht",
+      "example": "Empirisch betrachtet kommst du immer zehn Minuten zu spät.",
+      "origin": "Vom griechischen „empeirikos“, erfahren und kundig. Darin steckt das Wort für Versuch.",
+      "source": {
+        "title": "Wiktionary: empirisch",
+        "url": "https://de.wiktionary.org/wiki/empirisch"
+      }
+    },
+    {
+      "id": "wort-implizit",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "implizit",
+      "meaning": "mitgemeint, ohne dass es ausgesprochen wird",
+      "example": "Mit „Du bist ja schon da“ sagte sie implizit, dass ich störe.",
+      "origin": "Vom lateinischen „implicare“. Das Gegenteil ist „explizit“, ausdrücklich gesagt.",
+      "source": {
+        "title": "Wiktionary: implizit",
+        "url": "https://de.wiktionary.org/wiki/implizit"
+      }
+    },
+    {
+      "id": "wort-pareidolie",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Pareidolie",
+      "meaning": "Gesichter oder Figuren in Dingen sehen, wo keine sind",
+      "example": "Die Steckdose guckt erschrocken? Das nennt man Pareidolie.",
+      "origin": "Aus dem Griechischen: „para“ heißt daneben oder vorbei, „eidolon“ Bild oder Erscheinung. Man sieht also am Eigentlichen vorbei.",
+      "source": {
+        "title": "Wikipedia: Pareidolie",
+        "url": "https://de.wikipedia.org/wiki/Pareidolie"
+      }
+    },
+    {
+      "id": "wort-aporie",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Aporie",
+      "meaning": "eine Sackgasse im Denken, aus der es keinen Ausweg gibt",
+      "example": "Je länger wir diskutierten, desto tiefer gerieten wir in die Aporie.",
+      "origin": "Griechisch für Ratlosigkeit, wörtlich die Unmöglichkeit, einen Weg oder Ausweg zu finden.",
+      "source": {
+        "title": "Wiktionary: Aporie",
+        "url": "https://de.wiktionary.org/wiki/Aporie"
+      }
+    },
+    {
+      "id": "wort-pfadabhaengigkeit",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Pfadabhängigkeit",
+      "meaning": "frühere Entscheidungen legen fest, was heute noch möglich ist",
+      "example": "Wir nehmen das alte Programm, weil alle es kennen, reine Pfadabhängigkeit.",
+      "origin": "Das Bild ist ein Weg mit Kreuzungen: Am Anfang reicht ein kleiner Anstoß für eine Richtung. Danach verstärkt sie sich von selbst.",
+      "source": {
+        "title": "Wikipedia: Pfadabhängigkeit",
+        "url": "https://de.wikipedia.org/wiki/Pfadabh%C3%A4ngigkeit"
+      }
+    },
+    {
+      "id": "wort-falsifizieren",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "falsifizieren",
+      "meaning": "eine Behauptung durch ein Gegenbeispiel widerlegen",
+      "example": "Ein einziger schwarzer Schwan genügt, um den Satz zu falsifizieren.",
+      "origin": "Aus dem Lateinischen: „falsus“, falsch, und „facere“, machen.",
+      "source": {
+        "title": "Wiktionary: falsifizieren",
+        "url": "https://de.wiktionary.org/wiki/falsifizieren"
+      }
+    },
+    {
+      "id": "wort-polemik",
+      "kind": "wort",
+      "topic": "Sprache",
+      "word": "Polemik",
+      "meaning": "ein scharfer, oft unsachlicher Angriff mit Worten",
+      "example": "Nach zwei Minuten war es keine Debatte mehr, sondern Polemik.",
+      "origin": "Über das Französische vom griechischen Wort für kriegerisch, zum Krieg gehörig.",
+      "source": {
+        "title": "Wiktionary: Polemik",
+        "url": "https://de.wiktionary.org/wiki/Polemik"
+      }
+    },
+    {
+      "id": "wort-introspektion",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Introspektion",
+      "meaning": "der prüfende Blick ins eigene Innere",
+      "example": "Nach dem Streit half ihm ein Spaziergang mit etwas Introspektion.",
+      "origin": "Vom lateinischen „introspicere“, hineinsehen und betrachten.",
+      "source": {
+        "title": "Wiktionary: Introspektion",
+        "url": "https://de.wiktionary.org/wiki/Introspektion"
+      }
+    },
+    {
+      "id": "wort-praemisse",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Prämisse",
+      "meaning": "die Annahme, auf der eine ganze Überlegung aufbaut",
+      "example": "Dein Plan klingt gut, aber schon die Prämisse stimmt nicht.",
+      "origin": "Vom lateinischen „praemissio“, wörtlich das Vorausgeschickte.",
+      "source": {
+        "title": "Wiktionary: Prämisse",
+        "url": "https://de.wiktionary.org/wiki/Pr%C3%A4misse"
+      }
+    },
+    {
+      "id": "wort-tragik-der-allmende",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Tragik der Allmende",
+      "meaning": "was allen gehört, wird übernutzt, bis nichts mehr da ist",
+      "example": "Der leere WG-Kühlschrank ist die Tragik der Allmende im Kleinen.",
+      "origin": "Eine Allmende ist gemeinsam genutztes Land. Lässt jeder dort möglichst viele Tiere grasen, ist die Weide am Ende für alle kahl.",
+      "source": {
+        "title": "Wikipedia: Tragik der Allmende",
+        "url": "https://de.wikipedia.org/wiki/Tragik_der_Allmende"
+      }
+    },
+    {
+      "id": "wort-homoeostase",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Homöostase",
+      "meaning": "ein Gleichgewicht, das ein System von selbst aufrechterhält",
+      "example": "Du schwitzt, damit du nicht überhitzt. Das ist Homöostase.",
+      "origin": "Griechisch, etwa Gleichstand. Das Wort gibt es in der Biologie genauso wie in Technik, Wirtschaft und Psychologie.",
+      "source": {
+        "title": "Wikipedia: Homöostase",
+        "url": "https://de.wikipedia.org/wiki/Hom%C3%B6ostase"
+      }
+    },
+    {
+      "id": "wort-intrinsisch",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "intrinsisch",
+      "meaning": "von innen heraus, ohne Belohnung oder Druck von außen",
+      "example": "Sie lernt Japanisch rein intrinsisch, niemand verlangt es von ihr.",
+      "origin": "Über das Englische vom lateinischen „intrinsecus“, im Inneren.",
+      "source": {
+        "title": "Wiktionary: intrinsisch",
+        "url": "https://de.wiktionary.org/wiki/intrinsisch"
+      }
+    },
+    {
+      "id": "wort-axiom",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Axiom",
+      "meaning": "ein Grundsatz, der nicht bewiesen, sondern vorausgesetzt wird",
+      "example": "Dass Oma die besten Klöße macht, ist in unserer Familie ein Axiom.",
+      "origin": "Griechisch für einen Satz, der keinen Beweis braucht. Auf solchen Sätzen bauen ganze Theorien auf, etwa in der Mathematik.",
+      "source": {
+        "title": "Wikipedia: Axiom",
+        "url": "https://de.wikipedia.org/wiki/Axiom"
+      }
+    },
+    {
+      "id": "wort-gentrifizierung",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Gentrifizierung",
+      "meaning": "wenn Wohlhabendere die bisherigen Bewohner eines Viertels verdrängen",
+      "example": "Erst kam das Café, dann der Bioladen, dann die Gentrifizierung.",
+      "origin": "Vom englischen „gentry“, dem niederen Adel.",
+      "source": {
+        "title": "Wikipedia: Gentrifizierung",
+        "url": "https://de.wikipedia.org/wiki/Gentrifizierung"
+      }
+    },
+    {
+      "id": "wort-survivorship-bias",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "Survivorship Bias",
+      "meaning": "nur die Erfolgreichen sehen und die Gescheiterten vergessen",
+      "example": "Alle Gründer im Podcast sind reich? Das ist Survivorship Bias.",
+      "origin": "Englisch, etwa Verzerrung durch die Überlebenden. Wer scheitert, taucht in keiner Statistik auf, also wirkt Erfolg wahrscheinlicher, als er ist.",
+      "source": {
+        "title": "Wikipedia: Survivorship Bias",
+        "url": "https://de.wikipedia.org/wiki/Survivorship_Bias"
+      }
+    },
+    {
+      "id": "wort-resilienz",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Resilienz",
+      "meaning": "die Kraft, nach Rückschlägen wieder auf die Beine zu kommen",
+      "example": "Drei Absagen und sie bewirbt sich weiter, das nenne ich Resilienz.",
+      "origin": "Vom lateinischen „resilire“, zurückspringen und abprallen. In der Technik heißt so ein Material, das nach dem Verbiegen in seine alte Form zurückkehrt.",
+      "source": {
+        "title": "Wiktionary: Resilienz",
+        "url": "https://de.wiktionary.org/wiki/Resilienz"
+      }
+    },
+    {
+      "id": "wort-stoisch",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "stoisch",
+      "meaning": "gelassen und durch nichts aus der Ruhe zu bringen",
+      "example": "Sie wartete stoisch, während alle anderen über die Bahn schimpften.",
+      "origin": "Nach der Stoa, einer Philosophenschule. Ihr Gründer Zenon lehrte um 300 v. Chr. in Athen in einer bemalten Säulenhalle, der „Stoa Poikile“.",
+      "source": {
+        "title": "Wikipedia: Stoa",
+        "url": "https://de.wikipedia.org/wiki/Stoa"
+      }
+    },
+    {
+      "id": "wort-habitus",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Habitus",
+      "meaning": "die Art, wie jemand auftritt, spricht und sich benimmt",
+      "example": "Am Habitus erkennt man sofort, dass sie viel auf Bühnen steht.",
+      "origin": "Verwandt mit dem lateinischen „habere“, haben. Zum Fachbegriff der Soziologie machten es Norbert Elias und Pierre Bourdieu.",
+      "source": {
+        "title": "Wikipedia: Habitus (Soziologie)",
+        "url": "https://de.wikipedia.org/wiki/Habitus_(Soziologie)"
+      }
+    },
+    {
+      "id": "wort-latent",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "latent",
+      "meaning": "vorhanden, aber noch verborgen",
+      "example": "Zwischen den beiden lag den ganzen Abend eine latente Spannung.",
+      "origin": "Vom lateinischen „latere“, verborgen sein.",
+      "source": {
+        "title": "Wiktionary: latent",
+        "url": "https://de.wiktionary.org/wiki/latent"
+      }
+    },
+    {
+      "id": "wort-prokrastination",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Prokrastination",
+      "meaning": "das Aufschieben von Dingen, die eigentlich dran wären",
+      "example": "Meine Wohnung ist nie so sauber wie in Zeiten der Prokrastination.",
+      "origin": "Vom lateinischen „procrastinatio“, Vertagung. Darin steckt „cras“, das Wort für morgen.",
+      "source": {
+        "title": "Wikipedia: Prokrastination",
+        "url": "https://de.wikipedia.org/wiki/Prokrastination"
+      }
+    },
+    {
+      "id": "wort-ockhams-rasiermesser",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Ockhams Rasiermesser",
+      "meaning": "die Regel, von zwei Erklärungen die einfachere vorzuziehen",
+      "example": "Einbrecher oder die Katze? Ockhams Rasiermesser sagt: die Katze.",
+      "origin": "Ein Prinzip aus der Philosophie des Mittelalters. Das Rasiermesser schneidet alle Annahmen weg, die man für die Erklärung nicht braucht.",
+      "source": {
+        "title": "Wikipedia: Ockhams Rasiermesser",
+        "url": "https://de.wikipedia.org/wiki/Ockhams_Rasiermesser"
+      }
+    },
+    {
+      "id": "wort-subsidiaritaet",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Subsidiarität",
+      "meaning": "entscheiden soll die kleinste Ebene, die es selbst regeln kann",
+      "example": "Klärt das im Team, nicht mit dem Chef, das ist Subsidiarität.",
+      "origin": "Vom lateinischen „subsidium“, Hilfe und Reserve. Die höhere Ebene springt erst ein, wenn die untere es nicht allein schafft.",
+      "source": {
+        "title": "Wiktionary: Subsidiarität",
+        "url": "https://de.wiktionary.org/wiki/Subsidiarit%C3%A4t"
+      }
+    },
+    {
+      "id": "wort-inhaerent",
+      "kind": "wort",
+      "topic": "Wissenschaft",
+      "word": "inhärent",
+      "meaning": "von Natur aus dazugehörend, nicht davon zu trennen",
+      "example": "Ein gewisses Chaos ist Familienfeiern inhärent.",
+      "origin": "Vom lateinischen „inhaerere“, an etwas haften oder kleben.",
+      "source": {
+        "title": "Wiktionary: inhärent",
+        "url": "https://de.wiktionary.org/wiki/inh%C3%A4rent"
+      }
+    },
+    {
+      "id": "wort-habituation",
+      "kind": "wort",
+      "topic": "Psychologie",
+      "word": "Habituation",
+      "meaning": "sich an einen Reiz gewöhnen, bis man ihn nicht mehr bemerkt",
+      "example": "Den Zug vor dem Fenster höre ich gar nicht mehr, reine Habituation.",
+      "origin": "Verwandt mit dem lateinischen „habitus“, der Haltung. Sie gilt als eine der einfachsten Formen des Lernens.",
+      "source": {
+        "title": "Wikipedia: Habituation",
+        "url": "https://de.wikipedia.org/wiki/Habituation"
+      }
+    },
+    {
+      "id": "wort-dichotomie",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Dichotomie",
+      "meaning": "die Aufteilung in genau zwei Gegensätze",
+      "example": "Die Dichotomie von Kopf und Bauch ist mir zu einfach.",
+      "origin": "Abgeleitet von „dichotom“, zweigeteilt. Mit dem Wort zeigt man gern, dass es noch mehr gibt als Schwarz und Weiß.",
+      "source": {
+        "title": "Wiktionary: Dichotomie",
+        "url": "https://de.wiktionary.org/wiki/Dichotomie"
+      }
+    },
+    {
+      "id": "wort-versunkene-kosten",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "versunkene Kosten",
+      "meaning": "was schon ausgegeben ist und nicht mehr zurückkommt",
+      "example": "Der Film ist öde, das Ticket sind versunkene Kosten, lass uns gehen.",
+      "origin": "Aus der Wirtschaft, englisch „sunk cost“. Für die nächste Entscheidung sollten sie keine Rolle spielen, auch wenn es wehtut.",
+      "source": {
+        "title": "Wikipedia: Versunkene Kosten",
+        "url": "https://de.wikipedia.org/wiki/Versunkene_Kosten"
+      }
+    },
+    {
+      "id": "wort-katharsis",
+      "kind": "wort",
+      "topic": "Philosophie",
+      "word": "Katharsis",
+      "meaning": "das befreiende Gefühl, wenn sich starke Emotionen entladen",
+      "example": "Nach dem traurigen Film fühlte ich mich leichter, eine echte Katharsis.",
+      "origin": "Griechisch für Reinigung. Aristoteles beschrieb so die Wirkung der Tragödie: Wer Jammer und Schrecken durchlebt, geht erleichtert nach Hause.",
+      "source": {
+        "title": "Wikipedia: Katharsis (Literatur)",
+        "url": "https://de.wikipedia.org/wiki/Katharsis_(Literatur)"
+      }
+    },
+    {
+      "id": "wort-nudge",
+      "kind": "wort",
+      "topic": "Gesellschaft",
+      "word": "Nudge",
+      "meaning": "ein kleiner Schubs zu einem besseren Verhalten, ganz ohne Zwang",
+      "example": "Das Obst auf Augenhöhe ist ein Nudge, verboten ist die Schokolade nicht.",
+      "origin": "Englisch für Stupser. Bekannt wurde das Wort 2008 durch ein Buch von Richard Thaler und Cass Sunstein.",
+      "source": {
+        "title": "Wikipedia: Nudging",
+        "url": "https://de.wikipedia.org/wiki/Nudging"
+      }
+    }
+  ]
+}
