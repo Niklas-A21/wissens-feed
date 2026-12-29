@@ -11,6 +11,7 @@ import { THEMEN } from './konfiguration.js';
 import { entferneMarkierung, markierungenZu } from './markierungen.js';
 import { datenZu, istEigen, merkeLesung, merkeZurKarte, vergissKarte } from './nutzerdaten.js';
 import { loesche, speichere } from './speicher.js';
+import { merkeWunsch } from './wuensche.js';
 import { entferneWiederholungen, legeWiederholungenAn } from './wiederholungen.js';
 
 const istAusgebaut = (karte) => Boolean(datenZu(karte.id).eigen?.ausgebaut);
@@ -44,6 +45,14 @@ export function oeffneEintrag(karte, danach = () => {}) {
   const sichere = async () => {
     const eingabe = lies();
     const adresse = linkAus(eingabe.link);
+    // Ein Link ohne Notizen ist ein Wunsch: Claude soll das Material dazu schreiben.
+    if (!karte && adresse && !/[\p{L}\d]/u.test(eingabe.notizen)) {
+      await merkeWunsch(eingabe.titel.trim() || adresse, adresse);
+      await setze({ entwurf: null });
+      schliesse();
+      melde('Als Wunsch vorgemerkt. Daraus wird eine Karte.');
+      return;
+    }
     const fehler = !/[\p{L}\d]/u.test(eingabe.notizen) ? [notizen, 'Schreib mindestens einen Satz dazu.']
       : eingabe.link.trim() && !adresse ? [link, 'Der Link sieht unvollständig aus. Du kannst das Feld auch leer lassen.']
       : !eingabe.thema ? [thema, 'Wähle noch ein Thema, dann findest du den Eintrag leichter wieder.'] : null;
@@ -72,7 +81,7 @@ export function oeffneEintrag(karte, danach = () => {}) {
         ? 'Der ausgebaute Text bleibt, wie er ist. Zum Auffrischen gibst du die Notizen noch einmal an Claude.'
         : 'Eine Zeile wie „Parallaxe = scheinbarer Sprung beim Blickwechsel“ wird zum Begriff im Lexikon und in den Spielen.'),
       baueFeld('Thema', thema),
-      baueFeld('Link, wenn du magst', link),
+      baueFeld('Link, wenn du magst', link, !karte && 'Nur ein Link, ohne Notizen? Dann wird daraus ein Wunsch, und Claude schreibt die Karte dazu.'),
       hinweis,
       baue('button', { type: 'button', class: 'gross voll', klick: sichere }, 'Speichern'),
       entwurf && baue('button', { type: 'button', class: 'textknopf', klick: async () => { await setze({ entwurf: null }); schliesse(); melde('Entwurf verworfen'); } }, 'Entwurf verwerfen'),

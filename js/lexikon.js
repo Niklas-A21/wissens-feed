@@ -1,37 +1,48 @@
-// Dein Lexikon: alle Begriffe aus dem, was du gelesen oder selbst notiert hast, von A bis Z.
+// Dein Lexikon von A bis Z: Begriffe aus dem, was du gelesen oder notiert hast, und die Wörter, die du behältst.
 import { baue } from './dom.js';
 import { oeffneKartenblatt } from './kartenliste.js';
 import { datenZu, istGelesen } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
+import { alleWoerter, istBehalten, setzeStand } from './woerter.js';
+
+const ARTEN = { begriff: 'Fachbegriffe', wort: 'Wörter', redewendung: 'Redewendungen' };
 
 export function baueLexikon() {
   let eintraege = [];
+  let art = null;
+  const filter = baue('div', { class: 'filter', role: 'group', 'aria-label': 'Nach Art filtern' });
   const suche = baue('input', { type: 'search', class: 'suche', placeholder: 'Begriff suchen', 'aria-label': 'Lexikon durchsuchen', enterkeyhint: 'search' });
   const anzahl = baue('p', { class: 'leise lexikon-zahl' });
   const liste = baue('div', { class: 'liste' });
   suche.addEventListener('input', zeichne);
 
   function zeichne() {
+    const arten = Object.keys(ARTEN).filter((name) => eintraege.some((eintrag) => eintrag.art === name));
+    if (!arten.includes(art)) art = null;
+    filter.replaceChildren(...(arten.length > 1 ? [null, ...arten] : []).map((name) =>
+      baue('button', { type: 'button', 'aria-pressed': name === art, klick: () => { art = name; zeichne(); } }, name ? ARTEN[name] : 'Alle')));
     const wort = suche.value.trim().toLowerCase();
-    const sichtbar = eintraege.filter(({ term, text }) => !wort || `${term} ${text}`.toLowerCase().includes(wort));
+    const sichtbar = eintraege.filter((eintrag) => (!art || eintrag.art === art) && (!wort || `${eintrag.term} ${eintrag.text}`.toLowerCase().includes(wort)));
     suche.hidden = anzahl.hidden = eintraege.length === 0;
-    anzahl.textContent = sichtbar.length === 1 ? '1 Begriff' : `${sichtbar.length} Begriffe`;
+    anzahl.textContent = sichtbar.length === 1 ? '1 Eintrag' : `${sichtbar.length} Einträge`;
     liste.replaceChildren(...sichtbar.flatMap((eintrag, i) => [
       buchstabe(eintrag) !== (sichtbar[i - 1] && buchstabe(sichtbar[i - 1])) && baue('h2', { class: 'gruppe' }, buchstabe(eintrag)),
       baueEintrag(eintrag),
     ].filter(Boolean)));
     if (sichtbar.length === 0) {
       liste.append(baue('p', { class: 'leer' }, eintraege.length > 0 ? 'Dazu habe ich nichts gefunden.'
-        : 'Hier wächst dein eigenes Lexikon. Sobald du etwas gelesen hast, stehen die Begriffe daraus hier, von A bis Z.'));
+        : 'Hier wächst dein eigenes Lexikon. Begriffe aus dem, was du liest, und Wörter, die du behältst, stehen dann hier von A bis Z.'));
     }
   }
 
   return {
-    element: baue('div', {}, suche, anzahl, liste),
+    element: baue('div', {}, suche, filter, anzahl, liste),
     zeige(karten) {
-      eintraege = karten.filter((karte) => istGelesen(datenZu(karte.id)))
-        .flatMap((karte) => texteVon(karte).terms.filter(({ text }) => text).map((begriff) => ({ ...begriff, karte })))
+      const begriffe = karten.filter((karte) => istGelesen(datenZu(karte.id)))
+        .flatMap((karte) => texteVon(karte).terms.filter(({ text }) => text).map((begriff) => ({ ...begriff, art: 'begriff', karte })));
+      const woerter = alleWoerter().filter(({ id }) => istBehalten(id)).map((eintrag) => ({ term: eintrag.word, text: eintrag.meaning, art: eintrag.kind, eintrag }));
+      eintraege = [...begriffe, ...woerter]
         .sort((a, b) => a.term.localeCompare(b.term, 'de'));
       zeichne();
     },
@@ -44,7 +55,16 @@ function buchstabe({ term }) {
   return /\p{L}/u.test(zeichen) ? zeichen : '#';
 }
 
-function baueEintrag({ term, text, karte }) {
+function baueWort({ id, word, meaning, example, origin }) {
+  const element = baue('article', { class: 'lexikon-eintrag' },
+    baue('h3', {}, word), baue('p', {}, meaning), baue('p', { class: 'lexikon-beispiel' }, `„${example}“`), baue('p', { class: 'leise' }, origin),
+    baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${word}“ entfernen`, klick: () => setzeStand(id, 'bekannt').catch(console.error) }, 'Entfernen'));
+  faerbe(element, 'Sprache');
+  return element;
+}
+
+function baueEintrag({ term, text, karte, eintrag: wort }) {
+  if (wort) return baueWort(wort);
   const { titel, titelSprache, sprache } = texteVon(karte);
   const eintrag = baue('article', { class: 'lexikon-eintrag' },
     baue('h3', { lang: sprache }, term), baue('p', { lang: sprache }, text),

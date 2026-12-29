@@ -16,6 +16,16 @@ export async function kopiere(text) {
   }
 }
 
+// Auf dem iPhone öffnet sich das Teilen-Menü, dort lässt sich gleich die Claude-App wählen.
+export async function schickeAnClaude(text) {
+  if (!matchMedia('(pointer: coarse)').matches || !navigator.share) return kopiere(text);
+  try {
+    await navigator.share({ text });
+  } catch (fehler) {
+    if (fehler.name !== 'AbortError') await kopiere(text);
+  }
+}
+
 // fuer: id eines eigenen Eintrags, für den die Antwort gedacht ist. danach() folgt auf jeden Versuch.
 export function oeffneImport({ fuer = null, danach = () => {} } = {}) {
   const feld = baue('textarea', { class: 'notizfeld', rows: '6', 'aria-label': 'Karten als Text', placeholder: 'Text aus dem Chat mit Claude hier einfügen …', autocapitalize: 'off', spellcheck: 'false' });
@@ -60,11 +70,12 @@ async function importiere(text, fuer) {
     setTimeout(() => location.reload(), 1200);
     return { meldung: 'Backup eingelesen', fehler: [] };
   }
-  const { karten, fakten, zeitpunkte, fehler } = await uebernimmDatei(daten);
+  const { karten, fakten, zeitpunkte, woerter, fehler } = await uebernimmDatei(daten);
   for (const { id } of karten) document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
   const teile = [
     karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
     fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
+    woerter.length > 0 && (woerter.length === 1 ? '1 Wort' : `${woerter.length} Wörter`),
     zeitpunkte.length > 0 && `${zeitpunkte.length} für die Spiele`,
   ].filter(Boolean);
   return { meldung: fuer && karten.length === 1 ? 'Dein Eintrag ist ausgebaut.' : teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };

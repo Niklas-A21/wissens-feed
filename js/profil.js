@@ -45,7 +45,7 @@ export function berechneProfil(karten) {
 }
 
 // Damit Claude Karten schreibt, die man direkt in die App einfügen kann.
-const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antworte mit einem einzigen JSON-Block:
+export const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antworte mit einem einzigen JSON-Block:
 {"format":"wissensfeed","version":1,"cards":[{
 "id":"JJJJ-MM-kurzer-name","kind":"artikel","created":"JJJJ-MM-TT","topic":"Psychologie","subtopic":"…",
 "type":"essay | ratgeber | meinung | journalismus | wissenschaft","typeLabel":"Persönlicher Essay","title":"Titel auf Deutsch",
@@ -53,10 +53,12 @@ const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antwor
 "bullets":["…","…","…"],"blurb":"Klappentext, höchstens 80 Wörter",
 "explanation":{"minutes":4,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"ul","items":["…"]},{"t":"ol","items":["…"]},{"t":"easy","text":"einfach erklärt"},{"t":"check","label":"Einordnung","text":"…"}]},
 "tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","text":"in ein bis zwei Sätzen erklärt"}],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"art":"…","en":{}}],
-"facts":[{"id":"fakt-kurzer-name","topic":"Natur","title":"Der Fakt in einem kurzen Satz","text":"Ein bis zwei Sätze dazu.","source":{"title":"Wikipedia: …","url":"https://…"}}]}
+"facts":[{"id":"fakt-kurzer-name","topic":"Natur","title":"Der Fakt in einem kurzen Satz","text":"Ein bis zwei Sätze dazu.","source":{"title":"Wikipedia: …","url":"https://…"}}],
+"words":[{"id":"wort-kurzer-name","kind":"wort | redewendung","word":"…","meaning":"Bedeutung, ohne das Wort selbst","example":"Ein Satz, den man wirklich so sagt","origin":"Woher es kommt","source":{"title":"Wiktionary: …","url":"https://…"}}]}
 Dabei gilt:
 - Nur echte Artikel mit geprüftem Link, die ohne Anmeldung und ohne Bezahlung ganz lesbar sind. Lies sie vorher. Alles in eigenen Worten, unsichere Behauptungen einordnen.
 - Dazu etwa zehn Fakten mit frei lesbarer Quelle: Allgemeinwissen oder Nützliches für den Alltag, keine Legenden.
+- Gern auch ein paar schöne Wörter oder Redewendungen für einen besseren Ausdruck, Herkunft nachgeschlagen.
 - Die Erklärung ist das Wichtigste, denn meistens lese ich nur sie: 500 bis 850 Wörter, schön erzählt und inhaltlich vollständig.
 - "art" ist das Bild der Karte, eins von: ${MOTIVNAMEN.join(', ')}.
 - Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, tell, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;

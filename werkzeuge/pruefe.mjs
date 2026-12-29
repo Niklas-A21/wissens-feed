@@ -1,4 +1,4 @@
-// Prüft alle Karten, Fakten und Zeitpunkte: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
+// Prüft alle Karten, Fakten, Zeitpunkte und Wörter: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
 // Mit --links wird auch nachgesehen, ob die Links dieser Datei erreichbar sind.
 // Endet mit einem Fehler, wenn etwas nicht stimmt. Dann nicht hochladen.
 import { readdir, readFile } from 'node:fs/promises';
@@ -18,12 +18,14 @@ for (const name of await readdir(ordner)) if (name !== 'index.json' && !namen.in
 const karten = [];
 const fakten = [];
 const zeitpunkte = [];
+const ausdruecke = []; // Wörter und Redewendungen
 for (const name of namen) {
   const ergebnis = pruefeDatei(await lies(name));
   ergebnis.fehler.forEach((fehler) => melde(name, fehler));
   karten.push(...ergebnis.karten.map((karte) => ({ ...karte, datei: name })));
   fakten.push(...ergebnis.fakten.map((fakt) => ({ ...fakt, datei: name })));
   zeitpunkte.push(...ergebnis.zeitpunkte.map((punkt) => ({ ...punkt, datei: name })));
+  ausdruecke.push(...ergebnis.woerter.map((wort) => ({ ...wort, datei: name })));
 }
 
 function doppelte(liste, was, wert) {
@@ -33,10 +35,11 @@ function doppelte(liste, was, wert) {
     gesehen.add(wert(eintrag));
   }
 }
-doppelte([...karten, ...fakten, ...zeitpunkte], 'Die id', ({ id }) => id);
+doppelte([...karten, ...fakten, ...zeitpunkte, ...ausdruecke], 'Die id', ({ id }) => id);
 doppelte(karten.filter(({ source }) => source), 'Den Artikel', ({ source }) => source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
 doppelte(fakten, 'Den Titel', ({ title }) => title.toLowerCase());
 doppelte(zeitpunkte, 'Den Titel', ({ title }) => title.toLowerCase());
+doppelte(ausdruecke, 'Das Wort', ({ word }) => word.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
 const bauplan = ({ bullets, explanation, tell, terms, quiz, review }) => JSON.stringify([
@@ -84,9 +87,16 @@ for (const punkt of zeitpunkte) {
   if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
 }
 
+for (const { id, kind, word, meaning, example, origin } of ausdruecke) {
+  if (!id.startsWith(kind === 'wort' ? 'wort-' : 'rede-')) melde(id, 'die id muss mit wort- oder rede- beginnen');
+  if (kind === 'wort' && /\s/.test(word)) melde(id, 'ein Wort darf kein Leerzeichen haben');
+  if (word.length > 45 || meaning.length > 90 || example.length > 110 || origin.length > 220) melde(id, 'ist zu lang für die Seite');
+  if (meaning.toLowerCase().includes(word.toLowerCase())) melde(id, 'die Bedeutung verrät das Wort im Quiz');
+}
+
 const datei = process.argv[process.argv.indexOf('--links') + 1];
 if (process.argv.includes('--links')) {
-  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
+  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
   if (adressen.length === 0) melde(datei, 'enthält keine Links');
   const pruefeLink = async (adresse) => {
     const antwort = await fetch(adresse, { signal: AbortSignal.timeout(20_000), headers: { 'user-agent': 'Mozilla/5.0' } }).catch(() => null);
@@ -96,6 +106,6 @@ if (process.argv.includes('--links')) {
   while (adressen.length > 0) await Promise.all(adressen.splice(0, 3).map(pruefeLink));
 }
 
-console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${probleme.length} Probleme`);
+console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${ausdruecke.length} Wörter, ${probleme.length} Probleme`);
 probleme.forEach((problem) => console.log(`- ${problem}`));
 if (probleme.length > 0) process.exitCode = 1;

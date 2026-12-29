@@ -16,7 +16,7 @@ const seiten = { gelesen: baueBibliothek(), gemerkt: baueGemerktes(), lexikon: b
 
 export function starteWissen() {
   bereich.append(reiter, inhalt);
-  for (const ereignis of ['bereichswechsel', 'sprachwechsel', 'kartenstand', 'leseansichtzu']) document.addEventListener(ereignis, () => zeichne());
+  for (const ereignis of ['bereichswechsel', 'sprachwechsel', 'kartenstand', 'leseansichtzu', 'wortstand']) document.addEventListener(ereignis, () => zeichne());
 }
 
 async function zeichne(thema) {

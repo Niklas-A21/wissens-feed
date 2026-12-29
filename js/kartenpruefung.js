@@ -1,20 +1,20 @@
-// Prüft Dateien mit Karten, Fakten und Zeitpunkten. Fehlerhafte Einträge werden übersprungen und gemeldet.
+// Prüft Dateien mit Karten, Fakten, Zeitpunkten und Wörtern. Fehlerhafte Einträge werden übersprungen und gemeldet.
 //
 // Aus jeder Karte werden nur die bekannten Felder übernommen. So kann sich der Rest
 // der App darauf verlassen, dass alles da ist und den richtigen Typ hat.
 
 const ARTEN = ['artikel', 'wissen'];
 
-// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, fehler } zurück.
+// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, woerter, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
-    return { karten: [], fakten: [], zeitpunkte: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
+    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
   }
   if (daten.version !== 1) {
-    return { karten: [], fakten: [], zeitpunkte: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
+    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
   }
-  if (![daten.cards, daten.facts, daten.times].some(Array.isArray)) {
-    return { karten: [], fakten: [], zeitpunkte: [], fehler: ['Die Liste „cards“, „facts“ oder „times“ fehlt.'] };
+  if (![daten.cards, daten.facts, daten.times, daten.words].some(Array.isArray)) {
+    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: ['Die Liste „cards“, „facts“, „times“ oder „words“ fehlt.'] };
   }
 
   const fehler = [];
@@ -30,7 +30,8 @@ export function pruefeDatei(daten) {
   };
   return {
     karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt),
-    zeitpunkte: sammle(daten.times, 'Zeitpunkt', pruefeZeitpunkt), fehler,
+    zeitpunkte: sammle(daten.times, 'Zeitpunkt', pruefeZeitpunkt),
+    woerter: sammle(daten.words, 'Wort', pruefeWort), fehler,
   };
 }
 
@@ -60,6 +61,22 @@ function pruefeFakt(roh) {
     id: text(roh.id, 'id'), topic: text(roh.topic, 'topic'), title: text(roh.title, 'title'), text: text(roh.text, 'text'),
     source: { title: text(roh.source?.title, 'source.title'), url: roh.source?.url },
     art: typeof roh.art === 'string' ? roh.art : '',
+  };
+  return { eintrag, probleme };
+}
+
+// Ein Wort oder eine Redewendung: Bedeutung, ein Satz zum Nachsprechen und woher es kommt.
+function pruefeWort(roh) {
+  if (!istObjekt(roh)) return { probleme: ['kein gültiger Eintrag'] };
+  const probleme = [];
+  const text = (wert, feld) => {
+    if (typeof wert === 'string' && wert.trim()) return wert.trim();
+    probleme.push(`„${feld}“ fehlt oder ist kein Text`);
+  };
+  if (!istWebadresse(roh.source?.url)) probleme.push('„source.url“ ist keine gültige Webadresse');
+  const eintrag = {
+    id: text(roh.id, 'id'), kind: roh.kind === 'redewendung' ? 'redewendung' : 'wort', word: text(roh.word, 'word'), meaning: text(roh.meaning, 'meaning'),
+    example: text(roh.example, 'example'), origin: text(roh.origin, 'origin'), source: { title: text(roh.source?.title, 'source.title'), url: roh.source?.url },
   };
   return { eintrag, probleme };
 }
@@ -171,6 +188,6 @@ function istWebadresse(wert) {
 }
 
 function benenne(roh) {
-  const name = roh?.title ?? roh?.id;
+  const name = roh?.title ?? roh?.word ?? roh?.id;
   return typeof name === 'string' && name ? ` („${name.slice(0, 60)}“)` : '';
 }

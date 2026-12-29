@@ -4,6 +4,7 @@ import { oeffneEintrag } from './eigenes.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { datenZu, istEigen, istGelesen, lesungenVon } from './nutzerdaten.js';
+import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeile } from './zeile.js';
 
 const zuletzt = (karte) => Math.max(0, ...lesungenVon(datenZu(karte.id)).map(({ am }) => am));
@@ -67,7 +68,9 @@ export function baueBibliothek() {
   }
 
   return {
-    element: baue('div', {}, baue('button', { type: 'button', class: 'neuer-eintrag', klick: () => oeffneEintrag(null, oeffneKartenblatt) }, symbol('mehr'), baue('span', {}, baue('strong', {}, 'Eigener Eintrag'), baue('small', {}, 'Notizen zu einem Video, Podcast oder Buch'))), suche, filter, kopf, liste),
+    element: baue('div', {}, baue('div', { class: 'neues' },
+      baueNeu('lupe', 'Will ich wissen', 'Thema, Wort, Person oder Videolink', oeffneWunschfeld),
+      baueNeu('notiz', 'Eigener Eintrag', 'Deine Notizen zu Video oder Buch', () => oeffneEintrag(null, oeffneKartenblatt))), suche, filter, kopf, liste),
     zeige(neueKarten, neuesThema) {
       karten = neueKarten;
       if (neuesThema !== undefined) {
@@ -78,6 +81,8 @@ export function baueBibliothek() {
     },
   };
 }
+
+const baueNeu = (zeichen, titel, text, klick) => baue('button', { type: 'button', class: 'neuer-eintrag', klick }, symbol(zeichen), baue('strong', {}, titel), baue('small', {}, text));
 
 function beschreibe(karte) {
   const daten = datenZu(karte.id);

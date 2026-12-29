@@ -5,6 +5,7 @@ import { kenntMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { liesAlle, speichere } from './speicher.js';
 import { legeWiederholungenAn } from './wiederholungen.js';
+import { speichereWoerter } from './woerter.js';
 import { speichereZeitpunkte } from './zeitpunkte.js';
 
 const ORDNER = 'inhalte/';
@@ -31,10 +32,11 @@ export async function ladeKartenVonDerSeite() {
   await speichere('karten', ergebnisse.flatMap((ergebnis) => ergebnis.karten));
   await speichereFakten(ergebnisse.flatMap((ergebnis) => ergebnis.fakten));
   await speichereZeitpunkte(ergebnisse.flatMap((ergebnis) => ergebnis.zeitpunkte));
+  await speichereWoerter(ergebnisse.flatMap((ergebnis) => ergebnis.woerter));
   return ergebnisse.flatMap((ergebnis, i) => ergebnis.fehler.map((text) => `${dateien[i]}: ${text}`));
 }
 
-// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, fehler } zurück.
+// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, woerter, fehler } zurück.
 export async function uebernimmDatei(daten) {
   const ergebnis = pruefeDatei(daten);
   const vorhandene = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
@@ -46,6 +48,7 @@ export async function uebernimmDatei(daten) {
   }
   await speichereFakten(ergebnis.fakten);
   await speichereZeitpunkte(ergebnis.zeitpunkte);
+  await speichereWoerter(ergebnis.woerter);
   return ergebnis;
 }
 
@@ -59,7 +62,7 @@ async function ladeDatei(name) {
   try {
     return pruefeDatei(await holeJson(name));
   } catch (fehler) {
-    return { karten: [], fakten: [], zeitpunkte: [], fehler: fehler instanceof KeineVerbindung ? [] : [fehler.message] };
+    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: fehler instanceof KeineVerbindung ? [] : [fehler.message] };
   }
 }
 

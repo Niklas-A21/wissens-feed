@@ -1,4 +1,4 @@
-# Redaktion: neue Artikel, Fakten und Zeitpunkte
+# Redaktion: neue Artikel, Fakten, Zeitpunkte und Wörter
 
 Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut. Was hier steht, soll man abends jemandem erzählen wollen.
 
@@ -6,7 +6,7 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 
 ## Menge pro Woche
 
-- 5 Artikel, 10 Fakten und 10 Zeitpunkte für die Spiele in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
+- 5 Artikel, 10 Fakten, 10 Zeitpunkte für die Spiele, 4 Wörter und 3 Redewendungen in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
 - Findet sich weniger Gutes, dann weniger. Nie mit Mittelmaß auffüllen.
 
 ## Artikel auswählen
@@ -17,7 +17,9 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 - **Reizvoll:** eine überraschende These, eine gute Geschichte oder etwas, das man abends jemandem erzählt. Keine Ratgeber-Floskeln, keine Selbstoptimierung.
 - Themen: Psychologie, Sprache, Gesellschaft, Philosophie, Wissenschaft, Geschichte, Natur, Alltag.
 - Gibt es im Projektordner eine Datei `interessen.md`, bestimmt sie die Gewichtung. Trotzdem immer 1 Artikel außerhalb der üblichen Interessen.
-- **Kartenwünsche:** Stehen in `interessen.md` Wünsche mit `wish`, zuerst diese erfüllen, höchstens 3 pro Woche. Einen guten freien Artikel genau dazu suchen und der Karte `"wish": "<id des Wunsches>"` geben. Die App zeigt sie dann zuerst, mit dem Hinweis „Hat dich interessiert“. Schon erfüllte Wünsche (Suche nach der id in `inhalte/`) überspringen.
+- **Kartenwünsche:** Stehen in `interessen.md` Wünsche mit `wish`, zuerst diese erfüllen, höchstens 3 pro Woche. Einen guten freien Artikel genau dazu suchen und der Karte `"wish": "<id des Wunsches>"` geben. Die App zeigt sie dann zuerst, mit dem Hinweis „Das wolltest du wissen“. Schon erfüllte Wünsche (Suche nach der id in `inhalte/`) überspringen.
+  - Ein Wunsch kann ein Thema, eine Person, eine Frage oder nur ein **Videolink** sein. Bei einem Wort reicht ein Eintrag in `words`, wenn sich kein guter Artikel findet.
+  - Videolink: Seite öffnen, Beschreibung und Transkript lesen (auf YouTube „mehr“, dann „Transkript anzeigen“). Dann ist das Video die Quelle, mit `"platform": "YouTube"`, `source.minutes` ist seine Länge und `art` ist `video`. Ohne Transkript einen freien Artikel zum selben Thema nehmen und das in der Einordnung sagen. Nie so tun, als hätte man das Video gesehen.
 - Kein Artikel, der schon in `inhalte/` vorkommt.
 
 ## Karten schreiben
@@ -59,6 +61,15 @@ Für die Spiele „Welches Jahr?“ und „Der Reihe nach“: berühmte Menschen
 - `text` höchstens 300 Zeichen: das Überraschende daran, nicht das Lexikonwissen.
 - Nur, was man in Gesprächen wirklich braucht. Epochen, Erdteile und Themen mischen, auch Frauen, auch außerhalb Europas.
 - Jahr und Text in der Quelle nachlesen, meist im passenden Wikipedia-Artikel. Ist das Jahr umstritten, lieber etwas anderes nehmen.
+
+## Wörter und Redewendungen schreiben
+
+Für einen größeren Wortschatz und zum Nachsprechen. Vorlage: `inhalte/2026-12-woerter.json`, die Einträge stehen in `words`.
+
+- `kind` ist `wort` oder `redewendung`, die `id` beginnt mit `wort-` oder `rede-`.
+- Wörter, die man wirklich sagen kann, ohne geschwollen zu wirken: treffende Fachwörter und schöne, halb vergessene Wörter gemischt. Bei Redewendungen nur solche mit einer guten Geschichte.
+- `meaning`: die Bedeutung ohne das Wort selbst, höchstens 90 Zeichen. `example`: ein Satz, den man heute so sagen würde, gern mit Humor, höchstens 110 Zeichen. `origin`: woher es kommt, höchstens 220 Zeichen.
+- Herkunft in Wiktionary oder Wikipedia nachlesen. Steht dort „unbelegt“ oder gibt es mehrere Erklärungen, das Wort weglassen oder die Unsicherheit offen sagen.
 
 ## Prüfen und hochladen
 

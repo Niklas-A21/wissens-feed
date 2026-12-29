@@ -2,8 +2,11 @@
 import { HOECHSTENS_TAGE, WIEDER_NACH_TAGEN } from './konfiguration.js';
 import { istGelesen } from './nutzerdaten.js';
 
+export const WUNSCHHINWEIS = 'Das wolltest du wissen';
+
 const TAG = 24 * 60 * 60 * 1000;
 const NEU_BONUS = 5; // Neue Karten haben Vorrang vor bekannten.
+const MINDESTENS = 5; // Kleiner soll eine Runde nicht werden, solange es noch Ungelesenes gibt.
 const WENIGE_THEMEN = 4; // Darunter wäre jede Karte eine „Überraschung“.
 
 // Ab wann darf die Karte wieder erscheinen? 0 = sofort, Infinity = nicht mehr von selbst.
@@ -26,8 +29,9 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
   const istAufgehoben = (karte) => Boolean(datenZu(karte.id).spaeter);
   const normale = dran.filter((karte) => !istAufgehoben(karte));
 
+  const zuletzt = (karte) => datenZu(karte.id).zuletztGezeigt ?? 0;
+
   if (normale.length === 0) {
-    const zuletzt = (karte) => datenZu(karte.id).zuletztGezeigt ?? 0;
     const bekannte = karten
       .filter((karte) => datenZu(karte.id).bewertung !== 'weniger')
       .sort((a, b) => zuletzt(a) - zuletzt(b))
@@ -41,7 +45,7 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
   if (aufgehoben && groesse > 1) besondere.set(aufgehoben, 'Für später aufgehoben');
 
   // Karten zu deinen Wünschen kommen sofort dran.
-  for (const karte of normale.filter((eine) => gewuenscht(eine) && !datenZu(eine.id).zuletztGezeigt).slice(0, 2)) besondere.set(karte, 'Hat dich interessiert');
+  for (const karte of normale.filter((eine) => gewuenscht(eine) && !datenZu(eine.id).zuletztGezeigt).slice(0, 2)) besondere.set(karte, WUNSCHHINWEIS);
 
   const themen = [...new Set(normale.map((karte) => karte.topic))].sort((a, b) => gewichtVon(a) - gewichtVon(b));
   if (ueberraschung && themen.length >= WENIGE_THEMEN) {
@@ -57,7 +61,14 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
     .slice(0, groesse - besondere.size)
     .map(({ karte }) => karte);
 
-  const auswahl = wechsleThemenAb(mische([...rest, ...besondere.keys()]));
+  // Wer die App oft öffnet, ist schnell durch. Dann füllen die Karten auf, die am längsten nicht zu sehen waren.
+  const fehlen = Math.max(0, Math.min(MINDESTENS, groesse) - rest.length - besondere.size);
+  const auffueller = karten
+    .filter((karte) => !dran.includes(karte) && !istAufgehoben(karte) && !istGelesen(datenZu(karte.id)) && datenZu(karte.id).bewertung !== 'weniger')
+    .sort((a, b) => zuletzt(a) - zuletzt(b))
+    .slice(0, fehlen);
+
+  const auswahl = wechsleThemenAb(mische([...rest, ...auffueller, ...besondere.keys()]));
   return { auswahl: auswahl.map((karte) => ({ karte, anlass: besondere.get(karte) ?? '' })), nochmal: false };
 }
 
@@ -84,4 +95,13 @@ function wechsleThemenAb(karten) {
     rest.splice(rest.indexOf(naechste), 1);
   }
   return ergebnis;
+}
+
+// Jede Runde soll anders anfangen: mit einer Karte, die zuletzt keine Runde eröffnet hat, am liebsten mit einem erfüllten Wunsch.
+export function mitFrischemAnfang(auswahl, letzteErste) {
+  const istNeu = ({ karte }) => !letzteErste.includes(karte.id);
+  const wunsch = auswahl.findIndex((platz) => platz.anlass === WUNSCHHINWEIS && istNeu(platz));
+  const neu = auswahl.findIndex(istNeu);
+  const nr = Math.max(0, wunsch >= 0 ? wunsch : neu);
+  return [auswahl[nr], ...auswahl.slice(0, nr), ...auswahl.slice(nr + 1)].filter(Boolean);
 }

@@ -1,0 +1,606 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "words": [
+    {
+      "id": "wort-lakonisch",
+      "kind": "wort",
+      "word": "lakonisch",
+      "meaning": "kurz und treffend, ohne ein Wort zu viel",
+      "example": "Auf meine lange Nachricht kam nur ein lakonisches „Passt“.",
+      "origin": "Das griechische Wort dahinter meinte die Lakedämonier, also die Leute aus Sparta. Im 17. Jahrhundert kam es über das Lateinische ins Deutsche.",
+      "source": {
+        "title": "Wiktionary: lakonisch",
+        "url": "https://de.wiktionary.org/wiki/lakonisch"
+      }
+    },
+    {
+      "id": "wort-koryphaee",
+      "kind": "wort",
+      "word": "Koryphäe",
+      "meaning": "jemand, der in seinem Fach herausragt",
+      "example": "Frag Mira, sie ist hier die Koryphäe für alte Fahrräder.",
+      "origin": "Vom griechischen „koryphé“, dem Gipfel. Wer so heißt, steht also ganz oben. Ins Deutsche kam das Wort im 18. Jahrhundert aus dem Französischen.",
+      "source": {
+        "title": "Wiktionary: Koryphäe",
+        "url": "https://de.wiktionary.org/wiki/Koryph%C3%A4e"
+      }
+    },
+    {
+      "id": "wort-quintessenz",
+      "kind": "wort",
+      "word": "Quintessenz",
+      "meaning": "das Wesentliche, das am Ende übrig bleibt",
+      "example": "Die Quintessenz des Abends: Wir sollten uns öfter sehen.",
+      "origin": "Lateinisch „das fünfte Seiende“. Gemeint war ein geheimnisvoller fünfter Stoff neben Feuer, Wasser, Luft und Erde.",
+      "source": {
+        "title": "Wiktionary: Quintessenz",
+        "url": "https://de.wiktionary.org/wiki/Quintessenz"
+      }
+    },
+    {
+      "id": "wort-bluemerant",
+      "kind": "wort",
+      "word": "blümerant",
+      "meaning": "flau und ein bisschen schwindlig",
+      "example": "Nach der dritten Runde im Karussell wurde mir ganz blümerant.",
+      "origin": "Vom französischen „bleu mourant“, wörtlich sterbendes Blau, ein mattes Blassblau. Es erinnert an die Gesichtsfarbe von Leuten, denen schwindlig wird.",
+      "source": {
+        "title": "Wiktionary: blümerant",
+        "url": "https://de.wiktionary.org/wiki/bl%C3%BCmerant"
+      }
+    },
+    {
+      "id": "wort-fisimatenten",
+      "kind": "wort",
+      "word": "Fisimatenten",
+      "meaning": "Ausflüchte und unnötige Umstände",
+      "example": "Mach keine Fisimatenten, sag einfach, was los ist.",
+      "origin": "Ganz geklärt ist das nicht. Beliebt ist die Geschichte von französischen Soldaten, die „Visitez ma tente“ riefen, besuchen Sie mein Zelt. Das Wort ist aber schon seit dem 16. Jahrhundert belegt.",
+      "source": {
+        "title": "Wiktionary: Fisimatenten",
+        "url": "https://de.wiktionary.org/wiki/Fisimatenten"
+      }
+    },
+    {
+      "id": "wort-tohuwabohu",
+      "kind": "wort",
+      "word": "Tohuwabohu",
+      "meaning": "ein wildes Durcheinander",
+      "example": "Nach dem Kindergeburtstag herrschte in der Küche ein einziges Tohuwabohu.",
+      "origin": "Aus dem Hebräischen: „tohu wa-bohu“, wüst und leer. So beschreibt die Bibel gleich am Anfang die Erde, bevor Gott Ordnung schafft.",
+      "source": {
+        "title": "Wiktionary: Tohuwabohu",
+        "url": "https://de.wiktionary.org/wiki/Tohuwabohu"
+      }
+    },
+    {
+      "id": "wort-kairos",
+      "kind": "wort",
+      "word": "Kairos",
+      "meaning": "der genau richtige Augenblick für etwas",
+      "example": "Frag sie jetzt, einen besseren Kairos bekommst du nicht.",
+      "origin": "Griechisch für das rechte Maß und den rechten Zeitpunkt.",
+      "source": {
+        "title": "Wiktionary: Kairos",
+        "url": "https://de.wiktionary.org/wiki/Kairos"
+      }
+    },
+    {
+      "id": "wort-serendipitaet",
+      "kind": "wort",
+      "word": "Serendipität",
+      "meaning": "etwas Wertvolles finden, das man gar nicht gesucht hat",
+      "example": "Dass ich in den falschen Zug stieg und dort dich traf, war reine Serendipität.",
+      "origin": "Der Engländer Horace Walpole erfand das Wort 1754 in einem Brief, nach dem Märchen „Die drei Prinzen von Serendip“. Serendip ist ein alter Name für Sri Lanka.",
+      "source": {
+        "title": "Wiktionary: Serendipität",
+        "url": "https://de.wiktionary.org/wiki/Serendipit%C3%A4t"
+      }
+    },
+    {
+      "id": "wort-contenance",
+      "kind": "wort",
+      "word": "Contenance",
+      "meaning": "die Fassung, die man auch in schwierigen Momenten bewahrt",
+      "example": "Der Kellner ließ alles fallen und bewahrte trotzdem Contenance.",
+      "origin": "Aus dem Französischen, letztlich vom lateinischen „continentia“: das Ansichhalten, die Mäßigung.",
+      "source": {
+        "title": "Wiktionary: Contenance",
+        "url": "https://de.wiktionary.org/wiki/Contenance"
+      }
+    },
+    {
+      "id": "wort-ressentiment",
+      "kind": "wort",
+      "word": "Ressentiment",
+      "meaning": "eine Abneigung, die aus dem Gefühl kommt und tief sitzt",
+      "example": "Seine Kritik klang weniger nach Argumenten als nach Ressentiment.",
+      "origin": "Französisch für heimlichen Groll. Dahinter steckt ein Verb, das „lebhaft empfinden“ und „Nachwirkungen spüren“ bedeutet.",
+      "source": {
+        "title": "Wiktionary: Ressentiment",
+        "url": "https://de.wiktionary.org/wiki/Ressentiment"
+      }
+    },
+    {
+      "id": "wort-euphemismus",
+      "kind": "wort",
+      "word": "Euphemismus",
+      "meaning": "ein Ausdruck, der etwas Unangenehmes beschönigt",
+      "example": "„Verbesserungsfähig“ ist ein Euphemismus für misslungen.",
+      "origin": "Im 18. Jahrhundert aus dem Griechischen entlehnt. Schon dort hieß so das mildernde Wort für eine schlimme Sache.",
+      "source": {
+        "title": "Wiktionary: Euphemismus",
+        "url": "https://de.wiktionary.org/wiki/Euphemismus"
+      }
+    },
+    {
+      "id": "wort-diskrepanz",
+      "kind": "wort",
+      "word": "Diskrepanz",
+      "meaning": "ein deutlicher Widerspruch zwischen zwei Dingen",
+      "example": "Zwischen dem Foto und dem Hotelzimmer gab es eine gewisse Diskrepanz.",
+      "origin": "Im 16. Jahrhundert vom lateinischen „discrepantia“ übernommen, das schon damals dasselbe bedeutete.",
+      "source": {
+        "title": "Wiktionary: Diskrepanz",
+        "url": "https://de.wiktionary.org/wiki/Diskrepanz"
+      }
+    },
+    {
+      "id": "wort-ephemer",
+      "kind": "wort",
+      "word": "ephemer",
+      "meaning": "flüchtig, nur für kurze Zeit da",
+      "example": "Schneemänner sind eine sehr ephemere Kunst.",
+      "origin": "Vom griechischen „ephémeros“: für einen Tag. In der Biologie heißen so Lebewesen, die nur einen Tag leben.",
+      "source": {
+        "title": "Wiktionary: ephemer",
+        "url": "https://de.wiktionary.org/wiki/ephemer"
+      }
+    },
+    {
+      "id": "wort-integer",
+      "kind": "wort",
+      "word": "integer",
+      "meaning": "moralisch einwandfrei und unbestechlich",
+      "example": "Man kann anderer Meinung sein als sie, aber sie ist durch und durch integer.",
+      "origin": "Lateinisch für unversehrt. Darin stecken „nicht“ und „berühren“: ein Mensch, an den nichts Unsauberes herangekommen ist.",
+      "source": {
+        "title": "Wiktionary: integer",
+        "url": "https://de.wiktionary.org/wiki/integer"
+      }
+    },
+    {
+      "id": "wort-stringent",
+      "kind": "wort",
+      "word": "stringent",
+      "meaning": "schlüssig und lückenlos aufgebaut",
+      "example": "Deine Argumentation ist stringent, nur die Annahme am Anfang teile ich nicht.",
+      "origin": "Vom lateinischen „stringere“, zusammenziehen. Ein solcher Gedanke hat keine losen Enden.",
+      "source": {
+        "title": "Wiktionary: stringent",
+        "url": "https://de.wiktionary.org/wiki/stringent"
+      }
+    },
+    {
+      "id": "wort-habseligkeiten",
+      "kind": "wort",
+      "word": "Habseligkeiten",
+      "meaning": "die wenigen Dinge, die jemand besitzt",
+      "example": "Sie packte ihre Habseligkeiten in einen Koffer und zog los.",
+      "origin": "2004 wurde es zum schönsten deutschen Wort gekürt, ausgewählt aus fast 23.000 Einsendungen aus 111 Ländern. Auf Platz zwei kam „Geborgenheit“.",
+      "source": {
+        "title": "Wikipedia: Das schönste deutsche Wort",
+        "url": "https://de.wikipedia.org/wiki/Das_sch%C3%B6nste_deutsche_Wort"
+      }
+    },
+    {
+      "id": "wort-kleinod",
+      "kind": "wort",
+      "word": "Kleinod",
+      "meaning": "etwas Kostbares, oft unscheinbar oder versteckt",
+      "example": "Das kleine Kino hinter dem Bahnhof ist ein echtes Kleinod.",
+      "origin": "Seit dem 12. Jahrhundert bezeugt und von „klein“ abgeleitet, das damals auch zierlich und niedlich hieß. Die Endung steckt auch in „Heimat“ und „Monat“.",
+      "source": {
+        "title": "Wiktionary: Kleinod",
+        "url": "https://de.wiktionary.org/wiki/Kleinod"
+      }
+    },
+    {
+      "id": "wort-lapidar",
+      "kind": "wort",
+      "word": "lapidar",
+      "meaning": "knapp und ohne Erklärung",
+      "example": "„Geht nicht“, stand lapidar auf dem Zettel an der Tür.",
+      "origin": "Lateinisch „lapidarius“ heißt steinern. Gemeint war der Stil römischer Inschriften: Auf Steintafeln fasste man sich kurz.",
+      "source": {
+        "title": "Wiktionary: lapidar",
+        "url": "https://de.wiktionary.org/wiki/lapidar"
+      }
+    },
+    {
+      "id": "wort-ambivalent",
+      "kind": "wort",
+      "word": "ambivalent",
+      "meaning": "zwiespältig, mit zwei Gefühlen zugleich",
+      "example": "Zum Umzug habe ich ein ambivalentes Verhältnis: Ich freue mich und will trotzdem nicht weg.",
+      "origin": "Aus dem Lateinischen: „ambi“ heißt von zwei Seiten, „valens“ stark. Beide Seiten ziehen also mit voller Kraft.",
+      "source": {
+        "title": "Wiktionary: ambivalent",
+        "url": "https://de.wiktionary.org/wiki/ambivalent"
+      }
+    },
+    {
+      "id": "wort-obsolet",
+      "kind": "wort",
+      "word": "obsolet",
+      "meaning": "überholt und nicht mehr nötig",
+      "example": "Mit dem neuen Schlüssel ist die alte Liste obsolet.",
+      "origin": "Vom lateinischen „obsoletus“: abgenutzt und abgetragen, wie ein alter Mantel.",
+      "source": {
+        "title": "Wiktionary: obsolet",
+        "url": "https://de.wiktionary.org/wiki/obsolet"
+      }
+    },
+    {
+      "id": "wort-opportun",
+      "kind": "wort",
+      "word": "opportun",
+      "meaning": "gerade günstig oder angebracht",
+      "example": "Es schien ihm nicht opportun, ausgerechnet heute nach mehr Gehalt zu fragen.",
+      "origin": "Vom lateinischen „opportunus“, wörtlich dem Hafen entgegen. So günstig wie der Wind, der ein Schiff heimbringt.",
+      "source": {
+        "title": "Wiktionary: opportun",
+        "url": "https://de.wiktionary.org/wiki/opportun"
+      }
+    },
+    {
+      "id": "wort-pyrrhussieg",
+      "kind": "wort",
+      "word": "Pyrrhussieg",
+      "meaning": "ein Erfolg, der so teuer war, dass er sich wie eine Niederlage anfühlt",
+      "example": "Er gewann den Streit und verlor den Freund, ein Pyrrhussieg.",
+      "origin": "König Pyrrhos schlug 279 v. Chr. die Römer und verlor dabei selbst sehr viele Männer. Er soll gesagt haben, nach noch so einem Sieg sei er verloren.",
+      "source": {
+        "title": "Wikipedia: Pyrrhussieg",
+        "url": "https://de.wikipedia.org/wiki/Pyrrhussieg"
+      }
+    },
+    {
+      "id": "wort-danaergeschenk",
+      "kind": "wort",
+      "word": "Danaergeschenk",
+      "meaning": "ein Geschenk, das dem Beschenkten schadet",
+      "example": "Der geschenkte Hund erwies sich im dritten Stock als Danaergeschenk.",
+      "origin": "Danaer ist ein alter Name für die Griechen. Bei Vergil fürchtet sie jemand, „auch wenn sie Geschenke bringen“.",
+      "source": {
+        "title": "Wiktionary: Danaergeschenk",
+        "url": "https://de.wiktionary.org/wiki/Danaergeschenk"
+      }
+    },
+    {
+      "id": "wort-damoklesschwert",
+      "kind": "wort",
+      "word": "Damoklesschwert",
+      "meaning": "eine Gefahr, die ständig über einem schwebt",
+      "example": "Die Prüfung hing den ganzen Sommer wie ein Damoklesschwert über uns.",
+      "origin": "Damokles beneidete seinen Herrscher. Der lud ihn zum Festmahl ein und ließ über seinem Platz ein Schwert an einem einzigen Rosshaar aufhängen. Damokles verging der Appetit.",
+      "source": {
+        "title": "Wikipedia: Damokles",
+        "url": "https://de.wikipedia.org/wiki/Damokles"
+      }
+    },
+    {
+      "id": "wort-sisyphusarbeit",
+      "kind": "wort",
+      "word": "Sisyphusarbeit",
+      "meaning": "eine Arbeit, die nie fertig wird",
+      "example": "Laub rechen im Oktober ist reine Sisyphusarbeit.",
+      "origin": "Sisyphos überlistete in der griechischen Sage sogar den Tod. Zur Strafe muss er in der Unterwelt auf ewig einen Felsblock den Berg hinaufwälzen.",
+      "source": {
+        "title": "Wikipedia: Sisyphos",
+        "url": "https://de.wikipedia.org/wiki/Sisyphos"
+      }
+    },
+    {
+      "id": "wort-zuversicht",
+      "kind": "wort",
+      "word": "Zuversicht",
+      "meaning": "der feste Glaube, dass es gut wird",
+      "example": "Sie hatte keinen Plan, aber jede Menge Zuversicht.",
+      "origin": "Schon um das Jahr 1000 belegt. Das althochdeutsche „zuofirsiht“ bedeutete ehrfurchtsvolles Aufschauen und Hoffen.",
+      "source": {
+        "title": "Wiktionary: Zuversicht",
+        "url": "https://de.wiktionary.org/wiki/Zuversicht"
+      }
+    },
+    {
+      "id": "wort-eloquent",
+      "kind": "wort",
+      "word": "eloquent",
+      "meaning": "sprachgewandt, mit den passenden Worten zur Hand",
+      "example": "So eloquent hat sich noch niemand fürs Zuspätkommen entschuldigt.",
+      "origin": "Im frühen 18. Jahrhundert vom lateinischen „eloqui“ übernommen, aussprechen und heraussagen.",
+      "source": {
+        "title": "Wiktionary: eloquent",
+        "url": "https://de.wiktionary.org/wiki/eloquent"
+      }
+    },
+    {
+      "id": "wort-chuzpe",
+      "kind": "wort",
+      "word": "Chuzpe",
+      "meaning": "charmante bis unverschämte Dreistigkeit",
+      "example": "Er hatte die Chuzpe, zu seiner eigenen Party eine Stunde zu spät zu kommen.",
+      "origin": "Aus dem Jiddischen, wo es Frechheit bedeutet. Das jiddische Wort geht auf das Hebräische zurück.",
+      "source": {
+        "title": "Wiktionary: Chuzpe",
+        "url": "https://de.wiktionary.org/wiki/Chuzpe"
+      }
+    },
+    {
+      "id": "wort-plausibel",
+      "kind": "wort",
+      "word": "plausibel",
+      "meaning": "so, dass man es gut glauben kann",
+      "example": "Das klingt plausibel, aber hast du es nachgeprüft?",
+      "origin": "Verwandt mit dem lateinischen „plaudere“, klatschen. Ursprünglich hieß es Beifall verdienend.",
+      "source": {
+        "title": "Wiktionary: plausibel",
+        "url": "https://de.wiktionary.org/wiki/plausibel"
+      }
+    },
+    {
+      "id": "wort-weltschmerz",
+      "kind": "wort",
+      "word": "Weltschmerz",
+      "meaning": "Traurigkeit über die Unvollkommenheit der Welt und die eigene",
+      "example": "Sonntagabends überkommt mich manchmal ein kleiner Weltschmerz.",
+      "origin": "Geprägt hat das Wort der Schriftsteller Jean Paul.",
+      "source": {
+        "title": "Wiktionary: Weltschmerz",
+        "url": "https://de.wiktionary.org/wiki/Weltschmerz"
+      }
+    },
+    {
+      "id": "wort-profan",
+      "kind": "wort",
+      "word": "profan",
+      "meaning": "ganz alltäglich, ohne jeden Zauber",
+      "example": "Der Grund für die Verspätung war ziemlich profan: Ich hatte verschlafen.",
+      "origin": "Vom lateinischen „profanus“, ungeweiht. Es gehört zu „vor dem Tempel“: alles, was draußen blieb und nicht heilig war.",
+      "source": {
+        "title": "Wiktionary: profan",
+        "url": "https://de.wiktionary.org/wiki/profan"
+      }
+    },
+    {
+      "id": "wort-subtil",
+      "kind": "wort",
+      "word": "subtil",
+      "meaning": "so fein, dass man genau hinsehen muss",
+      "example": "Ihre Kritik war so subtil, dass er sich bedankte.",
+      "origin": "Vom lateinischen „subtilis“, fein und zart. Dahinter steckt das Weben: ein Faden, der fein unter andere gewebt ist.",
+      "source": {
+        "title": "Wiktionary: subtil",
+        "url": "https://de.wiktionary.org/wiki/subtil"
+      }
+    },
+    {
+      "id": "wort-augenweide",
+      "kind": "wort",
+      "word": "Augenweide",
+      "meaning": "ein Anblick, der einfach guttut",
+      "example": "Der Kirschbaum vor dem Fenster ist gerade eine Augenweide.",
+      "origin": "Aus dem Mittelhochdeutschen. „Weide“ hieß damals auch Nahrung und Speise, es ist also Futter für die Augen.",
+      "source": {
+        "title": "Wiktionary: Augenweide",
+        "url": "https://de.wiktionary.org/wiki/Augenweide"
+      }
+    },
+    {
+      "id": "wort-mentor",
+      "kind": "wort",
+      "word": "Mentor",
+      "meaning": "jemand mit Erfahrung, der einen anderen fördert und berät",
+      "example": "Meine alte Chefin war für mich eher Mentorin als Vorgesetzte.",
+      "origin": "Mentor hieß in der griechischen Sage ein Freund des Odysseus. Er beriet und erzog dessen Sohn Telemach.",
+      "source": {
+        "title": "Wiktionary: Mentor",
+        "url": "https://de.wiktionary.org/wiki/Mentor"
+      }
+    },
+    {
+      "id": "rede-eulen-nach-athen-tragen",
+      "kind": "redewendung",
+      "word": "Eulen nach Athen tragen",
+      "meaning": "etwas völlig Überflüssiges tun",
+      "example": "Einer Bäckerin Brot mitbringen? Das heißt Eulen nach Athen tragen.",
+      "origin": "Die Eule war das Sinnbild Athens und auf den Münzen der Stadt zu sehen. In einer Komödie von Aristophanes brüten die „Eulen“ in den Geldbörsen der Athener sogar Junge aus.",
+      "source": {
+        "title": "Wiktionary: Eulen nach Athen tragen",
+        "url": "https://de.wiktionary.org/wiki/Eulen_nach_Athen_tragen"
+      }
+    },
+    {
+      "id": "rede-rubikon-ueberschreiten",
+      "kind": "redewendung",
+      "word": "den Rubikon überschreiten",
+      "meaning": "eine Entscheidung treffen, die sich nicht zurücknehmen lässt",
+      "example": "Mit der Kündigung hat sie den Rubikon überschritten.",
+      "origin": "49 v. Chr. zog Julius Cäsar mit seinem Heer über den Grenzfluss Rubikon. Damit begann ein Bürgerkrieg, an dessen Ende Cäsar an der Macht war.",
+      "source": {
+        "title": "Wiktionary: den Rubikon überschreiten",
+        "url": "https://de.wiktionary.org/wiki/den_Rubikon_%C3%BCberschreiten"
+      }
+    },
+    {
+      "id": "rede-wie-ein-roter-faden-durchziehen",
+      "kind": "redewendung",
+      "word": "sich wie ein roter Faden durchziehen",
+      "meaning": "als Grundgedanke überall wieder auftauchen",
+      "example": "Zu spät kommen zieht sich wie ein roter Faden durch sein Leben.",
+      "origin": "Aus Goethes „Wahlverwandtschaften“. Er erzählt von der englischen Marine, in deren Tauen ein roter Faden mitläuft, damit man erkennt, dass sie der Krone gehören.",
+      "source": {
+        "title": "Wiktionary: roter Faden",
+        "url": "https://de.wiktionary.org/wiki/roter_Faden"
+      }
+    },
+    {
+      "id": "rede-holzweg-sein",
+      "kind": "redewendung",
+      "word": "auf dem Holzweg sein",
+      "meaning": "sich gründlich irren",
+      "example": "Wenn du glaubst, ich spüle das allein, bist du auf dem Holzweg.",
+      "origin": "Holzwege dienten im Wald nur dem Abtransport von Holz. Wer ihnen als Wanderer folgte, kam nicht ans Ziel.",
+      "source": {
+        "title": "Wiktionary: auf dem Holzweg sein",
+        "url": "https://de.wiktionary.org/wiki/auf_dem_Holzweg_sein"
+      }
+    },
+    {
+      "id": "rede-auf-dem-kerbholz-haben",
+      "kind": "redewendung",
+      "word": "etwas auf dem Kerbholz haben",
+      "meaning": "etwas angestellt haben",
+      "example": "Er schaut so brav, der hat bestimmt etwas auf dem Kerbholz.",
+      "origin": "Als noch wenige lesen konnten, ritzte man Schulden als Kerben in ein Holz. Es wurde der Länge nach gespalten, und nur wenn beide Hälften zusammenpassten, stimmte die Rechnung.",
+      "source": {
+        "title": "Wiktionary: etwas auf dem Kerbholz haben",
+        "url": "https://de.wiktionary.org/wiki/etwas_auf_dem_Kerbholz_haben"
+      }
+    },
+    {
+      "id": "rede-unter-aller-kanone",
+      "kind": "redewendung",
+      "word": "unter aller Kanone",
+      "meaning": "unglaublich schlecht",
+      "example": "Das Essen war unter aller Kanone, aber der Abend war schön.",
+      "origin": "Ein Schülerscherz mit Latein: „sub omni canone“ heißt unter aller Richtschnur. So schlecht, dass kein Maßstab mehr passt. Mit Geschützen hat es nichts zu tun.",
+      "source": {
+        "title": "Wiktionary: unter aller Kanone",
+        "url": "https://de.wiktionary.org/wiki/unter_aller_Kanone"
+      }
+    },
+    {
+      "id": "rede-krokodilstraenen-vergiessen",
+      "kind": "redewendung",
+      "word": "Krokodilstränen vergießen",
+      "meaning": "Mitgefühl oder Trauer nur vorspielen",
+      "example": "Erst isst er den letzten Keks, dann vergießt er Krokodilstränen.",
+      "origin": "Krokodile sondern beim Fressen wirklich Tränen ab. Früher hielt man das für Heuchelei, als würden sie um ihre Beute trauern.",
+      "source": {
+        "title": "Wikipedia: Krokodilstränen",
+        "url": "https://de.wikipedia.org/wiki/Krokodilstr%C3%A4nen"
+      }
+    },
+    {
+      "id": "rede-perlen-vor-die-saeue-werfen",
+      "kind": "redewendung",
+      "word": "Perlen vor die Säue werfen",
+      "meaning": "etwas Gutes jemandem geben, der es nicht zu schätzen weiß",
+      "example": "Den teuren Tee für mich? Das ist Perlen vor die Säue werfen.",
+      "origin": "Aus der Bibel, dem Matthäusevangelium: Man soll seine Perlen nicht vor die Säue werfen, damit sie sie nicht zertreten.",
+      "source": {
+        "title": "Wiktionary: Perlen vor die Säue werfen",
+        "url": "https://de.wiktionary.org/wiki/Perlen_vor_die_S%C3%A4ue_werfen"
+      }
+    },
+    {
+      "id": "rede-steter-tropfen-hoehlt-den-stein",
+      "kind": "redewendung",
+      "word": "steter Tropfen höhlt den Stein",
+      "meaning": "wer beharrlich bleibt, kommt ans Ziel",
+      "example": "Jeden Tag zehn Minuten Gitarre, steter Tropfen höhlt den Stein.",
+      "origin": "Der Satz ist rund 2400 Jahre alt. Er wird dem griechischen Dichter Choirilos von Samos zugeschrieben.",
+      "source": {
+        "title": "Wiktionary: steter Tropfen höhlt den Stein",
+        "url": "https://de.wiktionary.org/wiki/steter_Tropfen_h%C3%B6hlt_den_Stein"
+      }
+    },
+    {
+      "id": "rede-tacheles-reden",
+      "kind": "redewendung",
+      "word": "Tacheles reden",
+      "meaning": "offen sagen, was Sache ist",
+      "example": "Jetzt reden wir mal Tacheles: Wer hat die Schokolade gegessen?",
+      "origin": "Aus dem Jiddischen: „takhles“ heißt Ziel oder Zweck. Man kommt also zur Sache.",
+      "source": {
+        "title": "Wiktionary: Tacheles reden",
+        "url": "https://de.wiktionary.org/wiki/Tacheles_reden"
+      }
+    },
+    {
+      "id": "rede-lunte-riechen",
+      "kind": "redewendung",
+      "word": "Lunte riechen",
+      "meaning": "früh merken, dass etwas nicht stimmt",
+      "example": "Als plötzlich alle verstummten, roch sie Lunte.",
+      "origin": "Eine Lunte war ein langsam brennendes Seil, mit dem man Gewehre und Kanonen zündete. Ihr Geruch verriet dem Feind den Hinterhalt und dem Wild den Jäger.",
+      "source": {
+        "title": "Wiktionary: Lunte riechen",
+        "url": "https://de.wiktionary.org/wiki/Lunte_riechen"
+      }
+    },
+    {
+      "id": "rede-hinz-und-kunz",
+      "kind": "redewendung",
+      "word": "Hinz und Kunz",
+      "meaning": "alle möglichen Leute, jeder Beliebige",
+      "example": "Das Geheimnis kennt inzwischen Hinz und Kunz.",
+      "origin": "Kurzformen von Heinrich und Konrad. So hießen im Hochmittelalter viele Herrscher, und das Volk benannte seine Kinder nach ihnen, bis die Namen an jeder Ecke zu hören waren.",
+      "source": {
+        "title": "Wikipedia: Hinz und Kunz",
+        "url": "https://de.wikipedia.org/wiki/Hinz_und_Kunz"
+      }
+    },
+    {
+      "id": "rede-nicht-das-wasser-reichen-koennen",
+      "kind": "redewendung",
+      "word": "jemandem nicht das Wasser reichen können",
+      "meaning": "bei Weitem nicht so gut sein wie ein anderer",
+      "example": "Beim Kochen kann ihr niemand das Wasser reichen.",
+      "origin": "Im Mittelalter reichte man vor dem Essen Wasser zum Händewaschen herum. Wer nicht einmal das durfte, galt als wenig wert.",
+      "source": {
+        "title": "Wiktionary: jemandem nicht das Wasser reichen können",
+        "url": "https://de.wiktionary.org/wiki/jemandem_nicht_das_Wasser_reichen_k%C3%B6nnen"
+      }
+    },
+    {
+      "id": "rede-gegen-windmuehlen-kaempfen",
+      "kind": "redewendung",
+      "word": "gegen Windmühlen kämpfen",
+      "meaning": "sich vergeblich an etwas abarbeiten",
+      "example": "Gegen das Chaos in dieser WG anzuputzen heißt gegen Windmühlen kämpfen.",
+      "origin": "Nach dem Roman „Don Quijote“ von Miguel de Cervantes. Der Held hält Windmühlen für mächtige Riesen mit vielen Armen und greift sie an.",
+      "source": {
+        "title": "Wiktionary: gegen Windmühlen kämpfen",
+        "url": "https://de.wiktionary.org/wiki/gegen_Windm%C3%BChlen_k%C3%A4mpfen"
+      }
+    },
+    {
+      "id": "rede-licht-unter-den-scheffel-stellen",
+      "kind": "redewendung",
+      "word": "sein Licht unter den Scheffel stellen",
+      "meaning": "die eigenen Fähigkeiten kleinreden",
+      "example": "Du hast das allein gebaut? Stell dein Licht nicht unter den Scheffel!",
+      "origin": "Aus der Bibel: Niemand zündet ein Licht an und stellt es unter ein Gefäß, sondern auf einen Leuchter. Scheffel ist ein altes Wort für so ein Gefäß.",
+      "source": {
+        "title": "Wiktionary: sein Licht unter den Scheffel stellen",
+        "url": "https://de.wiktionary.org/wiki/sein_Licht_unter_den_Scheffel_stellen"
+      }
+    },
+    {
+      "id": "rede-sturm-im-wasserglas",
+      "kind": "redewendung",
+      "word": "ein Sturm im Wasserglas",
+      "meaning": "große Aufregung um eine Kleinigkeit",
+      "example": "Der Streit um die Tischordnung war ein Sturm im Wasserglas.",
+      "origin": "Der Philosoph Montesquieu soll so die Unruhen in der winzigen Republik San Marino genannt haben. Schon zu Ciceros Zeit sprach man von Stürmen in der Schöpfkelle.",
+      "source": {
+        "title": "Wiktionary: Sturm im Wasserglas",
+        "url": "https://de.wiktionary.org/wiki/Sturm_im_Wasserglas"
+      }
+    }
+  ]
+}

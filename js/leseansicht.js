@@ -8,12 +8,13 @@ import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierung
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
 import { datenZu, istEigen, istGelesen, merkeLesung } from './nutzerdaten.js';
-import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
 import { faerbe } from './themen.js';
 import { baueVorleser } from './vorlesen.js';
 import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
+import { istGewuenscht } from './wuensche.js';
 import { baueZeile } from './zeile.js';
 
 let offen = false;
@@ -111,10 +112,10 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
   rolle.replaceChildren(
     baue('div', { class: 'bild' }, motivFuer(karte, 'YMid')),
     baue('article', { class: 'lese-spalte' },
-      baue('p', { class: 'lese-art' }, `${karte.topic} · ${texte.typeLabel}`),
+      baue('p', { class: 'lese-art' }, `${karte.topic} · ${texte.typeLabel}${istGewuenscht(karte.wish) ? ' · Dein Wunsch' : ''}`),
       baue('h1', { lang: texte.titelSprache }, texte.titel),
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
-      baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem Artikel aus ${karte.source.publication}` : ''),
+      baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
       text,
       texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       baueBegriffsliste(texte.terms, texte.sprache),

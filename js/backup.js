@@ -7,8 +7,8 @@ import { alleNutzerdaten } from './nutzerdaten.js';
 import { liesAlle, speichere } from './speicher.js';
 
 export const BACKUP_FORMAT = 'wissensfeed-backup';
-const INHALT = ['karten', 'fakten', 'zeitpunkte'];
-const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche'];
+const INHALT = ['karten', 'fakten', 'zeitpunkte', 'woerter'];
+const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche', 'wortdaten'];
 
 // Gibt false zurück, wenn du das Teilen abbrichst.
 export async function sichereBackup() {
@@ -40,7 +40,7 @@ export async function sichereBackup() {
 export async function spieleBackupEin(backup) {
   if (backup.version !== 1 || typeof backup.daten !== 'object' || backup.daten === null) throw new Error('Dieses Backup kennt die App nicht.');
 
-  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [] });
+  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [], words: backup.daten.woerter ?? [] });
   const neuere = new Set(); // Eigene Einträge, bei denen das Backup den neueren Stand hat
   for (const lager of PERSOENLICH) {
     const vorhanden = new Map((await liesAlle(lager)).map((eintrag) => [eintrag.id, eintrag]));

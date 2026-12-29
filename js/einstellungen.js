@@ -6,9 +6,11 @@ export const einstellungen = {
   rundengroesse: 8,
   wiederholungen: true, // „Weißt du noch?“ im Feed
   fakten: true, // Faktenstapel im Feed
+  woerter: true, // Wörter und Redewendungen im Feed
   vorlesetempo: 1, // 1 = normal
   sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
   rundenNr: 0,
+  letzteErste: [], // ids der Karten, mit denen die letzten Runden begonnen haben
   backupAm: null,
   entwurf: null, // angefangener eigener Eintrag: { id, werte }, siehe eigenes.js
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist

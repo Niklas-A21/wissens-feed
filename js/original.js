@@ -11,6 +11,8 @@ import { legeWiederholungenAn } from './wiederholungen.js';
 // Alle Stellen, die „Später lesen“ zeigen, hören auf dieses Ereignis.
 const meldeAenderung = (id) => document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
 
+export const istVideo = ({ source }) => source?.platform === 'YouTube';
+
 // Eigene Einträge haben keinen Artikel zum Aufheben, nur einen Link zum Video oder zur Seite.
 export const hatArtikel = (karte) => Boolean(karte.source) && karte.kind !== 'wissen';
 
@@ -23,7 +25,7 @@ export function baueOriginalLink(karte, klasse = 'gross', inhalt = null) {
   return baue('a', {
     class: klasse, href: karte.source.url, target: '_blank', rel: 'noopener noreferrer',
     klick: () => originalGeoeffnet(karte),
-  }, ...(inhalt ?? [`Originalartikel lesen${dauer}`, symbol('extern')]));
+  }, ...(inhalt ?? [`${istVideo(karte) ? 'Video ansehen' : 'Originalartikel lesen'}${dauer}`, symbol('extern')]));
 }
 
 function originalGeoeffnet(karte) {
@@ -51,8 +53,8 @@ export function frageNachOriginal(karte) {
     inhalt: [
       baueBewertung(karte.id),
       baueNotizfeld(karte.id),
-      baue('button', { type: 'button', class: 'gross voll', klick: erledige(true, 'Steht jetzt unter „Mein Wissen“.') }, 'Hab ihn gelesen'),
-      baue('button', { type: 'button', class: 'gross', klick: erledige(false, 'Liegt unter „Gemerkt“ für dich bereit.') }, symbol('spaeter'), 'Später weiterlesen'),
+      baue('button', { type: 'button', class: 'gross voll', klick: erledige(true, 'Steht jetzt unter „Mein Wissen“.') }, istVideo(karte) ? 'Hab es gesehen' : 'Hab ihn gelesen'),
+      baue('button', { type: 'button', class: 'gross', klick: erledige(false, 'Liegt unter „Gemerkt“ für dich bereit.') }, symbol('spaeter'), istVideo(karte) ? 'Später weiterschauen' : 'Später weiterlesen'),
     ],
     beimSchliessen: () => setze({ offenesOriginal: null }),
   });

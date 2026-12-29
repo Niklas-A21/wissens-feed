@@ -9,13 +9,13 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
-import { FAKTEN_PRO_RUNDE, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
-import { waehleRunde } from './runde.js';
+import { mitFrischemAnfang, waehleRunde } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { offenesSpiel } from './spiel.js';
 import { setzeQuizkarten } from './spiel-quiz.js';
@@ -24,15 +24,18 @@ import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
 import { fuerDieRunde, holeWiederholung, inhaltVon, legeWiederholungenAn } from './wiederholungen.js';
+import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
+import { baueWortseite } from './wortseite.js';
 import { istGewuenscht } from './wuensche.js';
+import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeitwahl } from './zeit.js';
 
 const feed = document.querySelector('#feed');
 const fortschritt = document.querySelector('#fortschritt');
 
-// Die laufende Runde wird gespeichert. Schließt iOS die App, geht es an derselben Stelle
-// weiter, statt dass heimlich eine neue Runde beginnt.
-// Felder: plaetze ([{ typ: "karte", "frage", "fakten" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
+// Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
+// Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort" oder "spiel", id, anlass, ids }]), position, gezeigt (ids), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -51,12 +54,25 @@ export async function starteFeed() {
     if (istPause()) fuelleRuheseite(feed.lastElementChild, feed.children.length === 1);
   });
 
+  document.addEventListener('visibilitychange', frischeAuf);
+
   await merkeKarten();
-  runde = (await lies('einstellungen', 'runde')) ?? null;
-  if (runde?.plaetze?.every(gibtEs)) {
-    if (runde.fertig) zeigeSeiten([baueRuheseite(true)]);
-    else zeigeRunde();
-  } else await neueRunde();
+  runde = einstellungen.offenesOriginal ? await lies('einstellungen', 'runde') : null;
+  if (runde && !runde.fertig && runde.plaetze?.every(gibtEs)) zeigeRunde();
+  else await neueRunde();
+}
+
+// Lag die App eine Weile im Hintergrund, fühlt sich das Zurückkommen an wie neu geöffnet.
+let wegSeit = null;
+function frischeAuf() {
+  if (document.hidden) {
+    wegSeit = Date.now();
+    return;
+  }
+  const lange = wegSeit && Date.now() - wegSeit > FRISCH_NACH_MINUTEN * 60 * 1000;
+  wegSeit = null;
+  // Wer gerade liest, schreibt oder spielt, wird nicht unterbrochen.
+  if (lange && !document.querySelector('.lese, .blatt, .spiel')) sichere(neueRunde());
 }
 
 // Gerade läuft keine Runde, zu sehen ist die ruhige Seite davor oder danach.
@@ -81,6 +97,7 @@ async function merkeKarten() {
 const gibtEs = ({ typ, id, ids }) => {
   if (typ === 'fakten') return ids.some(holeFakt);
   if (typ === 'spiel') return true;
+  if (typ === 'wort') return Boolean(holeWort(id));
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
@@ -101,7 +118,8 @@ function waehle(rundenNr) {
 async function neueRunde() {
   await merkeKarten();
   const rundenNr = einstellungen.rundenNr + 1;
-  const plaetze = waehle(rundenNr).auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
+  const auswahl = mitFrischemAnfang(waehle(rundenNr).auswahl, einstellungen.letzteErste);
+  const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
   if (plaetze.length === 0) {
     runde = null;
     zeigeSeiten([baueRuheseite(true)]);
@@ -119,10 +137,17 @@ async function neueRunde() {
     if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
   }
 
+  // Ein Wort nach der zweiten Karte, eine Redewendung in der zweiten Hälfte.
+  if (einstellungen.woerter) {
+    const [wort, redewendung] = waehleWoerter();
+    if (redewendung) plaetze.splice(Math.max(3, plaetze.length - 2), 0, { typ: 'wort', id: redewendung });
+    if (wort) plaetze.splice(2, 0, { typ: 'wort', id: wort });
+  }
+
   // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
   if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
 
-  sichere(setze({ rundenNr }));
+  sichere(setze({ rundenNr, letzteErste: [auswahl[0].karte.id, ...einstellungen.letzteErste].slice(0, 5) }));
   runde = { name: 'runde', plaetze, position: 0, gezeigt: [], fertig: false };
   zeigeRunde();
 }
@@ -140,6 +165,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
     return seite;
   }
   if (typ === 'spiel') return baueSpielseite();
+  if (typ === 'wort') return baueWortseite(id, () => setTimeout(weiter, 700));
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
     return baueFragenkarte(frage, nachId.get(frage.karte), () => setTimeout(weiter, 500));
@@ -196,10 +222,8 @@ function seiteErreicht(position) {
   if (istPause()) return;
   runde.position = position;
   const platz = runde.plaetze[position];
-  if (platz?.typ === 'karte' && !runde.gezeigt.includes(platz.id)) {
-    runde.gezeigt.push(platz.id);
-    sichere(merkeZurKarte(platz.id, { zuletztGezeigt: Date.now(), anzahlGezeigt: (datenZu(platz.id).anzahlGezeigt ?? 0) + 1 }));
-  }
+  // Gesehen ist eine Karte erst, wenn du weiterwischst. Kurz die App zu öffnen, verbraucht also nichts.
+  runde.plaetze.slice(0, position).forEach(merkeGesehen);
   if (!platz) {
     runde.fertig = true;
     fuelleRuheseite(feed.lastElementChild, false);
@@ -207,11 +231,18 @@ function seiteErreicht(position) {
   sichere(speichere('einstellungen', [runde]));
 }
 
+function merkeGesehen({ typ, id }) {
+  if (!['karte', 'wort'].includes(typ) || runde.gezeigt.includes(id)) return;
+  runde.gezeigt.push(id);
+  if (typ === 'wort') sichere(merkeGezeigt(id));
+  else sichere(merkeZurKarte(id, { zuletztGezeigt: Date.now(), anzahlGezeigt: (datenZu(id).anzahlGezeigt ?? 0) + 1 }));
+}
+
 // Die sichtbare Karte bekommt "aktiv" (dann bewegt sich ihr Bild) und färbt die Statusleiste.
 function hebeHervor(position) {
   [...feed.children].forEach((seite, i) => {
     seite.classList.toggle('aktiv', i === position);
-    seite.querySelector('.bild')?.toggleAttribute('data-statusfarbe', i === position);
+    seite.querySelector('.bild, .wort-kopf')?.toggleAttribute('data-statusfarbe', i === position);
   });
   [...fortschritt.children].forEach((strich, i) => strich.classList.toggle('voll', i <= position));
   faerbeStatusleiste();
@@ -240,6 +271,7 @@ function fuelleRuheseite(seite, amAnfang) {
     nachId.size > 0 && baueZeitwahl([...nachId.values()]),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.
     auswahl.length > 0 && baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Karten nochmal ansehen' : 'Neue Runde'),
+    baue('button', { type: 'button', class: 'textknopf', klick: oeffneWunschfeld }, 'Worüber willst du mehr wissen?'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),
   ].filter(Boolean));
 }

@@ -14,6 +14,7 @@ import { ladeSpiele } from './spiel.js';
 import { starteSpielen } from './spielen.js';
 import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
+import { ladeWoerter } from './woerter.js';
 import { ladeWuensche } from './wuensche.js';
 import { ladeZeitpunkte } from './zeitpunkte.js';
 
@@ -26,7 +27,7 @@ zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeZeitpunkte(), ladeSpiele()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeWoerter(), ladeZeitpunkte(), ladeSpiele()]);
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;

@@ -35,6 +35,9 @@ export const HOECHSTENS_TAGE = 10;
 // Jede wievielte Runde enthält eine Überraschung aus einem Thema, das du selten anklickst?
 export const UEBERRASCHUNG_JEDE = 3;
 
+// Beim Öffnen beginnt immer eine frische Runde. Lag die App nur im Hintergrund, erst nach so vielen Minuten.
+export const FRISCH_NACH_MINUTEN = 10;
+
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
 

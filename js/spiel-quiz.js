@@ -7,6 +7,7 @@ import { datenZu, istGelesen } from './nutzerdaten.js';
 import { merkeErgebnis, mische, reihe } from './spielplan.js';
 import { faerbe } from './themen.js';
 import { legeQuizfrageAn } from './wiederholungen.js';
+import { alleWoerter, istBehalten } from './woerter.js';
 
 const ANTWORTEN = 4; // so viele Begriffe stehen zur Wahl
 let karten = [];
@@ -16,8 +17,12 @@ export const setzeQuizkarten = (neue) => (karten = neue);
 
 const begriffeVon = (karte) => karte.terms.map(alsBegriff).filter(({ text }) => text);
 
+// Wörter spielen mit, sobald du sie behältst. Dafür sehen sie hier aus wie kleine Karten.
+const alsKarte = ({ id, kind, word, meaning, example }) => ({ id, topic: kind, thema: 'Sprache', title: 'Deine Wörter', tell: `So klingt es: ${example}`, terms: [{ term: word, text: meaning }], quiz: [] });
+
 function alleFragen() {
-  return karten.filter((karte) => istGelesen(datenZu(karte.id))).flatMap((karte) => [
+  const gelernt = [...karten.filter((karte) => istGelesen(datenZu(karte.id))), ...alleWoerter().filter(({ id }) => istBehalten(id)).map(alsKarte)];
+  return gelernt.flatMap((karte) => [
     ...karte.quiz.map((_, nr) => ({ id: `quiz/${karte.id}/frage/${nr}`, karte, art: 'frage', nr })),
     ...begriffeVon(karte).map((_, nr) => ({ id: `quiz/${karte.id}/begriff/${nr}`, karte, art: 'begriff', nr })),
   ]);
@@ -25,7 +30,7 @@ function alleFragen() {
 
 // Die Runde enthält alle Texte selbst. So bleibt ein angefangenes Spiel gültig, auch wenn sich Karten ändern.
 function baueFrage({ id, karte, art, nr }) {
-  const rest = { id, karte: karte.id, thema: karte.topic, titel: karte.title, tell: karte.tell ?? '', art, nr };
+  const rest = { id, karte: karte.id, thema: karte.thema ?? karte.topic, titel: karte.title, tell: karte.tell ?? '', art, nr };
   if (art === 'frage') {
     const { q, options, answer } = karte.quiz[nr];
     const gemischt = mische(options);
@@ -34,7 +39,7 @@ function baueFrage({ id, karte, art, nr }) {
   const begriff = begriffeVon(karte)[nr];
   const { term, text } = begriff;
   // Falsche Antworten: am liebsten aus demselben Artikel oder Thema, sonst wäre es zu leicht.
-  const andere = mische(karten).sort((a, b) => naehe(b, karte) - naehe(a, karte)).flatMap(begriffeVon).filter((eintrag) => eintrag.term !== term);
+  const andere = mische([...karten, ...alleWoerter().map(alsKarte)]).sort((a, b) => naehe(b, karte) - naehe(a, karte)).flatMap(begriffeVon).filter((eintrag) => eintrag.term !== term);
   const falsche = [...new Map(andere.map((eintrag) => [eintrag.term, eintrag])).values()].slice(0, ANTWORTEN - 1);
   const verraet = text.toLowerCase().includes(term.toLowerCase().slice(0, 7));
   const auswahl = mische([begriff, ...falsche]);
@@ -46,9 +51,9 @@ export const quizspiel = {
   name: 'Was weißt du noch?',
   thema: 'Gesellschaft',
   motiv: 'lampe',
-  text: 'Fragen und Begriffe aus allem, was du gelesen hast.',
+  text: 'Fragen, Begriffe und Wörter aus allem, was du gelesen und behalten hast.',
   endlosText: 'Läuft, bis eine Antwort danebengeht.',
-  zuWenig: 'Lies zwei, drei Erklärungen zu Ende, dann kommen hier Fragen dazu.',
+  zuWenig: 'Lies zwei, drei Erklärungen zu Ende oder behalte ein paar Wörter, dann kommen hier Fragen dazu.',
   kann: () => alleFragen().length >= SPIEL.runden,
   gibtEs: ({ optionen }) => Array.isArray(optionen),
 
