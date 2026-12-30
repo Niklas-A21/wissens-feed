@@ -64,7 +64,7 @@ export const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und
 "source":{"title":"Originaltitel","publication":"…","platform":"…","url":"https://…","language":"en","minutes":12,"paywall":false},
 "bullets":["…","…","…"],"blurb":"Klappentext, höchstens 80 Wörter",
 "explanation":{"minutes":4,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"ul","items":["…"]},{"t":"ol","items":["…"]},{"t":"easy","text":"einfach erklärt"},{"t":"check","label":"Einordnung","text":"…"}]},
-"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","text":"in ein bis zwei Sätzen erklärt"}],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"mood":["staunen"],"art":"…","en":{}}],
+"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","main":true,"text":"in ein bis zwei Sätzen erklärt"}],"quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],"related":[],"flags":[],"mood":["staunen"],"art":"…","en":{}}],
 "facts":[{"id":"fakt-kurzer-name","topic":"Natur","title":"Der Fakt in einem kurzen Satz","text":"Ein bis zwei Sätze dazu.","source":{"title":"Wikipedia: …","url":"https://…"}}],
 "words":[{"id":"wort-kurzer-name","kind":"wort | redewendung","topic":"Thema, nur bei Fachwörtern","word":"…","meaning":"Bedeutung, ohne das Wort selbst","example":"Ein Satz, den man wirklich so sagt","origin":"Woher es kommt","source":{"title":"Wiktionary: …","url":"https://…"}}]}
 Dabei gilt:
@@ -72,6 +72,7 @@ Dabei gilt:
 - Dazu etwa zehn Fakten mit frei lesbarer Quelle: Allgemeinwissen oder Nützliches für den Alltag, keine Legenden.
 - Gern auch ein paar Fachwörter, die man in Gesprächen brauchen kann, und ab und zu ein schönes Wort oder eine Redewendung. Herkunft nachschlagen.
 - Die Erklärung ist das Wichtigste, denn meistens lese ich nur sie: 500 bis 850 Wörter, schön erzählt und inhaltlich vollständig.
+- Zwei bis vier Begriffe pro Karte. Genau einer bekommt "main":true: der, der das ganze Phänomen benennt.
 - "art" ist das Bild der Karte, eins von: ${MOTIVNAMEN.join(', ')}.
 - "mood" ist die Stimmung, eine oder zwei von: ${Object.keys(STIMMUNGEN).join(', ')}.
 - Bei englischen Artikeln enthält "en" dieselben Texte auf Englisch, mit gleich vielen Blöcken: typeLabel, bullets, blurb, explanation, tell, terms, quiz, review. Bei deutschen Artikeln "en" weglassen und "language":"de" setzen.`;

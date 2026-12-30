@@ -54,6 +54,7 @@ for (const karte of karten) {
   if (!Object.hasOwn(THEMEN, karte.topic)) sage(`das Thema „${karte.topic}“ hat keine Farbe`);
   if (!MOTIVNAMEN.includes(karte.art)) sage(`das Bild „${karte.art}“ gibt es nicht`);
   if (karte.mood.length < 1 || karte.mood.length > 2 || !karte.mood.every((stimmung) => Object.hasOwn(STIMMUNGEN, stimmung))) sage(`„mood“ braucht eine oder zwei von: ${Object.keys(STIMMUNGEN).join(', ')}`);
+  if (karte.terms.filter(({ main }) => main).length !== 1) sage('genau ein Begriff braucht „main“, der wichtigste');
   if (karte.source?.paywall) sage('der Artikel ist nicht frei lesbar');
   if (karte.source && !karte.source.minutes) sage('die Lesezeit fehlt');
   if (karte.source?.language === 'en' && !karte.en) sage('die englische Fassung fehlt');

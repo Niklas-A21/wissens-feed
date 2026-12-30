@@ -39,7 +39,7 @@ async function zeichne() {
       baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),
       baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('Wörter im Feed', { an: 'An', aus: 'Aus' }, einstellungen.woerter ? 'an' : 'aus', (wert) => setze({ woerter: wert === 'an' })),
-      baueWahl('„Weißt du noch?“ im Feed', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
+      baueWahl('Gelesenes auffrischen', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
     abschnitt('Backup',
       baue('p', { class: 'leise' }, einstellungen.backupAm
         ? `Zuletzt gesichert am ${new Date(einstellungen.backupAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long', year: 'numeric' })}.`

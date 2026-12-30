@@ -54,7 +54,7 @@ function bauePlakat(art) {
 // Zieht eine Frage: zuerst, was gerade dran wäre, sonst irgendeine.
 function zieheFrage(karten) {
   const nachId = new Map(karten.map((karte) => [karte.id, karte]));
-  const brauchbar = (fragen) => fragen.filter((frage) => inhaltVon(frage, nachId.get(frage.karte)));
+  const brauchbar = (fragen) => fragen.filter((frage) => frage.art !== 'notiz' && inhaltVon(frage, nachId.get(frage.karte)));
   const alle = brauchbar(alleWiederholungen());
   if (alle.length === 0) {
     buehne.replaceChildren(baue('p', { class: 'leer' }, 'Sobald du einen Artikel gelesen hast, liegen hier die spannendsten Gedanken daraus.'));

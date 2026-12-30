@@ -7,19 +7,43 @@ import { holeWort, setzeStand, standVon } from './woerter.js';
 
 const FARBEN = Object.keys(THEMEN);
 const farbeVon = (id) => FARBEN[[...id].reduce((summe, zeichen) => (summe * 31 + zeichen.charCodeAt(0)) % 9973, 7) % FARBEN.length];
+export const themaVonWort = ({ id, topic }) => topic || farbeVon(id);
 
 // Ungefähre Breite in Buchstaben, m und w zählen mehr.
 const breiteVon = (teil) => teil.length + (teil.match(/[mw]/gi)?.length ?? 0) * 0.8;
 
+// Das Plakat selbst. zeile: kleine Zeile ganz oben, zeichen: der riesige Buchstabe dahinter.
+export function bauePlakat({ name, zeile, wort, zeichen, sprache = 'de', aussprache = true, thema, inhalt, knoepfe }) {
+  const plakat = baue('h2', { class: /[\s-]/.test(wort) ? 'wort wort-lang' : 'wort', lang: sprache }, wort);
+  plakat.style.setProperty('--zeichen', Math.max(...wort.split(/\s+|(?<=-)/).map(breiteVon)));
+  const seite = baue('article', { class: 'platz wortseite', 'aria-label': name },
+    baue('header', { class: 'wort-kopf', 'data-zeichen': zeichen }, baue('div', { class: 'wort-zeile' }, baue('p', {}, zeile), aussprache && baueAussprache(wort, sprache)), plakat),
+    baue('div', { class: 'wort-text' }, ...inhalt),
+    baue('footer', { class: 'fuss' }, ...knoepfe));
+  faerbe(seite, thema);
+  return seite;
+}
+
+// Was auf dem Plakat eines Worts steht, auch wenn es zum Auffrischen wiederkommt.
+export const wortInhalt = ({ meaning, example, origin, source }) => [
+  baue('p', { class: 'wort-bedeutung' }, meaning),
+  baue('p', { class: 'wort-beispiel' }, `„${example}“`),
+  baue('h3', {}, 'Woher es kommt'),
+  baue('p', {}, origin),
+  baue('a', { class: 'fakt-quelle', href: source.url, target: '_blank', rel: 'noopener noreferrer' }, `Quelle: ${source.title}`),
+];
+
+export const plakatknopf = (zeichen, text, klick) => baue('button', { type: 'button', class: 'klein', klick }, symbol(zeichen), text);
+
 // danach() wird aufgerufen, sobald du dich entschieden hast.
 export function baueWortseite(id, danach) {
-  const { kind, topic, word, meaning, example, origin, source } = holeWort(id);
+  const eintrag = holeWort(id);
+  const { kind, topic, word } = eintrag;
   const istWort = kind === 'wort';
-  const plakat = baue('h2', { class: /[\s-]/.test(word) ? 'wort wort-lang' : 'wort' }, word);
-  plakat.style.setProperty('--zeichen', Math.max(...word.split(/\s+|(?<=-)/).map(breiteVon)));
-
-  const knopf = (stand, zeichen, text) => baue('button', { type: 'button', class: `klein wahl-${stand}`, klick: () => waehle(stand) }, symbol(zeichen), text);
-  const knoepfe = { bekannt: knopf('bekannt', 'haken', 'Kannte ich'), behalten: knopf('behalten', 'herz', 'Behalten') };
+  const knoepfe = {
+    bekannt: plakatknopf('haken', 'Kannte ich', () => waehle('bekannt')),
+    behalten: plakatknopf('herz', 'Behalten', () => waehle('behalten')),
+  };
   const zeige = () => Object.entries(knoepfe).forEach(([stand, element]) => element.setAttribute('aria-pressed', standVon(id) === stand));
 
   // Nochmal antippen nimmt die Wahl zurück.
@@ -30,20 +54,15 @@ export function baueWortseite(id, danach) {
       melde('Das konnte leider nicht gespeichert werden.');
     });
     zeige();
-    if (neu === 'behalten') melde('Steht jetzt in deinem Lexikon.');
+    if (neu === 'behalten') melde('Steht in deinem Lexikon und kommt bald wieder.');
     if (neu) danach();
   }
 
   zeige();
-  const seite = baue('article', { class: 'platz wortseite', 'aria-label': `${istWort ? 'Wort' : 'Redewendung'}: ${word}` },
-    baue('header', { class: 'wort-kopf', 'data-zeichen': istWort ? word[0] : '„' }, baue('div', { class: 'wort-zeile' }, baue('p', {}, topic ? `Fachwort · ${topic}` : istWort ? 'Ein schönes Wort' : 'Eine Redewendung'), baueAussprache(word)), plakat),
-    baue('div', { class: 'wort-text' },
-      baue('p', { class: 'wort-bedeutung' }, meaning),
-      baue('p', { class: 'wort-beispiel' }, `„${example}“`),
-      baue('h3', {}, 'Woher es kommt'),
-      baue('p', {}, origin),
-      baue('a', { class: 'fakt-quelle', href: source.url, target: '_blank', rel: 'noopener noreferrer' }, `Quelle: ${source.title}`)),
-    baue('footer', { class: 'fuss' }, knoepfe.bekannt, knoepfe.behalten));
-  faerbe(seite, topic || farbeVon(id));
-  return seite;
+  return bauePlakat({
+    name: `${istWort ? 'Wort' : 'Redewendung'}: ${word}`,
+    zeile: topic ? `Fachwort · ${topic}` : istWort ? 'Ein schönes Wort' : 'Eine Redewendung',
+    wort: word, zeichen: istWort ? word[0] : '„', thema: themaVonWort(eintrag),
+    inhalt: wortInhalt(eintrag), knoepfe: Object.values(knoepfe),
+  });
 }

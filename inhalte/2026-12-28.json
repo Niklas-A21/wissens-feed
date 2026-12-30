@@ -108,6 +108,7 @@
       "terms": [
         {
           "term": "Formosa",
+          "main": true,
           "text": "Alter europäischer Name für Taiwan. Um 1700 wussten in London nur sehr wenige etwas Genaues über die Insel."
         },
         {
@@ -393,6 +394,7 @@
         },
         {
           "term": "Universalie",
+          "main": true,
           "text": "Ein Merkmal, das alle Sprachen teilen. Solche Merkmale sind sehr selten."
         },
         {
@@ -668,6 +670,12 @@
         {
           "term": "Defizit",
           "text": "So hieß in der Sowjetunion Mangelware: Dinge, die es selten zu kaufen gab und die deshalb besonders begehrt waren."
+        },
+        {
+          "term": "Geltungskonsum",
+          "main": true,
+          "wort": "stand er für Ansehen",
+          "text": "Etwas kaufen oder zeigen, nicht weil man es braucht, sondern weil es andere beeindrucken soll. Der Ökonom Thorstein Veblen machte den Gedanken 1899 berühmt."
         }
       ],
       "quiz": [
@@ -824,6 +832,7 @@
         },
         {
           "term": "Vorschmelzen",
+          "main": true,
           "text": "Ganz außen haben Wassermoleküle weniger Nachbarn und sind deshalb beweglicher. So bildet sich schon unter null Grad ein hauchdünner Film."
         }
       ],
@@ -1125,6 +1134,7 @@
         },
         {
           "term": "Inkongruenz",
+          "main": true,
           "text": "Etwas passt nicht zusammen, und genau das bringt uns zum Lachen. So erklärten es zum Beispiel Kant und Schopenhauer.",
           "wort": "mit Widersprüchen"
         }

@@ -112,6 +112,7 @@
       "terms": [
         {
           "term": "Moralische Panik",
+          "main": true,
           "text": "Die Öffentlichkeit regt sich stark über eine angebliche Gefahr für die Gesellschaft auf, oft viel stärker, als die Belege hergeben. Früher traf es Romane, später Comics und Computerspiele."
         },
         {
@@ -408,6 +409,7 @@
         },
         {
           "term": "Existenzielle Langeweile",
+          "main": true,
           "text": "Ein tieferes Gefühl von Leere, bei dem nichts mehr Bedeutung zu haben scheint. Sie lässt sich nicht einfach mit Beschäftigung vertreiben.",
           "wort": "Existenziell"
         },
@@ -709,6 +711,7 @@
         },
         {
           "term": "Ataraxie",
+          "main": true,
           "text": "Das altgriechische Wort für Seelenruhe: ein Zustand, in dem einen nichts mehr aus dem Gleichgewicht bringt."
         }
       ],
@@ -1000,6 +1003,7 @@
       "terms": [
         {
           "term": "Aufwärmübung",
+          "main": true,
           "text": "In der Studie: drei Minuten lang Leuten schreiben, mit denen man ohnehin in Kontakt ist, bevor man sich an die schwierige Nachricht macht.",
           "wort": "drei Minuten lang Nachrichten"
         },
@@ -1281,6 +1285,7 @@
         },
         {
           "term": "Prioritätenkarte",
+          "main": true,
           "text": "Die Vorstellung, dass das Gehirn ständig eine Art Landkarte davon führt, welche Stelle im Blickfeld gerade am wichtigsten ist."
         }
       ],
@@ -1548,6 +1553,7 @@
       "terms": [
         {
           "term": "Selbstbedienung",
+          "main": true,
           "text": "Kunden nehmen die Ware selbst aus dem Regal. Heute selbstverständlich, 1912 eine Neuheit."
         },
         {
@@ -1824,6 +1830,7 @@
       "terms": [
         {
           "term": "Serendipität",
+          "main": true,
           "text": "Etwas Wertvolles finden, das man gar nicht gesucht hat. Dazu gehört auch, zu merken, dass es wertvoll ist.",
           "wort": "Glücksfälle"
         },
@@ -2104,6 +2111,7 @@
         },
         {
           "term": "Willkür des Zeichens",
+          "main": true,
           "text": "Der Gedanke, dass ein Wort seinen Klang nur aus Gewohnheit hat. Ein Hund könnte genauso gut anders heißen, und in anderen Sprachen tut er das ja auch."
         },
         {
@@ -2407,6 +2415,7 @@
         },
         {
           "term": "Überwachungskapitalismus",
+          "main": true,
           "text": "Ein Begriff von Shoshana Zuboff: Firmen sammeln Verhaltensdaten, sagen damit unser Verhalten voraus und verdienen daran."
         },
         {
@@ -2585,6 +2594,7 @@
       "terms": [
         {
           "term": "FOMO",
+          "main": true,
           "text": "Kurz für „fear of missing out“: die Sorge, dass andere gerade etwas erleben und man selbst nicht dabei ist."
         },
         {

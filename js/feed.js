@@ -1,4 +1,5 @@
 // Der Feed: zeigt eine Runde Karten, merkt sich die Stelle und endet mit „Fertig für jetzt“.
+import { baueAuffrischung } from './auffrischung.js';
 import { backupWaereGut } from './backup.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, symbol } from './dom.js';
@@ -9,11 +10,11 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
-import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_AUFFRISCHUNG, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { oeffneLustwahl } from './lust.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
-import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
+import { datenZu, istEigen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { mitFrischemAnfang, nachLust, waehleRunde } from './runde.js';
@@ -24,7 +25,7 @@ import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
-import { fuerDieRunde, holeWiederholung, inhaltVon, legeWiederholungenAn } from './wiederholungen.js';
+import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, uebergangen } from './wiederholungen.js';
 import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
 import { baueWortseite } from './wortseite.js';
 import { erinnerungFaellig, istGewuenscht, neueWuensche } from './wuensche.js';
@@ -92,8 +93,7 @@ export async function uebernimmNeueKarten() {
 async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
   setzeQuizkarten([...nachId.values()]);
-  // Auch zu früher Gelesenem gehören inzwischen Begriffe. Vorhandene Fragen bleiben, wie sie sind.
-  for (const karte of nachId.values()) if (istGelesen(datenZu(karte.id))) legeWiederholungenAn(karte);
+  gleicheAb([...nachId.values()]);
 }
 
 const gibtEs = ({ typ, id, ids }) => {
@@ -134,14 +134,14 @@ function waehleNachLust({ passt, anlass = '' }, rundenNr) {
   ];
 }
 
-// Nur Fakten und Wörter, für wenig Zeit oder einen müden Kopf.
+// Nur Fakten, Wörter und etwas zum Auffrischen, für wenig Zeit oder einen müden Kopf.
 function baueHaeppchen(rundenNr) {
   const fakten = waehleFakten(FAKTEN_PRO_RUNDE * 2, gewichte());
   const plaetze = waehleWoerter(rundenNr, 8).map((id) => ({ typ: 'wort', id }));
   [fakten.slice(0, FAKTEN_PRO_RUNDE), fakten.slice(FAKTEN_PRO_RUNDE)].forEach((ids, i) => {
     if (ids.length > 0) plaetze.splice(2 + i * 4, 0, { typ: 'fakten', id: 'fakten', ids });
   });
-  return plaetze;
+  return verteile(plaetze, gleichmaessig(waehleAuffrischungen(plaetze.length), plaetze.length));
 }
 
 const waehleLust = () => oeffneLustwahl(wahlkarten(), (lust) => sichere(neueRunde(lust)));
@@ -174,25 +174,39 @@ async function neueRunde(lust = null) {
 function baueMischung(auswahl, rundenNr, thema) {
   const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
   if (plaetze.length === 0) return [];
-  // „Weißt du noch?“: eine Karte ungefähr in der Mitte, die zweite gegen Ende.
-  const fragen = einstellungen.wiederholungen ? fuerDieRunde(({ id }) => gibtEs({ typ: 'frage', id })) : [];
-  const mitte = Math.ceil(plaetze.length / 2);
-  fragen.forEach(({ id }, i) => plaetze.splice(i === 0 ? mitte : plaetze.length - 1, 0, { typ: 'frage', id }));
+  const dazwischen = [];
 
   // Ein kleiner Stapel Fakten als Abwechslung, nach der dritten Karte.
   if (einstellungen.fakten) {
     const gewichtVon = gewichte();
     const ids = waehleFakten(FAKTEN_PRO_RUNDE, (eins) => gewichtVon(eins) * (eins === thema ? 20 : 1)); // Zur Lust auf ein Thema passen auch die Fakten.
-    if (ids.length > 0) plaetze.splice(3, 0, { typ: 'fakten', id: 'fakten', ids });
+    if (ids.length > 0) dazwischen.push({ nach: 3, platz: { typ: 'fakten', id: 'fakten', ids } });
   }
 
   // Das erste Wort nach der zweiten Karte, die anderen gleichmäßig über die Runde verteilt.
   if (einstellungen.woerter) {
     const ids = waehleWoerter(rundenNr, Math.ceil(auswahl.length / KARTEN_PRO_WORT));
-    const abstand = Math.floor(plaetze.length / ids.length);
-    ids.map((id, i) => [2 + i * abstand, id]).reverse().forEach(([stelle, id]) => plaetze.splice(stelle, 0, { typ: 'wort', id }));
+    ids.forEach((id, i) => dazwischen.push({ nach: 2 + i * (plaetze.length / ids.length), platz: { typ: 'wort', id } }));
   }
-  return plaetze;
+  return verteile(plaetze, [...dazwischen, ...gleichmaessig(waehleAuffrischungen(plaetze.length), plaetze.length)]);
+}
+
+// Was du gelesen, notiert oder behalten hast und was jetzt wieder dran ist.
+const waehleAuffrischungen = (anzahlKarten) => (einstellungen.wiederholungen
+  ? fuerDieRunde((id) => nachId.get(id), Math.ceil(anzahlKarten / KARTEN_PRO_AUFFRISCHUNG)).map(({ id }) => ({ typ: 'frage', id })) : []);
+
+const gleichmaessig = (plaetze, laenge) => plaetze.map((platz, i) => ({ nach: ((i + 1) * laenge) / (plaetze.length + 1), platz }));
+
+// Schiebt jeden Platz hinter die gewünschte Karte. Ist dort schon etwas, kommt er in die nächste freie Lücke,
+// damit zwischen zwei Unterbrechungen möglichst immer eine Karte liegt.
+function verteile(karten, dazwischen) {
+  const luecken = karten.slice(1).map(() => []);
+  if (luecken.length === 0) return [...karten, ...dazwischen.map(({ platz }) => platz)];
+  for (const { nach, platz } of dazwischen) {
+    const naechste = [...luecken.keys()].sort((a, b) => Math.abs(a + 1 - nach) - Math.abs(b + 1 - nach));
+    luecken[naechste.find((i) => luecken[i].length === 0) ?? naechste[0]].push(platz);
+  }
+  return karten.flatMap((karte, i) => [karte, ...(luecken[i] ?? [])]);
 }
 
 function zeigeRunde() {
@@ -212,7 +226,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   if (typ === 'wort') return baueWortseite(id, () => setTimeout(weiter, 700));
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
-    return baueFragenkarte(frage, nachId.get(frage.karte), () => setTimeout(weiter, 500));
+    return (istPlakat(frage) ? baueAuffrischung : baueFragenkarte)(frage, nachId.get(frage.karte), () => setTimeout(weiter, 700));
   }
   return baueKarte(nachId.get(id), {
     anlass, umgedreht,
@@ -282,9 +296,10 @@ function seiteErreicht(position) {
 const istUmgedreht = (id) => Boolean(runde.umgedreht?.includes(id));
 
 function merkeGesehen({ typ, id }) {
-  if (!['karte', 'wort'].includes(typ) || runde.gezeigt.includes(id)) return;
+  if (!['karte', 'wort', 'frage'].includes(typ) || runde.gezeigt.includes(id)) return;
   runde.gezeigt.push(id);
   if (typ === 'wort') sichere(merkeGezeigt(id));
+  else if (typ === 'frage') uebergangen(id);
   else {
     const { zuletztGezeigt = 0, vorbei = 0 } = datenZu(id);
     // Wer die App oft öffnet, wischt dieselbe Karte mehrmals weg. Das zählt nur einmal am Tag.

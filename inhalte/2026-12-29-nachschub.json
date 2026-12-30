@@ -120,6 +120,7 @@
    "terms": [
     {
      "term": "Gesprächsnormen",
+     "main": true,
      "text": "Unausgesprochene Regeln beim Reden: wer dran ist, wie lang eine Pause sein darf und welche Themen passen. Man bemerkt sie meist erst, wenn sie jemand bricht.",
      "wort": "unsichtbaren Regeln"
     },
@@ -414,6 +415,7 @@
     },
     {
      "term": "Informationstheorie",
+     "main": true,
      "text": "Sie misst, wie viel Neues in einer Nachricht steckt. Seltenes und Unerwartetes verrät mehr als das, was ohnehin jeder erwartet.",
      "wort": "Idee aus der Telefontechnik"
     }
@@ -691,6 +693,7 @@
    "terms": [
     {
      "term": "Neophilie",
+     "main": true,
      "text": "Die Lust auf Neues und Unbekanntes. Das Gegenteil ist Neophobie, die Scheu davor. In der Stadt zahlt sich Neugier oft aus, auf dem Land eher Vorsicht."
     },
     {
@@ -970,6 +973,7 @@
    "terms": [
     {
      "term": "Existenzialismus",
+     "main": true,
      "text": "Eine Richtung der Philosophie: Das Leben hat keinen vorgegebenen Sinn, wir geben ihm selbst einen durch unsere Entscheidungen. Deshalb sind wir frei und zugleich verantwortlich."
     },
     {
@@ -1255,6 +1259,7 @@
    "terms": [
     {
      "term": "Narrative Identität",
+     "main": true,
      "text": "Die Vorstellung, dass wir durch die Geschichte, die wir über unser Leben erzählen, erst zu dem werden, der wir sind.",
      "wort": "diese Erzählung wir selbst sind"
     },
@@ -1532,6 +1537,7 @@
    "terms": [
     {
      "term": "Mnemotechnik",
+     "main": true,
      "text": "Alle Tricks, mit denen man sich Dinge leichter merkt, vom Reim bis zur Eselsbrücke. Der Name kommt vom griechischen Wort für Gedächtnis.",
      "wort": "Merkhände"
     },
@@ -1825,6 +1831,7 @@
    "terms": [
     {
      "term": "Geschäftsmodell",
+     "main": true,
      "text": "Die Idee, wie man mit etwas Geld verdient. Oft ist nicht das Produkt neu, sondern die Art, es anzubieten.",
      "wort": "neue Art, vorhandene Dinge zu benutzen"
     },
@@ -2093,6 +2100,7 @@
    "terms": [
     {
      "term": "Ursprungslegende",
+     "main": true,
      "text": "Eine Erzählung darüber, wie etwas entstanden sein soll, meist mit einem Helden und einem genauen Moment. Sie wird weitererzählt, weil sie gut ist, nicht weil sie stimmt.",
      "wort": "wunderbare Geschichte"
     },
@@ -2366,6 +2374,7 @@
    "terms": [
     {
      "term": "Unwillkürliche Erinnerung",
+     "main": true,
      "text": "Eine Erinnerung, die von selbst auftaucht, ohne dass man nach ihr gesucht hat. Oft löst sie ein Lied, ein Geruch oder ein Ort aus.",
      "wort": "Unwillkürliche Erinnerungen"
     },
@@ -2655,6 +2664,7 @@
    "terms": [
     {
      "term": "Konsolidierung",
+     "main": true,
      "text": "So nennt man es, wenn das Gehirn eine frische, wackelige Erinnerung festigt. Das geschieht im Schlaf und vermutlich auch in ruhigen Momenten."
     },
     {
@@ -2936,6 +2946,7 @@
    "terms": [
     {
      "term": "Zoopharmakognosie",
+     "main": true,
      "text": "Die Erforschung der Frage, wie Tiere sich selbst mit Pflanzen und anderen Stoffen behandeln. Wörtlich ungefähr: das Arzneiwissen der Tiere."
     },
     {
@@ -3213,6 +3224,7 @@
     },
     {
      "term": "Sommerfrische",
+     "main": true,
      "text": "Ein altes Wort für den Sommeraufenthalt auf dem Land, um der Hitze und dem Staub der Stadt zu entkommen.",
      "wort": "Sommer im Grünen"
     }
@@ -3371,6 +3383,7 @@
     },
     {
      "term": "Soziale Erwünschtheit",
+     "main": true,
      "text": "In Umfragen antworten viele so, wie es einen guten Eindruck macht. Deshalb stimmt oft nicht, was Menschen über sich selbst angeben.",
      "wort": "In den Befragungen lebten alle recht gesund"
     }

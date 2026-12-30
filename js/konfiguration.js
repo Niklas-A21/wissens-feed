@@ -69,8 +69,10 @@ export const SPIEL = {
   wiederNachTagen: [2, 5, 14, 40, 90], // was daneben lag, beginnt wieder vorne
 };
 
-// Abstände in Tagen für „Weißt du noch?“ (Leitner-Prinzip).
+// Gelesenes auffrischen: Abstände in Tagen, bis etwas wiederkommt (Leitner-Prinzip).
 export const WIEDERHOLUNG_NACH_TAGEN = [1, 3, 7, 21, 60];
+// Auf so viele Karten kommt in einer Runde ein Begriff, ein behaltenes Wort oder eine Notiz.
+export const KARTEN_PRO_AUFFRISCHUNG = 5;
 
 // Nach so vielen Tagen erinnert die App leise an ein Backup.
 export const BACKUP_NACH_TAGEN = 21;

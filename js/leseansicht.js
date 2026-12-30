@@ -3,6 +3,7 @@ import { baueBegriffsliste, oeffneBegriff } from './begriffe.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
 import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
+import { einstellungen } from './einstellungen.js';
 import { alleKarten } from './karten.js';
 import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
 import { motivFuer, varianteVon } from './motive.js';
@@ -118,7 +119,6 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
       baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
       text,
       texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
-      baueBegriffsliste(texte.terms, texte.sprache),
       !eigen && baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
         baueBewertung(karte.id, (wert) => {
           if (wert) merkeGelesen(karte);
@@ -126,13 +126,14 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
         }),
         baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
+      baueBegriffsliste(karte),
       hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
         baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
         baueOriginalLink(karte),
         baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
-      !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id)),
+      !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id), einstellungen.wiederholungen && baue('p', { class: 'leise' }, 'Kommt in den nächsten Tagen wieder in deinem Feed vorbei.')),
       texte.quiz.length > 0 && baueCheck(karte, texte),
       eigen && daten.eigen.ausgebaut && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Deine Notizen'), baue('p', { class: 'notiztext' }, daten.notiz)),
       eigen && baue('section', { class: 'lese-teil eintragsknoepfe' }, karte.source && baueQuellenlink(karte), ...baueEintragsknoepfe(karte, { vorher: schliesse, danach: oeffneLeseansicht })),
@@ -250,10 +251,7 @@ function starteMarkieren(karte, rolle, knopf, signal) {
     zeigeMarkierungen(karte, texte, rolle);
     melde(anzahl > 0 ? 'Markiert' : 'Überschriften lassen sich nicht markieren.');
   });
-  const erklaere = (element) => {
-    const texte = texteVon(karte);
-    oeffneBegriff(texte.terms.find(({ term }) => term === element.dataset.begriff), texte.sprache);
-  };
+  const erklaere = (element) => oeffneBegriff(karte, texteVon(karte).terms.findIndex(({ term }) => term === element.dataset.begriff));
   rolle.addEventListener('click', ({ target }) => {
     if (!getSelection().isCollapsed) return;
     const [stelle, begriff] = [target.closest('mark'), target.closest('[data-begriff]')];

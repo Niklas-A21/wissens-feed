@@ -116,6 +116,7 @@
       "terms": [
         {
           "term": "Antizipatorischer Nutzen",
+          "main": true,
           "text": "Die Freude, die schon die Vorstellung von etwas Schönem macht, bevor es passiert. Zum Beispiel, wenn die Vorfreude auf den Urlaub fast so gut ist wie der Urlaub.",
           "wort": "antizipatorischem Nutzen"
         },
@@ -426,6 +427,7 @@
       "terms": [
         {
           "term": "Aktiver und passiver Wortschatz",
+          "main": true,
           "text": "Passiv sind alle Wörter, die du verstehst. Aktiv sind die, die du beim Reden und Schreiben selbst benutzt.",
           "wort": "zwei Wortschätze"
         },
@@ -744,6 +746,7 @@
         },
         {
           "term": "Cognitive Offloading",
+          "main": true,
           "text": "Denkarbeit nach außen verlagern, zum Beispiel auf Notizen, das Navi oder eine KI. Das entlastet, kann aber dazu führen, dass man selbst weniger behält."
         },
         {

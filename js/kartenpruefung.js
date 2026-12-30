@@ -130,8 +130,8 @@ function pruefeKarte(roh) {
     }
   };
 
-  // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung.
-  const begriff = (wert, feld) => (istObjekt(wert) ? { term: text(wert.term, feld), text: text(wert.text, feld), ...(wert.wort ? { wort: text(wert.wort, feld) } : {}) } : text(wert, feld));
+  // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung. "main" trägt der wichtigste, er kommt zuerst wieder.
+  const begriff = (wert, feld) => (istObjekt(wert) ? { term: text(wert.term, feld), text: text(wert.text, feld), ...(wert.wort ? { wort: text(wert.wort, feld) } : {}), ...(wert.main === true ? { main: true } : {}) } : text(wert, feld));
 
   const quizfrage = (wert, feld) => {
     const options = liste(wert?.options, `${feld} options`, text, 2);

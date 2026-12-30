@@ -63,13 +63,13 @@ function zerlege(notizen) {
 
 const AUFBAU = `"bullets":["…","…","…"],"blurb":"Klappentext, 40 bis 70 Wörter",
 "explanation":{"minutes":3,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"easy","text":"ein Vergleich aus dem Alltag"},{"t":"check","label":"Einordnung","text":"…"}]},
-"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","text":"in ein bis zwei Sätzen erklärt"}],
+"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","main":true,"text":"in ein bis zwei Sätzen erklärt"}],
 "quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],`;
 
 const REGELN = `- Meine Notizen sind der Kern. Alles, was darin steht, soll vorkommen. Ergänze Hintergrund, der zum Verständnis hilft, etwa 350 bis 700 Wörter, schön erzählt und in Du-Form.
 - Prüf meine Aussagen. Stimmt etwas nicht oder ist es umstritten, schreib es ehrlich in die Einordnung. Schreib dort auch, was du ergänzt hast.
 - Tu nicht so, als hättest du das Video oder den Text gesehen, wenn du ihn nicht öffnen konntest. Erfinde keine Zitate und keine Zahlen.
-- Zwei bis vier Begriffe, die im Text vorkommen, zwei Quizfragen mit je drei Antworten und ein bis zwei Wiederholungsfragen.`;
+- Zwei bis vier Begriffe, die im Text vorkommen, zwei Quizfragen mit je drei Antworten und ein bis zwei Wiederholungsfragen. Genau ein Begriff bekommt "main":true, der wichtigste.`;
 
 // Der Text für „Notizen für Claude kopieren“.
 export const ausbauText = (karte, notizen) => `Bau bitte meine Notizen zu einer Karte für meinen Wissens-Feed aus.

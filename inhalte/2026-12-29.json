@@ -108,6 +108,7 @@
    "terms": [
     {
      "term": "Publication Bias",
+     "main": true,
      "text": "Studien mit einem spannenden oder passenden Ergebnis werden eher veröffentlicht als solche, bei denen nichts herauskam. Dadurch wirkt eine These besser belegt, als sie ist."
     },
     {
@@ -268,6 +269,7 @@
     },
     {
      "term": "Elektrorezeption",
+     "main": true,
      "text": "Die Fähigkeit, elektrische Felder zu spüren. Haie und Aale können das im Wasser, einige Insekten und Spinnen offenbar auch in der Luft."
     }
    ],
@@ -554,6 +556,7 @@
     },
     {
      "term": "Müßiggang",
+     "main": true,
      "wort": "Müßiggangs",
      "text": "Zeit ohne Zweck und ohne schlechtes Gewissen. Lange galt er als Laster, Bertrand Russell hat ihn verteidigt."
     }
@@ -824,6 +827,7 @@
    "terms": [
     {
      "term": "Sprachliche Universalie",
+     "main": true,
      "text": "Etwas, das in allen Sprachen vorkommt, egal wie verschieden sie sonst sind. Solche Gemeinsamkeiten sind selten und verraten viel über uns Menschen."
     },
     {
@@ -1081,6 +1085,7 @@
    "terms": [
     {
      "term": "Anachronismus",
+     "main": true,
      "text": "Etwas, das nicht in die Zeit passt, in die man es steckt. Zum Beispiel, wenn man Menschen von früher heutige Gefühle oder Dinge unterstellt."
     },
     {
@@ -1346,6 +1351,7 @@
    "terms": [
     {
      "term": "Schwingungsdämpfer",
+     "main": true,
      "text": "Ein tonnenschweres Gewicht weit oben in einem Hochhaus. Schwankt der Turm im Wind, bewegt es sich dagegen und beruhigt ihn."
     },
     {

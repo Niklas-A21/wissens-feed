@@ -36,7 +36,7 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
   - **Schön zu lesen:** ganze Absätze, die aufeinander aufbauen. Listen nur, wo wirklich etwas aufgezählt wird. Fachwörter im selben Satz erklären. Überschriften machen neugierig.
   - `explanation.minutes`: Wörter geteilt durch 200, in beiden Sprachen gleich.
 - `tell`: **Zum Weitererzählen**, 25 bis 60 Wörter. Das Verblüffendste aus dem Artikel, so wie man es Freunden beim Essen erzählen würde. Muss auch ohne den Rest verständlich sein und stimmen.
-- `terms`: 2 bis 4 Begriffe, die man im Leben wieder brauchen kann (die App fragt später spielerisch nach ihnen), als `{ "term", "text" }`. Steht der Begriff im Text anders da, nennt `"wort"` die genaue Textstelle.
+- `terms`: 2 bis 4 Begriffe, die man im Leben wieder brauchen kann (die App fragt später spielerisch nach ihnen), als `{ "term", "text" }`. Steht der Begriff im Text anders da, nennt `"wort"` die genaue Textstelle. Genau einer bekommt im deutschen Teil `"main": true`: der Begriff, der **das ganze Phänomen benennt** oder den man sich vor allen anderen merken sollte. Er kommt nach dem Lesen als Erster wieder. Hat das Phänomen einen Namen (zum Beispiel Serendipität), gehört er immer in die Liste.
 - `quiz`: 2 Fragen mit 3 Antworten, richtige Antwort nicht immer an derselben Stelle. `review`: 1 bis 2 Fragen zum Kern, nicht zu Kleinkram.
 - `related`: 1 bis 2 ids von Karten, die wirklich dazu passen, auch ältere.
 - `art`: das Bild, Namen stehen in `js/motive.js`.

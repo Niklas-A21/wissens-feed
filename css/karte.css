@@ -403,6 +403,11 @@
 }
 @media (min-width: 700px) { .wort-kopf, .wort-text { padding-left: calc(50% - 280px); padding-right: calc(50% - 280px); } }
 
+/* Bekanntes zum Auffrischen sieht aus wie ein Wort. */
+.wort-text .wort-beispiel b { font-weight: 700; color: var(--akzent); }
+.wort-text .wort-notiz { margin-top: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.wort-text .plakat-herkunft { margin-top: 8px; padding: 0; color: #fff; }
+
 /* „Worauf hast du Lust?“ */
 .lustknopf {
   position: absolute;
