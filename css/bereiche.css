@@ -128,3 +128,6 @@
 .erinnerung .leise { font: 15px var(--schrift-text); }
 .lexikon-kopf { display: flex; align-items: center; justify-content: space-between; margin: -8px -10px -8px 0; }
 .lexikon-kopf .nur-symbol { color: var(--thema-text); }
+
+.stimmwahl { display: flex; align-items: center; gap: 8px; }
+.stimmwahl select { flex: 1; min-width: 0; min-height: 46px; padding: 0 14px; border: 1px solid var(--linie); border-radius: 14px; background: var(--flaeche); color: var(--tinte); font: 500 16px var(--schrift-text); }

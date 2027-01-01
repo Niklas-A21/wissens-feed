@@ -8,6 +8,7 @@ export const einstellungen = {
   fakten: true, // Faktenstapel im Feed
   woerter: true, // Wörter und Redewendungen im Feed
   vorlesetempo: 1, // 1 = normal
+  stimmen: {}, // ausgesuchte Stimmen beim Vorlesen: { de, en }
   sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
   rundenNr: 0,
   letzteErste: [], // ids der Karten, mit denen die letzten Runden begonnen haben

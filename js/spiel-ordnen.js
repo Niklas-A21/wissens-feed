@@ -45,7 +45,6 @@ export const ordnungsspiel = {
   thema: 'Sprache',
   motiv: 'ordnung',
   text: 'Was war zuerst? Zieh die Karten in die richtige Reihenfolge.',
-  endlosText: 'Läuft, bis eine Reihe nicht stimmt.',
   kann: () => alleZeitpunkte().length >= SPIEL.ordnen * SPIEL.runden,
   gibtEs: ({ ids }) => ids.every(holeZeitpunkt),
 

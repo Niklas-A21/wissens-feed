@@ -66,7 +66,6 @@ export const quizspiel = {
   thema: 'Gesellschaft',
   motiv: 'lampe',
   text: 'Fragen, Begriffe und Wörter aus allem, was du gelesen und behalten hast.',
-  endlosText: 'Läuft, bis eine Antwort danebengeht.',
   zuWenig: 'Lies zwei, drei Erklärungen zu Ende oder behalte ein paar Wörter, dann kommen hier Fragen dazu.',
   kann: () => alleFragen().length >= SPIEL.runden,
   gibtEs: ({ optionen }) => Array.isArray(optionen),

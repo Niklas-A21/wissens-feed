@@ -1,7 +1,7 @@
 // Das Blatt zu einer Karte in den Listen und die Suche darin.
 import { alsBegriff } from './begriffsuche.js';
 import { oeffneBlatt } from './blatt.js';
-import { baue, melde } from './dom.js';
+import { baue, melde, mitFett } from './dom.js';
 import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { datenZu, istEigen, istGelesen, vergissLesungen } from './nutzerdaten.js';
@@ -21,6 +21,7 @@ export function oeffneKartenblatt(karte) {
     titel: texte.titel,
     text: texte.blurb,
     inhalt: [
+      gelesen && texte.sum && baue('p', { lang: texte.sprache }, ...mitFett(texte.sum)),
       gelesen && texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h3', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       gelesen && baueBewertung(karte.id),
       hatArtikel(karte) ? baueOriginalLink(karte, 'gross voll') : karte.source && baueQuellenlink(karte),

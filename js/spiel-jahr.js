@@ -19,7 +19,6 @@ export const jahrspiel = {
   thema: 'Psychologie',
   motiv: 'sanduhr',
   text: 'Stell das Jahr ein. Je näher du dran bist, desto mehr Punkte.',
-  endlosText: 'Läuft, solange du nah genug dran bist.',
   kann: () => alleZeitpunkte().length >= 20,
   gibtEs: ({ id }) => Boolean(holeZeitpunkt(id)),
 

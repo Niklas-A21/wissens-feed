@@ -1,11 +1,12 @@
 // Bereich „Mehr“: Interessen, Einstellungen, Import und Backup.
 import { sichereBackup } from './backup.js';
-import { baue, melde } from './dom.js';
+import { baue, melde, symbol } from './dom.js';
 import { kopiere, oeffneImport } from './einlesen.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { alleKarten } from './karten.js';
 import { berechneProfil, profilText } from './profil.js';
 import { faerbe } from './themen.js';
+import { spieleProbe, stimmenFuer } from './vorlesen.js';
 
 const bereich = document.querySelector('#bereich-mehr');
 let ladeprobleme = [];
@@ -37,6 +38,7 @@ async function zeichne() {
     abschnitt('Einstellungen',
       baueWahl('Karten pro Runde', { 8: '8', 14: '14', 20: '20' }, String(einstellungen.kartenProRunde), (wert) => setze({ kartenProRunde: Number(wert) })),
       baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),
+      baueStimmwahl('Deutsche Stimme', 'de'), baueStimmwahl('Englische Stimme', 'en'),
       baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('Wörter im Feed', { an: 'An', aus: 'Aus' }, einstellungen.woerter ? 'an' : 'aus', (wert) => setze({ woerter: wert === 'an' })),
       baueWahl('Gelesenes auffrischen', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
@@ -56,6 +58,20 @@ function baueThemen(karten) {
     faerbe(zeile, thema);
     return zeile;
   }));
+}
+
+// Nur wenn das Gerät mehrere Stimmen anbietet. Nach dem Auswählen hörst du gleich eine Probe.
+function baueStimmwahl(titel, sprache) {
+  const stimmen = stimmenFuer(sprache);
+  if (stimmen.length < 2) return null;
+  const wahl = baue('select', { 'aria-label': titel }, ...[{ voiceURI: '', name: 'Standard' }, ...stimmen].map(({ voiceURI, name }) => baue('option', { value: voiceURI }, name)));
+  wahl.value = stimmen.some(({ voiceURI }) => voiceURI === einstellungen.stimmen[sprache]) ? einstellungen.stimmen[sprache] : '';
+  wahl.addEventListener('change', () => {
+    setze({ stimmen: { ...einstellungen.stimmen, [sprache]: wahl.value } });
+    spieleProbe(sprache);
+  });
+  return baue('div', { class: 'einstellung' }, baue('span', {}, titel),
+    baue('div', { class: 'stimmwahl' }, wahl, baue('button', { type: 'button', class: 'nur-symbol', 'aria-label': `${titel} anhören`, klick: () => spieleProbe(sprache) }, symbol('hoeren'))));
 }
 
 function baueWahl(titel, moeglichkeiten, aktuell, waehle) {

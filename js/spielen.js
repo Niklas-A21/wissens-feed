@@ -4,7 +4,7 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
 import { zeichneMotiv } from './motive.js';
-import { laeuftEndlos, oeffneSpiel, offenesSpiel, punkteVon, SPIELE, tagesstand, zahl } from './spiel.js';
+import { istTagesspielOffen, laeuftEndlos, oeffneSpiel, punkteVon, SPIELE, tagesstand, zahl } from './spiel.js';
 import { setzeQuizkarten } from './spiel-quiz.js';
 import { rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
@@ -72,16 +72,16 @@ function zieheFrage(karten) {
   passeSchriftAn(karte);
 }
 
-// Am Ende einer Runde im Feed: ein Spiel, das heute noch offen ist.
+// Am Ende einer Runde im Feed: das Spiel des Tages.
 export function baueSpielseite() {
-  const art = offenesSpiel();
-  const { name, thema, motiv, text } = SPIELE[art ?? 'jahr'];
+  const offen = istTagesspielOffen();
+  const { name, thema, motiv, text } = SPIELE.mix;
   const seite = baue('section', { class: 'platz ruhe', 'aria-label': 'Spiel des Tages' },
     baue('div', { class: 'bild' }, zeichneMotiv(motiv)),
     baue('div', { class: 'ruhe-text' },
-      baue('h2', {}, art ? name : 'Für heute gespielt'),
-      baue('p', {}, art ? `${text} Fünf Runden, etwa drei Minuten.` : 'Morgen gibt es neue Runden. Wer noch mag, spielt endlos weiter.'),
-      baue('button', { type: 'button', class: art ? 'gross voll' : 'gross', klick: () => oeffneSpiel(art ?? 'jahr', art ? 'tag' : 'endlos') }, art && tagesstand(art) ? 'Weiterspielen' : art ? 'Spielen' : 'Endlos spielen')));
+      baue('h2', {}, offen ? name : 'Für heute gespielt'),
+      baue('p', {}, offen ? `${text} Sechs Runden, etwa vier Minuten.` : 'Morgen gibt es neue Runden. Wer noch mag, spielt endlos weiter.'),
+      baue('button', { type: 'button', class: offen ? 'gross voll' : 'gross', klick: () => oeffneSpiel('mix', offen ? 'tag' : 'endlos') }, !offen ? 'Endlos spielen' : tagesstand('mix') ? 'Weiterspielen' : 'Spielen')));
   faerbe(seite, thema);
   return seite;
 }

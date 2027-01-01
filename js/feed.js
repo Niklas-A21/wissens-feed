@@ -19,7 +19,7 @@ import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { mitFrischemAnfang, nachLust, waehleRunde } from './runde.js';
 import { lies, speichere } from './speicher.js';
-import { offenesSpiel } from './spiel.js';
+import { istTagesspielOffen } from './spiel.js';
 import { setzeQuizkarten } from './spiel-quiz.js';
 import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
@@ -162,7 +162,7 @@ async function neueRunde(lust = null) {
   if (erinnerungFaellig([...nachId.values()])) plaetze.splice(Math.min(3, plaetze.length), 0, { typ: 'wuensche', id: 'wuensche' });
 
   // Zum Abschluss ein Spiel, falls heute noch eins offen ist.
-  if (offenesSpiel()) plaetze.push({ typ: 'spiel', id: 'spiel' });
+  if (istTagesspielOffen()) plaetze.push({ typ: 'spiel', id: 'spiel' });
 
   const erste = auswahl.slice(0, 1).map(({ karte }) => karte.id);
   sichere(setze({ rundenNr, letzteErste: [...erste, ...einstellungen.letzteErste].slice(0, 5) }));

@@ -1,9 +1,9 @@
 // Etwas, das du schon kennst, kommt als Plakat wieder: ein Begriff aus einem Artikel, ein behaltenes Wort oder deine Notiz.
 import { findeBegriff } from './begriffsuche.js';
-import { baue, melde } from './dom.js';
+import { baue, melde, mitFett } from './dom.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { texteVon } from './sprache.js';
-import { beurteile, inhaltVon } from './wiederholungen.js';
+import { beende, beurteile, inhaltVon } from './wiederholungen.js';
 import { holeWort } from './woerter.js';
 import { bauePlakat, plakatknopf, themaVonWort, wortInhalt } from './wortseite.js';
 
@@ -12,7 +12,7 @@ const KURZER_SATZ = 60; // Kürzere Sätze sagen allein zu wenig, dann kommt der
 
 // danach() wird aufgerufen, sobald du einen der Knöpfe antippst. Du kannst auch einfach weiterwischen.
 export function baueAuffrischung(eintrag, karte, danach) {
-  const { id, stufe, merk } = eintrag;
+  const { id, stufe } = eintrag;
   const knopf = (sitzt, zeichen, text, meldung) => plakatknopf(zeichen, text, () => {
     beurteile(id, stufe, sitzt);
     zeige(sitzt);
@@ -21,8 +21,14 @@ export function baueAuffrischung(eintrag, karte, danach) {
   });
   const knoepfe = [knopf(true, 'haken', 'Sitzt', 'Schön. Dann dauert es länger bis zum nächsten Mal.'), knopf(false, 'drehen', 'Öfter zeigen', 'Kommt morgen wieder und dann immer mal wieder.')];
   const zeige = (sitzt) => knoepfe.forEach((element, i) => element.setAttribute('aria-pressed', sitzt === (i === 0)));
-  zeige(merk ? false : null);
-  return bauePlakat({ ...{ begriff: ausArtikel, wort: ausLexikon, notiz: ausNotiz }[eintrag.art](eintrag, karte), knoepfe });
+  const genug = baue('button', { type: 'button', class: 'textknopf plakat-herkunft', klick: () => {
+    beende(id).catch((fehler) => console.error(fehler));
+    melde('Kommt nicht mehr in deinen Feed.');
+    danach();
+  } }, 'Nicht mehr zeigen');
+  zeige(null);
+  const plakat = { begriff: ausArtikel, wort: ausLexikon, notiz: ausNotiz }[eintrag.art](eintrag, karte);
+  return bauePlakat({ ...plakat, inhalt: [...plakat.inhalt, genug], knoepfe });
 }
 
 function ausArtikel({ nr }, karte) {
@@ -58,7 +64,7 @@ function ausNotiz(eintrag, karte) {
     inhalt: [
       !istKurz && baue('p', { class: 'wort-beispiel wort-notiz' }, notiz),
       baue('h3', {}, 'Darum ging es'),
-      baue('p', { lang: texte.sprache }, texte.tell || texte.blurb),
+      baue('p', { lang: texte.sprache }, ...mitFett(texte.sum || texte.tell || texte.blurb)),
       baueHerkunft(karte, texte),
     ],
   };

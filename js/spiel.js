@@ -1,7 +1,8 @@
 // Der Rahmen für alle Spiele: Runden, Punkte, Auflösung, Ergebnis und Rekorde.
 //
-// Jedes Spiel steht in einer eigenen Datei (spiel-jahr.js, spiel-ordnen.js, spiel-quiz.js) und liefert:
-//   name, thema (Farben), motiv, text, endlosText
+// Jedes Spiel steht in einer eigenen Datei (spiel-jahr.js, spiel-ordnen.js, spiel-quiz.js), spiel-mix.js mischt sie alle.
+// Jedes liefert:
+//   name, thema (Farben), motiv, text, freiwillig runden (Anzahl am Tag) und themaVon(runde)
 //   kann()                       gibt es genug Inhalt?
 //   baueRunde(nr, runden, tag)   die nächste Runde oder null, wenn nichts mehr übrig ist
 //   gibtEs(runde)                gibt es den Inhalt der Runde noch?
@@ -13,14 +14,14 @@ import { baue, symbol } from './dom.js';
 import { SPIEL } from './konfiguration.js';
 import { liesAlle, speichere } from './speicher.js';
 import { jahrspiel } from './spiel-jahr.js';
+import { mixspiel } from './spiel-mix.js';
 import { ordnungsspiel } from './spiel-ordnen.js';
 import { quizspiel } from './spiel-quiz.js';
 import { ladeSpielplan, meldeRekord, rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
 
-export const SPIELE = { jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
+export const SPIELE = { mix: mixspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
 export const zahl = (wert) => wert.toLocaleString('de-DE');
-const HOECHSTENS = 1000 * SPIEL.runden;
 const URTEILE = [[0.9, 'Das war stark.'], [0.7, 'Richtig gut.'], [0.45, 'Ordentlich, da saß schon einiges.'], [0, 'Heute war es knifflig. Genau die kommen bald nochmal.']];
 
 // Angefangene Spiele werden gespeichert. Schließt iOS die App, geht es an derselben Stelle weiter.
@@ -44,13 +45,13 @@ export const punkteVon = ({ runden }) => runden.reduce((summe, { punkte = 0 }) =
 export const tagesstand = (art) => standVon(art, 'tag');
 export const laeuftEndlos = (art) => Boolean(standVon(art, 'endlos'));
 
-// Das erste Tagesspiel, das heute noch offen ist, oder null.
-export const offenesSpiel = () => Object.keys(SPIELE).find((art) => SPIELE[art].kann() && !tagesstand(art)?.fertig) ?? null;
+// Ist das gemischte Spiel des Tages heute noch offen? Der Feed lädt nur dazu ein, eins am Tag reicht.
+export const istTagesspielOffen = () => SPIELE.mix.kann() && !tagesstand('mix')?.fertig;
 
 function starte(art, modus) {
   const spiel = SPIELE[art];
   const runden = [];
-  for (let nr = 0; nr < (modus === 'tag' ? SPIEL.runden : 1); nr++) {
+  for (let nr = 0; nr < (modus === 'tag' ? spiel.runden ?? SPIEL.runden : 1); nr++) {
     const runde = spiel.baueRunde(nr, runden, modus === 'tag');
     if (runde) runden.push(runde);
   }
@@ -75,7 +76,6 @@ export function oeffneSpiel(art, modus) {
   const fuss = baue('footer', { class: 'spiel-fuss' });
   const huelle = baue('div', { class: 'spiel', role: 'dialog', 'aria-modal': 'true', 'aria-label': spiel.name },
     baue('header', { class: 'spiel-kopf' }, baue('button', { type: 'button', class: 'nur-symbol', 'aria-label': 'Spiel schließen', klick: () => schliesse() }, symbol('zu')), mitte, punkte), rolle, fuss);
-  faerbe(huelle, spiel.thema);
   const dahinter = [...document.querySelectorAll('#bereiche, .leiste')];
   dahinter.forEach((element) => (element.inert = true));
   const beiTaste = ({ key }) => key === 'Escape' && !document.querySelector('.blatt') && schliesse();
@@ -123,6 +123,7 @@ export function oeffneSpiel(art, modus) {
   function zeichne() {
     const runde = stand.runden[stand.nr];
     const geloest = runde.antwort !== undefined;
+    faerbe(huelle, !stand.fertig && spiel.themaVon ? spiel.themaVon(runde) : spiel.thema);
     const letzte = !endlos && stand.nr === stand.runden.length - 1;
     mitte.replaceChildren(...(endlos
       ? [baue('span', { class: 'serie' }, serie() > 0 ? `${serie()} in Folge` : 'Endlos'), rekordVon(art).endlos > 0 && baue('span', { class: 'leise' }, `Rekord ${rekordVon(art).endlos}`)].filter(Boolean)
@@ -146,6 +147,7 @@ export function oeffneSpiel(art, modus) {
 
   function zeigeErgebnis() {
     const summe = punkteVon(stand);
+    const hoechstens = 1000 * stand.runden.length;
     const liste = stand.runden.filter(({ antwort }) => antwort !== undefined).flatMap((runde) => spiel.lernliste(runde));
     const offene = liste.filter(({ sass }) => !sass);
     const sichere = liste.filter(({ sass }) => sass);
@@ -155,13 +157,13 @@ export function oeffneSpiel(art, modus) {
         baue('div', { class: 'endstand' },
           stand.rekord && baue('p', { class: 'rekord' }, 'Neuer Rekord'),
           baue('strong', {}, endlos ? String(serie()) : zahl(summe)),
-          baue('span', {}, endlos ? 'in Folge richtig' : `von ${zahl(HOECHSTENS)} Punkten`)),
+          baue('span', {}, endlos ? 'in Folge richtig' : `von ${zahl(hoechstens)} Punkten`)),
         !endlos && baue('ul', { class: 'rundenwerte' }, ...stand.runden.map(({ punkte: wert }, i) => {
           const saeule = baue('i');
           saeule.style.height = `${Math.max(3, wert / 10)}%`;
           return baue('li', { 'aria-label': `Runde ${i + 1}: ${zahl(wert)} Punkte` }, baue('span', {}, saeule), baue('b', {}, zahl(wert)));
         })),
-        baue('p', { class: 'urteil' }, stand.geschafft ? 'Unglaublich, du hast alles durchgespielt.' : endlos ? 'Gute Serie. Hier siehst du nochmal, was dabei war.' : URTEILE.find(([ab]) => summe >= ab * HOECHSTENS)[1]),
+        baue('p', { class: 'urteil' }, stand.geschafft ? 'Unglaublich, du hast alles durchgespielt.' : endlos ? 'Gute Serie. Hier siehst du nochmal, was dabei war.' : URTEILE.find(([ab]) => summe >= ab * hoechstens)[1]),
         abschnitt('Zum Einprägen', offene), abschnitt('Das saß', sichere)],
       knopf: [
         SPIELE[art].kann() && baue('button', { type: 'button', class: 'spielknopf leer-knopf', klick: () => (endlos ? nochmal() : wechsleZuEndlos()) }, endlos ? 'Nochmal' : 'Endlos weiter'),

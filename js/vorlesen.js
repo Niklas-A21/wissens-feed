@@ -1,4 +1,5 @@
 // Liest die Erklärung mit der Stimme des Geräts vor, damit du nicht auf den Bildschirm schauen musst.
+import { zumVorlesen } from './aussprache.js';
 import { baue, melde, symbol } from './dom.js';
 import { einstellungen } from './einstellungen.js';
 
@@ -11,9 +12,23 @@ function waehleStimme(sprache) {
   const passende = sprecher.getVoices().filter(({ lang }) => lang.toLowerCase().startsWith(sprache));
   const eigene = passende.filter((stimme) => stimme.localService);
   if (passende.length > 0 && eigene.length === 0) return null;
-  const gute = eigene.find(({ name }) => /premium|enhanced|erweitert/i.test(name));
+  const gewaehlt = eigene.find(({ voiceURI }) => voiceURI === einstellungen.stimmen[sprache]);
+  const gute = gewaehlt ?? eigene.find(({ name }) => /premium|enhanced|erweitert/i.test(name));
   const stimme = gute ?? (eigene.length < passende.length ? eigene[0] : null);
   return stimme ? { voice: stimme, lang: stimme.lang } : {};
+}
+
+const SPRACHEN = { de: 'de-DE', en: 'en-GB' };
+const PROBEN = { de: 'Schön, dass du da bist. Im 4. Jahrhundert v. Chr. beobachtete Aristoteles, dass kranke Hunde Gras fressen.', en: 'Good to have you here. Aristotle noticed that sick dogs eat grass.' };
+
+// Die Stimmen, die auf diesem Gerät liegen. Eine Auswahl lohnt sich erst ab zwei.
+export const stimmenFuer = (sprache) => (sprecher?.getVoices() ?? []).filter(({ lang, localService }) => localService && lang.toLowerCase().startsWith(sprache));
+
+export function spieleProbe(sprache) {
+  const probe = new SpeechSynthesisUtterance(zumVorlesen(PROBEN[sprache], sprache));
+  Object.assign(probe, { lang: SPRACHEN[sprache], rate: einstellungen.vorlesetempo, ...waehleStimme(sprache) });
+  sprecher.cancel();
+  sprecher.speak(probe);
 }
 
 // Spricht ein einzelnes Wort, etwas langsamer als normal. null, wenn das Gerät keine Stimme hat.
@@ -24,8 +39,8 @@ export function baueAussprache(wort, sprache = 'de') {
     const stimme = waehleStimme(sprache);
     if (!stimme) return melde('Auf diesem Gerät fehlt dafür eine Stimme.');
     sprecher.cancel();
-    aeusserung = new SpeechSynthesisUtterance(wort);
-    Object.assign(aeusserung, { lang: sprache === 'en' ? 'en-GB' : 'de-DE', rate: 0.85, ...stimme });
+    aeusserung = new SpeechSynthesisUtterance(zumVorlesen(wort, sprache));
+    Object.assign(aeusserung, { lang: SPRACHEN[sprache], rate: 0.85, ...stimme });
     sprecher.speak(aeusserung);
   } }, symbol('hoeren'));
 }
@@ -42,7 +57,7 @@ export function baueVorleser(rolle, beimEnde) {
     knopf.replaceChildren(symbol(lauf ? 'pause' : 'hoeren'));
     knopf.setAttribute('aria-label', lauf ? 'Vorlesen anhalten' : 'Vorlesen');
   };
-  const teile = () => [...rolle.querySelectorAll('h1, .lese-text :is(h2, p, li)')];
+  const teile = () => [...rolle.querySelectorAll('h1, .lese-text :is(h2, h3, p, li), .kuerze > :is(h2, .kuerze-text), .erzaehlen > *')];
   const istZuSehen = (element) => {
     const rahmen = rolle.getBoundingClientRect();
     const { top, bottom } = element.getBoundingClientRect();
@@ -83,8 +98,8 @@ export function baueVorleser(rolle, beimEnde) {
     element.classList.add('spricht');
     if (folgt && nr > 0) element.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
 
-    const aeusserung = new SpeechSynthesisUtterance(element.textContent);
-    Object.assign(aeusserung, { lang: sprache === 'en' ? 'en-GB' : 'de-DE', rate: einstellungen.vorlesetempo, ...stimme });
+    const aeusserung = new SpeechSynthesisUtterance(zumVorlesen(element.textContent, sprache));
+    Object.assign(aeusserung, { lang: SPRACHEN[sprache], rate: einstellungen.vorlesetempo, ...stimme });
     aeusserung.onend = () => sprich(dieser, alle, nr + 1);
     aeusserung.onerror = () => lauf === dieser && stoppe();
     dieser.aeusserung = aeusserung; // Ohne Verweis räumt der Browser sie manchmal zu früh weg.

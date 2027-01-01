@@ -130,7 +130,7 @@ function pruefeKarte(roh) {
     }
   };
 
-  // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung. "main" trägt der wichtigste, er kommt zuerst wieder.
+  // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung. "main" trägt der wichtigste.
   const begriff = (wert, feld) => (istObjekt(wert) ? { term: text(wert.term, feld), text: text(wert.text, feld), ...(wert.wort ? { wort: text(wert.wort, feld) } : {}), ...(wert.main === true ? { main: true } : {}) } : text(wert, feld));
 
   const quizfrage = (wert, feld) => {
@@ -154,6 +154,7 @@ function pruefeKarte(roh) {
       minutes: minuten(wert.explanation?.minutes),
       blocks: liste(wert.explanation?.blocks, `${vor}explanation.blocks`, baustein, 1),
     },
+    sum: wert.sum ? text(wert.sum, `${vor}sum`) : '', // In Kürze, freiwillig
     tell: wert.tell ? text(wert.tell, `${vor}tell`) : '', // Zum Weitererzählen, freiwillig
     terms: liste(wert.terms, `${vor}terms`, begriff),
     quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),

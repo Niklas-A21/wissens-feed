@@ -148,7 +148,7 @@
 .endstand strong { font-family: var(--schrift-titel); font-size: clamp(88px, 27vw, 122px); font-weight: 600; line-height: 1; letter-spacing: -0.03em; font-variant-numeric: lining-nums; }
 .endstand span { font-size: 18px; }
 .rekord { padding: 5px 15px; border-radius: 18px; background: var(--akzent); color: var(--tief); font-weight: 700; }
-.rundenwerte { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; text-align: center; }
+.rundenwerte { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 10px; margin: 8px 0 0; padding: 0; list-style: none; text-align: center; }
 .rundenwerte span { display: flex; align-items: flex-end; height: 92px; overflow: hidden; border-radius: 14px; background: rgb(255 255 255 / 0.12); }
 .rundenwerte i { width: 100%; border-radius: 14px; background: var(--akzent); }
 .rundenwerte b { font-size: 15px; font-variant-numeric: tabular-nums; }
@@ -205,3 +205,6 @@
 .erzaehlen :is(h2, h3) { margin-bottom: 8px; font: 600 15px/1.4 var(--schrift-text); }
 .erzaehlen p { font-family: var(--schrift-titel); font-size: 21px; line-height: 1.36; }
 .blatt .erzaehlen { margin-top: 0; }
+
+/* Spiel des Tages: über jeder Runde steht, welches Spiel dran ist */
+.mix-art { align-self: flex-start; margin: 0; padding: 5px 13px; border-radius: 14px; background: rgb(255 255 255 / 0.16); font-size: 14px; font-weight: 600; }

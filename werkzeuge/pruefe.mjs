@@ -42,8 +42,8 @@ doppelte(zeitpunkte, 'Den Titel', ({ title }) => title.toLowerCase());
 doppelte(ausdruecke, 'Das Wort', ({ word }) => word.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
-const bauplan = ({ bullets, explanation, tell, terms, quiz, review }) => JSON.stringify([
-  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(tell), terms.length,
+const bauplan = ({ bullets, explanation, sum, tell, terms, quiz, review }) => JSON.stringify([
+  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(sum), Boolean(tell), terms.length,
   quiz.map(({ answer, options }) => [answer, options.length]), review.length]);
 const woerter = (text) => text.split(/\s+/).length;
 const zeilen = (blocks) => blocks.flatMap(({ text, items }) => items ?? [text]);
@@ -67,6 +67,10 @@ for (const karte of karten) {
     const laenge = woerter(zeilen(texte.explanation.blocks).join(' '));
     if (laenge < 450 || laenge > 900) sage(`die Erklärung ${sprache} hat ${laenge} Wörter, gedacht sind 500 bis 850`);
     if (texte.explanation.blocks.filter(({ t }) => t === 'easy').length !== 1) sage(`es soll genau einen Vergleich ${sprache} geben`);
+    const fett = [...texte.sum.matchAll(/\*\*(.+?)\*\*/g)].map(([, wort]) => wort);
+    if (!texte.sum) sage(`„sum“ ${sprache} fehlt, der Artikel in Kürze`);
+    else if (woerter(texte.sum) < 30 || woerter(texte.sum) > 70) sage(`„sum“ ${sprache} hat ${woerter(texte.sum)} Wörter, gedacht sind 30 bis 70`);
+    else if (fett.length < 1 || fett.length > 4) sage(`„sum“ ${sprache} braucht ein bis vier fette Begriffe`);
     if (!texte.tell) sage(`„tell“ ${sprache} fehlt, der Satz zum Weitererzählen`);
     else if (woerter(texte.tell) > 60) sage(`„tell“ ${sprache} ist länger als 60 Wörter`);
     const klartext = zeilen(texte.explanation.blocks.filter(({ t }) => !['h', 'check'].includes(t))).map((zeile) => zeile.replaceAll('**', ''));

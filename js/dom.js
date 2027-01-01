@@ -40,6 +40,9 @@ export function symbol(name) {
   return svg;
 }
 
+// „Ein **wichtiges** Wort“ wird zu Text mit Fettschrift, zum Einsetzen mit baue(…, ...mitFett(text)).
+export const mitFett = (roh) => roh.split(/\*\*(.+?)\*\*/).map((text, i) => (i % 2 ? baue('strong', {}, text) : text)).filter(Boolean);
+
 // Kurze Meldung am unteren Rand, verschwindet von selbst.
 let uhr;
 export function melde(text) {

@@ -37,7 +37,7 @@ export function karteAus({ id, created, titel, notizen, thema, link }) {
     source: quelleAus(link, title),
     bullets: [kuerze(klartext, 140)], blurb: kuerze(klartext, 260),
     explanation: { minutes: Math.max(1, Math.round(klartext.split(' ').length / 200)), blocks },
-    tell: '', terms, quiz: [], review: [], related: [], wish: '', flags: [], art: anbieter === 'YouTube' ? 'video' : 'zettel', en: null,
+    sum: '', tell: '', terms, quiz: [], review: [], related: [], wish: '', flags: [], art: anbieter === 'YouTube' ? 'video' : 'zettel', en: null,
   };
 }
 
@@ -63,7 +63,7 @@ function zerlege(notizen) {
 
 const AUFBAU = `"bullets":["…","…","…"],"blurb":"Klappentext, 40 bis 70 Wörter",
 "explanation":{"minutes":3,"blocks":[{"t":"h","text":"…"},{"t":"p","text":"mit **fett**"},{"t":"easy","text":"ein Vergleich aus dem Alltag"},{"t":"check","label":"Einordnung","text":"…"}]},
-"tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","main":true,"text":"in ein bis zwei Sätzen erklärt"}],
+"sum":"Die Kernaussage in zwei bis drei Sätzen, wichtige Begriffe **fett**","tell":"Ein bis zwei Sätze zum Weitererzählen","terms":[{"term":"Fachbegriff","main":true,"text":"in ein bis zwei Sätzen erklärt"}],
 "quiz":[{"q":"…","options":["A","B","C"],"answer":0}],"review":[{"q":"…","a":"…"}],`;
 
 const REGELN = `- Meine Notizen sind der Kern. Alles, was darin steht, soll vorkommen. Ergänze Hintergrund, der zum Verständnis hilft, etwa 350 bis 700 Wörter, schön erzählt und in Du-Form.

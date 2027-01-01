@@ -1,5 +1,5 @@
 // Die ausführliche Erklärung: lesen oder anhören, Stellen markieren, Notiz schreiben, kurz checken.
-import { baueBegriffsliste, oeffneBegriff } from './begriffe.js';
+import { baueKuerze, oeffneBegriff } from './begriffe.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
 import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
@@ -118,6 +118,7 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
       baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
       text,
+      baueKuerze(karte),
       texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
       !eigen && baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
         baueBewertung(karte.id, (wert) => {
@@ -126,14 +127,13 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
         }),
         baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
-      baueBegriffsliste(karte),
       hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, 'Neugierig aufs Original?'),
         baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
         baueOriginalLink(karte),
         baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
-      !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id), einstellungen.wiederholungen && baue('p', { class: 'leise' }, 'Kommt in den nächsten Tagen wieder in deinem Feed vorbei.')),
+      !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id), einstellungen.wiederholungen && baue('p', { class: 'leise' }, 'Was du hier notierst, kommt in den nächsten Tagen wieder in deinem Feed vorbei.')),
       texte.quiz.length > 0 && baueCheck(karte, texte),
       eigen && daten.eigen.ausgebaut && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Deine Notizen'), baue('p', { class: 'notiztext' }, daten.notiz)),
       eigen && baue('section', { class: 'lese-teil eintragsknoepfe' }, karte.source && baueQuellenlink(karte), ...baueEintragsknoepfe(karte, { vorher: schliesse, danach: oeffneLeseansicht })),

@@ -1,4 +1,5 @@
-// Auffrischen: Was du gelesen, notiert oder behalten hast, kommt in wachsenden Abständen von selbst wieder.
+// Auffrischen: Was du dir ausgesucht, notiert oder behalten hast, kommt in wachsenden Abständen wieder.
+// Begriffe kommen nur, wenn du sie antippst oder in deine Notiz schreibst. Nicht jeder ist es wert, behalten zu werden.
 // Begriffe, Wörter und Notizen stehen mal als Plakat mit Erklärung da, mal fragt „Weißt du noch?“ danach.
 // Bewusst ohne Zähler und ohne Mahnung. Einfach weiterwischen ist völlig in Ordnung.
 import { WIEDERHOLUNG_NACH_TAGEN } from './konfiguration.js';
@@ -11,7 +12,7 @@ import { alleWoerter, holeWort, istBehalten } from './woerter.js';
 const TAG = 24 * 60 * 60 * 1000;
 
 // Felder: karte (id der Karte oder des Worts), art ("review", "begriff", "quiz", "notiz" oder "wort"), nr,
-// stufe (1 bis 5), dranAb, fertig, merk (true: soll öfter kommen, false: ausdrücklich nicht)
+// stufe (1 bis 5), dranAb, fertig, merk (bei Begriffen: true = ausgewählt, false = abgewählt. Sonst: true = soll öfter kommen)
 const sammlung = baueSammlung('wiederholungen');
 
 export const ladeWiederholungen = sammlung.lade;
@@ -20,18 +21,14 @@ export const alleWiederholungen = sammlung.alle;
 
 const idVon = (karte, art, nr) => `${karte}/${art}/${nr}`;
 
-// spaeter: so viele Tage mehr Zeit, damit nicht alles aus einem Artikel auf einmal kommt.
-function legeAn(karte, art, nr, spaeter = 0) {
+function legeAn(karte, art, nr) {
   const id = idVon(karte, art, nr);
   if (sammlung.hole(id)) return;
-  sammlung.aendere(id, { karte, art, nr, stufe: 1, dranAb: Date.now() + (WIEDERHOLUNG_NACH_TAGEN[0] + spaeter) * TAG, fertig: false });
+  sammlung.aendere(id, { karte, art, nr, stufe: 1, dranAb: Date.now() + WIEDERHOLUNG_NACH_TAGEN[0] * TAG, fertig: false });
 }
 
-// Nach dem Lesen: alle Wiederholungsfragen und erklärten Begriffe der Karte, der wichtigste Begriff schon am nächsten Tag.
-export function legeWiederholungenAn(karte) {
-  karte.review.forEach((_, nr) => legeAn(karte.id, 'review', nr));
-  karte.terms.map(alsBegriff).forEach(({ text, main }, nr) => text && legeAn(karte.id, 'begriff', nr, main ? 0 : nr + 1));
-}
+// Nach dem Lesen: die ein, zwei Fragen zum Kern der Karte.
+export const legeWiederholungenAn = (karte) => karte.review.forEach((_, nr) => legeAn(karte.id, 'review', nr));
 
 // Quizfragen kommen nur wieder, wenn die Antwort falsch war.
 export const legeQuizfrageAn = (karte, nr) => legeAn(karte.id, 'quiz', nr);
@@ -41,12 +38,13 @@ export function gleicheAb(karten) {
   for (const karte of karten) {
     const daten = datenZu(karte.id);
     if (istGelesen(daten)) legeWiederholungenAn(karte);
-    if (istEigen(daten) || !daten.notiz?.trim()) continue;
-    legeAn(karte.id, 'notiz', 0);
-    // Steht ein Begriff der Karte in deiner Notiz, war er dir wichtig.
-    karte.terms.forEach((_, nr) => {
+    const notiz = daten.notiz?.trim() ?? '';
+    if (notiz && !istEigen(daten)) legeAn(karte.id, 'notiz', 0);
+    // Steht ein Begriff der Karte in deiner Notiz, möchtest du ihn behalten. In einem eigenen Eintrag hast du alle selbst notiert.
+    const allesSelbst = istEigen(daten) && !daten.eigen.ausgebaut;
+    if (notiz || allesSelbst) karte.terms.forEach((_, nr) => {
       const fassungen = [karte.terms[nr], karte.en?.terms[nr]].filter(Boolean).map(alsBegriff);
-      const notiert = fassungen.some(({ term, text }) => text && findeBegriff(daten.notiz, { term }));
+      const notiert = fassungen.some(({ term, text }) => text && (allesSelbst || findeBegriff(notiz, { term })));
       if (notiert && sammlung.hole(idVon(karte.id, 'begriff', nr))?.merk === undefined) merkeBegriff(karte.id, nr, true);
     });
   }
@@ -55,14 +53,15 @@ export function gleicheAb(karten) {
 
 export const istGemerkt = (karte, nr) => Boolean(sammlung.hole(idVon(karte, 'begriff', nr))?.merk);
 
-// Diesen Begriff möchtest du öfter sehen, auch wenn du den Artikel nicht zu Ende gelesen hast.
+// Diesen Begriff möchtest du behalten, oder eben nicht mehr. Wer ihn neu auswählt, sieht morgen das erste Plakat.
 export function merkeBegriff(karte, nr, an) {
   const id = idVon(karte, 'begriff', nr);
   legeAn(karte, 'begriff', nr);
-  const { dranAb, fertig } = sammlung.hole(id);
-  const morgen = Date.now() + TAG;
-  return sammlung.aendere(id, an ? { merk: true, fertig: false, dranAb: fertig ? morgen : Math.min(dranAb, morgen) } : { merk: false });
+  return sammlung.aendere(id, an ? { merk: true, fertig: false, stufe: 1, dranAb: Date.now() + TAG } : { merk: false });
 }
+
+// „Nicht mehr zeigen“ auf dem Plakat. Im Lexikon und in der Notiz bleibt alles stehen.
+export const beende = (id) => sammlung.aendere(id, { merk: false, fertig: true });
 
 export function entferneWiederholungen(karte) {
   for (const frage of sammlung.alle()) if (frage.karte === karte) sammlung.entferne(frage.id);
@@ -85,7 +84,8 @@ export function beantworte(id, gewusst) {
 
 // Die Knöpfe auf dem Plakat. stufe: die, mit der es gezeigt wurde. So kannst du dich auch umentscheiden.
 export function beurteile(id, stufe, sitzt) {
-  if (sammlung.hole(id)) plane(id, sitzt ? stufe + 2 : 1, !sitzt);
+  const eintrag = sammlung.hole(id);
+  if (eintrag) plane(id, sitzt ? stufe + 2 : 1, eintrag.art === 'begriff' || !sitzt); // Ein Begriff bleibt ausgewählt.
 }
 
 // Einfach weitergewischt zählt als gesehen. Sonst kämen dieselben Fragen ständig wieder und verdrängten alles andere.
@@ -103,12 +103,11 @@ export const istPlakat = ({ art, stufe }) => art === 'notiz' || (BEGRIFFLICH.inc
 export const dranSeiend = (jetzt = Date.now()) =>
   sammlung.alle().filter((frage) => !frage.fertig && frage.dranAb <= jetzt).sort((a, b) => a.dranAb - b.dranAb);
 
-// Eine Frage zum Inhalt und bis zu so viele Auffrischungen wie gewünscht: zuerst, was du dir gemerkt hast,
-// dann die wichtigsten Begriffe. Pro Artikel höchstens eine, dazu höchstens ein Wort und eine Notiz.
+// Eine Frage zum Inhalt und bis zu so viele Auffrischungen wie gewünscht: zuerst, was du dir ausgesucht hast,
+// dann Notizen, dann Wörter. Pro Artikel höchstens eine, dazu höchstens ein Wort und eine Notiz.
 export function fuerDieRunde(karteVon, anzahl) {
   const dran = dranSeiend().filter((eintrag) => inhaltVon(eintrag, karteVon(eintrag.karte)));
-  const istWichtig = ({ karte, art, nr }) => art === 'notiz' || (art === 'begriff' && Boolean(karteVon(karte).terms[nr].main));
-  const rang = (eintrag) => (eintrag.merk ? 0 : istWichtig(eintrag) ? 1 : 2);
+  const rang = ({ merk, art }) => (merk ? 0 : art === 'notiz' ? 1 : 2);
   const auswahl = [];
   for (const eintrag of dran.filter(({ art }) => art === 'notiz' || BEGRIFFLICH.includes(art)).sort((a, b) => rang(a) - rang(b))) {
     const doppelt = auswahl.some(({ karte, art }) => karte === eintrag.karte || (art === eintrag.art && art !== 'begriff'));
@@ -130,8 +129,7 @@ export function inhaltVon({ art, nr, stufe, merk, karte: id }, karte) {
   const texte = texteVon(karte);
   const { titel, sprache } = texte;
   if (art === 'begriff') {
-    const abgewaehlt = merk === false && !istGelesen(datenZu(id));
-    return !abgewaehlt && texte.terms[nr]?.text ? { ...begriffsfrage(texte.terms[nr], stufe, texte), thema: karte.topic } : null;
+    return merk && texte.terms[nr]?.text ? { ...begriffsfrage(texte.terms[nr], stufe, texte), thema: karte.topic } : null;
   }
   const eintrag = texte[art]?.[nr];
   return eintrag ? { frage: eintrag.q, antwort: art === 'quiz' ? eintrag.options[eintrag.answer] : eintrag.a, titel, sprache, thema: karte.topic } : null;

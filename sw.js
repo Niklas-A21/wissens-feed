@@ -1,6 +1,6 @@
 // Service Worker: hält alle Dateien der App auf dem Gerät bereit.
 // VERSION und DATEIEN schreibt "node werkzeuge/version.mjs". Bitte nicht von Hand ändern.
-const VERSION = '1a0ba3d43f';
+const VERSION = '227110a174';
 const DATEIEN = [
   './',
   'manifest.webmanifest',
@@ -15,6 +15,7 @@ const DATEIEN = [
   'icons/icon-512.png',
   'js/app.js',
   'js/auffrischung.js',
+  'js/aussprache.js',
   'js/backup.js',
   'js/begriffe.js',
   'js/begriffsuche.js',
@@ -53,6 +54,7 @@ const DATEIEN = [
   'js/sortieren.js',
   'js/speicher.js',
   'js/spiel-jahr.js',
+  'js/spiel-mix.js',
   'js/spiel-ordnen.js',
   'js/spiel-quiz.js',
   'js/spiel.js',
