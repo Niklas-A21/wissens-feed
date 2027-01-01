@@ -6,6 +6,8 @@ import { einstellungen, setze } from './einstellungen.js';
 import { alleKarten } from './karten.js';
 import { berechneProfil, profilText } from './profil.js';
 import { faerbe } from './themen.js';
+import { istVerbunden, problemDerAblage } from './uebertragung.js';
+import { oeffneVerbinden } from './verbinden.js';
 import { spieleProbe, stimmenFuer } from './vorlesen.js';
 
 const bereich = document.querySelector('#bereich-mehr');
@@ -35,6 +37,9 @@ async function zeichne() {
       baue('p', {}, karten.length === 1 ? '1 Karte auf diesem Gerät' : `${karten.length} Karten auf diesem Gerät`),
       ladeprobleme.length > 0 && baue('ul', { class: 'probleme' }, ...ladeprobleme.map((text) => baue('li', {}, text))),
       baue('button', { type: 'button', class: 'gross', klick: () => oeffneImport({ danach: zeichne }) }, 'Karten oder Backup einlesen')),
+    abschnitt('Wünsche an Claude',
+      baue('p', { class: 'leise' }, problemDerAblage() || (istVerbunden() ? 'Deine Wünsche gehen von selbst an Claude.' : 'Statt sie jedes Mal zu kopieren, kann die App deine Wünsche von selbst schicken.')),
+      baue('button', { type: 'button', class: 'gross', klick: () => oeffneVerbinden(zeichne) }, problemDerAblage() ? 'Neu verbinden' : istVerbunden() ? 'Ansehen oder abschalten' : 'Einrichten')),
     abschnitt('Einstellungen',
       baueWahl('Karten pro Runde', { 8: '8', 14: '14', 20: '20' }, String(einstellungen.kartenProRunde), (wert) => setze({ kartenProRunde: Number(wert) })),
       baueWahl('Tempo beim Vorlesen', { 0.85: 'Ruhig', 1: 'Normal', 1.2: 'Zügig' }, String(einstellungen.vorlesetempo), (wert) => setze({ vorlesetempo: Number(wert) })),

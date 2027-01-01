@@ -13,6 +13,7 @@ import { bitteUmDauerhaftenSpeicher } from './speicher.js';
 import { ladeSpiele } from './spiel.js';
 import { ladeRaetsel } from './raetsel.js';
 import { starteSpielen } from './spielen.js';
+import { starteUebertragung } from './uebertragung.js';
 import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
 import { ladeWoerter } from './woerter.js';
@@ -36,6 +37,7 @@ try {
   frageNachOffenemOriginal(await alleKarten());
   zeigeLadeprobleme(await neueKarten);
   await uebernimmNeueKarten();
+  starteUebertragung(); // Erst jetzt ist klar, welche Wünsche schon eine Karte haben.
 } catch (fehler) {
   console.error(fehler);
   zeigeLadeprobleme(['Der Speicher auf diesem Gerät ist gerade nicht verfügbar.']);

@@ -50,6 +50,7 @@ function pruefeZeitpunkt(roh) {
     kind: roh.kind === 'person' ? 'person' : 'ereignis', year: roh.year, end: roh.end ?? null, circa: roh.circa === true,
     hint: typeof roh.hint === 'string' ? roh.hint.trim() : '',
     clues: Array.isArray(roh.clues) ? roh.clues.filter((hinweis) => typeof hinweis === 'string' && hinweis.trim()) : [], // Für „Wer war’s?“, freiwillig
+    roles: Array.isArray(roh.roles) ? roh.roles.filter((fach) => typeof fach === 'string') : [], // Wofür jemand bekannt ist, das Wichtigste zuerst
   });
   return { eintrag, probleme };
 }

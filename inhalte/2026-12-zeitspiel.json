@@ -37,6 +37,9 @@
       "topic": "Philosophie",
       "title": "Konfuzius",
       "hint": "Chinesischer Philosoph",
+      "roles": [
+        "philosophie"
+      ],
       "clues": [
         "Mein Name in Europa ist eine lateinische Form, die sich christliche Missionare ausgedacht haben.",
         "Meine Gedanken haben erst meine Schüler aufgeschrieben, in den „Gesprächen“.",
@@ -59,6 +62,9 @@
       "topic": "Philosophie",
       "title": "Sokrates",
       "hint": "Philosoph aus Athen",
+      "roles": [
+        "philosophie"
+      ],
       "clues": [
         "Meine Mutter soll Hebamme gewesen sein. Ich half später Gedanken auf die Welt.",
         "Ich habe nichts aufgeschrieben. Was man von mir weiß, steht vor allem bei Platon.",
@@ -81,6 +87,9 @@
       "topic": "Geschichte",
       "title": "Alexander der Große",
       "hint": "König von Makedonien",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Mein Pferd hieß Bukephalos.",
         "Mein Lehrer war Aristoteles.",
@@ -130,6 +139,9 @@
       "topic": "Geschichte",
       "title": "Kleopatra",
       "hint": "Letzte Königin des alten Ägypten",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Meine Familie stammte aus Makedonien, und trotzdem lernte ich die Sprache meines Volkes.",
         "Mit Caesar hatte ich einen Sohn.",
@@ -221,6 +233,11 @@
       "topic": "Wissenschaft",
       "title": "Hildegard von Bingen",
       "hint": "Äbtissin, Komponistin, Heilkundige",
+      "roles": [
+        "glaube",
+        "musik",
+        "wissenschaft"
+      ],
       "clues": [
         "Ich erfand eine eigene Geheimsprache mit eigenem Alphabet.",
         "Heiliggesprochen wurde ich offiziell erst 2012.",
@@ -242,6 +259,9 @@
       "topic": "Geschichte",
       "title": "Dschingis Khan",
       "hint": "Gründer des Mongolischen Reichs",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Mein Grab hat man bis heute nicht gefunden.",
         "Geboren wurde ich als Temüdschin.",
@@ -278,6 +298,9 @@
       "topic": "Geschichte",
       "title": "Marco Polo",
       "hint": "Reisender aus Venedig",
+      "roles": [
+        "entdeckung"
+      ],
       "clues": [
         "Meine Geschichte erzählte ich einem Mithäftling, der sie aufschrieb.",
         "Manche zweifeln, ob ich überhaupt dort war, wo ich gewesen sein will.",
@@ -327,6 +350,11 @@
       "topic": "Geschichte",
       "title": "Jeanne d’Arc",
       "hint": "Heerführerin aus Frankreich",
+      "roles": [
+        "glaube",
+        "politik",
+        "herrschaft"
+      ],
       "clues": [
         "Ich hörte Stimmen von Heiligen.",
         "Vor Gericht warf man mir auch vor, dass ich Männerkleidung trug.",
@@ -364,6 +392,10 @@
       "topic": "Wissenschaft",
       "title": "Leonardo da Vinci",
       "hint": "Maler, Forscher, Erfinder",
+      "roles": [
+        "malerei",
+        "wissenschaft"
+      ],
       "clues": [
         "Ich schrieb meine Notizen in Spiegelschrift.",
         "Ich zerlegte Leichen, um den Körper zu verstehen.",
@@ -441,6 +473,9 @@
       "topic": "Sprache",
       "title": "William Shakespeare",
       "hint": "Dichter aus England",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Meiner Frau vermachte ich in meinem Testament das zweitbeste Bett.",
         "Manche behaupten, ich hätte meine Werke gar nicht selbst geschrieben.",
@@ -490,6 +525,9 @@
       "topic": "Gesellschaft",
       "title": "Johann Sebastian Bach",
       "hint": "Komponist aus Eisenach",
+      "roles": [
+        "musik"
+      ],
       "clues": [
         "Ich hatte zwanzig Kinder, viele davon starben früh.",
         "Als ich in Weimar kündigen wollte, sperrte man mich wochenlang ein.",
@@ -525,6 +563,9 @@
       "topic": "Philosophie",
       "title": "Immanuel Kant",
       "hint": "Philosoph der Aufklärung",
+      "roles": [
+        "philosophie"
+      ],
       "clues": [
         "Nach meinen Spaziergängen soll man die Uhr gestellt haben.",
         "Ich lebte fast mein ganzes Leben in derselben Stadt: Königsberg.",
@@ -546,6 +587,9 @@
       "topic": "Geschichte",
       "title": "Katharina die Große",
       "hint": "Zarin von Russland",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Eigentlich hieß ich Sophie und kam in Stettin zur Welt.",
         "Ich schrieb Briefe mit Voltaire.",
@@ -567,6 +611,9 @@
       "topic": "Sprache",
       "title": "Johann Wolfgang von Goethe",
       "hint": "Dichter aus Frankfurt",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Ich war überzeugt, dass Newton die Farben falsch erklärt hat.",
         "Ich reiste heimlich und unter falschem Namen nach Italien.",
@@ -602,6 +649,9 @@
       "topic": "Gesellschaft",
       "title": "Wolfgang Amadeus Mozart",
       "hint": "Komponist aus Salzburg",
+      "roles": [
+        "musik"
+      ],
       "clues": [
         "Meiner Cousine schrieb ich ziemlich derbe Briefe.",
         "Schon mit sechs Jahren trat ich an Fürstenhöfen auf.",
@@ -623,6 +673,9 @@
       "topic": "Geschichte",
       "title": "Napoleon Bonaparte",
       "hint": "Kaiser der Franzosen",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Ich wurde auf einer Insel geboren und starb auf einer anderen.",
         "Man hält mich für klein, dabei war ich überdurchschnittlich groß.",
@@ -644,6 +697,9 @@
       "topic": "Gesellschaft",
       "title": "Ludwig van Beethoven",
       "hint": "Komponist aus Bonn",
+      "roles": [
+        "musik"
+      ],
       "clues": [
         "Eine Sinfonie wollte ich erst Napoleon widmen, dann überlegte ich es mir anders.",
         "In Heiligenstadt schrieb ich meine Verzweiflung auf. Abgeschickt habe ich den Brief nie.",
@@ -749,6 +805,9 @@
       "topic": "Wissenschaft",
       "title": "Ada Lovelace",
       "hint": "Mathematikerin aus England",
+      "roles": [
+        "wissenschaft"
+      ],
       "clues": [
         "Mein Vater war ein berühmter Dichter. Kennengelernt habe ich ihn nie.",
         "Ich arbeitete mit Charles Babbage zusammen.",
@@ -770,6 +829,10 @@
       "topic": "Gesellschaft",
       "title": "Karl Marx",
       "hint": "Philosoph und Ökonom aus Trier",
+      "roles": [
+        "philosophie",
+        "politik"
+      ],
       "clues": [
         "Ich arbeitete eine Zeit lang als Londoner Korrespondent für eine Zeitung aus New York.",
         "Ein Fabrikantensohn lieh mir Geld, damit ich gegen Fabrikanten schreiben konnte.",
@@ -819,6 +882,9 @@
       "topic": "Gesellschaft",
       "title": "Vincent van Gogh",
       "hint": "Maler aus den Niederlanden",
+      "roles": [
+        "malerei"
+      ],
       "clues": [
         "Ich wollte erst Prediger werden und lebte bei Bergarbeitern in Belgien.",
         "Mein Bruder Theo unterstützte mich mit Geld.",
@@ -840,6 +906,10 @@
       "topic": "Psychologie",
       "title": "Sigmund Freud",
       "hint": "Begründer der Psychoanalyse",
+      "roles": [
+        "wissenschaft",
+        "philosophie"
+      ],
       "clues": [
         "Als junger Arzt schwärmte ich von Kokain als Heilmittel.",
         "1938 floh ich aus Wien nach London.",
@@ -889,6 +959,9 @@
       "topic": "Wissenschaft",
       "title": "Marie Curie",
       "hint": "Physikerin und Chemikerin",
+      "roles": [
+        "wissenschaft"
+      ],
       "clues": [
         "Im Ersten Weltkrieg fuhr ich mit Röntgenwagen zu Verwundeten.",
         "Ein Element habe ich nach meiner Heimat benannt.",
@@ -910,6 +983,9 @@
       "topic": "Gesellschaft",
       "title": "Mahatma Gandhi",
       "hint": "Kämpfer für Indiens Unabhängigkeit",
+      "roles": [
+        "politik"
+      ],
       "clues": [
         "Den Friedensnobelpreis habe ich nie bekommen, obwohl alle das denken.",
         "Bevor ich berühmt wurde, arbeitete ich als Anwalt in Südafrika.",
@@ -959,6 +1035,9 @@
       "topic": "Wissenschaft",
       "title": "Albert Einstein",
       "hint": "Physiker aus Ulm",
+      "roles": [
+        "wissenschaft"
+      ],
       "clues": [
         "Man bot mir an, Präsident von Israel zu werden. Ich lehnte ab.",
         "Meine wichtigsten Ideen hatte ich, als ich im Patentamt arbeitete.",
@@ -1064,6 +1143,10 @@
       "topic": "Philosophie",
       "title": "Hannah Arendt",
       "hint": "Politische Denkerin",
+      "roles": [
+        "philosophie",
+        "politik"
+      ],
       "clues": [
         "Als Studentin hatte ich eine Liebesbeziehung mit meinem Professor Martin Heidegger.",
         "Philosophin wollte ich nicht genannt werden, mein Beruf sei die politische Theorie.",
@@ -1085,6 +1168,9 @@
       "topic": "Gesellschaft",
       "title": "Frida Kahlo",
       "hint": "Malerin aus Mexiko",
+      "roles": [
+        "malerei"
+      ],
       "clues": [
         "Ich gab als Geburtsjahr gern 1910 an, das Jahr der Revolution in meinem Land.",
         "Ein Busunfall veränderte mein Leben.",
@@ -1134,6 +1220,9 @@
       "topic": "Gesellschaft",
       "title": "Nelson Mandela",
       "hint": "Präsident von Südafrika",
+      "roles": [
+        "politik"
+      ],
       "clues": [
         "In meiner Jugend habe ich geboxt.",
         "Ich war Rechtsanwalt und hatte mit einem Freund eine eigene Kanzlei.",
@@ -1197,6 +1286,9 @@
       "topic": "Geschichte",
       "title": "Anne Frank",
       "hint": "Schrieb im Versteck ein Tagebuch",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Ich nannte sie Kitty und erzählte ihr alles. Dabei gab es sie gar nicht.",
         "Als ich vier war, zogen wir von Deutschland in die Niederlande.",
@@ -1554,6 +1646,9 @@
       "topic": "Sprache",
       "title": "Dante Alighieri",
       "hint": "Dichter aus Florenz",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Ich liebte eine Frau namens Beatrice, die ich kaum kannte.",
         "Aus meiner Heimatstadt Florenz wurde ich verbannt.",
@@ -1575,6 +1670,9 @@
       "topic": "Gesellschaft",
       "title": "Michelangelo",
       "hint": "Bildhauer und Maler aus der Toskana",
+      "roles": [
+        "malerei"
+      ],
       "clues": [
         "In jungen Jahren bekam ich im Streit die Nase gebrochen. Das sah man mir immer an.",
         "Ich sah mich als Bildhauer. Berühmt bin ich auch für eine Zimmerdecke.",
@@ -1610,6 +1708,9 @@
       "topic": "Geschichte",
       "title": "Elisabeth I.",
       "hint": "Königin von England",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Ich saß als junge Frau selbst im Tower von London.",
         "Meine Mutter wurde hingerichtet, als ich noch keine drei Jahre alt war.",
@@ -1631,6 +1732,10 @@
       "topic": "Philosophie",
       "title": "René Descartes",
       "hint": "Philosoph aus Frankreich",
+      "roles": [
+        "philosophie",
+        "wissenschaft"
+      ],
       "clues": [
         "Nach mir ist das Koordinatensystem benannt, das man in der Schule zeichnet.",
         "Ich war eine Zeit lang Soldat.",
@@ -1652,6 +1757,9 @@
       "topic": "Gesellschaft",
       "title": "Rembrandt",
       "hint": "Maler aus den Niederlanden",
+      "roles": [
+        "malerei"
+      ],
       "clues": [
         "Mein Vater war Müller.",
         "Ich war berühmt und ging trotzdem bankrott.",
@@ -1715,6 +1823,9 @@
       "topic": "Geschichte",
       "title": "Friedrich der Große",
       "hint": "König von Preußen",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Ich wollte vor meinem Vater fliehen. Mein Freund wurde dafür hingerichtet.",
         "Begraben bin ich neben meinen Hunden.",
@@ -1736,6 +1847,9 @@
       "topic": "Sprache",
       "title": "Friedrich Schiller",
       "hint": "Dichter aus Marbach",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Eigentlich war ich Militärarzt.",
         "Ich floh aus Württemberg, weil ich nicht mehr schreiben durfte.",
@@ -1757,6 +1871,9 @@
       "topic": "Sprache",
       "title": "Jane Austen",
       "hint": "Schriftstellerin aus England",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Ich schrieb dauernd übers Heiraten und lehnte selbst einen Antrag ab.",
         "Auf meinen Büchern stand nur „von einer Dame“.",
@@ -1806,6 +1923,9 @@
       "topic": "Wissenschaft",
       "title": "Florence Nightingale",
       "hint": "Krankenschwester aus England",
+      "roles": [
+        "wissenschaft"
+      ],
       "clues": [
         "Ich bin nach der italienischen Stadt benannt, in der ich geboren wurde.",
         "Mit Diagrammen überzeugte ich Politiker.",
@@ -1841,6 +1961,9 @@
       "topic": "Philosophie",
       "title": "Friedrich Nietzsche",
       "hint": "Philosoph aus Röcken bei Lützen",
+      "roles": [
+        "philosophie"
+      ],
       "clues": [
         "Mit 24 wurde ich Professor, ganz ohne Doktorprüfung.",
         "Erst war ich ein enger Freund von Richard Wagner, dann sein Gegner.",
@@ -1918,6 +2041,9 @@
       "topic": "Gesellschaft",
       "title": "Pablo Picasso",
       "hint": "Maler aus Spanien",
+      "roles": [
+        "malerei"
+      ],
       "clues": [
         "Als die Mona Lisa verschwand, geriet auch ich unter Verdacht.",
         "Ich hatte eine Blaue und eine Rosa Periode.",
@@ -1939,6 +2065,9 @@
       "topic": "Sprache",
       "title": "Franz Kafka",
       "hint": "Schriftsteller aus Prag",
+      "roles": [
+        "literatur"
+      ],
       "clues": [
         "Tagsüber arbeitete ich bei einer Unfallversicherung.",
         "Ich war mehrmals verlobt, aber nie verheiratet.",
@@ -1960,6 +2089,10 @@
       "topic": "Alltag",
       "title": "Coco Chanel",
       "hint": "Modeschöpferin aus Frankreich",
+      "roles": [
+        "mode",
+        "buehne"
+      ],
       "clues": [
         "Meinen Spitznamen bekam ich, als ich in Cafés und Bars sang.",
         "Als Kind kam ich vermutlich in ein Waisenhaus.",
@@ -1981,6 +2114,9 @@
       "topic": "Gesellschaft",
       "title": "Charlie Chaplin",
       "hint": "Komiker und Regisseur aus London",
+      "roles": [
+        "buehne"
+      ],
       "clues": [
         "Ich wurde nur vier Tage vor dem Mann geboren, den ich später parodierte.",
         "Die USA ließen mich 1952 nicht mehr einreisen, danach lebte ich in der Schweiz.",
@@ -2016,6 +2152,9 @@
       "topic": "Alltag",
       "title": "Walt Disney",
       "hint": "Filmproduzent aus Chicago",
+      "roles": [
+        "buehne"
+      ],
       "clues": [
         "Im Ersten Weltkrieg fuhr ich in Frankreich einen Krankenwagen.",
         "Keiner hat mehr Oscars als ich.",
@@ -2079,6 +2218,9 @@
       "topic": "Geschichte",
       "title": "Königin Elisabeth II.",
       "hint": "Königin des Vereinigten Königreichs",
+      "roles": [
+        "herrschaft"
+      ],
       "clues": [
         "Im Zweiten Weltkrieg ließ ich mich zur Mechanikerin und Fahrerin ausbilden.",
         "Erst als mein Onkel abdankte, rückte ich in die Nähe des Throns.",
@@ -2156,6 +2298,11 @@
       "topic": "Gesellschaft",
       "title": "Muhammad Ali",
       "hint": "Boxer aus Louisville, USA",
+      "roles": [
+        "sport",
+        "buehne",
+        "politik"
+      ],
       "clues": [
         "Zum Sport kam ich, weil mir jemand mein Fahrrad gestohlen hatte.",
         "1996 entzündete ich das olympische Feuer in Atlanta.",
@@ -2177,6 +2324,9 @@
       "topic": "Wissenschaft",
       "title": "Stephen Hawking",
       "hint": "Physiker aus England",
+      "roles": [
+        "wissenschaft"
+      ],
       "clues": [
         "Ich spielte mich selbst in „Star Trek“ und bei den Simpsons.",
         "Mit 21 gaben mir die Ärzte nur noch wenige Jahre. Ich wurde 76.",
@@ -2226,6 +2376,10 @@
       "topic": "Gesellschaft",
       "title": "Michael Jackson",
       "hint": "Sänger aus Gary, USA",
+      "roles": [
+        "musik",
+        "buehne"
+      ],
       "clues": [
         "Meine Ranch nannte ich nach dem Land von Peter Pan.",
         "Schon als Kind stand ich mit meinen Brüdern auf der Bühne.",

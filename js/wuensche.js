@@ -8,7 +8,14 @@ import { passendeKarten } from './passende.js';
 import { baueSammlung } from './sammlung.js';
 import { baueSchonda } from './schonda.js';
 
-const sammlung = baueSammlung('wuensche'); // Felder: titel, genauer (was daran interessiert), seit, link, geschicktAm, kannte (Karten, die es beim Wünschen schon gab). Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
+const lager = baueSammlung('wuensche'); // Felder: titel, genauer (was daran interessiert), seit, link, geschicktAm, kannte (Karten, die es beim Wünschen schon gab). Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
+
+// Jede Änderung sagt Bescheid, damit sie übertragen werden kann, siehe uebertragung.js.
+const sagBescheid = (vorgang) => {
+  document.dispatchEvent(new Event('wunschgeaendert'));
+  return vorgang;
+};
+const sammlung = { ...lager, aendere: (...werte) => sagBescheid(lager.aendere(...werte)), entferne: (id) => sagBescheid(lager.entferne(id)) };
 
 export const ladeWuensche = sammlung.lade;
 export const istGewuenscht = (id) => Boolean(sammlung.hole(id));
@@ -107,6 +114,12 @@ export function baueWunschknopf({ id, title }) {
   zeige();
   return baue('div', { class: 'wunschzeile' }, knopf, mehr, schonda.kasten);
 }
+
+// Dieselbe Liste als Daten, für die automatische Übertragung.
+export const wunschListe = (karten, wuensche) => wuensche.map(({ id, titel, link, genauer, seit, kannte }) => ({
+  wish: id, titel, genauer: genauer || undefined, link: link || undefined, seit: new Date(seit).toLocaleDateString('sv'), kannte,
+  vorhanden: passendeKarten({ id, titel }, karten).map((karte) => karte.title),
+}));
 
 export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link, genauer }) => {
   const vorhandene = passendeKarten({ id, titel }, karten).map((karte) => `„${karte.title}“`);

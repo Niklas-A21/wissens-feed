@@ -56,6 +56,10 @@ export const FRISCH_NACH_MINUTEN = 10;
 // Danach ist erst einmal wieder Ruhe.
 export const WUNSCHERINNERUNG = { abAnzahl: 4, nachTagen: 5, pauseTage: 3 };
 
+// Wohin deine Wünsche gehen, wenn du die automatische Übertragung einrichtest, siehe uebertragung.js.
+// Ein eigenes, privates Repository: Dieses hier ist öffentlich.
+export const WUNSCHABLAGE = { name: 'wissens-feed-wuensche', repository: 'Niklas-A21/wissens-feed-wuensche', datei: 'wuensche.json' };
+
 // Auf so viele Karten kommt in einer Runde ein Wort.
 export const KARTEN_PRO_WORT = 5;
 

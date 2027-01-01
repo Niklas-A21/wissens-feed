@@ -10,12 +10,17 @@ const planId = (id) => `wer/${id}`; // Wer jemanden erkennt, kennt deshalb noch 
 const menschen = () => alleZeitpunkte().filter(({ clues }) => clues?.length > 0);
 const wert = (hinweise, anzahl) => Math.round((1000 * (anzahl - hinweise + 1)) / anzahl);
 
-// Die anderen Namen: vier, die gut passen könnten, und einer von irgendwann.
-function waehleAndere(person) {
-  const abstand = (andere) => Math.abs(andere.year - person.year) + (andere.topic === person.topic ? 0 : 400);
-  const andere = mische(menschen().filter(({ id }) => id !== person.id));
-  const nahe = mische([...andere].sort((a, b) => abstand(a) - abstand(b)).slice(0, 9)).slice(0, 4);
-  return [...nahe, ...andere.filter((eine) => !nahe.includes(eine)).slice(0, NAMEN - 1 - nahe.length)];
+// Die anderen Namen kommen aus demselben Fach, zu einer Komponistin also andere aus der Musik. Sonst verrät schon
+// der erste Hinweis die Antwort. Ein Fach ist das wichtigste („Hauptfach“), weitere kann es geben. Gleich gute
+// entscheidet die Zeit, in der jemand lebte, und der Zufall, damit nicht immer dieselben Namen zusammenstehen.
+export function waehleAndere(person, alle = menschen()) {
+  const [hauptfach, ...weitere] = person.roles ?? [];
+  const ferne = (andere) => {
+    const faecher = andere.roles ?? [];
+    const fach = faecher[0] === hauptfach ? 0 : faecher.includes(hauptfach) ? 200 : weitere.some((eins) => faecher.includes(eins)) ? 600 : 2000;
+    return fach + Math.min(400, Math.abs(andere.year - person.year)) + Math.random() * 250;
+  };
+  return alle.filter(({ id }) => id !== person.id).map((andere) => [ferne(andere), andere]).sort(([a], [b]) => a - b).slice(0, NAMEN - 1).map(([, andere]) => andere);
 }
 
 export const werspiel = {

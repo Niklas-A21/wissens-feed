@@ -1,0 +1,278 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "times": [
+  {
+   "id": "zeit-clara-schumann",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Clara Schumann",
+   "hint": "Pianistin und Komponistin aus Leipzig",
+   "roles": [
+    "musik"
+   ],
+   "clues": [
+    "Heiraten durfte ich erst, als ein Gericht es gegen den Willen meines Vaters erlaubte.",
+    "Ich hatte acht Kinder. Vier von ihnen musste ich begraben.",
+    "Mit Johannes Brahms war ich über Jahrzehnte befreundet.",
+    "Ich war Pianistin, mein Mann hieß Robert. Später war ich auf dem 100-Mark-Schein zu sehen."
+   ],
+   "year": 1819,
+   "end": 1896,
+   "text": "Ihr Vater wollte sie unbedingt als Wunderkind berühmt machen. Als sie heiraten wollte, zogen sie und Robert Schumann gegen ihn vor Gericht und bekamen 1840 recht.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Clara Schumann",
+    "url": "https://de.wikipedia.org/wiki/Clara_Schumann"
+   }
+  },
+  {
+   "id": "zeit-chopin",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Frédéric Chopin",
+   "hint": "Komponist und Pianist aus Polen",
+   "roles": [
+    "musik"
+   ],
+   "clues": [
+    "Mein Körper liegt in Paris, mein Herz in Warschau.",
+    "Einen Winter verbrachte ich in einem Kloster auf Mallorca und wartete auf mein Klavier.",
+    "Neun Jahre lang war ich mit der Schriftstellerin George Sand zusammen.",
+    "Ich kam aus Polen und schrieb Nocturnes, Mazurken und Walzer für Klavier."
+   ],
+   "year": 1810,
+   "end": 1849,
+   "text": "Sein Herz liegt bis heute in einer Warschauer Kirche. Seine Schwester brachte es heimlich von Paris nach Polen, so hatte er es sich gewünscht.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Frédéric Chopin",
+    "url": "https://de.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Chopin"
+   }
+  },
+  {
+   "id": "zeit-mercury",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Freddie Mercury",
+   "hint": "Rocksänger aus London",
+   "roles": [
+    "musik",
+    "buehne"
+   ],
+   "clues": [
+    "Geboren wurde ich auf der Insel Sansibar, zur Schule ging ich in Indien.",
+    "Mit 17 floh ich mit meiner Familie vor einer Revolution nach England.",
+    "Mit der Opernsängerin Montserrat Caballé nahm ich das Lied „Barcelona“ auf.",
+    "Meine Band hieß Queen, und ich schrieb „Bohemian Rhapsody“."
+   ],
+   "year": 1946,
+   "end": 1991,
+   "text": "Geboren wurde er als Farrokh Bulsara. Als Schüler bekam er in einem Internat in Indien den Spitznamen Freddie, und den behielt er sein Leben lang.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Freddie Mercury",
+    "url": "https://de.wikipedia.org/wiki/Freddie_Mercury"
+   }
+  },
+  {
+   "id": "zeit-elvis",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Elvis Presley",
+   "hint": "Sänger aus den USA",
+   "roles": [
+    "musik",
+    "buehne"
+   ],
+   "clues": [
+    "Mein Zwillingsbruder kam tot zur Welt.",
+    "Als ich schon berühmt war, diente ich als Soldat in Hessen.",
+    "Im Fernsehen filmte man mich einmal nur von der Hüfte aufwärts.",
+    "Mein Haus in Memphis heißt Graceland. Mich nennt man den King of Rock ’n’ Roll."
+   ],
+   "year": 1935,
+   "end": 1977,
+   "text": "Von 1958 bis 1960 war er als Soldat im hessischen Friedberg stationiert. Dort ist heute ein Platz nach ihm benannt.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Elvis Presley",
+    "url": "https://de.wikipedia.org/wiki/Elvis_Presley"
+   }
+  },
+  {
+   "id": "zeit-piaf",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Édith Piaf",
+   "hint": "Sängerin aus Paris",
+   "roles": [
+    "musik",
+    "buehne"
+   ],
+   "clues": [
+    "Mein Vater brachte mir bei, auf der Straße zu singen.",
+    "Ich war nur 1,47 Meter groß.",
+    "Mein Geliebter, ein Boxweltmeister, starb 1949 bei einem Flugzeugabsturz.",
+    "Man nannte mich den Spatz von Paris. Ich sang „Non, je ne regrette rien“."
+   ],
+   "year": 1915,
+   "end": 1963,
+   "text": "Ein Kabarettbesitzer holte sie von der Straße auf die Bühne. Weil sie nur 1,47 Meter groß war, nannte er sie „la môme piaf“, das Spatzenmädchen.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Édith Piaf",
+    "url": "https://de.wikipedia.org/wiki/%C3%89dith_Piaf"
+   }
+  },
+  {
+   "id": "zeit-monroe",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Marilyn Monroe",
+   "hint": "Schauspielerin aus Los Angeles",
+   "roles": [
+    "buehne"
+   ],
+   "clues": [
+    "Entdeckt wurde ich in einer Rüstungsfabrik, von einem Fotografen der Armee.",
+    "Als Kind lebte ich bei Pflegeeltern und eine Zeit lang im Waisenhaus.",
+    "Ich gründete meine eigene Filmfirma, um bei meinen Rollen mitreden zu können.",
+    "Mein weißes Kleid flog über einem U-Bahn-Schacht hoch. Für Präsident Kennedy sang ich zum Geburtstag."
+   ],
+   "year": 1926,
+   "end": 1962,
+   "text": "Sie wollte mehr sein als die blonde Verführerin. Deshalb gründete sie ihre eigene Filmfirma und durfte danach bei Drehbüchern und Regisseuren mitreden.",
+   "art": "video",
+   "source": {
+    "title": "Wikipedia: Marilyn Monroe",
+    "url": "https://de.wikipedia.org/wiki/Marilyn_Monroe"
+   }
+  },
+  {
+   "id": "zeit-luther-king",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Martin Luther King",
+   "hint": "Bürgerrechtler aus Atlanta",
+   "roles": [
+    "politik",
+    "glaube"
+   ],
+   "clues": [
+    "Die ersten Jahre meines Lebens hieß ich Michael.",
+    "Ich war Pastor in Montgomery, als dort der Boykott der Busse begann.",
+    "1964 bekam ich den Friedensnobelpreis.",
+    "In Washington erzählte ich mehr als 250.000 Menschen von meinem Traum."
+   ],
+   "year": 1929,
+   "end": 1968,
+   "text": "Eigentlich hieß er Michael. Sein Vater, auch ein Prediger, änderte nach einer Reise durch Europa im Jahr 1934 beide Namen.",
+   "art": "menge",
+   "source": {
+    "title": "Wikipedia: Martin Luther King",
+    "url": "https://de.wikipedia.org/wiki/Martin_Luther_King"
+   }
+  },
+  {
+   "id": "zeit-luxemburg",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Rosa Luxemburg",
+   "hint": "Sozialistin aus Polen",
+   "roles": [
+    "politik",
+    "philosophie"
+   ],
+   "clues": [
+    "Lesen und Schreiben brachte ich mir mit fünf selbst bei, als ich fast ein Jahr im Bett lag.",
+    "Zum Studieren ging ich nach Zürich, denn dort durften das auch Frauen.",
+    "Von mir stammt der Satz über die Freiheit der Andersdenkenden.",
+    "1919 wurde ich in Berlin ermordet und in den Landwehrkanal geworfen."
+   ],
+   "year": 1871,
+   "end": 1919,
+   "text": "Ihr Satz „Freiheit ist immer Freiheit der Andersdenkenden“ richtete sich gegen die Bolschewiki in Russland. Gedruckt wurde er erst 1922, nach ihrem Tod.",
+   "art": "fahne",
+   "source": {
+    "title": "Wikipedia: Rosa Luxemburg",
+    "url": "https://de.wikipedia.org/wiki/Rosa_Luxemburg"
+   }
+  },
+  {
+   "id": "zeit-christoph-kolumbus",
+   "kind": "person",
+   "topic": "Geschichte",
+   "title": "Christoph Kolumbus",
+   "hint": "Seefahrer aus Genua",
+   "roles": [
+    "entdeckung"
+   ],
+   "clues": [
+    "Mit einer vorhergesagten Mondfinsternis erschreckte ich die Bewohner einer ganzen Insel.",
+    "Einmal brachte man mich in Ketten nach Spanien zurück.",
+    "Ich kam aus Genua, aber meine Reisen bezahlte das spanische Königspaar.",
+    "Ich suchte den Seeweg nach Indien und landete 1492 in der Karibik."
+   ],
+   "year": 1451,
+   "end": 1506,
+   "circa": true,
+   "text": "Auf Jamaika ging ihm das Essen aus. Weil er eine Mondfinsternis vorhersagen konnte, drohte er den Bewohnern mit dem Zorn der Götter und bekam wieder Vorräte.",
+   "art": "schiff",
+   "source": {
+    "title": "Wikipedia: Christoph Kolumbus",
+    "url": "https://de.wikipedia.org/wiki/Christoph_Kolumbus"
+   }
+  },
+  {
+   "id": "zeit-earhart",
+   "kind": "person",
+   "topic": "Geschichte",
+   "title": "Amelia Earhart",
+   "hint": "Flugpionierin aus den USA",
+   "roles": [
+    "entdeckung",
+    "sport"
+   ],
+   "clues": [
+    "Im Ersten Weltkrieg pflegte ich verwundete Soldaten in Toronto.",
+    "Berühmt wurde ich zuerst als Passagierin. Das reichte mir nicht.",
+    "1932 flog ich als erste Frau allein über den Atlantik.",
+    "Auf meinem Flug um die Welt verschwand ich 1937 über dem Pazifik."
+   ],
+   "year": 1897,
+   "end": 1937,
+   "text": "Nach ihrem ersten Flug über den Atlantik wurde sie gefeiert, obwohl sie nur Passagierin war. Vier Jahre später flog sie die Strecke selbst, ganz allein.",
+   "art": "flugzeug",
+   "source": {
+    "title": "Wikipedia: Amelia Earhart",
+    "url": "https://de.wikipedia.org/wiki/Amelia_Earhart"
+   }
+  },
+  {
+   "id": "zeit-humboldt",
+   "kind": "person",
+   "topic": "Wissenschaft",
+   "title": "Alexander von Humboldt",
+   "hint": "Naturforscher aus Berlin",
+   "roles": [
+    "entdeckung",
+    "wissenschaft"
+   ],
+   "clues": [
+    "Für meine Versuche mit Strom nahm ich auch meinen eigenen Körper.",
+    "Durch mich erfuhr Europa, wie gut Vogelkot düngt.",
+    "Ich bestieg fast den ganzen Chimborazo, mit Aimé Bonpland an meiner Seite.",
+    "Mein Bruder hieß Wilhelm. In Berlin trägt eine Universität unseren Namen."
+   ],
+   "year": 1769,
+   "end": 1859,
+   "text": "Am Chimborazo in Ecuador kam er 1802 fast bis zum Gipfel, dann versperrte eine Felsspalte den Weg. Über Guano, also Vogelkot, schrieb er auch: Der wurde danach in Europa als Dünger beliebt.",
+   "art": "vulkan",
+   "source": {
+    "title": "Wikipedia: Alexander von Humboldt",
+    "url": "https://de.wikipedia.org/wiki/Alexander_von_Humboldt"
+   }
+  }
+ ]
+}

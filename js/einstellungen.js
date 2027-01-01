@@ -14,6 +14,7 @@ export const einstellungen = {
   letzteErste: [], // ids der Karten, mit denen die letzten Runden begonnen haben
   backupAm: null,
   wunschErinnertAm: null, // wann der Feed zuletzt an offene Wünsche erinnert hat
+  ablage: null, // automatische Übertragung der Wünsche: { schluessel, stand (zuletzt übertragen), problem }, siehe uebertragung.js
   entwurf: null, // angefangener eigener Eintrag: { id, werte }, siehe eigenes.js
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist
 };

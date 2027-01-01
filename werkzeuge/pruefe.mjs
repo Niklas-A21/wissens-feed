@@ -87,6 +87,7 @@ for (const fakt of fakten) {
   if (fakt.title.length > 95 || fakt.text.length > 230) melde(fakt.id, 'ist zu lang für die Karte');
 }
 
+const FAECHER = ['musik', 'malerei', 'literatur', 'philosophie', 'wissenschaft', 'herrschaft', 'politik', 'glaube', 'entdeckung', 'buehne', 'sport', 'mode'];
 for (const punkt of zeitpunkte) {
   if (!Object.hasOwn(THEMEN, punkt.topic)) melde(punkt.id, `das Thema „${punkt.topic}“ hat keine Farbe`);
   if (!punkt.id.startsWith('zeit-')) melde(punkt.id, 'die id muss mit zeit- beginnen');
@@ -94,6 +95,7 @@ for (const punkt of zeitpunkte) {
   if (!MOTIVNAMEN.includes(punkt.art)) melde(punkt.id, `das Bild „${punkt.art}“ gibt es nicht`);
   if (punkt.title.length > 60 || punkt.text.length > 300) melde(punkt.id, 'ist zu lang für die Spiele');
   if (punkt.kind === 'person' && punkt.clues.length !== 4) melde(punkt.id, 'braucht vier Hinweise („clues“) für „Wer war’s?“');
+  if (punkt.kind === 'person' && (punkt.roles.length === 0 || punkt.roles.some((fach) => !FAECHER.includes(fach)))) melde(punkt.id, `„roles“ braucht mindestens eins von: ${FAECHER.join(', ')}`);
   if (punkt.clues.some((hinweis) => hinweis.length > 110 || punkt.title.split(/\s+/).some((teil) => teil.length > 4 && hinweis.includes(teil)))) melde(punkt.id, 'ein Hinweis ist zu lang oder verrät den Namen');
   if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
 }
