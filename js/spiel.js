@@ -41,7 +41,13 @@ const heute = () => new Date().toLocaleDateString('sv'); // 2027-01-03
 function standVon(art, modus) {
   const stand = staende.get(`spiel-${art}-${modus}`);
   const gilt = stand && (modus === 'tag' ? stand.tag === heute() : !stand.fertig) && stand.runden.every(SPIELE[art].gibtEs);
-  return gilt ? stand : null;
+  if (!gilt) return null;
+  // Eine Runde ohne Antwort gehört nicht ins fertige Spiel. Das konnte passieren, wenn eine nicht aufging.
+  if (stand.fertig) {
+    stand.runden = stand.runden.filter(({ antwort }) => antwort !== undefined);
+    stand.nr = stand.runden.length - 1;
+  }
+  return stand.runden.length > 0 ? stand : null;
 }
 
 export const punkteVon = ({ runden }) => runden.reduce((summe, { punkte = 0 }) => summe + punkte, 0);
@@ -107,6 +113,17 @@ export function oeffneSpiel(art, modus) {
     gehe();
   }
 
+  // Eine Runde, die nicht aufgeht, fällt heraus. Das Spiel geht mit der nächsten weiter.
+  function lassAus() {
+    stand.runden.splice(stand.nr, 1);
+    if (stand.runden.length === 0) return schliesse();
+    if (stand.nr >= stand.runden.length) {
+      stand.nr = stand.runden.length - 1;
+      stand.fertig = true;
+    }
+    gehe();
+  }
+
   function weiter() {
     if (endlos && stand.runden[stand.nr].richtig) {
       const naechste = spiel.baueRunde(stand.runden.length, stand.runden, false);
@@ -137,9 +154,13 @@ export function oeffneSpiel(art, modus) {
       }))]));
     punkte.textContent = endlos ? '' : zahl(punkteVon(stand));
 
-    const { inhalt, knopf, nachher } = stand.fertig ? zeigeErgebnis()
+    const baueSeite = () => (stand.fertig ? zeigeErgebnis()
       : geloest ? { knopf: hauptknopf(endlos && !runde.richtig || letzte ? 'Zum Ergebnis' : 'Weiter', weiter), ...spiel.aufloesung(runde, stand.runden) }
-      : spiel.frage(runde, loese, stand.nr);
+      : spiel.frage(runde, loese, stand.nr));
+    const { inhalt, knopf, nachher } = versuche(baueSeite) ?? {
+      inhalt: [baue('h1', { class: 'spielfrage' }, 'Hier klemmt etwas'), baue('p', {}, stand.fertig ? 'Das Ergebnis lässt sich gerade nicht zeigen.' : 'Diese Runde lässt sich nicht öffnen. Sie zählt nicht mit.')],
+      knopf: stand.fertig ? hauptknopf('Fertig', schliesse) : hauptknopf('Weiter', geloest ? weiter : lassAus),
+    };
     huelle.classList.toggle('geloest', geloest && !stand.fertig);
     rolle.replaceChildren(baue('div', { class: 'spiel-spalte' }, ...inhalt.filter(Boolean)));
     fuss.replaceChildren(...[knopf].flat().filter(Boolean));
@@ -187,6 +208,16 @@ export function oeffneSpiel(art, modus) {
   zeichne();
   document.body.append(huelle);
   rolle.focus({ preventScroll: true });
+}
+
+// Ein Fehler in einer Runde darf nie die ganze App sperren.
+function versuche(baueSeite) {
+  try {
+    return baueSeite();
+  } catch (fehler) {
+    console.error(fehler);
+    return null;
+  }
 }
 
 export const hauptknopf = (text, klick) => baue('button', { type: 'button', class: 'spielknopf', klick }, text);

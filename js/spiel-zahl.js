@@ -45,7 +45,9 @@ export const zahlspiel = {
     const eintrag = holeRaetsel(id);
     const skala = skalaFuer(eintrag);
     const regler = baueRegler({
-      start: skala.wertBei(150 + Math.random() * 700), // Jedes Mal woanders, sonst wäre die Mitte oft schon ein guter Tipp. wertBei: skala.wertBei, stelleVon: skala.stelleVon, schiebe: skala.schiebe,
+      // Der Anfang liegt jedes Mal woanders, sonst wäre die Mitte oft schon ein guter Tipp.
+      start: skala.wertBei(150 + Math.random() * 700),
+      wertBei: skala.wertBei, stelleVon: skala.stelleVon, schiebe: skala.schiebe,
       schreibe: (wert) => [schreibeZahl(wert)], text: (wert) => `${schreibeZahl(wert)} ${eintrag.unit}`, name: 'Schätzung',
       unten: () => eintrag.unit, marken: skala.marken.map((wert) => [skala.stelleVon(wert), schreibeZahl(wert, true)]), weniger: 'Weniger', mehr: 'Mehr',
     });
