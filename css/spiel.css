@@ -107,7 +107,7 @@
 .anker li { display: grid; grid-template-columns: 6.2em 1fr; gap: 10px; padding: 11px 16px; font-size: 16px; line-height: 1.35; }
 .anker li + li { border-top: 1px solid rgb(255 255 255 / 0.14); }
 .anker .hier { color: var(--akzent); font-weight: 700; }
-.spiel .wunschknopf { align-self: flex-start; }
+.spiel .wunschzeile { align-self: flex-start; }
 
 /* Der Reihe nach */
 .zeitachse { display: flex; flex: 1; flex-direction: column; gap: 8px; }
@@ -204,7 +204,10 @@
 .wunschknopf .symbol { width: 21px; height: 21px; }
 .wunschknopf[aria-pressed="true"] { border-color: var(--thema-text); color: var(--thema-text); }
 .wunschknopf[aria-pressed="true"] .symbol { fill: currentColor; }
-.fakt .wunschknopf { margin-top: 10px; }
+.fakt .wunschzeile { margin-top: 10px; }
+.wunschzeile { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; }
+.wunschfelder { display: grid; flex: 1; gap: 12px; min-width: 0; padding: 12px 0; }
+.wunschfelder label { display: grid; gap: 6px; font-size: 15px; font-weight: 600; }
 .wunschliste { margin: 0; padding: 0; list-style: none; }
 .wunschliste li { display: flex; align-items: center; justify-content: space-between; gap: 12px; border-bottom: 1px solid var(--linie); }
 

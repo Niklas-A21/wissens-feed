@@ -1,11 +1,12 @@
 // Kartenwünsche: Was dich neugierig macht oder was du selbst einträgst, kann eine eigene Karte werden.
 // Die App schreibt selbst keine Karten. Sie merkt sich den Wunsch, und du gibst die Liste an Claude weiter.
+import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
 import { einstellungen } from './einstellungen.js';
 import { WUNSCHERINNERUNG } from './konfiguration.js';
 import { baueSammlung } from './sammlung.js';
 
-const sammlung = baueSammlung('wuensche'); // Felder: titel, seit, link, geschicktAm. Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
+const sammlung = baueSammlung('wuensche'); // Felder: titel, genauer (was daran interessiert), seit, link, geschicktAm. Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
 
 export const ladeWuensche = sammlung.lade;
 export const istGewuenscht = (id) => Boolean(sammlung.hole(id));
@@ -40,25 +41,59 @@ export function erfuellteWuensche(karten) {
   return karten.filter(({ wish }) => wish && istGewuenscht(wish)).map((karte) => ({ id: karte.wish, karte }));
 }
 
-export function baueWunschknopf({ id, title }) {
-  const wort = baue('span', {});
-  const knopf = baue('button', { type: 'button', class: 'wunschknopf' }, symbol('herz'), wort);
-  const zeige = () => {
-    knopf.setAttribute('aria-pressed', istGewuenscht(id));
-    wort.textContent = istGewuenscht(id) ? 'Karte gewünscht' : 'Dazu will ich mehr';
+// Zum Ändern eines Wunschs: worum es geht und was daran besonders interessiert. Gespeichert wird beim Tippen.
+// fertig() läuft nach „Fertig“ und nach „Wunsch entfernen“.
+export function baueWunschfelder(id, fertig) {
+  const start = { ...sammlung.hole(id) };
+  const titel = baue('input', { class: 'notizfeld', type: 'text', maxlength: '300', autocomplete: 'off', 'aria-label': 'Worum geht es?' });
+  const genauer = baue('textarea', { class: 'notizfeld', rows: '3', maxlength: '600', 'aria-label': 'Was genau interessiert dich?', placeholder: 'Zum Beispiel: vor allem sein Hauptwerk. Dürfen auch zwei Karten sein.' });
+  titel.value = start.titel;
+  genauer.value = start.genauer ?? '';
+  const sichere = () => {
+    const neu = { titel: titel.value.trim() || start.titel, genauer: genauer.value.trim() };
+    const anders = neu.titel !== start.titel || neu.genauer !== (start.genauer ?? '');
+    // Was Claude noch in der alten Fassung kennt, wird beim nächsten Mal wieder mitgeschickt.
+    versuche(sammlung.aendere(id, { ...neu, geschicktAm: anders ? null : start.geschicktAm }));
   };
-  zeige();
-  knopf.addEventListener('click', () => {
-    const neu = !istGewuenscht(id);
-    const vorgang = neu ? sammlung.aendere(id, { titel: title, seit: Date.now() }) : sammlung.entferne(id);
-    vorgang.catch((fehler) => {
-      console.error(fehler);
-      melde('Das konnte leider nicht gespeichert werden.');
-    });
-    zeige();
-    if (neu) melde('Gemerkt. Deine Wünsche stehen unter „Mein Wissen“.');
-  });
-  return knopf;
+  for (const feld of [titel, genauer]) feld.addEventListener('input', sichere);
+  const entferne = () => versuche(vergissWunsch(id)).then(fertig);
+  return baue('div', { class: 'wunschfelder' },
+    baue('label', {}, 'Worum geht es?', titel), baue('label', {}, 'Was genau interessiert dich? (freiwillig)', genauer),
+    baue('button', { type: 'button', class: 'gross voll', klick: fertig }, 'Fertig'),
+    baue('button', { type: 'button', class: 'textknopf', klick: entferne }, 'Wunsch entfernen'));
 }
 
-export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link }) => `- ${titel}${link && link !== titel ? ` ${link}` : ''} ("wish":"${id}")`).join('\n');
+const versuche = (vorgang) => vorgang.catch((fehler) => {
+  console.error(fehler);
+  melde('Das konnte leider nicht gespeichert werden.');
+});
+
+// „Dazu will ich mehr“. Ein Tipp genügt, danach kannst du noch sagen, was genau dich interessiert.
+export function baueWunschknopf({ id, title }) {
+  const wort = baue('span', {});
+  const knopf = baue('button', { type: 'button', class: 'wunschknopf', klick: () => tippe() }, symbol('herz'), wort);
+  const mehr = baue('button', { type: 'button', class: 'textknopf', klick: () => oeffne() });
+  const zeige = () => {
+    const gewuenscht = istGewuenscht(id);
+    knopf.setAttribute('aria-pressed', gewuenscht);
+    wort.textContent = gewuenscht ? 'Karte gewünscht' : 'Dazu will ich mehr';
+    mehr.hidden = !gewuenscht;
+    mehr.textContent = sammlung.hole(id)?.genauer ? 'Ändern' : 'Was genau?';
+  };
+  const oeffne = () => {
+    const schliesse = oeffneBlatt({ titel: 'Dazu will ich mehr', inhalt: [baueWunschfelder(id, () => schliesse())], beimSchliessen: zeige });
+  };
+  function tippe() {
+    // Was du dazugeschrieben hast, soll nicht durch einen Tipp aufs Herz verschwinden.
+    if (sammlung.hole(id)?.genauer) return oeffne();
+    const neu = !istGewuenscht(id);
+    versuche(neu ? sammlung.aendere(id, { titel: title, seit: Date.now() }) : sammlung.entferne(id));
+    zeige();
+    if (neu) melde('Gemerkt. Deine Wünsche stehen unter „Mein Wissen“.');
+  }
+  zeige();
+  return baue('div', { class: 'wunschzeile' }, knopf, mehr);
+}
+
+export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link, genauer }) =>
+  `- ${titel}${link && !titel.includes(link) ? ` ${link}` : ''}${genauer ? `. Genauer: ${genauer.replace(/\s+/g, ' ')}` : ''} ("wish":"${id}")`).join('\n');

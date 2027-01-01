@@ -7,7 +7,7 @@ import { alleKarten } from './karten.js';
 import { oeffneKartenblatt } from './kartenliste.js';
 import { ANLEITUNG } from './profil.js';
 import { texteVon } from './sprache.js';
-import { erfuellteWuensche, merkeGeschickt, merkeWunsch, neueWuensche, offeneWuensche, vergissWunsch, wunschText } from './wuensche.js';
+import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, neueWuensche, offeneWuensche, wunschText } from './wuensche.js';
 
 export async function oeffneWunschfeld() {
   const karten = await alleKarten();
@@ -38,14 +38,21 @@ export async function oeffneWunschfeld() {
     zeichne();
   }
 
+  let inArbeit = null; // Der Wunsch, dessen Felder gerade offen sind
+  function bearbeite(id) {
+    inArbeit = id;
+    zeichne();
+    listen.querySelector('.wunschfelder')?.scrollIntoView({ block: 'nearest' });
+  }
+
   function zeichne() {
     const offene = offeneWuensche(karten);
     const neue = neueWuensche(karten);
     const fertige = erfuellteWuensche(karten);
     listen.replaceChildren(...[
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
-      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, geschicktAm }) => baue('li', {}, baue('span', {}, titel, geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
-        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ entfernen`, klick: () => vergissWunsch(id).then(zeichne) }, 'Entfernen')))),
+      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, titel, genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
+        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'))))),
       offene.length > 0 && baue('p', { class: 'leise' }, 'Schick die Liste in irgendeinen Chat mit Claude und füge die Antwort hier ein. Die neuen Karten stehen dann ganz vorn in deinem Feed.'),
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => schicke(neue.length > 0 ? neue : offene) }, neue.length > 0 ? 'An Claude schicken' : 'Nochmal schicken'),
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport({ antwort: true }); } }, 'Antwort einfügen'),
@@ -67,6 +74,7 @@ const auftrag = (liste) => `Diese Dinge möchte ich gern wissen:
 ${liste}
 
 Such mir zu jedem Punkt einen guten Artikel oder eine andere verlässliche Quelle und schreib daraus eine Karte. Trag bei jeder Karte das angegebene Feld "wish" ein.
+Steht hinter „Genauer“ etwas, richte dich danach: Darum geht es mir vor allem. Brauchst du für einen Punkt mehrere Karten, bekommen alle dasselbe "wish", aber jede eine eigene "id".
 Steht dort ein Link zu einem Video: Nimm Titel, Beschreibung und Transkript, wenn du sie öffnen kannst, und gib das Video als "source" an, bei YouTube mit "platform":"YouTube". Kommst du nicht an den Inhalt, nimm einen freien Artikel zum selben Thema und schreib das in die Einordnung. Tu nie so, als hättest du das Video gesehen.
 
 ${ANLEITUNG}`;
