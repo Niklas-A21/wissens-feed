@@ -10,6 +10,7 @@
 //   bewerte(runde)               { punkte (0 bis 1000), richtig (für „Endlos“) }, merkt sich, was saß
 //   aufloesung(runde, runden)    { inhalt, nachher }, nachher() läuft, sobald alles zu sehen ist
 //   lernliste(runde)             [{ sass, element }] für die Ergebnisseite
+//   pause                        freiwillig: { nach (so viele Runden), waehle() gibt eine id, seite(id) den Inhalt }, nur beim Tagesspiel
 import { baue, symbol } from './dom.js';
 import { SPIEL } from './konfiguration.js';
 import { liesAlle, speichere } from './speicher.js';
@@ -17,18 +18,17 @@ import { echtspiel } from './spiel-echt.js';
 import { jahrspiel } from './spiel-jahr.js';
 import { mixspiel } from './spiel-mix.js';
 import { ordnungsspiel } from './spiel-ordnen.js';
-import { quizspiel } from './spiel-quiz.js';
 import { werspiel } from './spiel-wer.js';
 import { zahlspiel } from './spiel-zahl.js';
 import { ladeSpielplan, meldeRekord, rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
 
-export const SPIELE = { mix: mixspiel, wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
+export const SPIELE = { mix: mixspiel, wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel };
 export const zahl = (wert) => wert.toLocaleString('de-DE');
 const URTEILE = [[0.9, 'Das war stark.'], [0.7, 'Richtig gut.'], [0.45, 'Ordentlich, da saß schon einiges.'], [0, 'Heute war es knifflig. Genau die kommen bald nochmal.']];
 
 // Angefangene Spiele werden gespeichert. Schließt iOS die App, geht es an derselben Stelle weiter.
-// Felder: name, tag, nr (laufende Runde), runden ([{ …, antwort, punkte, richtig }]), fertig, rekord, geschafft
+// Felder: name, tag, nr (laufende Runde), runden ([{ …, antwort, punkte, richtig }]), pause (id, bis sie vorbei ist), fertig, rekord, geschafft
 const staende = new Map();
 
 export async function ladeSpiele() {
@@ -64,7 +64,7 @@ function starte(art, modus) {
     const runde = spiel.baueRunde(nr, runden, modus === 'tag');
     if (runde) runden.push(runde);
   }
-  const stand = { name: `spiel-${art}-${modus}`, tag: heute(), nr: 0, runden, fertig: false };
+  const stand = { name: `spiel-${art}-${modus}`, tag: heute(), nr: 0, runden, pause: (modus === 'tag' && spiel.pause?.waehle()) || null, fertig: false };
   staende.set(stand.name, stand);
   return stand;
 }
@@ -113,6 +113,11 @@ export function oeffneSpiel(art, modus) {
     gehe();
   }
 
+  function beendePause() {
+    stand.pause = null;
+    gehe();
+  }
+
   // Eine Runde, die nicht aufgeht, fällt heraus. Das Spiel geht mit der nächsten weiter.
   function lassAus() {
     stand.runden.splice(stand.nr, 1);
@@ -154,10 +159,11 @@ export function oeffneSpiel(art, modus) {
       }))]));
     punkte.textContent = endlos ? '' : zahl(punkteVon(stand));
 
+    const pause = stand.pause && !stand.fertig && !geloest && stand.nr === spiel.pause?.nach && versuche(() => spiel.pause.seite(stand.pause));
     const baueSeite = () => (stand.fertig ? zeigeErgebnis()
       : geloest ? { knopf: hauptknopf(endlos && !runde.richtig || letzte ? 'Zum Ergebnis' : 'Weiter', weiter), ...spiel.aufloesung(runde, stand.runden) }
       : spiel.frage(runde, loese, stand.nr));
-    const { inhalt, knopf, nachher } = versuche(baueSeite) ?? {
+    const { inhalt, knopf, nachher } = (pause ? { inhalt: pause, knopf: hauptknopf('Weiter', beendePause) } : versuche(baueSeite)) ?? {
       inhalt: [baue('h1', { class: 'spielfrage' }, 'Hier klemmt etwas'), baue('p', {}, stand.fertig ? 'Das Ergebnis lässt sich gerade nicht zeigen.' : 'Diese Runde lässt sich nicht öffnen. Sie zählt nicht mit.')],
       knopf: stand.fertig ? hauptknopf('Fertig', schliesse) : hauptknopf('Weiter', geloest ? weiter : lassAus),
     };

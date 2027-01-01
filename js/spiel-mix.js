@@ -1,15 +1,15 @@
 // „Spiel des Tages“: alle Spielarten bunt gemischt. Jede Runde gehört einem der anderen Spiele, hier wird nur verteilt.
 import { baue } from './dom.js';
+import { baueGelesenes, holeKarte, waehleGelesenes } from './gelesenes.js';
 import { echtspiel } from './spiel-echt.js';
 import { jahrspiel } from './spiel-jahr.js';
 import { ordnungsspiel } from './spiel-ordnen.js';
-import { quizspiel } from './spiel-quiz.js';
 import { werspiel } from './spiel-wer.js';
 import { zahlspiel } from './spiel-zahl.js';
 import { mische } from './spielplan.js';
 
 // Ein neues Spiel muss nur hier und in spiel.js eingetragen werden.
-const ARTEN = { wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
+const ARTEN = { wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel };
 
 // Jedes Spiel bekommt nur Runden zu sehen, die es versteht. Drei davon teilen sich Ereignisse und Menschen:
 // Was in der einen Runde aufgelöst wurde, darf in der anderen nicht noch einmal drankommen.
@@ -21,15 +21,16 @@ const fuer = {
   ordnen: (runden) => [{ ids: ereignisse(runden).map(({ id }) => id) }],
   echt: eigene('echt'),
   zahl: eigene('zahl'),
-  quiz: eigene('quiz'),
 };
 
 export const mixspiel = {
   name: 'Spiel des Tages',
   thema: 'Wissenschaft',
   motiv: 'wuerfel',
-  text: 'Sechs Runden, bunt gemischt aus allen Spielen. Was kommt, siehst du erst, wenn es da ist.',
-  runden: 6, // jede Spielart einmal
+  text: 'Acht Runden, bunt gemischt aus allen Spielen. Was kommt, siehst du erst, wenn es da ist.',
+  runden: 8, // jede Spielart mindestens einmal
+  // In der Mitte eine Verschnaufpause ohne Frage und ohne Punkte: etwas, das du schon gelesen hast.
+  pause: { nach: 4, waehle: () => waehleGelesenes()?.id, seite: (id) => [baue('p', { class: 'mix-art' }, 'Kurze Pause'), baueGelesenes(holeKarte(id))] },
   kann: () => Object.values(ARTEN).filter((spiel) => spiel.kann()).length >= 2,
   gibtEs: (runde) => Boolean(ARTEN[runde.spiel]?.gibtEs(runde)),
   themaVon: ({ spiel }) => ARTEN[spiel].thema,

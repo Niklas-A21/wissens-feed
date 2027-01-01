@@ -23,7 +23,6 @@
 
 /* Die Bühne liegt nicht ganz oben, deshalb braucht die Karte dort keinen Platz für die Uhrzeit. */
 .buehne { --rand-oben: 0px; margin-top: 14px; }
-.buehne .platz { height: clamp(430px, 64vh, 640px); border-radius: 24px; }
 .buehne .textknopf { display: block; margin: 10px auto 0; }
 
 #bereich-mehr h2 { margin: 34px 0 10px; font-size: 25px; }

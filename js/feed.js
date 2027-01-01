@@ -7,6 +7,7 @@ import { einstellungen, setze } from './einstellungen.js';
 import { holeFakt, urteilZu, waehleFakten } from './fakten.js';
 import { baueFaktenstapel } from './faktenstapel.js';
 import { baueFragenkarte } from './fragenkarte.js';
+import { setzeKarten } from './gelesenes.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
 import { alleKarten } from './karten.js';
@@ -20,7 +21,6 @@ import { berechneProfil } from './profil.js';
 import { mitFrischemAnfang, nachLust, waehleRunde } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { istTagesspielOffen } from './spiel.js';
-import { setzeQuizkarten } from './spiel-quiz.js';
 import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
@@ -92,7 +92,7 @@ export async function uebernimmNeueKarten() {
 
 async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
-  setzeQuizkarten([...nachId.values()]);
+  setzeKarten([...nachId.values()]);
   gleicheAb([...nachId.values()]);
 }
 

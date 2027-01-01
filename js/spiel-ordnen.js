@@ -6,23 +6,41 @@ import { macheSortierbar } from './sortieren.js';
 import { merkeErgebnis, mische, reihe } from './spielplan.js';
 import { baueMerkzeile, bewegt, oeffneZeitblatt } from './spielteile.js';
 import { faerbe } from './themen.js';
-import { alleZeitpunkte, holeZeitpunkt, jahrText, richtigeReihenfolge } from './zeitpunkte.js';
+import { alleZeitpunkte, holeZeitpunkt, jahrText, richtigeReihenfolge, stelleVon } from './zeitpunkte.js';
 
 // Es wird von Runde zu Runde kniffliger: erst alle Zeiten, dann nur noch die jüngeren, die dichter liegen.
 const STUFEN = [{ ab: -3000, abstand: 0.15 }, { ab: -3000, abstand: 0.08 }, { ab: 1400, abstand: 0.06 }, { ab: 1700, abstand: 0.05 }, { ab: 1800, abstand: 0.04 }];
 const ENDLOS_KARTEN = [3, 3, 4, 4, 5]; // danach bleibt es bei der letzten Zahl
 
-// Wie viele Paare stehen richtig herum? 1 = alle, 0 = genau verkehrt herum.
-export function anteilRichtig(gewaehlt, richtig) {
-  let paare = 0;
-  let gut = 0;
-  for (let i = 0; i < gewaehlt.length; i++) {
-    for (let j = i + 1; j < gewaehlt.length; j++) {
-      paare++;
-      if (richtig.indexOf(gewaehlt[i]) < richtig.indexOf(gewaehlt[j])) gut++;
+// Punkte von 0 bis 1000. Jedes Paar, das falsch herum liegt, kostet etwas: wenig, wenn es zeitlich nah beieinander
+// war, viel, wenn Jahrhunderte dazwischenliegen. Blindes Raten bringt im Schnitt etwa 300.
+const NAH = 100; // so viel zählt jedes Paar mindestens, auf der Zeitskala von 0 bis 1000
+export function punkteFuer(jahre) {
+  let moeglich = 0;
+  let verloren = 0;
+  for (let i = 0; i < jahre.length; i++) {
+    for (let j = i + 1; j < jahre.length; j++) {
+      const gewicht = NAH + Math.abs(stelleVon(jahre[i]) - stelleVon(jahre[j]));
+      moeglich += gewicht;
+      if (jahre[i] > jahre[j]) verloren += gewicht;
     }
   }
-  return gut / paare;
+  if (verloren === 0) return 1000;
+  return Math.min(900, Math.round((1 - verloren / moeglich) ** 2.5 * 100) * 10);
+}
+
+// Welche Karten lagen im Verhältnis zu den anderen richtig? Rutscht eine einzige von hinten nach vorn, verschieben
+// sich alle Plätze. Falsch einsortiert ist trotzdem nur diese eine.
+export function richtigEingeordnet(gewaehlt, richtig) {
+  const platz = gewaehlt.map((id) => richtig.indexOf(id));
+  const reihen = [];
+  for (let wahl = 1; wahl < 2 ** platz.length; wahl++) {
+    const eine = platz.filter((_, i) => wahl & (1 << i));
+    if (eine.every((wert, i) => i === 0 || wert > eine[i - 1])) reihen.push(eine);
+  }
+  const laengste = Math.max(...reihen.map(({ length }) => length));
+  const beste = reihen.filter(({ length }) => length === laengste);
+  return new Set(richtig.filter((_, i) => beste.every((eine) => eine.includes(i))));
 }
 
 export function waehleKarten(kandidaten, anzahl, { ab, abstand }) {
@@ -44,7 +62,7 @@ export const ordnungsspiel = {
   name: 'Der Reihe nach',
   thema: 'Sprache',
   motiv: 'ordnung',
-  text: 'Was war zuerst? Zieh die Karten in die richtige Reihenfolge.',
+  text: 'Was war zuerst? Zieh die Karten in die richtige Reihenfolge. Knapp daneben kostet wenig, Jahrhunderte kosten viel.',
   kann: () => alleZeitpunkte().length >= SPIEL.ordnen * SPIEL.runden,
   gibtEs: ({ ids }) => ids.every(holeZeitpunkt),
 
@@ -75,21 +93,22 @@ export const ordnungsspiel = {
 
   bewerte({ ids, antwort }) {
     const richtig = richtigeReihenfolge(ids);
-    const anteil = anteilRichtig(antwort, richtig);
-    richtig.forEach((id, i) => merkeErgebnis(id, antwort[i] === id));
-    return { punkte: Math.round(anteil ** 2 * 100) * 10, richtig: anteil === 1 };
+    const punkte = punkteFuer(antwort.map((id) => holeZeitpunkt(id).year));
+    const gut = richtigEingeordnet(antwort, richtig);
+    richtig.forEach((id) => merkeErgebnis(id, gut.has(id)));
+    return { punkte, richtig: punkte === 1000 };
   },
 
   aufloesung({ ids, antwort, punkte }) {
     const richtig = richtigeReihenfolge(ids);
     const versatz = (id) => antwort.indexOf(id) - richtig.indexOf(id);
-    const steine = richtig.map((id) => baueLoesung(holeZeitpunkt(id), versatz(id), antwort.indexOf(id) + 1));
-    const treffer = richtig.filter((id) => versatz(id) === 0).length;
+    const gut = richtigEingeordnet(antwort, richtig);
+    const steine = richtig.map((id) => baueLoesung(holeZeitpunkt(id), gut.has(id), antwort.indexOf(id) + 1));
     // Erzählt wird von der Karte, die am weitesten danebenlag. Die ist am spannendsten.
     const thema = holeZeitpunkt([...richtig].sort((a, b) => Math.abs(versatz(b)) - Math.abs(versatz(a)))[0]);
     return {
       inhalt: [
-        baue('div', { class: 'treffer oben' }, baue('h1', { class: 'spielfrage' }, treffer === ids.length ? 'Alles richtig' : 'So war es wirklich'), baue('span', { class: 'plus' }, `+${punkte}`)),
+        baue('div', { class: 'treffer oben' }, baue('h1', { class: 'spielfrage' }, punkte === 1000 ? 'Alles richtig' : 'So war es wirklich'), baue('span', { class: 'plus' }, `+${punkte}`)),
         baue('div', { class: 'steine geloest-liste' }, ...steine),
         baue('div', { class: 'erzaehltext' }, baue('b', {}, thema.title), baue('p', {}, thema.text)),
         baue('p', { class: 'leise mittig' }, 'Tippe eine Karte an, um mehr zu erfahren.')],
@@ -99,7 +118,8 @@ export const ordnungsspiel = {
 
   lernliste({ ids, antwort }) {
     const richtig = richtigeReihenfolge(ids);
-    return richtig.map((id, i) => ({ sass: antwort[i] === id, element: baueMerkzeile(holeZeitpunkt(id)) }));
+    const gut = richtigEingeordnet(antwort, richtig);
+    return richtig.map((id) => ({ sass: gut.has(id), element: baueMerkzeile(holeZeitpunkt(id)) }));
   },
 };
 
@@ -115,12 +135,12 @@ function baueStein(zeitpunkt) {
 }
 
 // In der Auflösung steht das Jahr ganz groß vorn, denn das soll hängen bleiben.
-function baueLoesung(zeitpunkt, versatz, platz) {
+function baueLoesung(zeitpunkt, gut, platz) {
   const { year, circa } = zeitpunkt;
-  const stein = baue('button', { type: 'button', class: `stein loesung ${versatz === 0 ? 'stimmt' : 'daneben'}`, klick: () => oeffneZeitblatt(zeitpunkt) },
+  const stein = baue('button', { type: 'button', class: `stein loesung ${gut ? 'stimmt' : 'daneben'}`, klick: () => oeffneZeitblatt(zeitpunkt) },
     baue('span', { class: 'stein-jahr' }, circa && baue('small', {}, 'um'), baue('b', {}, String(Math.abs(year))), year < 0 && baue('small', {}, 'v. Chr.')),
     steinInhalt(zeitpunkt),
-    versatz === 0 ? baue('span', { class: 'stein-urteil', 'aria-label': 'Richtig' }, symbol('haken')) : baue('span', { class: 'stein-urteil', 'aria-label': `Bei dir auf Platz ${platz}` }, baue('small', {}, 'bei dir'), baue('b', {}, String(platz))));
+    gut ? baue('span', { class: 'stein-urteil', 'aria-label': 'Richtig' }, symbol('haken')) : baue('span', { class: 'stein-urteil', 'aria-label': `Bei dir auf Platz ${platz}` }, baue('small', {}, 'bei dir'), baue('b', {}, String(platz))));
   stein.setAttribute('aria-label', `${jahrText(year)}: ${zeitpunkt.title}`);
   faerbe(stein, zeitpunkt.topic, varianteVon(zeitpunkt.id));
   return stein;

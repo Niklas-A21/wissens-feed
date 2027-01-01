@@ -1,15 +1,13 @@
-// Bereich „Spielen“: die Plakate der Spiele und „Weißt du noch?“. Dazu die Einladung im Feed.
+// Bereich „Spielen“: die Plakate der Spiele und darunter, was du schon gelesen hast. Dazu die Einladung im Feed.
 import { oeffneBlatt } from './blatt.js';
 import { baue } from './dom.js';
-import { baueFragenkarte } from './fragenkarte.js';
-import { passeSchriftAn } from './karte.js';
+import { baueGelesenes, setzeKarten, waehleGelesenes } from './gelesenes.js';
 import { alleKarten } from './karten.js';
+import { oeffneLeseansicht } from './leseansicht.js';
 import { zeichneMotiv } from './motive.js';
 import { istTagesspielOffen, laeuftEndlos, oeffneSpiel, punkteVon, SPIELE, tagesstand, zahl } from './spiel.js';
-import { setzeQuizkarten } from './spiel-quiz.js';
 import { rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
-import { alleWiederholungen, dranSeiend, inhaltVon } from './wiederholungen.js';
 
 const bereich = document.querySelector('#bereich-spielen');
 const plakate = baue('div', { class: 'spielplakate' });
@@ -19,17 +17,16 @@ let zuletzt = null;
 
 export function starteSpielen() {
   bereich.append(plakate, baue('h2', {}, 'Einzeln spielen'), baue('p', { class: 'leise' }, 'Ein paar Runden am Tag oder endlos, bis du danebenliegst.'), kacheln,
-    baue('h2', {}, 'In Ruhe stöbern'), baue('p', { class: 'leise' }, 'Gedanken aus deinen Artikeln zum Umdrehen, ohne Punkte.'), buehne);
+    baue('h2', {}, 'Schon gelesen'), baue('p', { class: 'leise' }, 'Zum Wiedererinnern und Weitererzählen, ohne Fragen.'), buehne);
   document.addEventListener('spielzu', zeichnePlakate);
   document.addEventListener('bereichswechsel', zeichne);
 }
 
 async function zeichne() {
   if (bereich.hidden) return;
-  const karten = await alleKarten();
-  setzeQuizkarten(karten);
+  setzeKarten(await alleKarten());
   zeichnePlakate();
-  zieheFrage(karten);
+  zeigeGelesenes();
 }
 
 function zeichnePlakate() {
@@ -78,25 +75,17 @@ function baueKachel(art) {
   return kachel;
 }
 
-// Zieht eine Frage: zuerst, was gerade dran wäre, sonst irgendeine.
-function zieheFrage(karten) {
-  const nachId = new Map(karten.map((karte) => [karte.id, karte]));
-  const brauchbar = (fragen) => fragen.filter((frage) => frage.art !== 'notiz' && inhaltVon(frage, nachId.get(frage.karte)));
-  const alle = brauchbar(alleWiederholungen());
-  if (alle.length === 0) {
-    buehne.replaceChildren(baue('p', { class: 'leer' }, 'Sobald du einen Artikel gelesen hast, liegen hier die spannendsten Gedanken daraus.'));
+// Blättern ohne Ende und ohne Frage: ein Satz aus einem gelesenen Artikel, und von dort zurück zur ganzen Erklärung.
+function zeigeGelesenes() {
+  const karte = waehleGelesenes(zuletzt);
+  if (!karte) {
+    buehne.replaceChildren(baue('p', { class: 'leer' }, 'Sobald du einen Artikel gelesen hast, liegt hier das Spannendste daraus.'));
     return;
   }
-  const ohneLetzte = (fragen) => fragen.filter((frage) => frage.id !== zuletzt);
-  const topf = [ohneLetzte(brauchbar(dranSeiend())), ohneLetzte(alle), alle].find((fragen) => fragen.length > 0);
-  const frage = topf[Math.floor(Math.random() * topf.length)];
-  zuletzt = frage.id;
-
-  const naechste = () => zieheFrage(karten);
-  const karte = baueFragenkarte(frage, nachId.get(frage.karte), () => setTimeout(naechste, 500));
-  karte.classList.add('aktiv');
-  buehne.replaceChildren(karte, baue('button', { type: 'button', class: 'textknopf', klick: naechste }, 'Andere Frage'));
-  passeSchriftAn(karte);
+  const einzige = karte.id === zuletzt;
+  zuletzt = karte.id;
+  buehne.replaceChildren(...[baueGelesenes(karte, baue('button', { type: 'button', class: 'spielknopf leer-knopf', klick: () => oeffneLeseansicht(karte) }, 'Nochmal lesen')),
+    !einzige && baue('button', { type: 'button', class: 'textknopf', klick: zeigeGelesenes }, 'Noch eins')].filter(Boolean));
 }
 
 // Am Ende einer Runde im Feed: das Spiel des Tages.
@@ -107,7 +96,7 @@ export function baueSpielseite() {
     baue('div', { class: 'bild' }, zeichneMotiv(motiv)),
     baue('div', { class: 'ruhe-text' },
       baue('h2', {}, offen ? name : 'Für heute gespielt'),
-      baue('p', {}, offen ? `${text} Dauert etwa fünf Minuten.` : 'Morgen gibt es neue Runden. Wer noch mag, spielt endlos weiter.'),
+      baue('p', {}, offen ? `${text} Dauert etwa sieben Minuten.` : 'Morgen gibt es neue Runden. Wer noch mag, spielt endlos weiter.'),
       baue('button', { type: 'button', class: offen ? 'gross voll' : 'gross', klick: () => oeffneSpiel('mix', offen ? 'tag' : 'endlos') }, !offen ? 'Endlos spielen' : tagesstand('mix') ? 'Weiterspielen' : 'Spielen')));
   faerbe(seite, thema);
   return seite;
