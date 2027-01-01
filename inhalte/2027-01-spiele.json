@@ -1,0 +1,1206 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "created": "2027-01-01",
+  "claims": [
+    {
+      "id": "echt-goldfisch",
+      "topic": "Natur",
+      "art": "sanduhr",
+      "claim": "Ein Goldfisch vergisst alles nach drei Sekunden.",
+      "real": false,
+      "truth": "Goldfische erinnern sich monatelang.",
+      "text": "Ihr Gedächtnis reicht ein paar Monate zurück. Man kann ihnen sogar kleine Kunststücke beibringen.",
+      "source": {
+        "title": "Wikipedia (englisch): verbreitete Irrtümer",
+        "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+      }
+    },
+    {
+      "id": "echt-wikinger",
+      "topic": "Geschichte",
+      "art": "schiff",
+      "claim": "Die Wikinger trugen Helme mit Hörnern.",
+      "real": false,
+      "truth": "Wikingerhelme hatten keine Hörner.",
+      "text": "Die Hörner kamen erst im 19. Jahrhundert dazu, unter anderem mit den Kostümen für Wagners Opern. Gefunden wurden nur schlichte Helme.",
+      "source": {
+        "title": "Wikipedia: Wikingerhelm",
+        "url": "https://de.wikipedia.org/wiki/Wikingerhelm"
+      }
+    },
+    {
+      "id": "echt-stier",
+      "topic": "Natur",
+      "art": "fahne",
+      "claim": "Die Farbe Rot macht Stiere wütend.",
+      "real": false,
+      "truth": "Rot fällt Stieren gar nicht besonders auf.",
+      "text": "Was sie reizt, ist die Bewegung des Tuchs. Ein blaues würde genauso funktionieren.",
+      "source": {
+        "title": "Wikipedia: Stierkampf",
+        "url": "https://de.wikipedia.org/wiki/Stierkampf"
+      }
+    },
+    {
+      "id": "echt-strauss",
+      "topic": "Natur",
+      "art": "vogel",
+      "claim": "Bei Gefahr steckt der Strauß den Kopf in den Sand.",
+      "real": false,
+      "truth": "Der Strauß rennt weg, und zwar schnell.",
+      "text": "Auf seinem Nest legt er den Hals manchmal flach auf den Boden. Von Weitem sieht es dann aus, als wäre der Kopf verschwunden.",
+      "source": {
+        "title": "Wikipedia: Afrikanischer Strauß",
+        "url": "https://de.wikipedia.org/wiki/Afrikanischer_Strau%C3%9F"
+      }
+    },
+    {
+      "id": "echt-lemminge",
+      "topic": "Natur",
+      "art": "menge",
+      "claim": "Lemminge stürzen sich in Massen von Klippen in den Tod.",
+      "real": false,
+      "truth": "Lemminge begehen keinen Massenselbstmord.",
+      "text": "Berühmt machte das ein Disney-Film von 1958. Für die Szene haben die Filmleute die Tiere selbst über die Klippe geschubst.",
+      "source": {
+        "title": "Wikipedia (englisch): verbreitete Irrtümer",
+        "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+      }
+    },
+    {
+      "id": "echt-zunge",
+      "topic": "Wissenschaft",
+      "art": "blick",
+      "claim": "Süß schmeckst du nur vorne an der Zunge.",
+      "real": false,
+      "truth": "Du schmeckst fast überall auf der Zunge alles.",
+      "text": "Die Karte mit den Zonen stand lange in Schulbüchern. Sie beruht auf einer falsch verstandenen Arbeit von 1901.",
+      "source": {
+        "title": "Wikipedia: Zunge",
+        "url": "https://de.wikipedia.org/wiki/Zunge"
+      }
+    },
+    {
+      "id": "echt-blitz",
+      "topic": "Natur",
+      "art": "blitz",
+      "claim": "Ein Blitz schlägt nie zweimal an derselben Stelle ein.",
+      "real": false,
+      "truth": "Hohe Gebäude trifft der Blitz immer wieder.",
+      "text": "Das Empire State Building in New York trifft es im Schnitt über 20 Mal im Jahr.",
+      "source": {
+        "title": "Wikipedia (englisch): verbreitete Irrtümer",
+        "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+      }
+    },
+    {
+      "id": "echt-salieri",
+      "topic": "Geschichte",
+      "art": "note",
+      "claim": "Der Komponist Salieri hat Mozart vergiftet.",
+      "real": false,
+      "truth": "Mozart starb an einer Krankheit, nicht durch Salieri.",
+      "text": "Das Gerücht wurde durch ein Theaterstück und den Film „Amadeus“ weltberühmt. In Wirklichkeit unterrichtete Salieri später sogar Mozarts Sohn.",
+      "source": {
+        "title": "Wikipedia: Antonio Salieri",
+        "url": "https://de.wikipedia.org/wiki/Antonio_Salieri"
+      }
+    },
+    {
+      "id": "echt-kuchen",
+      "topic": "Geschichte",
+      "art": "krone",
+      "claim": "Marie-Antoinette sagte über die Hungernden: „Dann sollen sie doch Kuchen essen.“",
+      "real": false,
+      "truth": "Den Satz hat ihr die Nachwelt angedichtet.",
+      "text": "Rousseau schrieb ihn schon auf, als sie noch ein Kind in Wien war. Bei ihm sagt ihn eine namenlose „große Prinzessin“.",
+      "source": {
+        "title": "Wikipedia: Marie-Antoinette",
+        "url": "https://de.wikipedia.org/wiki/Marie-Antoinette"
+      }
+    },
+    {
+      "id": "echt-nero",
+      "topic": "Geschichte",
+      "art": "feder",
+      "claim": "Nero spielte Geige, während Rom brannte.",
+      "real": false,
+      "truth": "Geigen gab es damals noch gar nicht.",
+      "text": "Die Geige kam erst rund 1500 Jahre später. Als das Feuer ausbrach, war Nero nach dem Bericht des Tacitus nicht einmal in der Stadt.",
+      "source": {
+        "title": "Wikipedia: Großer Brand Roms",
+        "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fer_Brand_Roms"
+      }
+    },
+    {
+      "id": "echt-hexen",
+      "topic": "Geschichte",
+      "art": "kerze",
+      "claim": "Die meisten Hexenprozesse gab es im Mittelalter.",
+      "real": false,
+      "truth": "Die große Hexenjagd begann erst nach dem Mittelalter.",
+      "text": "Am schlimmsten war es zwischen etwa 1550 und 1650, als es schon Buchdruck und Teleskope gab.",
+      "source": {
+        "title": "Wikipedia: Hexenverfolgung",
+        "url": "https://de.wikipedia.org/wiki/Hexenverfolgung"
+      }
+    },
+    {
+      "id": "echt-scheibe",
+      "topic": "Geschichte",
+      "art": "globus",
+      "claim": "Im Mittelalter hielten die Gelehrten die Erde für eine Scheibe.",
+      "real": false,
+      "truth": "Die Gelehrten wussten, dass die Erde eine Kugel ist.",
+      "text": "Das war seit der Antike bekannt. Dass alle im Mittelalter an eine Scheibe glaubten, ist vor allem eine Legende der Neuzeit.",
+      "source": {
+        "title": "Wikipedia: Flache Erde",
+        "url": "https://de.wikipedia.org/wiki/Flache_Erde"
+      }
+    },
+    {
+      "id": "echt-glueckskeks",
+      "topic": "Alltag",
+      "art": "zettel",
+      "claim": "Der Glückskeks ist eine alte chinesische Tradition.",
+      "real": false,
+      "truth": "Glückskekse kommen aus Japan und wurden in Kalifornien berühmt.",
+      "text": "In China selbst kennt man sie kaum.",
+      "source": {
+        "title": "Wikipedia: Glückskeks",
+        "url": "https://de.wikipedia.org/wiki/Gl%C3%BCckskeks"
+      }
+    },
+    {
+      "id": "echt-spacepen",
+      "topic": "Wissenschaft",
+      "art": "rakete",
+      "claim": "Die NASA zahlte Millionen für einen Weltraumstift, die Russen nahmen Bleistifte.",
+      "real": false,
+      "truth": "Den Weltraumstift erfand eine Firma auf eigene Kosten.",
+      "text": "Mit Bleistiften schrieben anfangs beide. Später kauften beide den Stift, denn abgebrochene Minen und Graphitstaub sind im All gefährlich.",
+      "source": {
+        "title": "Wikipedia: Space Pen",
+        "url": "https://de.wikipedia.org/wiki/Space_Pen"
+      }
+    },
+    {
+      "id": "echt-fingerknacken",
+      "topic": "Alltag",
+      "art": "hand",
+      "claim": "Wer oft mit den Fingern knackt, bekommt Arthrose.",
+      "real": false,
+      "truth": "Für kaputte Gelenke durch Fingerknacken gibt es keinen Beleg.",
+      "text": "Ein Arzt ließ jahrzehntelang nur die Finger einer Hand knacken. Einen Unterschied zwischen beiden Händen fand er am Ende nicht.",
+      "source": {
+        "title": "Wikipedia: Fingerknacken",
+        "url": "https://de.wikipedia.org/wiki/Fingerknacken"
+      }
+    },
+    {
+      "id": "echt-fledermaus",
+      "topic": "Natur",
+      "art": "mond",
+      "claim": "Fledermäuse sind blind.",
+      "real": false,
+      "truth": "Fledermäuse können sehen.",
+      "text": "Im Dunkeln verlassen sich die meisten lieber auf ihr Echo. Blind ist aber keine.",
+      "source": {
+        "title": "Wikipedia: Fledermäuse",
+        "url": "https://de.wikipedia.org/wiki/Flederm%C3%A4use"
+      }
+    },
+    {
+      "id": "echt-leiche",
+      "topic": "Wissenschaft",
+      "art": "sanduhr",
+      "claim": "Nach dem Tod wachsen Haare und Fingernägel noch ein paar Tage weiter.",
+      "real": false,
+      "truth": "Nach dem Tod wächst nichts mehr.",
+      "text": "Die Haut trocknet und zieht sich zurück. Dadurch sehen Nägel und Bartstoppeln länger aus.",
+      "source": {
+        "title": "Wikipedia (englisch): verbreitete Irrtümer",
+        "url": "https://en.wikipedia.org/wiki/List_of_common_misconceptions_about_science,_technology,_and_mathematics"
+      }
+    },
+    {
+      "id": "echt-regenwurm",
+      "topic": "Natur",
+      "art": "umlauf",
+      "claim": "Schneidest du einen Regenwurm durch, leben beide Hälften weiter.",
+      "real": false,
+      "truth": "Aus einem durchgeschnittenen Regenwurm werden keine zwei.",
+      "text": "Mit Glück überlebt das vordere Stück und bildet ein neues Ende. Der hintere Teil stirbt.",
+      "source": {
+        "title": "Wikipedia: Regenwürmer",
+        "url": "https://de.wikipedia.org/wiki/Regenw%C3%BCrmer"
+      }
+    },
+    {
+      "id": "echt-kamel",
+      "topic": "Natur",
+      "art": "zelt",
+      "claim": "In ihren Höckern speichern Kamele Wasser.",
+      "real": false,
+      "truth": "In den Höckern steckt Fett.",
+      "text": "Mit Durst kommen sie trotzdem gut zurecht: Sie verlieren kaum Wasser und trinken in kurzer Zeit riesige Mengen auf einmal.",
+      "source": {
+        "title": "Wikipedia: Kamele",
+        "url": "https://de.wikipedia.org/wiki/Kamele"
+      }
+    },
+    {
+      "id": "echt-frankenstein",
+      "topic": "Gesellschaft",
+      "art": "blitz",
+      "claim": "Das Monster heißt Frankenstein.",
+      "real": false,
+      "truth": "Frankenstein heißt der Forscher, sein Geschöpf hat keinen Namen.",
+      "text": "Mary Shelley war erst 18, als sie am Genfersee mit der Geschichte anfing. Ausgedacht hat sie sich das bei einem Wettbewerb unter Freunden.",
+      "source": {
+        "title": "Wikipedia: Frankenstein (Roman)",
+        "url": "https://de.wikipedia.org/wiki/Frankenstein_%28Roman%29"
+      }
+    },
+    {
+      "id": "echt-watson",
+      "topic": "Sprache",
+      "art": "blick",
+      "claim": "„Elementar, mein lieber Watson“ sagt Sherlock Holmes ständig in den Büchern.",
+      "real": false,
+      "truth": "In den Büchern von Conan Doyle kommt der Satz kein einziges Mal vor.",
+      "text": "Bekannt wurde er durch Theater und Filme.",
+      "source": {
+        "title": "Wikipedia: Sherlock Holmes",
+        "url": "https://de.wikipedia.org/wiki/Sherlock_Holmes"
+      }
+    },
+    {
+      "id": "echt-abfluss",
+      "topic": "Wissenschaft",
+      "art": "globus",
+      "claim": "In Australien dreht sich der Strudel im Waschbecken andersherum als bei uns.",
+      "real": false,
+      "truth": "Im Waschbecken entscheidet der Zufall über die Drehrichtung.",
+      "text": "Die Erddrehung lenkt Wirbelstürme ab. Für ein Waschbecken ist die Kraft viel zu schwach, da zählen Form und Schwung.",
+      "source": {
+        "title": "Wikipedia: Corioliskraft",
+        "url": "https://de.wikipedia.org/wiki/Corioliskraft"
+      }
+    },
+    {
+      "id": "echt-einstein",
+      "topic": "Gesellschaft",
+      "art": "zettel",
+      "claim": "Albert Einstein hatte in der Schule schlechte Noten in Mathe.",
+      "real": false,
+      "truth": "Einstein war in Mathe immer sehr gut.",
+      "text": "In seinem Schweizer Zeugnis steht eine Sechs. Das ist dort die beste Note, in Deutschland die schlechteste.",
+      "source": {
+        "title": "Wikipedia: Albert Einstein",
+        "url": "https://de.wikipedia.org/wiki/Albert_Einstein"
+      }
+    },
+    {
+      "id": "echt-chamaeleon",
+      "topic": "Natur",
+      "art": "blick",
+      "claim": "Chamäleons wechseln die Farbe, um sich an den Untergrund anzupassen.",
+      "real": false,
+      "truth": "Chamäleons zeigen mit Farben vor allem ihre Stimmung.",
+      "text": "Sie verständigen sich damit, und sie regeln ihre Temperatur: Wer friert, wird dunkler und nimmt mehr Wärme auf.",
+      "source": {
+        "title": "Wikipedia: Chamäleons",
+        "url": "https://de.wikipedia.org/wiki/Cham%C3%A4leons"
+      }
+    },
+    {
+      "id": "echt-wueste",
+      "topic": "Natur",
+      "art": "pyramide",
+      "claim": "Die größte Wüste der Erde ist die Sahara.",
+      "real": false,
+      "truth": "Die größte Wüste ist die Antarktis.",
+      "text": "Eine Wüste braucht keine Hitze, nur Trockenheit. Die Sahara ist die größte heiße Wüste.",
+      "source": {
+        "title": "Wikipedia: Wüste",
+        "url": "https://de.wikipedia.org/wiki/W%C3%BCste"
+      }
+    },
+    {
+      "id": "echt-everest",
+      "topic": "Natur",
+      "art": "fahne",
+      "claim": "Auf dem Mount Everest bist du am weitesten vom Erdmittelpunkt entfernt.",
+      "real": false,
+      "truth": "Weiter weg bist du auf dem Chimborazo in Ecuador.",
+      "text": "Die Erde ist am Äquator dicker. Deshalb schlägt der 6.263 Meter hohe Vulkan den Everest um rund zwei Kilometer.",
+      "source": {
+        "title": "Wikipedia: Chimborazo",
+        "url": "https://de.wikipedia.org/wiki/Chimborazo"
+      }
+    },
+    {
+      "id": "echt-kaugummi",
+      "topic": "Alltag",
+      "art": "strichcode",
+      "claim": "Verschluckter Kaugummi bleibt sieben Jahre im Magen.",
+      "real": false,
+      "truth": "Kaugummi kommt nach ein paar Tagen wieder heraus.",
+      "text": "Die Grundmasse lässt sich nicht verdauen. Der Körper scheidet sie einfach aus.",
+      "source": {
+        "title": "Wikipedia: Kaugummi",
+        "url": "https://de.wikipedia.org/wiki/Kaugummi"
+      }
+    },
+    {
+      "id": "echt-einhorn",
+      "topic": "Gesellschaft",
+      "art": "krone",
+      "claim": "Das Nationaltier von Schottland ist das Einhorn.",
+      "real": true,
+      "text": "Zwei davon hielten früher das schottische Königswappen. Heute steht im britischen Wappen rechts ein Einhorn, links der Löwe für England.",
+      "source": {
+        "title": "Wikipedia: Einhorn",
+        "url": "https://de.wikipedia.org/wiki/Einhorn"
+      }
+    },
+    {
+      "id": "echt-meerschweinchen",
+      "topic": "Gesellschaft",
+      "art": "sprechblasen",
+      "claim": "In der Schweiz darf man ein Meerschweinchen nicht allein halten.",
+      "real": true,
+      "text": "Es ist ein geselliges Tier, deshalb schreibt das Tierschutzrecht mindestens zwei vor.",
+      "source": {
+        "title": "Wikipedia: Hausmeerschweinchen",
+        "url": "https://de.wikipedia.org/wiki/Hausmeerschweinchen"
+      }
+    },
+    {
+      "id": "echt-totenhochzeit",
+      "topic": "Gesellschaft",
+      "art": "urkunde",
+      "claim": "In Frankreich kann man einen Toten heiraten.",
+      "real": true,
+      "text": "Erlaubt ist es, wenn die Hochzeit nachweislich geplant war. Das letzte Wort hat der Präsident.",
+      "source": {
+        "title": "Wikipedia: Postmortale Eheschließung",
+        "url": "https://de.wikipedia.org/wiki/Postmortale_Eheschlie%C3%9Fung"
+      }
+    },
+    {
+      "id": "echt-pringles",
+      "topic": "Alltag",
+      "art": "chips",
+      "claim": "Der Erfinder der Pringles-Dose liegt zum Teil in einer Pringles-Dose begraben.",
+      "real": true,
+      "text": "Fredric Baur hatte ein Patent auf die Dose. Als er 2008 starb, kam auf seinen Wunsch hin ein Teil seiner Asche in eine davon.",
+      "source": {
+        "title": "Wikipedia: Pringles",
+        "url": "https://de.wikipedia.org/wiki/Pringles"
+      }
+    },
+    {
+      "id": "echt-cola",
+      "topic": "Alltag",
+      "art": "spritze",
+      "claim": "In Coca-Cola war früher Kokain.",
+      "real": true,
+      "text": "Ein altes Rezept kommt auf gut acht Milligramm pro Glas, aus Kokablättern. Die Firma bestreitet das offiziell bis heute.",
+      "source": {
+        "title": "Wikipedia: Coca-Cola",
+        "url": "https://de.wikipedia.org/wiki/Coca-Cola"
+      }
+    },
+    {
+      "id": "echt-tageslaenge",
+      "topic": "Wissenschaft",
+      "art": "umlauf",
+      "claim": "Die Tage auf der Erde werden ganz langsam länger.",
+      "real": true,
+      "text": "Der Mond bremst über Ebbe und Flut die Drehung der Erde. In hundert Jahren wird der Tag dadurch rund zwei Millisekunden länger.",
+      "source": {
+        "title": "Wikipedia: Erdrotation",
+        "url": "https://de.wikipedia.org/wiki/Erdrotation"
+      }
+    },
+    {
+      "id": "echt-vanille",
+      "topic": "Natur",
+      "art": "samen",
+      "claim": "Vanille ist die Frucht einer Orchidee.",
+      "real": true,
+      "text": "Außerhalb Mexikos muss man die Blüten von Hand bestäuben. Wie das geht, fand 1841 ein zwölfjähriger Sklave auf La Réunion heraus.",
+      "source": {
+        "title": "Wikipedia: Gewürzvanille",
+        "url": "https://de.wikipedia.org/wiki/Gew%C3%BCrzvanille"
+      }
+    },
+    {
+      "id": "echt-faultier",
+      "topic": "Natur",
+      "art": "treppe",
+      "claim": "Dreifinger-Faultiere klettern nur etwa einmal pro Woche vom Baum: um aufs Klo zu gehen.",
+      "real": true,
+      "text": "Warum sie dafür ihr Leben riskieren, ist ein Rätsel. Ihre Verwandten mit zwei Fingern lassen es oft einfach von oben fallen.",
+      "source": {
+        "title": "Wikipedia: Faultiere",
+        "url": "https://de.wikipedia.org/wiki/Faultiere"
+      }
+    },
+    {
+      "id": "echt-schmetterling",
+      "topic": "Natur",
+      "art": "blaetter",
+      "claim": "Manche Schmetterlinge schmecken mit den Füßen.",
+      "real": true,
+      "text": "So prüft das Weibchen sofort beim Landen, ob ein Blatt das richtige Futter für die Raupen ist.",
+      "source": {
+        "title": "Wikipedia: Schmetterlinge",
+        "url": "https://de.wikipedia.org/wiki/Schmetterlinge"
+      }
+    },
+    {
+      "id": "echt-diomede",
+      "topic": "Gesellschaft",
+      "art": "kompass",
+      "claim": "Zwischen den USA und Russland liegen an der engsten Stelle nur rund vier Kilometer.",
+      "real": true,
+      "text": "Zwei kleine Inseln in der Beringstraße liegen sich gegenüber. Dazwischen verläuft die Datumsgrenze, drüben ist schon fast morgen.",
+      "source": {
+        "title": "Wikipedia: Diomedes-Inseln",
+        "url": "https://de.wikipedia.org/wiki/Diomedes-Inseln"
+      }
+    },
+    {
+      "id": "echt-stmartin",
+      "topic": "Gesellschaft",
+      "art": "fahne",
+      "claim": "Frankreich und die Niederlande haben eine gemeinsame Grenze.",
+      "real": true,
+      "text": "Sie verläuft mitten durch die Karibikinsel St. Martin.",
+      "source": {
+        "title": "Wikipedia: St. Martin (Insel)",
+        "url": "https://de.wikipedia.org/wiki/St._Martin_%28Insel%29"
+      }
+    },
+    {
+      "id": "echt-leichensynode",
+      "topic": "Geschichte",
+      "art": "tempel",
+      "claim": "Ein Papst ließ seinen toten Vorgänger ausgraben und vor Gericht stellen.",
+      "real": true,
+      "text": "Im Jahr 897 saß die Leiche von Formosus in vollem Ornat auf einem Thron. Ein Diakon musste für sie antworten, verurteilt wurde sie trotzdem.",
+      "source": {
+        "title": "Wikipedia: Leichensynode",
+        "url": "https://de.wikipedia.org/wiki/Leichensynode"
+      }
+    },
+    {
+      "id": "echt-tanzwut",
+      "topic": "Geschichte",
+      "art": "note",
+      "claim": "1518 tanzten in Straßburg Menschen tagelang, ohne aufhören zu können.",
+      "real": true,
+      "text": "Nach alten Berichten fing eine Frau damit an, dann kamen immer mehr dazu. Woran es lag, ist bis heute umstritten.",
+      "source": {
+        "title": "Wikipedia: Tanzwut",
+        "url": "https://de.wikipedia.org/wiki/Tanzwut"
+      }
+    },
+    {
+      "id": "echt-melasse",
+      "topic": "Geschichte",
+      "art": "tonne",
+      "claim": "In Boston starben 1919 Menschen in einer Flutwelle aus Zuckersirup.",
+      "real": true,
+      "text": "Ein riesiger Tank mit Melasse platzte. Die Welle war meterhoch und kostete 21 Menschen das Leben.",
+      "source": {
+        "title": "Wikipedia: Melasse-Katastrophe von Boston",
+        "url": "https://de.wikipedia.org/wiki/Melasse-Katastrophe_von_Boston"
+      }
+    },
+    {
+      "id": "echt-giraffe",
+      "topic": "Natur",
+      "art": "kette",
+      "claim": "Eine Giraffe hat genauso viele Halswirbel wie du.",
+      "real": true,
+      "text": "Es sind sieben, wie bei fast allen Säugetieren. Nur ist bei ihr jeder einzelne viel länger.",
+      "source": {
+        "title": "Wikipedia: Giraffen",
+        "url": "https://de.wikipedia.org/wiki/Giraffen"
+      }
+    },
+    {
+      "id": "echt-mondflucht",
+      "topic": "Wissenschaft",
+      "art": "mond",
+      "claim": "Der Mond entfernt sich jedes Jahr fast vier Zentimeter von uns.",
+      "real": true,
+      "text": "Man misst das mit Lasern und den Spiegeln, die Astronauten dort aufgestellt haben.",
+      "source": {
+        "title": "Wikipedia: Mond",
+        "url": "https://de.wikipedia.org/wiki/Mond"
+      }
+    },
+    {
+      "id": "echt-heroin",
+      "topic": "Geschichte",
+      "art": "spritze",
+      "claim": "Heroin wurde einmal als Hustenmittel verkauft.",
+      "real": true,
+      "text": "Die Firma Bayer brachte es 1898 auf den Markt und hielt es anfangs für harmlos.",
+      "source": {
+        "title": "Wikipedia: Heroin",
+        "url": "https://de.wikipedia.org/wiki/Heroin"
+      }
+    },
+    {
+      "id": "echt-pottwal",
+      "topic": "Natur",
+      "art": "schiff",
+      "claim": "Pottwale schlafen senkrecht im Wasser stehend.",
+      "real": true,
+      "text": "Ganze Gruppen hängen dann reglos wie Säulen unter der Oberfläche, immer nur für kurze Zeit.",
+      "source": {
+        "title": "Wikipedia: Pottwal",
+        "url": "https://de.wikipedia.org/wiki/Pottwal"
+      }
+    },
+    {
+      "id": "echt-noerdlingen",
+      "topic": "Wissenschaft",
+      "art": "turm",
+      "claim": "In den Mauern der Stadt Nördlingen stecken unzählige winzige Diamanten.",
+      "real": true,
+      "text": "Vor knapp 15 Millionen Jahren schlug dort ein Asteroid ein. Aus dem Gestein, das dabei entstand, baute man später die Häuser.",
+      "source": {
+        "title": "Wikipedia (englisch): Nördlingen",
+        "url": "https://en.wikipedia.org/wiki/N%C3%B6rdlingen"
+      }
+    },
+    {
+      "id": "echt-hahn",
+      "topic": "Natur",
+      "art": "feder",
+      "claim": "Ein Hahn lebte 18 Monate lang ohne Kopf.",
+      "real": true,
+      "text": "Mike aus Colorado überstand 1945 den Schlag mit der Axt, weil ein Stück vom Hirnstamm übrig blieb. Gefüttert wurde er mit einer Pipette.",
+      "source": {
+        "title": "Wikipedia: Mike (Hahn)",
+        "url": "https://de.wikipedia.org/wiki/Mike_%28Hahn%29"
+      }
+    },
+    {
+      "id": "echt-qualle",
+      "topic": "Natur",
+      "art": "krake",
+      "claim": "Es gibt eine Qualle, die sich wieder in ihr Jugendstadium zurückverwandeln kann.",
+      "real": true,
+      "text": "Turritopsis dohrnii kann das nach heutigem Wissen immer wieder. Gefressen wird sie natürlich trotzdem.",
+      "source": {
+        "title": "Wikipedia: Turritopsis dohrnii",
+        "url": "https://de.wikipedia.org/wiki/Turritopsis_dohrnii"
+      }
+    },
+    {
+      "id": "echt-lamarr",
+      "topic": "Wissenschaft",
+      "art": "mikro",
+      "claim": "Ein Hollywoodstar meldete im Zweiten Weltkrieg eine Steuerung für Torpedos zum Patent an.",
+      "real": true,
+      "text": "Hedy Lamarr tüftelte mit einem Komponisten an einem Funksignal, das ständig die Frequenz wechselt. Nach einem ähnlichen Prinzip arbeitet heute Bluetooth.",
+      "source": {
+        "title": "Wikipedia: Hedy Lamarr",
+        "url": "https://de.wikipedia.org/wiki/Hedy_Lamarr"
+      }
+    },
+    {
+      "id": "echt-yamaguchi",
+      "topic": "Geschichte",
+      "art": "sanduhr",
+      "claim": "Es gab Menschen, die beide Atombomben überlebt haben, in Hiroshima und in Nagasaki.",
+      "real": true,
+      "text": "Tsutomu Yamaguchi war auf Dienstreise in Hiroshima und fuhr verletzt nach Hause, nach Nagasaki. Er wurde 93 Jahre alt.",
+      "source": {
+        "title": "Wikipedia: Tsutomu Yamaguchi",
+        "url": "https://de.wikipedia.org/wiki/Tsutomu_Yamaguchi"
+      }
+    },
+    {
+      "id": "echt-monaco",
+      "topic": "Gesellschaft",
+      "art": "hochhaus",
+      "claim": "Ganz Monaco würde in den Central Park in New York passen.",
+      "real": true,
+      "text": "Monaco ist gut zwei Quadratkilometer groß, der Park rund 3,4.",
+      "source": {
+        "title": "Wikipedia: Monaco",
+        "url": "https://de.wikipedia.org/wiki/Monaco"
+      }
+    },
+    {
+      "id": "echt-schleimpilz",
+      "topic": "Wissenschaft",
+      "art": "netz",
+      "claim": "Ein Schleimpilz ohne Gehirn findet den kürzesten Weg durch ein Labyrinth.",
+      "real": true,
+      "text": "Forscher legten ihm auch Haferflocken wie Städte rund um Tokio hin. Er baute ein Netz, das dem echten Bahnnetz ähnelte.",
+      "source": {
+        "title": "Wikipedia: Physarum polycephalum",
+        "url": "https://de.wikipedia.org/wiki/Physarum_polycephalum"
+      }
+    },
+    {
+      "id": "echt-alaska",
+      "topic": "Geschichte",
+      "art": "gold",
+      "claim": "Russland verkaufte Alaska für 7,2 Millionen Dollar an die USA.",
+      "real": true,
+      "text": "Das war 1867 und machte etwa zwei Cent pro Acre, also rund fünf Dollar für einen Quadratkilometer. Viele spotteten damals über den Kauf.",
+      "source": {
+        "title": "Wikipedia: Alaska Purchase",
+        "url": "https://de.wikipedia.org/wiki/Alaska_Purchase"
+      }
+    },
+    {
+      "id": "echt-koala",
+      "topic": "Natur",
+      "art": "hand",
+      "claim": "Koalas haben Fingerabdrücke, die unseren zum Verwechseln ähnlich sehen.",
+      "real": true,
+      "text": "Sogar unter dem Mikroskop sind sie schwer zu unterscheiden. Wahrscheinlich helfen ihnen die Rillen beim Greifen.",
+      "source": {
+        "title": "Wikipedia: Koala",
+        "url": "https://de.wikipedia.org/wiki/Koala"
+      }
+    },
+    {
+      "id": "echt-ahoy",
+      "topic": "Sprache",
+      "art": "telefon",
+      "claim": "Der Erfinder des Telefons wollte, dass man sich mit „Ahoi“ meldet.",
+      "real": true,
+      "text": "Alexander Graham Bell mochte den Seemannsgruß. Durchgesetzt hat sich das „Hello“ seines Konkurrenten Edison.",
+      "source": {
+        "title": "Wikipedia: Ahoi",
+        "url": "https://de.wikipedia.org/wiki/Ahoi"
+      }
+    }
+  ],
+  "estimates": [
+    {
+      "id": "zahl-sprachen",
+      "topic": "Sprache",
+      "art": "sprechblasen",
+      "question": "Wie viele Sprachen gibt es auf der Welt?",
+      "answer": 7000,
+      "unit": "Sprachen",
+      "min": 100,
+      "max": 100000,
+      "text": "So viele sind es ungefähr, denn die Grenze zwischen Sprache und Dialekt ist unscharf. Viele haben nur noch wenige Sprecher und könnten bald verschwinden.",
+      "source": {
+        "title": "Wikipedia: Sprache",
+        "url": "https://de.wikipedia.org/wiki/Sprache"
+      }
+    },
+    {
+      "id": "zahl-knochen",
+      "topic": "Wissenschaft",
+      "art": "hand",
+      "question": "Wie viele Knochen hat ein erwachsener Mensch?",
+      "answer": 206,
+      "unit": "Knochen",
+      "min": 20,
+      "max": 2000,
+      "text": "Bei der Geburt sind es noch deutlich mehr. Viele wachsen später zusammen, und mehr als die Hälfte steckt in Händen und Füßen.",
+      "source": {
+        "title": "Wikipedia (englisch): Human skeleton",
+        "url": "https://en.wikipedia.org/wiki/Human_skeleton"
+      }
+    },
+    {
+      "id": "zahl-mond",
+      "topic": "Wissenschaft",
+      "art": "mond",
+      "question": "Wie weit ist der Mond im Durchschnitt von uns entfernt?",
+      "answer": 384400,
+      "unit": "Kilometer",
+      "min": 10000,
+      "max": 10000000,
+      "text": "Auf dieser Strecke hätten alle anderen Planeten des Sonnensystems nebeneinander Platz.",
+      "source": {
+        "title": "Wikipedia: Mond",
+        "url": "https://de.wikipedia.org/wiki/Mond"
+      }
+    },
+    {
+      "id": "zahl-iss",
+      "topic": "Wissenschaft",
+      "art": "satellit",
+      "question": "Wie lange braucht die Raumstation ISS für eine Runde um die Erde?",
+      "answer": 93,
+      "unit": "Minuten",
+      "min": 10,
+      "max": 1500,
+      "text": "Sie fliegt mit rund 28.000 Kilometern pro Stunde, und zwar nur etwa 400 Kilometer über uns.",
+      "source": {
+        "title": "Wikipedia: Internationale Raumstation",
+        "url": "https://de.wikipedia.org/wiki/Internationale_Raumstation"
+      }
+    },
+    {
+      "id": "zahl-marianengraben",
+      "topic": "Natur",
+      "art": "schiff",
+      "question": "Wie tief ist das Meer an der tiefsten bekannten Stelle, im Marianengraben?",
+      "answer": 11000,
+      "unit": "Meter",
+      "min": 500,
+      "max": 100000,
+      "text": "Der Mount Everest würde darin verschwinden, und über dem Gipfel wären noch rund zwei Kilometer Wasser.",
+      "source": {
+        "title": "Wikipedia: Marianengraben",
+        "url": "https://de.wikipedia.org/wiki/Marianengraben"
+      }
+    },
+    {
+      "id": "zahl-menschen1800",
+      "topic": "Geschichte",
+      "art": "menge",
+      "question": "Wie viele Menschen lebten um 1800 auf der Erde?",
+      "answer": 1,
+      "unit": "Milliarden",
+      "min": 0.01,
+      "max": 20,
+      "text": "Bis dahin hatte es die gesamte Menschheitsgeschichte gedauert. Für die nächsten sieben Milliarden reichten gut 200 Jahre.",
+      "source": {
+        "title": "Wikipedia: Weltbevölkerung",
+        "url": "https://de.wikipedia.org/wiki/Weltbev%C3%B6lkerung"
+      }
+    },
+    {
+      "id": "zahl-wasser",
+      "topic": "Natur",
+      "art": "globus",
+      "question": "Wie viel Prozent der Erdoberfläche sind Wasser?",
+      "answer": 71,
+      "unit": "Prozent",
+      "min": 0,
+      "max": 100,
+      "text": "Süßwasser ist davon nur ein winziger Teil, und das meiste davon steckt im Eis.",
+      "source": {
+        "title": "Wikipedia: Erde",
+        "url": "https://de.wikipedia.org/wiki/Erde"
+      }
+    },
+    {
+      "id": "zahl-herz",
+      "topic": "Wissenschaft",
+      "art": "kette",
+      "question": "Wie viel Blut pumpt dein Herz an einem ruhigen Tag?",
+      "answer": 7000,
+      "unit": "Liter",
+      "min": 50,
+      "max": 500000,
+      "text": "Das sind etwa fünf Liter pro Minute, also fast dein ganzes Blut, und das rund um die Uhr. In einer Badewanne wären das ungefähr 50 Füllungen.",
+      "source": {
+        "title": "Wikipedia: Herz",
+        "url": "https://de.wikipedia.org/wiki/Herz"
+      }
+    },
+    {
+      "id": "zahl-mauer",
+      "topic": "Geschichte",
+      "art": "mauer",
+      "question": "Wie lang ist die Chinesische Mauer mit allen Abschnitten?",
+      "answer": 21196,
+      "unit": "Kilometer",
+      "min": 300,
+      "max": 500000,
+      "text": "Das ergab eine Vermessung, die China 2012 veröffentlichte. Gezählt wurden alle Mauern aus vielen Jahrhunderten, auch solche, die kaum noch stehen.",
+      "source": {
+        "title": "Wikipedia: Chinesische Mauer",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Mauer"
+      }
+    },
+    {
+      "id": "zahl-dom",
+      "topic": "Geschichte",
+      "art": "tempel",
+      "question": "Wie viele Jahre vergingen vom Baubeginn des Kölner Doms bis zu seiner Fertigstellung?",
+      "answer": 632,
+      "unit": "Jahre",
+      "min": 5,
+      "max": 3000,
+      "text": "Von 1248 bis 1880. Zwischendurch ruhte der Bau rund 300 Jahre, und auf dem halben Turm stand die ganze Zeit ein Kran.",
+      "source": {
+        "title": "Wikipedia: Kölner Dom",
+        "url": "https://de.wikipedia.org/wiki/K%C3%B6lner_Dom"
+      }
+    },
+    {
+      "id": "zahl-nervenzellen",
+      "topic": "Psychologie",
+      "art": "schichten",
+      "question": "Wie viele Nervenzellen hat ein menschliches Gehirn?",
+      "answer": 86,
+      "unit": "Milliarden",
+      "min": 0.1,
+      "max": 10000,
+      "text": "Lange schrieb man von 100 Milliarden. Dann zählte eine Forscherin aus Brasilien nach.",
+      "source": {
+        "title": "Wikipedia: Gehirn",
+        "url": "https://de.wikipedia.org/wiki/Gehirn"
+      }
+    },
+    {
+      "id": "zahl-universum",
+      "topic": "Wissenschaft",
+      "art": "planet",
+      "question": "Wie alt ist das Universum?",
+      "answer": 13.8,
+      "unit": "Milliarden Jahre",
+      "min": 0.1,
+      "max": 1000,
+      "text": "Die Erde ist mit rund 4,5 Milliarden Jahren nur ungefähr ein Drittel so alt.",
+      "source": {
+        "title": "Wikipedia: Universum",
+        "url": "https://de.wikipedia.org/wiki/Universum"
+      }
+    },
+    {
+      "id": "zahl-elefant",
+      "topic": "Natur",
+      "art": "samen",
+      "question": "Wie lange ist eine Elefantin schwanger?",
+      "answer": 22,
+      "unit": "Monate",
+      "min": 0,
+      "max": 48,
+      "text": "Kein anderes Tier an Land trägt sein Junges so lange. Bei der Geburt wiegt es schon ungefähr 100 Kilo.",
+      "source": {
+        "title": "Wikipedia: Elefanten",
+        "url": "https://de.wikipedia.org/wiki/Elefanten"
+      }
+    },
+    {
+      "id": "zahl-baum",
+      "topic": "Natur",
+      "art": "blaetter",
+      "question": "Wie hoch ist der höchste bekannte Baum der Welt?",
+      "answer": 116,
+      "unit": "Meter",
+      "min": 5,
+      "max": 1000,
+      "text": "Es ist ein Küstenmammutbaum in Kalifornien, er heißt Hyperion. Sein genauer Standort wird geheim gehalten, damit ihn niemand zertrampelt.",
+      "source": {
+        "title": "Wikipedia: Hyperion (Baum)",
+        "url": "https://de.wikipedia.org/wiki/Hyperion_%28Baum%29"
+      }
+    },
+    {
+      "id": "zahl-kaelte",
+      "topic": "Natur",
+      "art": "eisblock",
+      "question": "Wie kalt war es bei der tiefsten Temperatur, die je an einer Wetterstation gemessen wurde?",
+      "answer": -89,
+      "unit": "Grad Celsius",
+      "min": -160,
+      "max": 0,
+      "text": "Das war 1983 an der Station Wostok in der Antarktis, und es war Juli. Dort ist dann tiefster Winter.",
+      "source": {
+        "title": "Wikipedia: Wostok-Station",
+        "url": "https://de.wikipedia.org/wiki/Wostok-Station"
+      }
+    },
+    {
+      "id": "zahl-licht",
+      "topic": "Wissenschaft",
+      "art": "blitz",
+      "question": "Wie schnell ist Licht?",
+      "answer": 300000,
+      "unit": "Kilometer pro Sekunde",
+      "min": 100,
+      "max": 100000000,
+      "text": "In einer Sekunde käme es siebeneinhalbmal um die Erde. Trotzdem braucht es von der Sonne bis zu uns gut acht Minuten.",
+      "source": {
+        "title": "Wikipedia: Lichtgeschwindigkeit",
+        "url": "https://de.wikipedia.org/wiki/Lichtgeschwindigkeit"
+      }
+    },
+    {
+      "id": "zahl-aequator",
+      "topic": "Natur",
+      "art": "kompass",
+      "question": "Wie lang ist einmal rund um die Erde, immer am Äquator entlang?",
+      "answer": 40075,
+      "unit": "Kilometer",
+      "min": 1000,
+      "max": 1000000,
+      "text": "Dass es fast genau 40.000 sind, ist kein Zufall: Der Meter wurde ursprünglich am Umfang der Erde festgelegt.",
+      "source": {
+        "title": "Wikipedia: Äquator",
+        "url": "https://de.wikipedia.org/wiki/%C3%84quator"
+      }
+    },
+    {
+      "id": "zahl-duden",
+      "topic": "Sprache",
+      "art": "buch",
+      "question": "Wie viele Stichwörter stehen im Rechtschreibduden von 2024?",
+      "answer": 151000,
+      "unit": "Stichwörter",
+      "min": 1000,
+      "max": 10000000,
+      "text": "In der ersten Ausgabe von 1880 waren es ungefähr 27.000.",
+      "source": {
+        "title": "Wikipedia: Duden",
+        "url": "https://de.wikipedia.org/wiki/Duden"
+      }
+    },
+    {
+      "id": "zahl-mondspaziergang",
+      "topic": "Wissenschaft",
+      "art": "rakete",
+      "question": "Wie lange waren Neil Armstrong und Buzz Aldrin beim ersten Mal draußen auf dem Mond?",
+      "answer": 150,
+      "unit": "Minuten",
+      "min": 2,
+      "max": 10000,
+      "text": "Nur etwa zweieinhalb Stunden. Michael Collins blieb im Raumschiff und kreiste allein um den Mond.",
+      "source": {
+        "title": "Wikipedia: Apollo 11",
+        "url": "https://de.wikipedia.org/wiki/Apollo_11"
+      }
+    },
+    {
+      "id": "zahl-berlinermauer",
+      "topic": "Geschichte",
+      "art": "mauerfall",
+      "question": "Wie viele Jahre stand die Berliner Mauer?",
+      "answer": 28,
+      "unit": "Jahre",
+      "min": 0,
+      "max": 100,
+      "text": "Von August 1961 bis November 1989. Seit dem Februar 2018 ist sie länger weg, als sie gestanden hat.",
+      "source": {
+        "title": "Wikipedia: Berliner Mauer",
+        "url": "https://de.wikipedia.org/wiki/Berliner_Mauer"
+      }
+    },
+    {
+      "id": "zahl-drehung",
+      "topic": "Wissenschaft",
+      "art": "umlauf",
+      "question": "Wie schnell drehst du dich am Äquator mit der Erde mit?",
+      "answer": 1670,
+      "unit": "Kilometer pro Stunde",
+      "min": 10,
+      "max": 100000,
+      "text": "In Deutschland sind es noch ungefähr 1.000. Wir merken nichts davon, weil sich alles um uns herum gleich schnell mitbewegt.",
+      "source": {
+        "title": "Wikipedia: Erdrotation",
+        "url": "https://de.wikipedia.org/wiki/Erdrotation"
+      }
+    },
+    {
+      "id": "zahl-indonesien",
+      "topic": "Gesellschaft",
+      "art": "kompass",
+      "question": "Wie viele Inseln gehören zu Indonesien?",
+      "answer": 17508,
+      "unit": "Inseln",
+      "min": 10,
+      "max": 1000000,
+      "text": "So viele zählt man offiziell oft. Bewohnt sind etwa 6.000, je nach Zählung schwanken die Zahlen.",
+      "source": {
+        "title": "Wikipedia: Indonesien",
+        "url": "https://de.wikipedia.org/wiki/Indonesien"
+      }
+    },
+    {
+      "id": "zahl-goldbarren",
+      "topic": "Alltag",
+      "art": "gold",
+      "question": "Wie schwer ist so ein großer Goldbarren, wie er bei Zentralbanken liegt?",
+      "answer": 12.4,
+      "unit": "Kilogramm",
+      "min": 0.1,
+      "max": 1000,
+      "text": "Gold ist sehr dicht, der Barren ist nicht viel größer als ein Ziegelstein. Im Film werfen ihn die Gangster sich trotzdem zu.",
+      "source": {
+        "title": "Wikipedia: Goldbarren",
+        "url": "https://de.wikipedia.org/wiki/Goldbarren"
+      }
+    },
+    {
+      "id": "zahl-calment",
+      "topic": "Gesellschaft",
+      "art": "kerze",
+      "question": "Wie alt wurde der älteste Mensch, dessen Alter als belegt gilt?",
+      "answer": 122,
+      "unit": "Jahre",
+      "min": 80,
+      "max": 160,
+      "text": "Jeanne Calment aus Arles lebte von 1875 bis 1997. Mit 85 fing sie mit dem Fechten an.",
+      "source": {
+        "title": "Wikipedia: Jeanne Calment",
+        "url": "https://de.wikipedia.org/wiki/Jeanne_Calment"
+      }
+    },
+    {
+      "id": "zahl-krieg",
+      "topic": "Geschichte",
+      "art": "krone",
+      "question": "Wie viele Jahre dauerte der Hundertjährige Krieg?",
+      "answer": 116,
+      "unit": "Jahre",
+      "min": 0,
+      "max": 200,
+      "text": "England und Frankreich kämpften von 1337 bis 1453, mit langen Pausen. Den Namen bekam der Krieg erst viel später.",
+      "source": {
+        "title": "Wikipedia: Hundertjähriger Krieg",
+        "url": "https://de.wikipedia.org/wiki/Hundertj%C3%A4hriger_Krieg"
+      }
+    },
+    {
+      "id": "zahl-stickstoff",
+      "topic": "Wissenschaft",
+      "art": "fenster",
+      "question": "Wie viel Prozent der Luft, die du atmest, sind Stickstoff?",
+      "answer": 78,
+      "unit": "Prozent",
+      "min": 0,
+      "max": 100,
+      "text": "Sauerstoff macht nur rund 21 Prozent aus. Kohlendioxid liegt bei etwa 0,04 Prozent und verändert trotzdem das Klima.",
+      "source": {
+        "title": "Wikipedia: Luft",
+        "url": "https://de.wikipedia.org/wiki/Luft"
+      }
+    },
+    {
+      "id": "zahl-eiffelturm",
+      "topic": "Gesellschaft",
+      "art": "turm",
+      "question": "Wie hoch ist der Eiffelturm?",
+      "answer": 330,
+      "unit": "Meter",
+      "min": 20,
+      "max": 5000,
+      "text": "Eigentlich sollte er nach 20 Jahren wieder verschwinden. Gerettet hat ihn auch, dass man ihn als Antennenmast brauchte.",
+      "source": {
+        "title": "Wikipedia: Eiffelturm",
+        "url": "https://de.wikipedia.org/wiki/Eiffelturm"
+      }
+    },
+    {
+      "id": "zahl-louvre",
+      "topic": "Gesellschaft",
+      "art": "rahmen",
+      "question": "Wie viele Werke zeigt der Louvre in Paris in seinen Räumen?",
+      "answer": 35000,
+      "unit": "Werke",
+      "min": 200,
+      "max": 5000000,
+      "text": "Im Bestand sind noch viel mehr, der größte Teil liegt im Depot.",
+      "source": {
+        "title": "Wikipedia: Louvre",
+        "url": "https://de.wikipedia.org/wiki/Louvre"
+      }
+    },
+    {
+      "id": "zahl-titanic",
+      "topic": "Geschichte",
+      "art": "schiff",
+      "question": "Wie viele Menschen überlebten den Untergang der Titanic?",
+      "answer": 712,
+      "unit": "Menschen",
+      "min": 10,
+      "max": 3000,
+      "text": "An Bord waren mehr als 2.200. In den Rettungsbooten hätten rund 1.200 Platz gehabt, viele fuhren halb leer los.",
+      "source": {
+        "title": "Wikipedia (englisch): Titanic",
+        "url": "https://en.wikipedia.org/wiki/Titanic"
+      }
+    },
+    {
+      "id": "zahl-honig",
+      "topic": "Natur",
+      "art": "biene",
+      "question": "Wie viele Arbeitsbienen leben im Sommer in einem Bienenvolk?",
+      "answer": 50000,
+      "unit": "Bienen",
+      "min": 50,
+      "max": 5000000,
+      "text": "Im Winter sind es viel weniger. Dann rücken sie zu einer Kugel zusammen und wärmen die Königin.",
+      "source": {
+        "title": "Wikipedia: Westliche Honigbiene",
+        "url": "https://de.wikipedia.org/wiki/Westliche_Honigbiene"
+      }
+    },
+    {
+      "id": "zahl-gedanken",
+      "topic": "Psychologie",
+      "art": "ballon",
+      "question": "Wie viel Prozent der Zeit sind wir in Gedanken woanders?",
+      "answer": 47,
+      "unit": "Prozent",
+      "min": 0,
+      "max": 100,
+      "text": "Das ergab eine Studie, die Menschen über ihr Handy immer wieder im Alltag fragte. Wer abschweifte, war im Schnitt weniger glücklich.",
+      "source": {
+        "title": "The Harvard Gazette: Wandering mind not a happy mind",
+        "url": "https://news.harvard.edu/gazette/story/2010/11/wandering-mind-not-a-happy-mind/"
+      }
+    },
+    {
+      "id": "zahl-schriftzeichen",
+      "topic": "Sprache",
+      "art": "worte",
+      "question": "Wie viele chinesische Schriftzeichen braucht man ungefähr, um eine Zeitung zu lesen?",
+      "answer": 3000,
+      "unit": "Zeichen",
+      "min": 20,
+      "max": 200000,
+      "text": "Insgesamt gibt es viele Zehntausend. Die meisten davon stehen aber nur noch in Wörterbüchern.",
+      "source": {
+        "title": "Wikipedia: Chinesische Schrift",
+        "url": "https://de.wikipedia.org/wiki/Chinesische_Schrift"
+      }
+    },
+    {
+      "id": "zahl-olympia",
+      "topic": "Geschichte",
+      "art": "lorbeer",
+      "question": "Wie lang ist ein Marathon auf den Kilometer genau?",
+      "answer": 42,
+      "unit": "Kilometer",
+      "min": 0,
+      "max": 100,
+      "text": "Genau sind es 42,195. Die krumme Zahl stammt von den Spielen 1908 in London, wo am Schloss Windsor gestartet wurde.",
+      "source": {
+        "title": "Wikipedia: Marathonlauf",
+        "url": "https://de.wikipedia.org/wiki/Marathonlauf"
+      }
+    },
+    {
+      "id": "zahl-gehirnstrom",
+      "topic": "Wissenschaft",
+      "art": "blitz",
+      "question": "Wie viel Prozent deiner Energie verbraucht dein Gehirn, obwohl es nur zwei Prozent wiegt?",
+      "answer": 20,
+      "unit": "Prozent",
+      "min": 0,
+      "max": 100,
+      "text": "In Ruhe läuft es mit ungefähr 20 Watt. Das ist weniger als eine alte Glühbirne.",
+      "source": {
+        "title": "Wikipedia: Gehirn",
+        "url": "https://de.wikipedia.org/wiki/Gehirn"
+      }
+    }
+  ]
+}

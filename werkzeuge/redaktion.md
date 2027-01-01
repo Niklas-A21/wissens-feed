@@ -1,4 +1,4 @@
-# Redaktion: neue Artikel, Fakten, Zeitpunkte und Wörter
+# Redaktion: neue Artikel, Fakten, Spielinhalte und Wörter
 
 Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut. Was hier steht, soll man abends jemandem erzählen wollen.
 
@@ -6,7 +6,7 @@ Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein 
 
 ## Menge pro Woche
 
-- 5 Artikel, 10 Fakten, 10 Zeitpunkte für die Spiele, 8 Wörter (davon mindestens 6 Fachwörter) und 1 Redewendung in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
+- 5 Artikel, 10 Fakten, 10 Zeitpunkte (davon 3 bis 4 Menschen), 6 Behauptungen und 4 Schätzfragen für die Spiele, 8 Wörter (davon mindestens 6 Fachwörter) und 1 Redewendung in einer Datei `inhalte/JJJJ-MM-TT.json`, der Name kommt ans Ende von `inhalte/index.json`.
 - Findet sich weniger Gutes, dann weniger. Nie mit Mittelmaß auffüllen.
 
 ## Artikel auswählen
@@ -56,13 +56,27 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 
 ## Zeitpunkte schreiben
 
-Für die Spiele „Welches Jahr?“ und „Der Reihe nach“: berühmte Menschen und Ereignisse, die man zeitlich einordnet. `art` ist das Bild dazu, die Namen stehen in `js/motive.js`. Vorlage: `inhalte/2026-12-zeitspiel.json`, die Einträge stehen in `times`.
+Für die Spiele „Welches Jahr?“, „Der Reihe nach“ und „Wer war’s?“: berühmte Menschen und Ereignisse, die man zeitlich einordnet. `art` ist das Bild dazu, die Namen stehen in `js/motive.js`. Vorlage: `inhalte/2026-12-zeitspiel.json`, die Einträge stehen in `times`.
 
 - `id` beginnt mit `zeit-`, `kind` ist `ereignis` oder `person`. `year` ist das Jahr des Ereignisses oder der Geburt, vor Christus negativ. Bei Personen steht in `end` das Todesjahr, bei ungefähren Jahren `"circa": true`.
 - `title` höchstens 60 Zeichen, `hint` ein kurzer Hinweis auf Ort oder Bedeutung. Beide dürfen das Jahr nicht verraten.
 - `text` höchstens 300 Zeichen: das Überraschende daran, nicht das Lexikonwissen.
+- Menschen brauchen außerdem `clues` für „Wer war’s?“: genau vier Hinweise in der Ich-Form, jeder höchstens 110 Zeichen. Der erste ist schwer und verblüffend, jeder weitere leichter, mit dem vierten sollten es fast alle wissen. Der Name kommt nicht vor. Vorlage: die Menschen in `inhalte/2026-12-zeitspiel.json`.
 - Nur, was man in Gesprächen wirklich braucht. Epochen, Erdteile und Themen mischen, auch Frauen, auch außerhalb Europas.
 - Jahr und Text in der Quelle nachlesen, meist im passenden Wikipedia-Artikel. Ist das Jahr umstritten, lieber etwas anderes nehmen.
+
+## Behauptungen und Schätzfragen schreiben
+
+Für „Echt oder erfunden?“ und „Schätz mal“. Vorlage: `inhalte/2027-01-spiele.json`.
+
+- `claims`: `id` beginnt mit `echt-`, dazu `topic`, `art`, `claim`, `real`, `text` und `source`. Ungefähr halb echt, halb erfunden.
+  - Falsch sind verbreitete Irrtümer, keine ausgedachten Albernheiten. `truth` sagt in einem Satz (höchstens 80 Zeichen), wie es wirklich ist. Dieser Satz steht in der Auflösung ganz groß, denn er soll hängen bleiben.
+  - Echt ist, was erfunden klingt. Beide Sorten im selben Ton schreiben, damit nichts verrät, was stimmt. Wörter wie „immer“ und „nie“ nicht nur bei den falschen.
+  - `claim` höchstens 95 Zeichen, `text` höchstens 230: woher der Irrtum kommt oder wie es dazu kam.
+- `estimates`: `id` beginnt mit `zahl-`, dazu `topic`, `art`, `question`, `answer`, `unit`, `min`, `max`, `text` und `source`.
+  - Nur Zahlen, über die man staunt oder ein Gefühl bekommt, und die sich nicht jedes Jahr ändern.
+  - Ist `max` mindestens 50-mal so groß wie `min`, bekommt jede Größenordnung gleich viel Platz. Dann reicht die Skala über drei bis vier Größenordnungen. Prozente gehen von 0 bis 100. Die Antwort liegt mal links, mal rechts, selten in der Mitte.
+- Jede Aussage in der Quelle nachlesen. Was dort nicht steht oder umstritten ist, weglassen oder offen sagen.
 
 ## Wörter und Redewendungen schreiben
 

@@ -8,6 +8,17 @@
 .spielplakat h2 { margin: 0; font-size: 35px; }
 .spielplakat p { margin: 0; line-height: 1.4; }
 .spielplakat-wege { display: grid; grid-template-columns: 1.25fr 1fr; gap: 10px; margin-top: 12px; }
+.spielkacheln { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 14px; }
+.spielkachel { display: flex; flex-direction: column; min-width: 0; padding: 0; overflow: hidden; border: 0; border-radius: 22px; background: var(--thema); color: #fff; text-align: left; }
+.spielkachel:active { transform: scale(0.98); }
+.spielkachel .bild { width: 100%; height: 104px; }
+.spielkachel-text { display: grid; align-content: start; gap: 3px; padding: 12px 14px 15px; }
+.spielkachel strong { font-family: var(--schrift-titel); font-size: 21px; font-weight: 600; line-height: 1.15; }
+.spielkachel small { color: var(--akzent); font-size: 14px; font-weight: 600; }
+.spielwahl { overflow: hidden; padding-bottom: 18px; border-radius: 24px; background: var(--thema); color: #fff; }
+.spielwahl .bild { height: 150px; }
+.spielwahl p { margin: 16px 18px 0; font-size: 18px; line-height: 1.4; }
+.spielwahl .spielplakat-wege { margin: 16px 16px 0; }
 #bereich-spielen > h2 { margin: 38px 0 2px; font-size: 25px; }
 #bereich-spielen > p { margin: 0; }
 
@@ -74,7 +85,7 @@
 .regler::-webkit-slider-thumb { width: 42px; height: 42px; margin-top: -15px; border: 5px solid var(--akzent); border-radius: 50%; background: #fff; box-shadow: 0 4px 14px rgb(0 0 0 / 0.4); -webkit-appearance: none; }
 /* Der Knopf des Reglers bleibt am Rand innerhalb der Leiste, die Zahlen rücken deshalb mit ein. */
 .skala { position: relative; height: 20px; margin: 0 21px; color: var(--leise); font-size: 13px; }
-.skala span { position: absolute; transform: translateX(-50%); }
+.skala span { position: absolute; white-space: nowrap; transform: translateX(-50%); }
 
 /* Auflösung: Das richtige Jahr ist das Größte auf dem Bildschirm. */
 .plakat.enthuellt { flex: none; min-height: 0; }
@@ -187,7 +198,7 @@
 }
 @media (max-width: 350px) { .jahr { font-size: 46px; } .rund { width: 48px; height: 48px; } .stein .bild { width: 64px; } .stein-jahr { width: 88px; } .stein-jahr b { font-size: 33px; } }
 @media (prefers-reduced-motion: reduce) {
-  .spiel, .spiel .option, .jahr-gross { animation: none !important; }
+  .spiel, .spiel .option, .jahr-gross, .hinweise li, .siegel { animation: none !important; }
   .rundenanzeige b, .zieht .stein:not(.gezogen) { transition: none; }
 }
 
@@ -208,3 +219,47 @@
 
 /* Spiel des Tages: über jeder Runde steht, welches Spiel dran ist */
 .mix-art { align-self: flex-start; margin: 0; padding: 5px 13px; border-radius: 14px; background: rgb(255 255 255 / 0.16); font-size: 14px; font-weight: 600; }
+
+/* Wer war’s? */
+.treffer.oben .spielfrage { font-size: clamp(24px, 6.8vw, 29px); }
+.hinweise { display: grid; gap: 9px; margin: 0; padding: 0; list-style: none; counter-reset: hinweis; }
+.hinweise li { display: flex; gap: 13px; padding: 14px 16px; border-radius: 18px; background: var(--thema); font-family: var(--schrift-titel); font-size: 19px; line-height: 1.32; counter-increment: hinweis; }
+.hinweise li::before { content: counter(hinweis); flex: none; color: var(--akzent); font-weight: 700; }
+.spiel:not(.geloest) .hinweise li:last-child { animation: hinweis 0.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.spiel:not(.geloest) .hinweise li:not(:last-child) { background: rgb(255 255 255 / 0.1); font-size: 17px; }
+.spiel:not(.geloest) .hinweise li:only-child { padding: 26px 20px 28px; font-size: clamp(24px, 6.6vw, 29px); line-height: 1.25; }
+@keyframes hinweis { from { opacity: 0; transform: translateY(14px); } }
+.hinweise.alle { gap: 0; padding: 4px 16px; border-radius: 20px; background: rgb(255 255 255 / 0.1); }
+.hinweise.alle li { padding: 11px 0; border-radius: 0; background: none; font-family: var(--schrift-text); font-size: 16px; }
+.hinweise.alle li + li { border-top: 1px solid rgb(255 255 255 / 0.14); }
+.hinweise .hier { color: var(--akzent); font-weight: 600; }
+.hinweise .symbol { flex: none; width: 22px; height: 22px; margin-left: auto; }
+.wer-fuss { display: grid; flex: 1; gap: 10px; }
+.namen { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.name { min-height: 54px; padding: 6px 10px; border: 0; border-radius: 16px; background: #fff; color: #191715; font-size: 16px; font-weight: 600; line-height: 1.15; overflow-wrap: anywhere; }
+.name:active { transform: scale(0.97); }
+.name:disabled { background: rgb(255 255 255 / 0.14); color: #fff; opacity: 0.6; text-decoration: line-through; }
+.wer-fuss .spielknopf { min-height: 50px; }
+.wer-fuss .spielknopf:disabled { border-color: transparent; opacity: 0.7; }
+.plakat.mensch h1 { color: var(--akzent); font-size: clamp(36px, 11.5vw, 54px); line-height: 1; }
+
+/* Echt oder erfunden? Beide Knöpfe sehen gleich aus, damit keiner verlockender wirkt. */
+.urteilsknopf { background: #fff; color: #191715; }
+.behauptung h1 { font-size: clamp(27px, 7.8vw, 36px); line-height: 1.14; }
+.behauptung .quizthema { margin-bottom: 6px; font-size: 15px; }
+.gestempelt { position: relative; flex: none; min-height: 0; }
+.gestempelt .bild { flex: none; height: clamp(110px, 20vh, 190px); }
+.gestempelt h1 { margin-top: 4px; }
+.plakat-text > .irrtum { margin: 0 0 10px; font-size: 16px; opacity: 0.8; }
+.plakat-text > .siegel { position: absolute; top: 18px; right: 14px; margin: 0; padding: 7px 16px 8px; border-radius: 12px; background: var(--akzent); color: var(--tief); font-family: var(--schrift-titel); font-size: 34px; font-weight: 700; line-height: 1; transform: rotate(-6deg); animation: siegel 0.35s cubic-bezier(0.3, 1.5, 0.5, 1); }
+.echt .siegel { background: #35b26a; color: #06240f; }
+@keyframes siegel { from { opacity: 0; transform: rotate(-14deg) scale(1.9); } }
+
+/* Schätz mal: Lange Zahlen werden kleiner, damit sie in eine Zeile passen. --zeichen kommt aus spiel-zahl.js. */
+.zahlenwahl .jahr { font-size: min(18vw, 80px, calc((min(100vw, 560px) - 164px) / var(--zeichen) / 0.52)); min-height: 1em; align-items: center; }
+.zahlenwahl .jahrwahl { min-height: 84px; }
+.plakat-text > .zahl-gross { font-size: min(27vw, 132px, calc((min(100vw, 560px) - 84px) / var(--zeichen) / 0.6)); margin-bottom: 0; }
+.plakat-text > .einheit { margin-top: 0; font-size: 20px; font-weight: 700; }
+.teilknopf { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 10px; border: 0; border-radius: 22px; background: rgb(255 255 255 / 0.16); color: inherit; font-size: 15px; font-weight: 600; }
+.teilknopf .symbol { width: 20px; height: 20px; }
+.erzaehlen .teilknopf { margin-top: 14px; }

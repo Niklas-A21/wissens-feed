@@ -99,14 +99,14 @@ async function importiere(text, fuer) {
     return { meldung: 'Backup eingelesen', fehler: [] };
   }
   const papier = fuer ? new Map() : bereitePapierVor(daten);
-  const { karten, fakten, zeitpunkte, woerter, fehler } = await uebernimmDatei(daten);
+  const { karten, fakten, zeitpunkte, raetsel, woerter, fehler } = await uebernimmDatei(daten);
   for (const karte of karten) if (papier.has(karte.id)) await merkeAlsEigenen(karte, papier.get(karte.id));
   for (const { id } of karten) document.dispatchEvent(new CustomEvent('kartenstand', { detail: id }));
   const teile = [
     karten.length > 0 && (karten.length === 1 ? '1 Karte' : `${karten.length} Karten`),
     fakten.length > 0 && (fakten.length === 1 ? '1 Fakt' : `${fakten.length} Fakten`),
     woerter.length > 0 && (woerter.length === 1 ? '1 Wort' : `${woerter.length} Wörter`),
-    zeitpunkte.length > 0 && `${zeitpunkte.length} für die Spiele`,
+    zeitpunkte.length + raetsel.length > 0 && `${zeitpunkte.length + raetsel.length} für die Spiele`,
   ].filter(Boolean);
   if (papier.size > 0 && karten.length === 1 && papier.has(karten[0].id)) return { meldung: 'Deine Notizen stehen jetzt in deinem Wissen.', fehler };
   return { meldung: fuer && karten.length === 1 ? 'Dein Eintrag ist ausgebaut.' : teile.length > 0 ? `${teile.join(' und ')} übernommen` : 'Nichts übernommen', fehler };

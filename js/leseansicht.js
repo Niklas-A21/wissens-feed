@@ -12,6 +12,7 @@ import { datenZu, istEigen, istGelesen, merkeLesung } from './nutzerdaten.js';
 import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
+import { baueErzaehlbox } from './teilen.js';
 import { faerbe } from './themen.js';
 import { baueVorleser } from './vorlesen.js';
 import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
@@ -119,7 +120,7 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
       baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
       text,
       baueKuerze(karte),
-      texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h2', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
+      texte.tell && baueErzaehlbox(texte, karte, 'h2'),
       !eigen && baue('section', { class: 'lese-teil bewerten' }, baue('h2', {}, 'Wie fandest du’s?'),
         baueBewertung(karte.id, (wert) => {
           if (wert) merkeGelesen(karte);

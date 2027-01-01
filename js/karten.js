@@ -1,8 +1,9 @@
 // Holt Karten in die App und stellt sie den anderen Modulen bereit.
 import { speichereFakten } from './fakten.js';
-import { pruefeDatei } from './kartenpruefung.js';
+import { leeresErgebnis, pruefeDatei } from './kartenpruefung.js';
 import { kenntMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
+import { speichereRaetsel } from './raetsel.js';
 import { liesAlle, speichere } from './speicher.js';
 import { legeWiederholungenAn } from './wiederholungen.js';
 import { speichereWoerter } from './woerter.js';
@@ -32,11 +33,12 @@ export async function ladeKartenVonDerSeite() {
   await speichere('karten', ergebnisse.flatMap((ergebnis) => ergebnis.karten));
   await speichereFakten(ergebnisse.flatMap((ergebnis) => ergebnis.fakten));
   await speichereZeitpunkte(ergebnisse.flatMap((ergebnis) => ergebnis.zeitpunkte));
+  await speichereRaetsel(ergebnisse.flatMap((ergebnis) => ergebnis.raetsel));
   await speichereWoerter(ergebnisse.flatMap((ergebnis) => ergebnis.woerter));
   return ergebnisse.flatMap((ergebnis, i) => ergebnis.fehler.map((text) => `${dateien[i]}: ${text}`));
 }
 
-// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, woerter, fehler } zurück.
+// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, raetsel, woerter, fehler } zurück.
 export async function uebernimmDatei(daten) {
   const ergebnis = pruefeDatei(daten);
   const vorhandene = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
@@ -48,6 +50,7 @@ export async function uebernimmDatei(daten) {
   }
   await speichereFakten(ergebnis.fakten);
   await speichereZeitpunkte(ergebnis.zeitpunkte);
+  await speichereRaetsel(ergebnis.raetsel);
   await speichereWoerter(ergebnis.woerter);
   return ergebnis;
 }
@@ -62,7 +65,7 @@ async function ladeDatei(name) {
   try {
     return pruefeDatei(await holeJson(name));
   } catch (fehler) {
-    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: fehler instanceof KeineVerbindung ? [] : [fehler.message] };
+    return leeresErgebnis(fehler instanceof KeineVerbindung ? [] : [fehler.message]);
   }
 }
 

@@ -13,6 +13,7 @@ export function baue(name, eigenschaften = {}, ...kinder) {
 }
 
 const SYMBOLE = {
+  teilen: 'M12 15V4M8 7.5 12 3.5l4 4M6 11.5v8h12v-8',
   drehen: 'M4 12a8 8 0 1 0 2.6-5.9M4 4v4.5h4.5',
   mehr: 'M12 5v14M5 12h14',
   weniger: 'M5 12h14',

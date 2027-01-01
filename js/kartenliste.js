@@ -8,6 +8,7 @@ import { datenZu, istEigen, istGelesen, vergissLesungen } from './nutzerdaten.js
 import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
 import { texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
+import { baueErzaehlbox } from './teilen.js';
 import { entferneWiederholungen } from './wiederholungen.js';
 
 export const suchtext = (karte) =>
@@ -22,7 +23,7 @@ export function oeffneKartenblatt(karte) {
     text: texte.blurb,
     inhalt: [
       gelesen && texte.sum && baue('p', { lang: texte.sprache }, ...mitFett(texte.sum)),
-      gelesen && texte.tell && baue('aside', { class: 'erzaehlen', lang: texte.sprache }, baue('h3', {}, texte.sprache === 'en' ? 'Worth telling' : 'Zum Weitererzählen'), baue('p', {}, texte.tell)),
+      gelesen && texte.tell && baueErzaehlbox(texte, karte),
       gelesen && baueBewertung(karte.id),
       hatArtikel(karte) ? baueOriginalLink(karte, 'gross voll') : karte.source && baueQuellenlink(karte),
       baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneLeseansicht(karte); } }, 'Ausführlich erklärt'),
@@ -45,7 +46,7 @@ function oeffneEigenesBlatt(karte) {
     text: herkunftVon(karte),
     inhalt: [
       baue('p', {}, blurb),
-      tell && baue('aside', { class: 'erzaehlen' }, baue('h3', {}, 'Zum Weitererzählen'), baue('p', {}, tell)),
+      tell && baueErzaehlbox({ tell }, karte),
       baue('button', { type: 'button', class: 'gross voll', klick: () => { schliesse(); oeffneLeseansicht(karte); } }, 'Lesen'),
       karte.source && baueQuellenlink(karte),
       ...baueEintragsknoepfe(karte, { vorher: () => schliesse(), danach: oeffneKartenblatt }),

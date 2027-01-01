@@ -1,6 +1,6 @@
 // Der Rahmen für alle Spiele: Runden, Punkte, Auflösung, Ergebnis und Rekorde.
 //
-// Jedes Spiel steht in einer eigenen Datei (spiel-jahr.js, spiel-ordnen.js, spiel-quiz.js), spiel-mix.js mischt sie alle.
+// Jedes Spiel steht in einer eigenen Datei (spiel-jahr.js, spiel-wer.js, …), spiel-mix.js mischt sie alle.
 // Jedes liefert:
 //   name, thema (Farben), motiv, text, freiwillig runden (Anzahl am Tag) und themaVon(runde)
 //   kann()                       gibt es genug Inhalt?
@@ -13,14 +13,17 @@
 import { baue, symbol } from './dom.js';
 import { SPIEL } from './konfiguration.js';
 import { liesAlle, speichere } from './speicher.js';
+import { echtspiel } from './spiel-echt.js';
 import { jahrspiel } from './spiel-jahr.js';
 import { mixspiel } from './spiel-mix.js';
 import { ordnungsspiel } from './spiel-ordnen.js';
 import { quizspiel } from './spiel-quiz.js';
+import { werspiel } from './spiel-wer.js';
+import { zahlspiel } from './spiel-zahl.js';
 import { ladeSpielplan, meldeRekord, rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
 
-export const SPIELE = { mix: mixspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
+export const SPIELE = { mix: mixspiel, wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
 export const zahl = (wert) => wert.toLocaleString('de-DE');
 const URTEILE = [[0.9, 'Das war stark.'], [0.7, 'Richtig gut.'], [0.45, 'Ordentlich, da saß schon einiges.'], [0, 'Heute war es knifflig. Genau die kommen bald nochmal.']];
 
@@ -161,7 +164,7 @@ export function oeffneSpiel(art, modus) {
         !endlos && baue('ul', { class: 'rundenwerte' }, ...stand.runden.map(({ punkte: wert }, i) => {
           const saeule = baue('i');
           saeule.style.height = `${Math.max(3, wert / 10)}%`;
-          return baue('li', { 'aria-label': `Runde ${i + 1}: ${zahl(wert)} Punkte` }, baue('span', {}, saeule), baue('b', {}, zahl(wert)));
+          return baue('li', { 'aria-label': `Runde ${i + 1}: ${zahl(wert)} Punkte` }, baue('span', {}, saeule), stand.runden.length <= 6 && baue('b', {}, zahl(wert)));
         })),
         baue('p', { class: 'urteil' }, stand.geschafft ? 'Unglaublich, du hast alles durchgespielt.' : endlos ? 'Gute Serie. Hier siehst du nochmal, was dabei war.' : URTEILE.find(([ab]) => summe >= ab * hoechstens)[1]),
         abschnitt('Zum Einprägen', offene), abschnitt('Das saß', sichere)],

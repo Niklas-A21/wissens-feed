@@ -1,4 +1,4 @@
-// Prüft alle Karten, Fakten, Zeitpunkte und Wörter: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
+// Prüft alle Karten, Fakten, Zeitpunkte, Rätsel und Wörter: node werkzeuge/pruefe.mjs [--links 2027-01-03.json]
 // Mit --links wird auch nachgesehen, ob die Links dieser Datei erreichbar sind.
 // Endet mit einem Fehler, wenn etwas nicht stimmt. Dann nicht hochladen.
 import { readdir, readFile } from 'node:fs/promises';
@@ -18,6 +18,7 @@ for (const name of await readdir(ordner)) if (name !== 'index.json' && !namen.in
 const karten = [];
 const fakten = [];
 const zeitpunkte = [];
+const raetsel = []; // Behauptungen und Zahlen zum Schätzen
 const ausdruecke = []; // Wörter und Redewendungen
 for (const name of namen) {
   const ergebnis = pruefeDatei(await lies(name));
@@ -25,6 +26,7 @@ for (const name of namen) {
   karten.push(...ergebnis.karten.map((karte) => ({ ...karte, datei: name })));
   fakten.push(...ergebnis.fakten.map((fakt) => ({ ...fakt, datei: name })));
   zeitpunkte.push(...ergebnis.zeitpunkte.map((punkt) => ({ ...punkt, datei: name })));
+  raetsel.push(...ergebnis.raetsel.map((eintrag) => ({ ...eintrag, datei: name })));
   ausdruecke.push(...ergebnis.woerter.map((wort) => ({ ...wort, datei: name })));
 }
 
@@ -35,10 +37,11 @@ function doppelte(liste, was, wert) {
     gesehen.add(wert(eintrag));
   }
 }
-doppelte([...karten, ...fakten, ...zeitpunkte, ...ausdruecke], 'Die id', ({ id }) => id);
+doppelte([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke], 'Die id', ({ id }) => id);
 doppelte(karten.filter(({ source }) => source), 'Den Artikel', ({ source }) => source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
 doppelte(fakten, 'Den Titel', ({ title }) => title.toLowerCase());
 doppelte(zeitpunkte, 'Den Titel', ({ title }) => title.toLowerCase());
+doppelte(raetsel, 'Die Frage', ({ claim, question }) => (claim ?? question).toLowerCase());
 doppelte(ausdruecke, 'Das Wort', ({ word }) => word.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
@@ -90,7 +93,17 @@ for (const punkt of zeitpunkte) {
   if (!punkt.hint) melde(punkt.id, '„hint“ fehlt');
   if (!MOTIVNAMEN.includes(punkt.art)) melde(punkt.id, `das Bild „${punkt.art}“ gibt es nicht`);
   if (punkt.title.length > 60 || punkt.text.length > 300) melde(punkt.id, 'ist zu lang für die Spiele');
+  if (punkt.kind === 'person' && punkt.clues.length !== 4) melde(punkt.id, 'braucht vier Hinweise („clues“) für „Wer war’s?“');
+  if (punkt.clues.some((hinweis) => hinweis.length > 110 || punkt.title.split(/\s+/).some((teil) => teil.length > 4 && hinweis.includes(teil)))) melde(punkt.id, 'ein Hinweis ist zu lang oder verrät den Namen');
   if (`${punkt.title} ${punkt.hint}`.includes(String(Math.abs(punkt.year)))) melde(punkt.id, 'verrät das Jahr schon vor dem Raten');
+}
+
+for (const { id, sorte, topic, art, claim, real, truth, question, text, unit } of raetsel) {
+  if (!Object.hasOwn(THEMEN, topic)) melde(id, `das Thema „${topic}“ hat keine Farbe`);
+  if (!MOTIVNAMEN.includes(art)) melde(id, `das Bild „${art}“ gibt es nicht`);
+  if (!id.startsWith(sorte === 'zahl' ? 'zahl-' : 'echt-')) melde(id, 'die id muss mit echt- oder zahl- beginnen');
+  if ((claim ?? question).length > 95 || truth?.length > 80 || text.length > 230 || unit?.length > 24) melde(id, 'ist zu lang für die Spiele');
+  if (real && truth) melde(id, 'stimmt, braucht also kein „truth“');
 }
 
 for (const { id, kind, topic, word, meaning, example, origin } of ausdruecke) {
@@ -103,7 +116,7 @@ for (const { id, kind, topic, word, meaning, example, origin } of ausdruecke) {
 
 const datei = process.argv[process.argv.indexOf('--links') + 1];
 if (process.argv.includes('--links')) {
-  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
+  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
   if (adressen.length === 0) melde(datei, 'enthält keine Links');
   const pruefeLink = async (adresse) => {
     const antwort = await fetch(adresse, { signal: AbortSignal.timeout(20_000), headers: { 'user-agent': 'Mozilla/5.0' } }).catch(() => null);
@@ -113,6 +126,6 @@ if (process.argv.includes('--links')) {
   while (adressen.length > 0) await Promise.all(adressen.splice(0, 3).map(pruefeLink));
 }
 
-console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${ausdruecke.length} Wörter, ${probleme.length} Probleme`);
+console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${raetsel.length} Rätsel, ${ausdruecke.length} Wörter, ${probleme.length} Probleme`);
 probleme.forEach((problem) => console.log(`- ${problem}`));
 if (probleme.length > 0) process.exitCode = 1;

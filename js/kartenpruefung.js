@@ -4,17 +4,20 @@
 // der App darauf verlassen, dass alles da ist und den richtigen Typ hat.
 
 const ARTEN = ['artikel', 'wissen'];
+const LISTEN = ['cards', 'facts', 'times', 'claims', 'estimates', 'words'];
 
-// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, woerter, fehler } zurück.
+export const leeresErgebnis = (fehler = []) => ({ karten: [], fakten: [], zeitpunkte: [], raetsel: [], woerter: [], fehler });
+
+// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, raetsel, woerter, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
-    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: ['Das ist keine Wissens-Feed-Datei.'] };
+    return leeresErgebnis(['Das ist keine Wissens-Feed-Datei.']);
   }
   if (daten.version !== 1) {
-    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: [`Version ${daten.version} des Kartenformats kennt die App noch nicht.`] };
+    return leeresErgebnis([`Version ${daten.version} des Kartenformats kennt die App noch nicht.`]);
   }
-  if (![daten.cards, daten.facts, daten.times, daten.words].some(Array.isArray)) {
-    return { karten: [], fakten: [], zeitpunkte: [], woerter: [], fehler: ['Die Liste „cards“, „facts“, „times“ oder „words“ fehlt.'] };
+  if (!LISTEN.some((name) => Array.isArray(daten[name]))) {
+    return leeresErgebnis([`Keine der Listen ${LISTEN.join(', ')} ist da.`]);
   }
 
   const fehler = [];
@@ -31,6 +34,7 @@ export function pruefeDatei(daten) {
   return {
     karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt),
     zeitpunkte: sammle(daten.times, 'Zeitpunkt', pruefeZeitpunkt),
+    raetsel: [...sammle(daten.claims, 'Behauptung', pruefeBehauptung), ...sammle(daten.estimates, 'Schätzfrage', pruefeZahl)],
     woerter: sammle(daten.words, 'Wort', pruefeWort), fehler,
   };
 }
@@ -45,6 +49,7 @@ function pruefeZeitpunkt(roh) {
   Object.assign(eintrag, {
     kind: roh.kind === 'person' ? 'person' : 'ereignis', year: roh.year, end: roh.end ?? null, circa: roh.circa === true,
     hint: typeof roh.hint === 'string' ? roh.hint.trim() : '',
+    clues: Array.isArray(roh.clues) ? roh.clues.filter((hinweis) => typeof hinweis === 'string' && hinweis.trim()) : [], // Für „Wer war’s?“, freiwillig
   });
   return { eintrag, probleme };
 }
@@ -63,6 +68,27 @@ function pruefeFakt(roh) {
     art: typeof roh.art === 'string' ? roh.art : '',
   };
   return { eintrag, probleme };
+}
+
+// Eine Behauptung stimmt ("real": true) oder nicht. Dann sagt "truth", wie es wirklich ist.
+function pruefeBehauptung(roh) {
+  const { eintrag, probleme } = pruefeFakt({ ...roh, title: roh?.claim });
+  if (!eintrag) return { probleme };
+  if (typeof roh.real !== 'boolean') probleme.push('„real“ muss true oder false sein');
+  if (roh.real === false && typeof roh.truth !== 'string') probleme.push('„truth“ fehlt');
+  const { title, ...rest } = eintrag;
+  return { eintrag: { ...rest, sorte: 'behauptung', claim: title, real: roh.real, truth: typeof roh.truth === 'string' ? roh.truth.trim() : '' }, probleme };
+}
+
+// Eine Zahl zum Schätzen, dazu Anfang und Ende der Skala.
+function pruefeZahl(roh) {
+  const { eintrag, probleme } = pruefeFakt({ ...roh, title: roh?.question });
+  if (!eintrag) return { probleme };
+  const { answer, min, max, unit } = roh;
+  if (![answer, min, max].every(Number.isFinite) || !(min < answer && answer < max)) probleme.push('„answer“ muss zwischen „min“ und „max“ liegen');
+  if (typeof unit !== 'string' || !unit.trim()) probleme.push('„unit“ fehlt');
+  const { title, ...rest } = eintrag;
+  return { eintrag: { ...rest, sorte: 'zahl', question: title, answer, min, max, unit }, probleme };
 }
 
 // Ein Wort oder eine Redewendung: Bedeutung, ein Satz zum Nachsprechen und woher es kommt.
@@ -191,6 +217,6 @@ function istWebadresse(wert) {
 }
 
 function benenne(roh) {
-  const name = roh?.title ?? roh?.word ?? roh?.id;
+  const name = roh?.title ?? roh?.word ?? roh?.claim ?? roh?.question ?? roh?.id;
   return typeof name === 'string' && name ? ` („${name.slice(0, 60)}“)` : '';
 }

@@ -1,29 +1,36 @@
 // „Spiel des Tages“: alle Spielarten bunt gemischt. Jede Runde gehört einem der anderen Spiele, hier wird nur verteilt.
 import { baue } from './dom.js';
+import { echtspiel } from './spiel-echt.js';
 import { jahrspiel } from './spiel-jahr.js';
 import { ordnungsspiel } from './spiel-ordnen.js';
 import { quizspiel } from './spiel-quiz.js';
+import { werspiel } from './spiel-wer.js';
+import { zahlspiel } from './spiel-zahl.js';
 import { mische } from './spielplan.js';
 
 // Ein neues Spiel muss nur hier und in spiel.js eingetragen werden.
-const ARTEN = { jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
+const ARTEN = { wer: werspiel, echt: echtspiel, zahl: zahlspiel, jahr: jahrspiel, ordnen: ordnungsspiel, quiz: quizspiel };
 
-// Jedes Spiel bekommt nur Runden zu sehen, die es versteht. Jahre und Reihenfolgen teilen sich die Ereignisse:
+// Jedes Spiel bekommt nur Runden zu sehen, die es versteht. Drei davon teilen sich Ereignisse und Menschen:
 // Was in der einen Runde aufgelöst wurde, darf in der anderen nicht noch einmal drankommen.
-const ereignisse = (runden) => runden.flatMap(({ spiel, id, ids, antwort }) => (spiel === 'jahr' ? [{ id, antwort }] : (ids ?? []).map((eine) => ({ id: eine, antwort }))));
+const ereignisse = (runden) => runden.flatMap(({ spiel, id, ids, antwort }) => (['jahr', 'wer'].includes(spiel) ? [{ id, antwort }] : (ids ?? []).map((eine) => ({ id: eine, antwort }))));
+const eigene = (art) => (runden) => runden.filter(({ spiel }) => spiel === art);
 const fuer = {
   jahr: ereignisse,
+  wer: ereignisse,
   ordnen: (runden) => [{ ids: ereignisse(runden).map(({ id }) => id) }],
-  quiz: (runden) => runden.filter(({ spiel }) => spiel === 'quiz'),
+  echt: eigene('echt'),
+  zahl: eigene('zahl'),
+  quiz: eigene('quiz'),
 };
 
 export const mixspiel = {
   name: 'Spiel des Tages',
   thema: 'Wissenschaft',
   motiv: 'wuerfel',
-  text: 'Alles bunt gemischt: Jahre schätzen, Reihenfolgen finden, Fragen beantworten.',
-  runden: 6, // jede Spielart zweimal
-  kann: () => jahrspiel.kann() && ordnungsspiel.kann(),
+  text: 'Sechs Runden, bunt gemischt aus allen Spielen. Was kommt, siehst du erst, wenn es da ist.',
+  runden: 6, // jede Spielart einmal
+  kann: () => Object.values(ARTEN).filter((spiel) => spiel.kann()).length >= 2,
   gibtEs: (runde) => Boolean(ARTEN[runde.spiel]?.gibtEs(runde)),
   themaVon: ({ spiel }) => ARTEN[spiel].thema,
 

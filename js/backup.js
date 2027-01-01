@@ -7,7 +7,7 @@ import { alleNutzerdaten } from './nutzerdaten.js';
 import { liesAlle, speichere } from './speicher.js';
 
 export const BACKUP_FORMAT = 'wissensfeed-backup';
-const INHALT = ['karten', 'fakten', 'zeitpunkte', 'woerter'];
+const INHALT = ['karten', 'fakten', 'zeitpunkte', 'raetsel', 'woerter'];
 const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche', 'wortdaten'];
 
 // Gibt false zurück, wenn du das Teilen abbrichst.
@@ -40,7 +40,7 @@ export async function sichereBackup() {
 export async function spieleBackupEin(backup) {
   if (backup.version !== 1 || typeof backup.daten !== 'object' || backup.daten === null) throw new Error('Dieses Backup kennt die App nicht.');
 
-  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [], words: backup.daten.woerter ?? [] });
+  const geprueft = pruefeDatei({ format: 'wissensfeed', version: 1, cards: backup.daten.karten ?? [], facts: backup.daten.fakten ?? [], times: backup.daten.zeitpunkte ?? [], ...raetselAus(backup.daten.raetsel), words: backup.daten.woerter ?? [] });
   const neuere = new Set(); // Eigene Einträge, bei denen das Backup den neueren Stand hat
   for (const lager of PERSOENLICH) {
     const vorhanden = new Map((await liesAlle(lager)).map((eintrag) => [eintrag.id, eintrag]));
@@ -55,6 +55,8 @@ export async function spieleBackupEin(backup) {
     await speichere(lager, geprueft[lager].filter(({ id }) => !vorhanden.has(id) || neuere.has(id)));
   }
 }
+
+const raetselAus = (raetsel = []) => ({ claims: raetsel.filter(({ sorte }) => sorte === 'behauptung'), estimates: raetsel.filter(({ sorte }) => sorte === 'zahl') });
 
 // Erinnert nur, wenn es Notizen, Sterne oder Markierungen gibt, deren Verlust wehtäte.
 export function backupWaereGut() {
