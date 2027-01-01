@@ -1,5 +1,6 @@
 // Baut eine Karte mit Vorder- und Rückseite und kümmert sich ums Umdrehen.
 import { baue, melde, symbol } from './dom.js';
+import { baueKurzgeschichte, beginneVonVorn } from './kurzgeschichte.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { oeffneNotiz } from './notiz.js';
@@ -13,6 +14,7 @@ const HINWEISE = { einseitig: 'Einseitige Perspektive' };
 // anlass: kleiner Hinweis, warum die Karte da ist, z. B. „Überraschung“ (oder leer).
 // beimDrehen(istUmgedreht) wird nach jedem Umdrehen aufgerufen.
 export function baueKarte(karte, { anlass = '', umgedreht = false, beimDrehen = () => {} } = {}) {
+  if (!umgedreht) beginneVonVorn(karte.id);
   const texte = texteVon(karte);
   const platz = baueDrehkarte({
     name: texte.titel, vorne: baueVorderseite(karte, texte, anlass), hinten: baueRueckseite(karte, texte), umgedreht, beimDrehen,
@@ -69,10 +71,13 @@ function baueRueckseite(karte, texte) {
 
   return baue('div', { class: 'seite hinten' },
     baue('div', { class: 'bild' }, motivFuer(karte, 'YMid')),
+    baue('button', { type: 'button', class: 'nur-symbol umdrehen', 'data-drehen': '', 'aria-label': 'Umdrehen' }, symbol('drehen')),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       baue('p', { class: 'herkunft', lang: texte.titelSprache }, texte.titel),
-      baue('h2', {}, texte.sprache === 'en' ? 'What’s it about?' : 'Worum geht’s?'),
-      baue('p', { class: 'klappentext' }, texte.blurb)),
+      // Eigene und ältere Karten haben noch keine Kurzgeschichte, dann steht hier der Klappentext.
+      ...(texte.short.length > 0 ? [baueKurzgeschichte(karte, texte)] : [
+        baue('h2', {}, texte.sprache === 'en' ? 'What’s it about?' : 'Worum geht’s?'),
+        baue('p', { class: 'klappentext' }, texte.blurb)])),
     baue('div', { class: 'wege' }, ...wege),
     baue('footer', { class: 'fuss' },
       baueBewertungsknopf(karte.id, 'weniger', 'Weniger davon'),

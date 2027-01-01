@@ -45,8 +45,8 @@ doppelte(raetsel, 'Die Frage', ({ claim, question }) => (claim ?? question).toLo
 doppelte(ausdruecke, 'Das Wort', ({ word }) => word.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
-const bauplan = ({ bullets, explanation, sum, tell, terms, quiz, review }) => JSON.stringify([
-  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(sum), Boolean(tell), terms.length,
+const bauplan = ({ bullets, explanation, sum, tell, short, terms, quiz, review }) => JSON.stringify([
+  bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(sum), Boolean(tell), short.length, terms.length,
   quiz.map(({ answer, options }) => [answer, options.length]), review.length]);
 const woerter = (text) => text.split(/\s+/).length;
 const zeilen = (blocks) => blocks.flatMap(({ text, items }) => items ?? [text]);
@@ -75,7 +75,9 @@ for (const karte of karten) {
     else if (woerter(texte.sum) < 30 || woerter(texte.sum) > 70) sage(`„sum“ ${sprache} hat ${woerter(texte.sum)} Wörter, gedacht sind 30 bis 70`);
     else if (fett.length < 1 || fett.length > 4) sage(`„sum“ ${sprache} braucht ein bis vier fette Begriffe`);
     if (!texte.tell) sage(`„tell“ ${sprache} fehlt, der Satz zum Weitererzählen`);
-    else if (woerter(texte.tell) > 60) sage(`„tell“ ${sprache} ist länger als 60 Wörter`);
+    if (texte.short.length !== 3) sage(`„short“ ${sprache} braucht genau drei Blätter`);
+    texte.short.forEach((blatt, i) => { if (woerter(blatt) < 12 || woerter(blatt) > 38) sage(`„short“ ${sprache}, Blatt ${i + 1} hat ${woerter(blatt)} Wörter, gedacht sind 12 bis 38`); });
+    if (texte.tell && woerter(texte.tell) > 60) sage(`„tell“ ${sprache} ist länger als 60 Wörter`);
     const klartext = zeilen(texte.explanation.blocks.filter(({ t }) => !['h', 'check'].includes(t))).map((zeile) => zeile.replaceAll('**', ''));
     for (const begriff of texte.terms) if (!klartext.some((zeile) => findeBegriff(zeile, begriff))) sage(`der Begriff „${begriff.term}“ ${sprache} steht nicht im Text, „wort“ muss die Stelle nennen`);
     if (texte.terms.some((begriff) => !begriff.text)) sage(`ein Begriff ${sprache} hat keine Erklärung`);

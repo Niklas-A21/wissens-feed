@@ -110,6 +110,11 @@
       },
       "sum": "Über zerstreute Menschen klagt man seit rund dreihundert Jahren, erst als Laster, später als Krankheit. Der Soziologe Frank Furedi sieht darin vor allem einen Streit um **moralische Autorität**: Wer darf bestimmen, worauf andere achten sollen? Neue Medien liefern dann den Anlass für die nächste **moralische Panik**.",
       "tell": "Schon 1775 gab es eine ärztliche Kur gegen Konzentrationsprobleme: saure Milch, Stahlpulver und Reiten. Dass sich angeblich keiner mehr konzentrieren kann, ist also keine Erfindung des Smartphones.",
+      "short": [
+        "Keiner kann sich mehr konzentrieren, schuld ist das Handy. Klingt nach heute, oder? Wie alt, schätzt du, ist diese Klage?",
+        "Im Englischen ist das Wort für Unaufmerksamkeit schon 1710 belegt. Damals galt sie als schlechter Charakter. Später sollte sie sogar an der Französischen Revolution mitschuldig sein.",
+        "Der Soziologe Frank Furedi glaubt, dahinter steckt ein Streit um Autorität. Uns fehlt keine Aufmerksamkeit. Sie liegt nur oft woanders, als andere es gern hätten."
+      ],
       "terms": [
         {
           "term": "Moralische Panik",
@@ -250,6 +255,11 @@
         },
         "sum": "People have complained about distraction for some three hundred years, first as a vice, later as an illness. The sociologist Frank Furedi sees it mainly as a fight over **moral authority**: who gets to decide what others should pay attention to? New media then provide the occasion for the next **moral panic**.",
         "tell": "There was a medical cure for poor concentration as early as 1775: sour milk, steel powder and horse riding. So the idea that nobody can concentrate any more was not invented along with the smartphone.",
+        "short": [
+          "Nobody can concentrate any more, and the phone is to blame. Sounds like today, doesn’t it? How old would you say this complaint is?",
+          "The English word for inattention is recorded as early as 1710. Back then it was a sign of bad character. Later it was even blamed for the French Revolution.",
+          "The sociologist Frank Furedi believes the real quarrel is about authority. We do not lack attention. It is often just somewhere other than where people want it."
+        ],
         "terms": [
           {
             "term": "Moral panic",
@@ -404,6 +414,11 @@
       },
       "sum": "Nach vier Monaten in einer nachgebauten Marsstation merkte die Autorin, dass man beschäftigt und trotzdem gelangweilt sein kann. **Situative Langeweile** verschwindet mit der Lage, **existenzielle** legt sich über alles. Sie kann zu Ideen und Tagträumen führen, macht aber auch stumpf, und das wäre auf einem langen Flug gefährlich.",
       "tell": "Sechs Leute lebten vier Monate auf einem Vulkan, als wären sie auf dem Mars. Eine von ihnen war am Ende so abgestumpft, dass sie einen Mitbewohner für einen Einbrecher hielt. Er hatte sich nur den Bart abrasiert.",
+      "short": [
+        "Eine weiße Kuppel an einem Vulkanhang auf Hawaii. Sechs Menschen leben darin seit Monaten, als wären sie auf dem Mars. Dann geht ein Unbekannter an der offenen Tür vorbei.",
+        "Ihr Herz rast. So viel hat sie seit Monaten nicht gefühlt. Erst jetzt merkt sie, wie dumpf sie geworden ist, obwohl sie ständig beschäftigt war.",
+        "Beschäftigt sein und sich langweilen schließen sich nicht aus. Immer dieselben Plätze, Fragen und Wände reichen. Für einen echten Flug zum Mars ist das gefährlich: Gelangweilte machen Fehler."
+      ],
       "terms": [
         {
           "term": "Situative Langeweile",
@@ -544,6 +559,11 @@
         },
         "sum": "After four months in a mock Mars station, the author realised that you can be busy and bored at the same time. **Situational boredom** goes away when the situation does, **existential boredom** settles over everything. It can lead to ideas and daydreams, but it also dulls you, and on a long flight that would be dangerous.",
         "tell": "Six people lived on a volcano for four months as if they were on Mars. By the end, one of them was so numbed that she took a crewmate for an intruder. All he had done was shave off his beard.",
+        "short": [
+          "A white dome on a volcano in Hawaii. For months, six people have been living there as if they were on Mars. Then a stranger walks past the open door.",
+          "Her heart is racing. She has not felt this much in months. Only now does she notice how dull she has become, although she was always busy.",
+          "Being busy and being bored can go together. The same seats, questions and walls are enough. On a real flight to Mars that is dangerous: bored people make mistakes."
+        ],
         "terms": [
           {
             "term": "Situational boredom",
@@ -699,6 +719,11 @@
       },
       "sum": "Für Schopenhauer pendelt das Leben zwischen Schmerz und Langeweile, daher sein **Pessimismus**. Glück ist für ihn nur der Moment, in dem etwas aufhört wehzutun. Ganz zur Ruhe (**Ataraxie**) kommt kaum jemand. Gut lebt, wer halb zufrieden ist: genug Erfolg gegen den Mangel, genug offene Wünsche gegen die Langeweile.",
       "tell": "Schopenhauer, der große Pessimist, spielte jeden Tag eine halbe Stunde Flöte und ging mit seinem weißen Pudel spazieren. Nietzsche fand das verdächtig: So einer könne es mit dem Pessimismus nicht ganz ernst meinen.",
+      "short": [
+        "Wäre er König, sagte er, würde er zuerst befehlen, dass man ihn in Ruhe lässt. Ausgerechnet dieser Mann hat viel über das Glück nachgedacht. Was hat er gefunden?",
+        "Für Schopenhauer schwingt das Leben wie ein Pendel. Fehlt uns etwas, tut es weh. Haben wir alles, wird uns langweilig. Glück ist der Moment, in dem etwas aufhört wehzutun.",
+        "Also kommt es auf das Tempo an: genug Erfolg, damit der Mangel nicht quält, und genug offene Wünsche, damit keine Langeweile aufkommt. Halb zufrieden ist schon ziemlich gut."
+      ],
       "terms": [
         {
           "term": "Pessimismus",
@@ -844,6 +869,11 @@
         },
         "sum": "For Schopenhauer, life swings between pain and boredom, hence his **pessimism**. Happiness is only the moment when something stops hurting. Hardly anyone reaches complete calm (**ataraxia**). To live well is to be half satisfied: enough success to keep want away, enough open wishes to keep boredom away.",
         "tell": "Schopenhauer, the great pessimist, played the flute for half an hour every day and took his white poodle for walks. Nietzsche found that suspicious: a man like that could not be entirely serious about his pessimism.",
+        "short": [
+          "If he were king, he said, his first order would be to be left alone. This man, of all people, thought a great deal about happiness. What did he find?",
+          "For Schopenhauer, life swings like a pendulum. If we lack something, it hurts. If we have everything, we get bored. Happiness is the moment when something stops hurting.",
+          "So it is a matter of pace: enough success that want does not torment us, and enough open wishes to keep boredom away. Half satisfied is already rather good."
+        ],
         "terms": [
           {
             "term": "Pessimism",
@@ -1007,6 +1037,11 @@
       },
       "sum": "Viele würden sich gern bei alten Freunden melden, nur etwa 30 Prozent tun es, wenn man ihnen die Gelegenheit gibt. Der Grund ist eine Art Schüchternheit, weil der andere fremd geworden ist. Gutes Zureden half nicht. Eine **Aufwärmübung** schon: Wer vorher drei Minuten lang vertrauten Leuten schrieb, schickte die Nachricht in mehr als der Hälfte der Fälle ab.",
       "tell": "In einer Studie hatten Leute ungefähr so viel Lust, sich bei einem alten Freund zu melden, wie Müll aufzusammeln. Was half, war kein guter Rat, sondern drei Minuten Aufwärmen: erst ein paar Leuten schreiben, mit denen man sowieso Kontakt hat.",
+      "short": [
+        "Da ist jemand, an den du manchmal denkst. Ihr habt euch nie gestritten, nur verloren. Die Nachricht ist vielleicht sogar schon getippt. Warum schickst du sie nicht ab?",
+        "In einer Studie mussten über 1.000 Leute nur noch auf „Senden“ drücken. Etwa 30 Prozent taten es. Gutes Zureden änderte daran nichts.",
+        "Der Grund ist eine Art Schüchternheit: Der alte Freund fühlt sich fast wie ein Fremder an. Und gegen Schüchternheit hilft Übung. Danach drückte mehr als die Hälfte."
+      ],
       "terms": [
         {
           "term": "Aufwärmübung",
@@ -1143,6 +1178,11 @@
         },
         "sum": "Many people would like to get back in touch with old friends, but only about 30 per cent do so when given the chance. The reason is a kind of shyness, because the other person has become a stranger. Encouragement did not help. A **warm-up exercise** did: after three minutes of messaging people they were in touch with anyway, more than half sent the message.",
         "tell": "In one study, people were about as keen to contact an old friend as they were to pick up rubbish. What helped was not good advice but a three-minute warm-up: first message a few people you are in touch with anyway.",
+        "short": [
+          "There is someone you think of now and then. You never argued, you just lost touch. Perhaps the message is even typed already. Why don’t you send it?",
+          "In one study, more than 1,000 people only had to press “send”. About 30 percent did. Encouraging words changed nothing.",
+          "The reason is a kind of shyness: the old friend feels almost like a stranger. And practice helps against shyness. After some, more than half pressed the button."
+        ],
         "terms": [
           {
             "term": "Warm-up exercise",
@@ -1282,6 +1322,11 @@
       },
       "sum": "Dein Gehirn zeigt dir nie die ganze Welt, sondern eine Auswahl. Es rechnet die Sprünge deiner Augen heraus, die **Sakkaden**, und dämpft Bewegung im Hintergrund. Aus dem, was sich aufdrängt (**Bottom-up**), und dem, was du suchst (**Top-down**), entsteht eine **Prioritätenkarte**, die deinen Blick lenkt.",
       "tell": "Deine Augen springen ständig hin und her. Dein Gehirn rechnet das heraus, sonst sähe die Welt aus wie ein verwackeltes Handyvideo.",
+      "short": [
+        "Ein Fischadler kreist über einem glitzernden, schäumenden Fluss und entdeckt darin eine unscheinbare Forelle. Scharfe Augen allein reichen dafür nicht. Was hilft ihm noch?",
+        "Sein Gehirn wirft das meiste weg, und deines macht es genauso. Große Bewegungen dämpft es wie Kulisse, denn wichtig ist meist, was klein ist und durchs Bild huscht.",
+        "Im Alter lässt dieser Filter nach. Nach einigen Wochen Training sahen Ältere Kleines wieder besser vor Bewegtem. Gelernt hatten sie, den Hintergrund zu übersehen."
+      ],
       "terms": [
         {
           "term": "Sakkaden",
@@ -1414,6 +1459,11 @@
         },
         "sum": "Your brain never shows you the whole world, only a selection. It cancels out the jumps your eyes make, the **saccades**, and dampens movement in the background. What forces itself on you (**bottom-up**) and what you are looking for (**top-down**) combine into a **priority map** that guides your gaze.",
         "tell": "Your eyes are constantly jumping about. Your brain subtracts it all, otherwise the world would look like a shaky phone video.",
+        "short": [
+          "An osprey circles above a glittering, foaming river and spots an inconspicuous trout in it. Sharp eyes alone are not enough for that. What else helps?",
+          "Its brain throws most of it away, and yours does the same. It dampens large movements like scenery, because what matters is usually small and darts across the picture.",
+          "With age this filter weakens. After a few weeks of training, older people were better again at seeing small things against movement. They had learned to overlook the background."
+        ],
         "terms": [
           {
             "term": "Saccades",
@@ -1561,6 +1611,11 @@
       },
       "sum": "Mit der **Selbstbedienung** kamen Preisschilder, Verpackungen und bekannte Marken, denn ein Verkäufer half nicht mehr. Geplant war sie, um Löhne zu sparen. Nebenbei machte sie das Einkaufen gerechter: Wer sich selbst bedient, wird nicht wegen seiner Hautfarbe oder Herkunft warten gelassen, nicht einmal unter den Regeln von **Jim Crow**.",
       "tell": "Als Alan Sainsbury seine Kundschaft in einem der ersten englischen Selbstbedienungsläden mit Einkaufskörben begrüßte, flog ihm ein Korb wütend entgegen. Selbst einzukaufen fanden manche Leute unter ihrer Würde.",
+      "short": [
+        "Früher stellte man sich an einen Tresen, sagte seine Wünsche auf und wartete. Dann ließen zwei Brüder die Kundschaft selbst ans Regal. Sie wollten eigentlich nur Löhne sparen.",
+        "Plötzlich brauchte es Dinge, die wir heute für selbstverständlich halten: Preise auf jedem Stück, Packungen, bekannte Marken. Und einen Grundriss mit Drehkreuz und Kasse am Ausgang.",
+        "Nebenbei geschah etwas, das niemand geplant hatte. Im Süden der USA mussten Schwarze am Tresen warten, bis alle Weißen bedient waren. Am Regal kam jeder gleich dran."
+      ],
       "terms": [
         {
           "term": "Selbstbedienung",
@@ -1691,6 +1746,11 @@
         },
         "sum": "**Self-service** brought price tags, packaging and well-known brands, because no shop assistant was there to help any more. It was meant to save on wages. Along the way it made shopping fairer: if you serve yourself, nobody can keep you waiting because of your skin colour or class, not even under the rules of **Jim Crow**.",
         "tell": "When Alan Sainsbury greeted customers with shopping baskets at one of England’s first self-service stores, one of them threw the basket back at him. Some people thought doing their own shopping was beneath them.",
+        "short": [
+          "People used to stand at a counter, recite what they wanted and wait. Then two brothers let customers go to the shelves themselves. They only meant to save on wages.",
+          "Suddenly things were needed that we now take for granted: a price on every item, packaging, familiar brands. And a floor plan with a turnstile and tills at the exit.",
+          "Along the way something happened that nobody had planned. In the American South, Black customers had to wait at the counter until every white person was served. At the shelf, everyone’s turn was the same."
+        ],
         "terms": [
           {
             "term": "Self-service",
@@ -1840,6 +1900,11 @@
       },
       "sum": "Die berühmten Zufallsentdeckungen stimmen so meist nicht. Flemings offenes Fenster taucht erst 16 Jahre später auf, und hinter Pasteurs Impfstoff standen Hunderte geplante Versuche. Echte Glücksfunde (**Serendipität**) gibt es. Entscheidend ist aber, wer sie erkennt, prüft und daraus etwas macht.",
       "tell": "Die Geschichte, dass das Penicillin durchs offene Fenster kam, erzählte Fleming erst 16 Jahre später. Kollegen sagten, das Fenster sei fast nie offen gewesen. Wahrscheinlich kam der Pilz aus dem Labor einen Stock tiefer.",
+      "short": [
+        "Ein offenes Fenster, eine Spore weht herein, und die Welt hat Penicillin. Eine der schönsten Geschichten der Wissenschaft. Nur: Stimmt sie?",
+        "Jemand stellte den Versuch Dutzende Male nach. Es klappte nur mit einer ganzen Kette von Zufällen, Kältewelle inklusive. Und bei Pasteurs berühmtem Impfstoff war das Entscheidende volle Absicht.",
+        "Glücksfunde gibt es trotzdem, sie heißen Serendipität. Besonders ist aber selten der Fund. Besonders ist, wer ihn erkennt, prüft und etwas daraus macht."
+      ],
       "terms": [
         {
           "term": "Serendipität",
@@ -1972,6 +2037,11 @@
         },
         "sum": "The famous accidental discoveries mostly did not happen that way. Fleming’s open window first appears 16 years later, and behind Pasteur’s vaccine were hundreds of planned experiments. Real lucky finds (**serendipity**) do exist. What matters, though, is who recognises them, checks them and makes something of them.",
         "tell": "Fleming only told the story of penicillin coming in through an open window 16 years later. Colleagues said that window was hardly ever open. The mould probably came from the lab one floor down.",
+        "short": [
+          "An open window, a spore drifts in, and the world has penicillin. One of the loveliest stories in science. But is it true?",
+          "Someone repeated the experiment dozens of times. It only worked with a whole chain of coincidences, cold spell included. And with Pasteur’s famous vaccine, the decisive part was fully intentional.",
+          "Lucky finds do exist, and the word for them is serendipity. But the find is rarely what is special. What is special is the person who recognises it, tests it and makes something of it."
+        ],
         "terms": [
           {
             "term": "Serendipity",
@@ -2115,6 +2185,11 @@
       },
       "sum": "Eigentlich haben Klang und Bedeutung eines Wortes nichts miteinander zu tun, das ist die **Willkür des Zeichens**. Bei Schimpfwörtern gibt es offenbar eine Ausnahme: In ganz verschiedenen Sprachen fehlen ihnen oft weiche Laute wie l, r und w, die **Approximanten**. Baut man sie ein, wie in „darn“ statt „damn“, klingt der Fluch gleich harmloser.",
       "tell": "Schimpfwörter haben in ganz verschiedenen Sprachen etwas gemeinsam: Weiche Laute wie l, r und w kommen darin selten vor. Und sagt man „darn“ statt „damn“, baut man genau so einen weichen Laut ein.",
+      "short": [
+        "Denk an dein liebstes Schimpfwort. Kein Mensch könnte es mit einem Kosenamen verwechseln. Aber warum eigentlich nicht? Klang und Bedeutung haben doch nichts miteinander zu tun.",
+        "Viele tippen auf harte Laute wie p, t und k. Zwei Forschende sammelten die schlimmsten Wörter aus fünf sehr verschiedenen Sprachen, und die harten Laute waren es nicht.",
+        "Auffällig war, was fehlte. Dann erfanden sie Wortpaare wie „yemik“ und „chemik“ und ließen 215 Menschen raten, welches ein Fluch ist. Das Ohr scheint es zu ahnen."
+      ],
       "terms": [
         {
           "term": "Approximanten",
@@ -2249,6 +2324,11 @@
         },
         "sum": "In principle, the sound and meaning of a word have nothing to do with each other: that is the **arbitrariness of the sign**. Swear words seem to be an exception. In very different languages they tend to lack soft sounds such as l, r and w, the **approximants**. Put one in, as in “darn” for “damn”, and the curse sounds milder at once.",
         "tell": "Swear words in very different languages have something in common: soft sounds such as l, r and w are rare in them. And when people say “darn” instead of “damn”, they are adding exactly that kind of soft sound.",
+        "short": [
+          "Think of your favourite swear word. Nobody could mistake it for a pet name. But why not? Sound and meaning are supposed to have nothing to do with each other.",
+          "Many people bet on hard sounds like p, t and k. Two researchers collected the worst words from five very different languages, and it was not the hard sounds.",
+          "What stood out was what was missing. Then they made up pairs such as “yemik” and “chemik” and had 215 people guess which was a swear word. The ear seems to sense it."
+        ],
         "terms": [
           {
             "term": "Approximants",
@@ -2425,6 +2505,11 @@
       },
       "sum": "Soziale Medien sind älter als Facebook: Foren und Chats gab es schon in den 1970er-Jahren. Den größten Unterschied machte der Abschied von der zeitlich sortierten **Timeline**. Seitdem entscheidet eine Schätzung, was dich am längsten festhält, und dein Verhalten wird zum Geschäft (**Überwachungskapitalismus**). Im **Fediverse** lebt die alte Idee kleiner, verbundener Netze weiter.",
       "tell": "Chatten ist viel älter als das Smartphone: Auf einer Lernplattform namens PLATO an einer Universität in Illinois gab es schon in den 1970er-Jahren Foren, Chaträume und Spiele für mehrere Leute.",
+      "short": [
+        "Früher stand in deiner Timeline oben, was zuletzt geschrieben wurde. Du hast bestimmt, wem du folgst, und damit, was du siehst. Weißt du noch, wann das aufhörte?",
+        "Facebook schaffte diese Ordnung früh ab, Twitter und Instagram folgten 2016. Seitdem sortiert eine Schätzung: Was hält dich vermutlich am längsten hier?",
+        "Damit drehte sich auch die Angst um. Man fürchtet nicht mehr, beobachtet zu werden, sondern unsichtbar zu sein. Und dein Verhalten wurde zum Geschäft."
+      ],
       "terms": [
         {
           "term": "Timeline",
@@ -2609,6 +2694,11 @@
       },
       "sum": "Eine anerkannte Diagnose „Social-Media-Sucht“ gibt es nicht, und viele Stunden am Handy sind allein noch keine Sucht. Problematisch wird es, wenn du nicht mehr steuern kannst und Schlaf, Schule oder Freundschaften leiden. Ein Auslöser ist **FOMO**, die Angst, etwas zu verpassen. Verstärkt wird sie durch Apps, die keine Haltepunkte mehr haben.",
       "tell": "Im 18. Jahrhundert warnte man vor der Lesesucht: Junge Leute würden sich in Romanen verlieren und darüber Schlaf und Pflichten vergessen. Der Unterschied zu heute: Ein Buch hat eine letzte Seite, ein Feed nicht.",
+      "short": [
+        "„Ich bin süchtig nach Instagram“, sagt man so. Je nach Fragebogen gelten 5 Prozent als betroffen oder 25. Wie kann das so weit auseinandergehen?",
+        "Weil jede Skala etwas anderes misst. Eine anerkannte Diagnose gibt es nicht, und drei Stunden am Tag sind noch keine Sucht. Ernst wird es, wenn du nicht mehr steuern kannst.",
+        "In einer Studie mit 1.419 Jugendlichen kam zuerst die Angst, etwas zu verpassen, und danach das viele Scrollen. Die Apps verstärken sie, weil ihnen jeder Haltepunkt fehlt."
+      ],
       "terms": [
         {
           "term": "FOMO",

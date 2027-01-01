@@ -446,3 +446,58 @@
 .lustreihe .farbig { border-color: transparent; background: var(--thema); color: #fff; }
 .lustkachel:active, .lustreihe button:active, .lustknopf:active { opacity: 0.75; }
 @media (max-height: 700px) { .ruhe .bild { min-height: 16%; } }
+
+/* „Kurz erzählt“: die Rückseite als kleine Geschichte. Alle Blätter liegen übereinander, so bleibt die Höhe gleich. */
+.umdrehen { position: absolute; z-index: 1; top: calc(var(--rand-oben) + 14px); right: 14px; border-radius: 50%; background: rgb(0 0 0 / 0.28); color: #fff; }
+.geschichte { position: relative; display: flex; flex: 1 1 auto; flex-direction: column; min-height: 0; margin-top: 10px; padding: 16px 20px 14px; border-radius: 26px; background: var(--tief); color: #fff; transition: background 0.35s; }
+.geschichte-striche { display: flex; gap: 5px; margin-bottom: 14px; }
+.geschichte-striche i { flex: 1; height: 4px; border-radius: 2px; background: rgb(255 255 255 / 0.28); transition: background 0.25s; }
+.geschichte-striche i.voll { background: var(--akzent); }
+.geschichte-blaetter { display: grid; flex: 1 1 auto; align-items: center; }
+.geschichte-blatt { grid-area: 1 / 1; font-family: var(--schrift-titel); font-size: calc(clamp(20px, 3.1dvh, 28px) * var(--groesse, 1)); line-height: 1.3; opacity: 0; transform: translateX(14px); visibility: hidden; }
+.geschichte-blatt.sichtbar { opacity: 1; transform: none; visibility: visible; transition: opacity 0.3s, transform 0.35s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.geschichte .erzaehlen { margin: 0; padding: 0; background: none; }
+.geschichte .erzaehlen h2 { margin: 0 0 8px; color: #fff; font-size: 15px; }
+.geschichte .erzaehlen p { font-size: calc(clamp(18px, 2.7dvh, 24px) * var(--groesse, 1)); }
+.geschichte .teilknopf { font-family: var(--schrift-text); }
+/* Die Pointe leuchtet auf. */
+.geschichte:has(.geschichte-blatt:last-child.sichtbar) { background: var(--thema); }
+/* Zwei unsichtbare Flächen: links zurück, sonst weiter. */
+.geschichte-zurueck, .geschichte-vor { position: absolute; inset: 0; padding: 0; border: 0; border-radius: 26px; background: none; }
+.geschichte-zurueck { z-index: 1; right: auto; bottom: 70px; width: 26%; }
+.geschichte-weiter { display: flex; align-items: center; align-self: flex-end; gap: 4px; margin-top: 8px; color: var(--akzent); font-size: 15px; font-weight: 600; }
+.geschichte-weiter .symbol { width: 18px; height: 18px; transform: rotate(180deg); }
+.geschichte-weiter.weg { visibility: hidden; }
+.teilknoepfe { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+.teilknopf[aria-pressed="true"] { background: var(--akzent); color: var(--tief); }
+.teilknopf[aria-pressed="true"] .symbol { fill: currentColor; }
+.wort-text .wort-pointe { margin: 0 0 14px; font-size: 22px; }
+.mitgenommen { padding: 16px 18px; border-radius: 20px; background: var(--thema); color: #fff; }
+.mitgenommen h3 { margin: 0 0 6px; font: 600 15px/1.4 var(--schrift-text); }
+.mitgenommen p { font-family: var(--schrift-titel); font-size: 19px; line-height: 1.34; }
+/* Kleine Bildschirme: weniger Bild und Rand, damit die Geschichte ganz zu sehen ist. */
+@media (max-height: 740px) {
+  .hinten:has(.geschichte) .bild { height: calc(var(--rand-oben) + 62px); }
+  .hinten:has(.geschichte) .karte-text { padding: 10px 14px 0; }
+  .hinten:has(.geschichte) .herkunft { display: none; }
+  .hinten:has(.geschichte) .wege { grid-template-columns: 1fr 1fr; gap: 8px; padding: 8px 14px 0; }
+  .hinten:has(.geschichte) .wege > :only-child { grid-column: 1 / -1; }
+  .hinten:has(.geschichte) .wege > * { min-height: 48px; padding-inline: 8px; font-size: 14px; }
+  .geschichte { margin-top: 0; padding: 12px 16px 10px; }
+  .geschichte-striche { margin-bottom: 8px; }
+  .geschichte .teilknoepfe { margin-top: 10px; }
+}
+@media (prefers-reduced-motion: reduce) { .geschichte-blatt { transform: none; transition: none; } }
+
+/* „Echt oder erfunden?“ im Feed */
+.raetselknopf { border: 0; background: #fff; color: #191715; font-size: 18px; font-weight: 700; }
+.raetsel-hinten { background: var(--thema); color: #fff; }
+.raetsel-hinten .karte-text { padding-bottom: 16px; }
+.raetsel-hinten .siegel { align-self: flex-start; padding: 7px 16px 8px; border-radius: 12px; background: var(--akzent); color: var(--tief); font-family: var(--schrift-titel); font-size: 34px; font-weight: 700; line-height: 1; transform: rotate(-4deg); }
+.raetsel-hinten .siegel.echtes { background: #35b26a; color: #06240f; }
+.raetsel-gefuehl { margin-top: 12px !important; font-size: 15px; }
+.raetsel-gefuehl:empty { display: none; }
+.raetsel-hinten h2 { margin: 10px 0 12px; color: #fff; font-size: calc(33px * var(--groesse, 1)); line-height: 1.12; hyphens: auto; }
+.raetsel-hinten .bild { flex: 1 1 0; height: auto; min-height: 120px; }
+.raetsel-hinten .karte-text { flex: 0 1 auto; }
+.wort-text .plakat-lesen { display: block; }

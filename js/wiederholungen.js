@@ -11,7 +11,7 @@ import { alleWoerter, holeWort, istBehalten } from './woerter.js';
 
 const TAG = 24 * 60 * 60 * 1000;
 
-// Felder: karte (id der Karte oder des Worts), art ("review", "begriff", "quiz", "notiz" oder "wort"), nr,
+// Felder: karte (id der Karte oder des Worts), art ("review", "begriff", "quiz", "notiz", "wort" oder "pointe"), nr,
 // stufe (1 bis 5), dranAb, fertig, merk (bei Begriffen: true = ausgewählt, false = abgewählt. Sonst: true = soll öfter kommen)
 const sammlung = baueSammlung('wiederholungen');
 
@@ -60,6 +60,18 @@ export function merkeBegriff(karte, nr, an) {
   return sammlung.aendere(id, an ? { merk: true, fertig: false, stufe: 1, dranAb: Date.now() + TAG } : { merk: false });
 }
 
+// „Nehm ich mit“: Der Satz zum Weitererzählen kommt nach drei Tagen wieder, wenn du ihn vielleicht schon erzählt hast.
+export const istMitgenommen = (karte) => Boolean(sammlung.hole(idVon(karte, 'pointe', 0))?.merk);
+
+export function nimmMit(karte, an) {
+  legeAn(karte, 'pointe', 0);
+  return sammlung.aendere(idVon(karte, 'pointe', 0), an
+    ? { merk: true, fertig: false, am: Date.now(), stufe: 2, dranAb: Date.now() + WIEDERHOLUNG_NACH_TAGEN[1] * TAG } : { merk: false });
+}
+
+// Die ids der Karten, deren Satz du mitgenommen hast, der neueste zuerst.
+export const mitgenommene = () => sammlung.alle().filter(({ art, merk }) => art === 'pointe' && merk).sort((a, b) => b.am - a.am);
+
 // „Nicht mehr zeigen“ auf dem Plakat. Im Lexikon und in der Notiz bleibt alles stehen.
 export const beende = (id) => sammlung.aendere(id, { merk: false, fertig: true });
 
@@ -85,7 +97,7 @@ export function beantworte(id, gewusst) {
 // Die Knöpfe auf dem Plakat. stufe: die, mit der es gezeigt wurde. So kannst du dich auch umentscheiden.
 export function beurteile(id, stufe, sitzt) {
   const eintrag = sammlung.hole(id);
-  if (eintrag) plane(id, sitzt ? stufe + 2 : 1, eintrag.art === 'begriff' || !sitzt); // Ein Begriff bleibt ausgewählt.
+  if (eintrag) plane(id, sitzt ? stufe + 2 : 1, ['begriff', 'pointe'].includes(eintrag.art) || !sitzt); // Was du ausgewählt hast, bleibt ausgewählt.
 }
 
 // Einfach weitergewischt zählt als gesehen. Sonst kämen dieselben Fragen ständig wieder und verdrängten alles andere.
@@ -96,9 +108,10 @@ export function uebergangen(id) {
 }
 
 const BEGRIFFLICH = ['begriff', 'wort'];
+const OHNE_FRAGE = ['notiz', 'pointe'];
 
-// Erst zeigen, beim nächsten Mal fragen, dann wieder zeigen. Notizen werden nie abgefragt.
-export const istPlakat = ({ art, stufe }) => art === 'notiz' || (BEGRIFFLICH.includes(art) && stufe % 2 === 1);
+// Erst zeigen, beim nächsten Mal fragen, dann wieder zeigen. Notizen und Mitgenommenes werden nie abgefragt.
+export const istPlakat = ({ art, stufe }) => OHNE_FRAGE.includes(art) || (BEGRIFFLICH.includes(art) && stufe % 2 === 1);
 
 export const dranSeiend = (jetzt = Date.now()) =>
   sammlung.alle().filter((frage) => !frage.fertig && frage.dranAb <= jetzt).sort((a, b) => a.dranAb - b.dranAb);
@@ -109,7 +122,7 @@ export function fuerDieRunde(karteVon, anzahl) {
   const dran = dranSeiend().filter((eintrag) => inhaltVon(eintrag, karteVon(eintrag.karte)));
   const rang = ({ merk, art }) => (merk ? 0 : art === 'notiz' ? 1 : 2);
   const auswahl = [];
-  for (const eintrag of dran.filter(({ art }) => art === 'notiz' || BEGRIFFLICH.includes(art)).sort((a, b) => rang(a) - rang(b))) {
+  for (const eintrag of dran.filter(({ art }) => OHNE_FRAGE.includes(art) || BEGRIFFLICH.includes(art)).sort((a, b) => rang(a) - rang(b))) {
     const doppelt = auswahl.some(({ karte, art }) => karte === eintrag.karte || (art === eintrag.art && art !== 'begriff'));
     if (!doppelt && auswahl.length < anzahl) auswahl.push(eintrag);
   }
@@ -128,6 +141,7 @@ export function inhaltVon({ art, nr, stufe, merk, karte: id }, karte) {
   if (art === 'notiz') return notizVon(karte) ? { notiz: notizVon(karte), thema: karte.topic } : null;
   const texte = texteVon(karte);
   const { titel, sprache } = texte;
+  if (art === 'pointe') return merk && texte.tell ? { thema: karte.topic } : null;
   if (art === 'begriff') {
     return merk && texte.terms[nr]?.text ? { ...begriffsfrage(texte.terms[nr], stufe, texte), thema: karte.topic } : null;
   }

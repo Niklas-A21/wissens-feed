@@ -114,6 +114,11 @@
       },
       "sum": "Was noch möglich ist, wirkt oft schöner als das, was schon geschafft ist. Deshalb fühlt sich Planen so gut an: Die Vorfreude ist echt, man nennt sie **antizipatorischen Nutzen**. Zur Falle wird sie, wenn sie das Anfangen ersetzt. Heraus hilft **mentales Kontrastieren**: das Ziel vorstellen, das Hindernis benennen und einen **Wenn-dann-Plan** machen.",
       "tell": "In einem Experiment sollten Leute das Gehalt eines Basketballprofis festlegen. Für einen Neuling, der gute Werte nur haben könnte, boten sie fast eine Million Dollar mehr als für einen, der genau diese Werte schon erreicht hatte. Wir zahlen für das Vielleicht mehr als für den Beweis.",
+      "short": [
+        "Mitternacht, siebzehn offene Tabs. Irgendwo auf dem Laptop liegt ein ausgefeilter Plan für ein Leben, das noch nicht angefangen hat. Warum fängst du nicht einfach an?",
+        "Faulheit ist es selten. Die Vorstellung ist zu schön. Nach dem ersten Date malst du dir schon gemeinsame Urlaube aus, gerade weil du noch fast nichts weißt.",
+        "Mit dem ersten Satz wird aus dem perfekten Buch ein bestimmtes, vielleicht ein mittelmäßiges. Wer anfängt, setzt das Ich aufs Spiel, das es im Kopf längst geschrieben hat."
+      ],
       "terms": [
         {
           "term": "Antizipatorischer Nutzen",
@@ -261,6 +266,11 @@
         },
         "sum": "What might still happen often looks better than what has already been achieved. That is why planning feels so good: the joy of looking forward is real and is called **anticipatory utility**. It becomes a trap when it replaces starting. **Mental contrasting** gets you out: picture the goal, name the obstacle and make an **if-then plan**.",
         "tell": "In one experiment people had to set a basketball player’s salary. They offered almost a million dollars more to a newcomer who might reach certain figures than to a player who had already reached exactly those figures. We pay more for the maybe than for the proof.",
+        "short": [
+          "Midnight, seventeen open tabs. Somewhere on the laptop is a polished plan for a life that has not started yet. Why don’t you just begin?",
+          "It is rarely laziness. The idea itself is too lovely. After a first date you already picture holidays together, precisely because you know almost nothing yet.",
+          "With the first sentence, the perfect book becomes a particular one, perhaps a mediocre one. Whoever begins puts at risk the self that has long since written it in their head."
+        ],
         "terms": [
           {
             "term": "Anticipatory utility",
@@ -427,6 +437,11 @@
       },
       "sum": "Du verstehst viel mehr Wörter, als du benutzt: Der **passive Wortschatz** ist riesig, der **aktive** klein. Lesen füllt vor allem den passiven. Aktiv wird ein Wort, wenn du es aus dem Kopf abrufst (**Retrieval Practice**), selbst darauf kommst (**Generation Effect**) und in einem eigenen Satz verwendest.",
       "tell": "Unnötig komplizierte Wörter lassen einen dümmer wirken, nicht klüger. Der Forscher, der das nachwies, gab seiner Arbeit absichtlich einen völlig geschwollenen Titel und bekam dafür einen Ig-Nobelpreis.",
+      "short": [
+        "Beim Abendessen fragt jemand, ob Banken Geld aus dem Nichts erschaffen. Du weißt es eigentlich. Heraus kommt: „Also, die machen das irgendwie.“ Wo ist dein Wissen hin?",
+        "Du hast zwei Wortschätze. Den riesigen, den du verstehst, und den kleinen, den du selbst benutzt. Lesen füllt vor allem den ersten, das Lager.",
+        "In den zweiten kommen Wörter erst, wenn du sie selbst hervorholst: aus dem Kopf aufschreiben, vor dem Nachschlagen raten, einen Satz über deinen Tag bilden."
+      ],
       "terms": [
         {
           "term": "Aktiver und passiver Wortschatz",
@@ -578,6 +593,11 @@
         },
         "sum": "You understand far more words than you use: your **passive vocabulary** is huge, your **active** one small. Reading mostly fills the passive one. A word becomes active when you recall it from memory (**retrieval practice**), come up with it yourself (**generation effect**) and use it in a sentence of your own.",
         "tell": "Needlessly complicated words make you look less clever, not more. The researcher who showed this gave his paper a deliberately pompous title and won an Ig Nobel Prize for it.",
+        "short": [
+          "Over dinner someone asks whether banks create money out of nothing. You do actually know. What comes out is: “Well, they sort of do it somehow.” Where did your knowledge go?",
+          "You have two vocabularies: the huge one you understand and the small one you use yourself. Reading mostly fills the first, the storeroom.",
+          "Words only reach the second when you fetch them yourself: write things down from memory, guess before looking them up, make a sentence about your day."
+        ],
         "terms": [
           {
             "term": "Active and passive vocabulary",
@@ -744,6 +764,11 @@
       },
       "sum": "Der Essay sagt: Wir denken nicht weniger, weil wir faul sind, sondern weil viele an unserer Ablenkung verdienen. Das ist die **Aufmerksamkeitsökonomie**. Wer das Schreiben einer KI überlässt, lagert das Denken gleich mit aus (**Cognitive Offloading**). Die Forschung hält dagegen, dass Menschen Medien auch ganz bewusst für sich nutzen (**Uses and Gratifications**).",
       "tell": "Orwell fürchtete, dass man uns Bücher und Gedanken verbietet. Huxley beschrieb eine Welt, in der das niemand mehr nötig hat, weil alle gut unterhalten sind. Neil Postman fand schon 1985, dass Huxley recht behält, und da gab es noch nicht einmal das Web.",
+      "short": [
+        "Zwei Stunden durch Videos gewischt, und hinterher hältst du dich für willensschwach. Was, wenn das gar nicht an dir liegt?",
+        "Dieser wütende, bewusst einseitige Essay sagt: Wir leben in einer Ordnung, die am Nichtdenken verdient. Je länger du bleibst, desto mehr bringt deine Zeit ein.",
+        "Verloren gehen dabei ausgerechnet Stille und Langeweile, also die Momente, in denen man nachdenkt. Kritiker halten dagegen: Das Publikum ist weniger hilflos, als der Text meint."
+      ],
       "terms": [
         {
           "term": "Aufmerksamkeitsökonomie",
@@ -897,6 +922,11 @@
         },
         "sum": "The essay argues that we think less not because we are lazy, but because many people profit from our distraction. This is the **attention economy**. If you let an AI do your writing, you hand over the thinking as well (**cognitive offloading**). Researchers object that people also use media quite deliberately, for their own ends (**uses and gratifications**).",
         "tell": "Orwell feared that books and ideas would be banned. Huxley described a world where nobody needs to ban them because everyone is so well entertained. Neil Postman thought as early as 1985 that Huxley was the one who got it right, and that was before the web even existed.",
+        "short": [
+          "Two hours of swiping through videos, and afterwards you think you have no willpower. What if it isn’t about you at all?",
+          "This angry, deliberately one-sided essay says we live in an order that profits from not thinking. The longer you stay, the more your time earns.",
+          "What gets lost is silence and boredom, the very moments in which people think. Critics reply that audiences are less helpless than the essay believes."
+        ],
         "terms": [
           {
             "term": "Attention economy",

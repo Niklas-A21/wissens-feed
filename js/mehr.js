@@ -46,6 +46,7 @@ async function zeichne() {
       baueStimmwahl('Deutsche Stimme', 'de'), baueStimmwahl('Englische Stimme', 'en'),
       baueWahl('Fakten im Feed', { an: 'An', aus: 'Aus' }, einstellungen.fakten ? 'an' : 'aus', (wert) => setze({ fakten: wert === 'an' })),
       baueWahl('Wörter im Feed', { an: 'An', aus: 'Aus' }, einstellungen.woerter ? 'an' : 'aus', (wert) => setze({ woerter: wert === 'an' })),
+      baueWahl('„Echt oder erfunden?“ im Feed', { an: 'An', aus: 'Aus' }, einstellungen.raetsel ? 'an' : 'aus', (wert) => setze({ raetsel: wert === 'an' })),
       baueWahl('Gelesenes auffrischen', { an: 'An', aus: 'Aus' }, einstellungen.wiederholungen ? 'an' : 'aus', (wert) => setze({ wiederholungen: wert === 'an' }))),
     abschnitt('Backup',
       baue('p', { class: 'leise' }, einstellungen.backupAm

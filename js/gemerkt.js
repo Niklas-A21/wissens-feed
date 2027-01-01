@@ -5,15 +5,18 @@ import { oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { baueStelle, bearbeiteStelle } from './leseansicht.js';
 import { alleMarkierungen } from './markierungen.js';
 import { oeffneNotiz } from './notiz.js';
+import { baueErzaehlbox } from './teilen.js';
+import { mitgenommene } from './wiederholungen.js';
 import { datenZu, istEigen, istGelesen } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 import { baueWunschknopf } from './wuensche.js';
 import { baueZeile } from './zeile.js';
 
-const FAECHER = { spaeter: 'Für später', stellen: 'Stellen & Notizen', fakten: 'Fakten', vorbei: 'Vorbeigewischt' };
+const FAECHER = { spaeter: 'Für später', pointen: 'Zum Erzählen', stellen: 'Stellen & Notizen', fakten: 'Fakten', vorbei: 'Vorbeigewischt' };
 const LEER = {
   spaeter: 'Tippe bei einer Karte auf „Später lesen“, dann wartet der Originalartikel hier auf dich.',
+  pointen: 'Tippe am Ende einer kurzen Geschichte auf „Nehm ich mit“. Dann liegt hier Gesprächsstoff für den nächsten Abend mit Freunden.',
   stellen: 'Markiere beim Lesen Sätze, die dir gefallen. Sie sammeln sich hier wie in einem Zitatebuch, zusammen mit deinen Notizen.',
   fakten: 'Wische im Feed einen Fakt nach rechts, dann behältst du ihn hier.',
   vorbei: 'Hier findest du alle Karten wieder, die du weitergewischt und noch nicht gelesen hast.',
@@ -76,6 +79,9 @@ const FACHINHALT = {
       karte.source?.minutes && `${karte.source.minutes} Min`, datenZu(karte.id).erklaerungGelesen ? 'Erklärung schon gelesen' : karte.source?.publication], () => oeffneKartenblatt(karte)) })),
 
   vorbei: (karten) => vorbeigewischte(karten).map((karte) => ({ karte, text: suchtext(karte), baue: () => baueKartenzeile(karte) })),
+
+  pointen: (karten) => mitgenommene().map(({ karte: id }) => karten.find((karte) => karte.id === id)).filter((karte) => karte && texteVon(karte).tell)
+    .map((karte) => ({ karte, text: `${texteVon(karte).tell} ${suchtext(karte)}`, baue: () => rahme(karte, baueErzaehlbox(texteVon(karte), karte)) })),
 
   stellen: (karten, zeichne) => {
     const nachId = new Map(karten.map((karte) => [karte.id, karte]));

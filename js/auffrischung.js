@@ -3,6 +3,7 @@ import { findeBegriff } from './begriffsuche.js';
 import { baue, melde, mitFett } from './dom.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { texteVon } from './sprache.js';
+import { baueTeilknopf } from './teilen.js';
 import { beende, beurteile, inhaltVon } from './wiederholungen.js';
 import { holeWort } from './woerter.js';
 import { bauePlakat, plakatknopf, themaVonWort, wortInhalt } from './wortseite.js';
@@ -19,15 +20,16 @@ export function baueAuffrischung(eintrag, karte, danach) {
     melde(meldung);
     danach();
   });
-  const knoepfe = [knopf(true, 'haken', 'Sitzt', 'Schön. Dann dauert es länger bis zum nächsten Mal.'), knopf(false, 'drehen', 'Öfter zeigen', 'Kommt morgen wieder und dann immer mal wieder.')];
-  const zeige = (sitzt) => knoepfe.forEach((element, i) => element.setAttribute('aria-pressed', sitzt === (i === 0)));
+  const sitzt = eintrag.art === 'pointe' ? ['Hab ich erzählt', 'Schön. So bleibt es am besten hängen.'] : ['Sitzt', 'Schön. Dann dauert es länger bis zum nächsten Mal.'];
+  const knoepfe = [knopf(true, 'haken', ...sitzt), knopf(false, 'drehen', 'Öfter zeigen', 'Kommt morgen wieder und dann immer mal wieder.')];
+  const zeige = (wahl) => knoepfe.forEach((element, i) => element.setAttribute('aria-pressed', wahl === (i === 0)));
   const genug = baue('button', { type: 'button', class: 'textknopf plakat-herkunft', klick: () => {
     beende(id).catch((fehler) => console.error(fehler));
     melde('Kommt nicht mehr in deinen Feed.');
     danach();
   } }, 'Nicht mehr zeigen');
   zeige(null);
-  const plakat = { begriff: ausArtikel, wort: ausLexikon, notiz: ausNotiz }[eintrag.art](eintrag, karte);
+  const plakat = { begriff: ausArtikel, wort: ausLexikon, notiz: ausNotiz, pointe: ausPointe }[eintrag.art](eintrag, karte);
   return bauePlakat({ ...plakat, inhalt: [...plakat.inhalt, genug], knoepfe });
 }
 
@@ -52,6 +54,15 @@ function ausLexikon({ karte: id }) {
   const wort = holeWort(id);
   const istWort = wort.kind === 'wort';
   return { name: `Zur Erinnerung: ${wort.word}`, zeile: 'Aus deinem Lexikon', wort: wort.word, zeichen: istWort ? wort.word[0] : '„', thema: themaVonWort(wort), inhalt: wortInhalt(wort) };
+}
+
+function ausPointe(_, karte) {
+  const { titel, titelSprache, sprache, tell } = texteVon(karte);
+  return {
+    name: 'Zum Weitererzählen', zeile: 'Schon weitererzählt?', thema: karte.topic, wort: titel, zeichen: '„', sprache: titelSprache, aussprache: false,
+    inhalt: [baue('p', { class: 'wort-beispiel wort-pointe', lang: sprache }, tell), baueTeilknopf(tell, karte.source),
+      baue('button', { type: 'button', class: 'textknopf plakat-herkunft plakat-lesen', klick: () => oeffneLeseansicht(karte) }, 'Nochmal lesen')],
+  };
 }
 
 function ausNotiz(eintrag, karte) {

@@ -118,6 +118,11 @@
    },
    "sum": "Peinlich ist nicht die Stille selbst, sondern die Sorge, den anderen nicht zu erreichen. Eine Pause bricht unsere **Gesprächsnormen** und fühlt sich schnell wie Zurückweisung an. Außerdem rutscht dabei die Rolle, die wir spielen. Freunde kennen uns auch von der **Hinterbühne**, deshalb darf es mit ihnen still sein.",
    "tell": "Die britische Polizei empfiehlt bei Befragungen, in Pausen einfach nichts zu sagen. Die meisten Menschen halten Stille so schlecht aus, dass sie von selbst weiterreden. Beim Verhandeln funktioniert das genauso.",
+   "short": [
+    "Im Café schweigst du neben zwanzig Leuten und merkst es nicht einmal. Im Gespräch reichen ein paar Sekunden, und du würdest gern im Boden versinken. Was ist da anders?",
+    "Peinlich wird es nur, wenn jemand dran wäre. Ein gutes Gespräch ist wie ein Tanz. Stockt der Takt, fühlen wir uns zurückgewiesen, auch wenn niemand etwas Böses gesagt hat.",
+    "Hinter der Stille steckt also eine Sorge: Erreiche ich den anderen noch? Bei Freunden fehlt diese Sorge. Deshalb ist Schweigen mit ihnen oft sogar schön."
+   ],
    "terms": [
     {
      "term": "Gesprächsnormen",
@@ -259,6 +264,11 @@
     },
     "sum": "It is not the silence itself that is awkward, but the worry that we are not reaching the other person. A pause breaks our **conversational norms** and quickly feels like rejection. The role we are playing slips as well. Friends know us from **backstage** too, which is why silence with them is fine.",
     "tell": "British police guidance recommends simply saying nothing during pauses in an interview. Most people bear silence so badly that they carry on talking by themselves. It works just as well in negotiations.",
+    "short": [
+     "In a café you sit in silence next to twenty people and don’t even notice. In conversation, a few seconds are enough to make you want to sink into the floor. What is different?",
+     "It only gets awkward when it is someone’s turn. A good conversation is like a dance. When the rhythm falters we feel rejected, even if nobody said anything unkind.",
+     "So behind the silence is a worry: am I still reaching the other person? With friends that worry is missing. That is why being silent with them is often lovely."
+    ],
     "terms": [
      {
       "term": "Conversational norms",
@@ -406,6 +416,11 @@
    },
    "sum": "Vor langen, leeren Fassaden gehen Menschen schneller, fühlen sich schlechter und sind weniger wach. Gute Straßen bieten etwa alle fünf Sekunden etwas Neues, und dafür zählen nur die untersten drei Meter. Nach der **Informationstheorie** ist eine glatte Wand eine Nachricht ohne Inhalt. Langeweile kann sogar Stress auslösen, messbar am **Cortisol**.",
    "tell": "Eine gute Straße zeigt dir ungefähr alle fünf Sekunden etwas Neues. Vor langen leeren Wänden gehen Menschen schneller und fühlen sich schlechter. Amsterdam und Stockholm schreiben deshalb vor, wie viele Türen eine Straße haben muss.",
+   "short": [
+    "Ein Forscher führt Leute durch New York und misst, wie wach ihr Körper ist. Vor der langen, leeren Wand eines Supermarkts schaltet er fast auf Stand-by. Ein paar Schritte weiter leben alle auf.",
+    "Dort gab es Restaurants, offene Türen, Betrieb. Unser Gehirn ist auf Neues aus, und eine glatte Wand ist wie eine Nachricht ohne Inhalt. Langeweile kann sogar Stresshormone steigen lassen.",
+    "Das Schöne daran: Es braucht dafür keine prächtigen Häuser. Für Menschen zu Fuß zählen nur die untersten drei Meter."
+   ],
    "terms": [
     {
      "term": "Hautleitfähigkeit",
@@ -543,6 +558,11 @@
     },
     "sum": "In front of long, blank façades people walk faster, feel worse and are less alert. Good streets offer something new about every five seconds, and only the bottom three metres matter for that. In terms of **information theory**, a smooth wall is a message without content. Boredom can even cause stress, measurable as **cortisol**.",
     "tell": "A good street shows you something new about every five seconds. Past long blank walls, people walk faster and feel worse. That is why Amsterdam and Stockholm lay down how many doors a street must have.",
+    "short": [
+     "A researcher walks people through New York and measures how alert their bodies are. In front of a supermarket’s long blank wall they almost go on standby. A few steps further on, everyone perks up.",
+     "There were restaurants, open doors, bustle. Our brain is after new things, and a smooth wall is like a message without content. Boredom can even make stress hormones rise.",
+     "The good news: it takes no magnificent buildings. For people on foot, only the lowest three metres count."
+    ],
     "terms": [
      {
       "term": "Skin conductance",
@@ -695,6 +715,11 @@
    },
    "sum": "In der Stadt lohnen sich für Vögel drei Eigenschaften: Findigkeit, Neugier auf Neues (**Neophilie**) und Gelassenheit gegenüber Menschen, erkennbar an einer kleinen **Fluchtdistanz**. Tricks wie das Knacken von Nüssen mit Autos geben sie einander weiter, fast wie Traditionen. Wie viel davon schon im Erbgut steckt, ist noch offen.",
    "tell": "In Japan warten Krähen an der Ampel auf Rot, legen eine Walnuss vor die Autos und holen sich das Innere, wenn alle drübergefahren sind. Angefangen hat das 1975 bei einer Fahrschule, weil die Autos dort so schön langsam fahren.",
+   "short": [
+    "In England stellte der Milchmann morgens offene Flaschen vor die Tür, und die Meisen tranken die Sahne. Also verschloss man die Flaschen. Rate mal, wer das Duell nicht verloren gab.",
+    "Wie wandert so ein Trick von Vogel zu Vogel? Eine Forscherin zeigte wenigen Meisen, wie eine Futterkiste aufgeht. Zuerst konnten es ihre engsten Freunde, dann deren Freunde.",
+    "Städte belohnen solche Vögel. Wer findig ist, Neues mag und vor Menschen ruhig bleibt, kommt dort gut durch. Wie viel davon schon im Erbgut steckt, ist noch offen."
+   ],
    "terms": [
     {
      "term": "Neophilie",
@@ -827,6 +852,11 @@
     },
     "sum": "In the city, three traits pay off for birds: resourcefulness, curiosity about new things (**neophilia**) and calm around people, visible in a short **flight distance**. Tricks such as cracking nuts with cars are passed on, almost like traditions. How much of this is already in their genes is still open.",
     "tell": "In Japan crows wait at the lights for red, place a walnut in front of the cars and fetch the inside once everyone has driven over it. It began in 1975 at a driving school, because the cars there go so nicely slowly.",
+    "short": [
+     "In England the milkman used to leave open bottles on the doorstep, and the tits drank the cream. So people sealed the bottles. Guess who did not give up the duel.",
+     "How does a trick like that travel from bird to bird? A researcher showed a few tits how to open a feeding box. Their closest friends learned it first, then the friends’ friends.",
+     "Cities reward such birds. Those that are inventive, like new things and stay calm around people do well there. How much of this is already in the genes is still open."
+    ],
     "terms": [
      {
       "term": "Neophilia",
@@ -977,6 +1007,11 @@
    },
    "sum": "Camus und Sartre teilten den **Existenzialismus**: Das Leben hat keinen vorgegebenen Sinn, also sind wir frei und verantwortlich. Zerbrochen ist ihre Freundschaft an der Frage, ob man für Gerechtigkeit Gewalt anwenden darf. Sartre nahm sie in Kauf, Camus nicht, erst recht nicht nach den **Schauprozessen** in der Sowjetunion.",
    "tell": "Als jemand Präsident de Gaulle riet, den ständig stichelnden Sartre zu verhaften, soll er abgelehnt haben: Einen Voltaire sperrt man nicht ein. So berühmt waren Philosophen damals in Frankreich. Sogar das Ende einer Freundschaft kam in die Zeitung.",
+   "short": [
+    "Zwei Freunde, zwei Berühmtheiten. Zeitungen schrieben sogar darüber, in welchem Café sie saßen. Dann erschien 1951 ein Buch, und danach war die Freundschaft vorbei. Was stand darin?",
+    "Beide fanden: Das Leben hat keinen vorgegebenen Sinn, also sind wir frei und verantwortlich. Nur, darf man für eine gerechte Welt töten? Sartre nahm Gewalt in Kauf. Camus nicht.",
+    "Dahinter stand eine Frage, die bis heute wehtut: Wie viel Unrecht nimmst du für eine gute Idee hin? Camus entschied sich im Zweifel für die Freiheit."
+   ],
    "terms": [
     {
      "term": "Existenzialismus",
@@ -1118,6 +1153,11 @@
     },
     "sum": "Camus and Sartre shared **existentialism**: life has no given meaning, so we are free and responsible. Their friendship broke over the question of whether violence may be used for the sake of justice. Sartre accepted it, Camus did not, least of all after the **show trials** in the Soviet Union.",
     "tell": "When someone advised President de Gaulle to arrest the endlessly needling Sartre, he is said to have declined: one does not lock up a Voltaire. That is how famous philosophers were in France. Even the end of a friendship made the papers.",
+    "short": [
+     "Two friends, two celebrities. Newspapers even reported which café they were sitting in. Then, in 1951, a book appeared, and after that the friendship was over. What was in it?",
+     "Both believed that life has no given meaning, so we are free and responsible. But may you kill for a just world? Sartre accepted violence. Camus did not.",
+     "Behind it was a question that still hurts today: how much injustice will you accept for a good idea? When in doubt, Camus chose freedom."
+    ],
     "terms": [
      {
       "term": "Existentialism",
@@ -1265,6 +1305,11 @@
    },
    "sum": "Viele glauben, dass wir erst durch unsere Lebensgeschichte zu uns selbst werden. Das nennt man **narrative Identität**. Der Philosoph Galen Strawson widerspricht: Nicht jeder erlebt sein Leben als Erzählung, und es tut auch nicht jedem gut. Wer ständig an seiner Geschichte arbeitet, fängt leicht an, sich zu inszenieren.",
    "tell": "Montaigne, der Erfinder des Essays, hielt sein Gedächtnis für das schlechteste der Welt und fand das praktisch: Er vergaß Beleidigungen schneller und musste selbst denken, weil ihm nie einfiel, was andere schon gesagt hatten.",
+   "short": [
+    "„Erzähl mal von dir.“ Viele glauben, wir werden erst durch unsere Lebensgeschichte zu uns selbst. Und wenn dein Leben sich überhaupt nicht wie eine Geschichte anfühlt?",
+    "Dann bist du in guter Gesellschaft. Der Philosoph Galen Strawson weiß, was in seinem Leben passiert ist, aber es fügt sich für ihn nie zu einer Handlung. Ihm fehlt dabei nichts.",
+    "Er warnt sogar: Wer ständig an seiner Geschichte arbeitet, fängt leicht an, sich zu inszenieren. Dann kommt eine gute Geschichte heraus statt eines guten Lebens."
+   ],
    "terms": [
     {
      "term": "Narrative Identität",
@@ -1393,6 +1438,11 @@
     },
     "sum": "Many believe that we only become ourselves through the story of our lives. This is called **narrative identity**. The philosopher Galen Strawson disagrees: not everyone experiences life as a story, and it is not good for everyone either. If you are always working on your story, you easily start to stage yourself.",
     "tell": "Montaigne, the inventor of the essay, thought his memory the worst in the world and found that useful: he forgot insults faster and had to think for himself, because he could never recall what others had already said.",
+    "short": [
+     "“So, tell me about yourself.” Many people think we only become ourselves through our life story. But what if your life doesn’t feel like a story at all?",
+     "Then you are in good company. The philosopher Galen Strawson knows what has happened in his life, but for him it never forms a plot. He misses nothing.",
+     "He even warns: anyone who constantly works on their story easily starts to put on a show. The result is a good story instead of a good life."
+    ],
     "terms": [
      {
       "term": "Narrative identity",
@@ -1545,6 +1595,11 @@
    },
    "sum": "Über Jahrhunderte merkten sich Menschen Kalender, Tonleitern und Glaubenslehren an den Fingern. Solche Merkhilfen heißen **Mnemotechnik**, die berühmteste Merkhand ist die **Guidonische Hand** für Musik. Sie funktioniert wie ein **Gedächtnispalast**: Neues wird an einen vertrauten Ort geheftet. Nur hat diesen Ort jeder immer dabei.",
    "tell": "Im Mittelalter hatte man das Osterdatum in der Hand: Fünf Finger haben 14 Gelenke und 5 Nägel, zusammen 19. Und genau 19 Jahre dauert es, bis der Mond am selben Kalendertag wieder gleich aussieht.",
+   "short": [
+    "In einer chinesischen Höhle tauchte 1900 eine uralte Zeichnung auf: zwei Hände auf Lotusblättern, alle Finger beschriftet. Was hatte man sich da aufgeschrieben?",
+    "Es war ein Speicher zum Mitnehmen. Über Jahrhunderte merkten sich Menschen Kalender, Tonleitern und Glaubenslehren an den Fingern. Ein Italiener brachte 1602 sogar 92 Plätze auf beiden Händen unter.",
+    "Der Trick steckt auch im Gedächtnispalast: Neues hängt man an einen Ort, den man schon kennt. Nur hat diesen Ort jeder immer dabei, und man kann ihn anderen zeigen."
+   ],
    "terms": [
     {
      "term": "Mnemotechnik",
@@ -1685,6 +1740,11 @@
     },
     "sum": "For centuries people memorised calendars, musical scales and religious teachings on their fingers. Such aids are called **mnemonics**, and the most famous memory hand is the **Guidonian hand** for music. It works like a **memory palace**: new things are pinned to a familiar place. Only this place is one that everyone always carries with them.",
     "tell": "In the Middle Ages you had the date of Easter in your hand: five fingers have 14 joints and 5 nails, 19 in all. And it takes exactly 19 years for the moon to look the same again on the same calendar day.",
+    "short": [
+     "In 1900 an ancient drawing turned up in a Chinese cave: two hands on lotus leaves, every finger labelled. What had someone been noting down?",
+     "It was storage to carry with you. For centuries people remembered calendars, scales and religious teachings on their fingers. In 1602 an Italian even fitted 92 places onto both hands.",
+     "The same trick is behind the memory palace: you attach new things to a place you already know. But everyone always has this place with them, and can show it to others."
+    ],
     "terms": [
      {
       "term": "Mnemonics",
@@ -1841,6 +1901,11 @@
    },
    "sum": "Räder und Kutschen gab es längst, aber feste Strecken zum festen Preis erfand erst Blaise Pascal 1662. Die Idee scheiterte und wurde rund 150 Jahre lang vergessen, bis ein Badehausbesitzer in Nantes sie zufällig neu entdeckte. Manche große Erfindung ist eben kein Gerät, sondern ein **Geschäftsmodell**.",
    "tell": "Der Bus wurde aus Versehen erfunden: Ein Badehausbesitzer in Nantes ließ um 1826 Gäste mit einer Kutsche abholen und merkte, dass viele gar nicht baden wollten, sondern nur ans andere Ende der Stadt.",
+   "short": [
+    "Räder und Kutschen gab es längst. Aber eine feste Strecke, ein fester Preis, und jeder darf einsteigen? Darauf musste erst jemand kommen. Und zwar ein Philosoph.",
+    "Blaise Pascal dachte sich das System aus, 1662 rollte in Paris die erste Linie. Dann verbot man Handwerkern und Arbeitern mitzufahren. 1677 war Schluss, und die Idee wurde rund 150 Jahre lang vergessen.",
+    "Dann erfand ihn jemand ein zweites Mal, ohne es zu wollen. Ein neues Gerät brauchte auch er nicht. Manche große Erfindung ist nur eine neue Art, vorhandene Dinge zu benutzen."
+   ],
    "terms": [
     {
      "term": "Geschäftsmodell",
@@ -1977,6 +2042,11 @@
     },
     "sum": "Wheels and carriages had long existed, but fixed routes at a fixed price were only invented by Blaise Pascal in 1662. The idea failed and was forgotten for some 150 years, until a bathhouse owner in Nantes rediscovered it by accident. Some great inventions are not devices at all, but a **business model**.",
     "tell": "The bus was invented by accident: around 1826 a bathhouse owner in Nantes had customers picked up by carriage and noticed that many did not want a bath at all, only a ride to the other end of town.",
+    "short": [
+     "Wheels and carriages had been around for a long time. But a fixed route, a fixed fare, and anyone may get on? Someone had to think of that first. And it was a philosopher.",
+     "Blaise Pascal devised the system, and in 1662 the first line rolled through Paris. Then craftsmen and labourers were banned from riding. By 1677 it was over, and the idea was forgotten for about 150 years.",
+     "Then someone invented it a second time, without meaning to. He needed no new device either. Some great inventions are just a new way of using what already exists."
+    ],
     "terms": [
      {
       "term": "Business model",
@@ -2112,6 +2182,11 @@
    },
    "sum": "Die Geschichte vom wütenden Koch und dem Millionär Vanderbilt ist eine **Ursprungslegende**. Vanderbilt war damals in Europa, knusprige Kartoffeln kannte man schon vorher, und in die Erzählung kam er erst rund 120 Jahre später durch eine Werbeanzeige. Hat eine Erfindung einen Helden und eine perfekte Pointe, lohnt sich ein zweiter Blick.",
    "tell": "Angeblich hat ein wütender Koch die Chips erfunden, weil dem schwerreichen Vanderbilt die Pommes zu dick waren. Vanderbilt war in dem Sommer aber in Europa. Ins Spiel brachte ihn erst 120 Jahre später eine Werbung für Chipstüten.",
+   "short": [
+    "Ein reicher Gast schickt seine Kartoffeln zurück: zu dick. Der Koch schneidet sie vor Wut hauchdünn, und der Chip ist erfunden. So steht es in unzähligen Büchern. Merkst du etwas?",
+    "Die Geschichte ist verdächtig gut. Zwei Volkskundler gingen ihr nach und sahen, wie sie mit der Zeit immer mehr Personal bekam. Am Anfang hieß es nur: Die Chips kommen aus diesem Restaurant.",
+    "Als Faustregel taugt das auch sonst. Hat eine Erfindung einen Helden, einen genauen Tag und eine perfekte Pointe, lohnt sich ein zweiter Blick. Meistens waren es viele."
+   ],
    "terms": [
     {
      "term": "Ursprungslegende",
@@ -2233,6 +2308,11 @@
     },
     "sum": "The story of the angry cook and the millionaire Vanderbilt is an **origin myth**. Vanderbilt was in Europe at the time, crisp potatoes were known before, and he only entered the tale some 120 years later through an advertisement. When an invention has a hero and a perfect punchline, it is worth taking a second look.",
     "tell": "An angry cook supposedly invented potato chips because the tycoon Vanderbilt found his fries too thick. But Vanderbilt was in Europe that summer. He was only written in 120 years later, by an advertisement for chip packaging.",
+    "short": [
+     "A rich guest sends his potatoes back: too thick. Out of spite the cook slices them wafer-thin, and the crisp is invented. Countless books say so. Notice anything?",
+     "The story is suspiciously good. Two folklorists followed it up and saw how it gained more and more characters over time. At first people only said: crisps come from this restaurant.",
+     "It works as a rule of thumb elsewhere too. If an invention has a hero, an exact day and a perfect punchline, take a second look. Usually it was many people."
+    ],
     "terms": [
      {
       "term": "Origin myth",
@@ -2388,6 +2468,11 @@
    },
    "sum": "Ein Lied kann als **Hinweisreiz** eine ganze Szene zurückholen, ohne dass du danach suchst. Solche **unwillkürlichen Erinnerungen** sind bei Musik öfter schön, sogar bei trauriger. Lieder haben zwei Vorteile: Wir hören sie viel öfter als Filme, und sie laufen gerade dann, wenn der Kopf frei ist, beim Putzen oder in der Bahn.",
    "tell": "Traurige Musik weckt öfter schöne Erinnerungen als traurige Wörter oder Geräusche. Und sie kommen am ehesten beim Putzen, Laufen oder Bahnfahren, weil der Kopf da frei hat.",
+   "short": [
+    "An der Straßenecke spielt jemand ein Lied, das du ewig nicht gehört hast. Die Stadt verschwindet. Du weißt wieder, wer damals neben dir stand. Was macht Musik da mit dir?",
+    "Im Versuch weckte sie gar nicht mehr Erinnerungen als Wörter, aber öfter schöne. Und sie hat einen Vorteil: Wie oft siehst du deinen Lieblingsfilm, und wie oft hörst du dein Lieblingslied?",
+    "Ein Lied ist ein guter Schlüssel, und es läuft oft gerade dann, wenn die Tür offen steht. Willst du an einen Sommer denken, leg das Album von damals auf."
+   ],
    "terms": [
     {
      "term": "Unwillkürliche Erinnerung",
@@ -2529,6 +2614,11 @@
     },
     "sum": "A song can be a **retrieval cue** that brings back a whole scene without your looking for it. Such **involuntary memories** are more often pleasant with music, even with sad music. Songs have two advantages: we hear them far more often than we watch films, and they play just when the mind is free, while cleaning or on the train.",
     "tell": "Sad music evokes happy memories more often than sad words or sounds do. And they are most likely to come while you are cleaning, running or on a train, because the mind is off duty then.",
+    "short": [
+     "On a street corner someone plays a song you haven’t heard in ages. The city disappears. You remember who was standing next to you back then. What is music doing to you?",
+     "In the experiment it did not evoke more memories than words, but more often happy ones. And it has an advantage: how often do you watch your favourite film, and how often do you hear your favourite song?",
+     "A song is a good key, and it is often playing just when the door is open. If you want to think of a certain summer, put on the album from back then."
+    ],
     "terms": [
      {
       "term": "Involuntary memory",
@@ -2680,6 +2770,11 @@
    },
    "sum": "Frisch Gelerntes ist zunächst zerbrechlich und muss sich erst festigen, das nennt man **Konsolidierung**. Dabei hilft nicht nur Schlaf: Auch ein paar ruhige Minuten direkt nach dem Lernen verbessern im Schnitt das Erinnern. Der Effekt ist eher klein und nicht bei allen gleich. Sicher ist: Lebhaftes Grübeln oder Träumen stört eher.",
    "tell": "Direkt nach dem Lernen ein paar Minuten nichts zu tun, hilft dem Gedächtnis manchmal ähnlich gut wie ein kurzer Schlaf. Im Schnitt war der Vorteil sogar nach einer Woche noch messbar. Sofort zum Handy zu greifen, ist das Gegenteil davon.",
+   "short": [
+    "Du hast gerade etwas Spannendes gehört. Kopfhörer rein, nächster Podcast. Genau dieser Moment ist heikel. Denn was du eben verstanden hast, ist noch gar nicht sicher gespeichert.",
+    "In den Minuten danach festigt das Gehirn die frische Spur, wohl indem es sie noch einmal abspielt. Im Schlaf klappt das. Und offenbar auch, wenn wenig Neues hereinkommt.",
+    "Der Rat ist angenehm bescheiden: Lass danach eine kleine Lücke. Schau aus dem Fenster. Zu lebhaft träumen solltest du dabei nicht, das störte in den Versuchen eher."
+   ],
    "terms": [
     {
      "term": "Konsolidierung",
@@ -2820,6 +2915,11 @@
     },
     "sum": "What you have just learned is fragile at first and has to settle, which is called **consolidation**. Sleep is not the only help: a few quiet minutes right after learning also improve memory on average. The effect is rather small and not the same for everyone. Vivid daydreaming during the break tends to get in the way.",
     "tell": "Doing nothing for a few minutes right after learning can sometimes help memory about as much as a short sleep. On average the advantage could still be measured a week later. Reaching for your phone at once is the opposite of that.",
+    "short": [
+     "You have just heard something exciting. Headphones in, next podcast. This very moment is delicate. What you have just understood is not yet safely stored.",
+     "In the minutes that follow, the brain strengthens the fresh trace, probably by replaying it. That works during sleep. And apparently also when little that is new comes in.",
+     "The advice is pleasantly modest: leave a small gap afterwards. Look out of the window. Just don’t daydream too vividly, because in the experiments that tended to get in the way."
+    ],
     "terms": [
      {
       "term": "Consolidation",
@@ -2964,6 +3064,11 @@
    },
    "sum": "Ein Orang-Utan behandelte seine Wunde mit einer Heilpflanze, Spatzen halten mit Zigarettenkippen Milben fern. Die Forschung dazu heißt **Zoopharmakognosie**. Schon **Plinius der Ältere** glaubte, dass Menschen viele Heilmittel den Tieren abgeschaut haben. Ob Tiere wissen, dass sie sich behandeln, ist offen.",
    "tell": "Spatzen und Finken sammeln Zigarettenkippen für ihr Nest, weil das Nikotin die Milben tötet. Und der Bärlauch heißt so, weil man schon in der Antike erzählte, dass Bären ihn nach dem Winterschlaf als Erstes fressen.",
+   "short": [
+    "Im Regenwald von Sumatra hat ein Orang-Utan eine Wunde im Gesicht. Er kaut die Blätter einer Liane und streicht Saft und Brei darauf. Zufall?",
+    "Die Pflanze wirkt gegen Bakterien und lindert Schmerzen. Schon in der Antike erzählte man, Jäger hätten von verwundeten Hirschen gelernt, welches Kraut hilft.",
+    "Die Forschung dazu heißt Zoopharmakognosie. Das eigentliche Rätsel hat sie noch nicht gelöst: Weiß ein Tier, dass es sich gerade behandelt? Darauf hat bisher niemand eine sichere Antwort."
+   ],
    "terms": [
     {
      "term": "Zoopharmakognosie",
@@ -3088,6 +3193,11 @@
     },
     "sum": "An orangutan treated its wound with a medicinal plant, and sparrows keep mites away with cigarette butts. Research into this is called **zoopharmacognosy**. **Pliny the Elder** already believed that people had learned many remedies from animals. Whether animals know that they are treating themselves is an open question.",
     "tell": "Sparrows and finches collect cigarette ends for their nests because the nicotine kills mites. And wild garlic is named after bears in many languages, because people in antiquity already said that bears eat it first after hibernation.",
+    "short": [
+     "In the rainforest of Sumatra, an orangutan has a wound on its face. It chews the leaves of a liana and spreads juice and pulp on it. Coincidence?",
+     "The plant fights bacteria and eases pain. Even in antiquity people said that hunters had learned from wounded deer which herb helps.",
+     "This field of research is called zoopharmacognosy. It has not solved the real riddle yet: does an animal know that it is treating itself? So far nobody has a certain answer."
+    ],
     "terms": [
      {
       "term": "Zoopharmacognosy",
@@ -3239,6 +3349,11 @@
    },
    "sum": "Die Datscha begann als Anordnung Peters des Großen an seinen Adel und wurde im 19. Jahrhundert zur **Sommerfrische** der Bürger. Die Sowjetunion machte sie zur Belohnung für Treue, in der Krise der 1990er-Jahre ernährte ihr Garten viele Familien. Geblieben ist die Idee eines Ortes, der nah liegt und sich weit weg anfühlt.",
    "tell": "Die Datscha geht auf einen Befehl zurück: Peter der Große schenkte Adligen um 1710 Grundstücke, aber sie mussten dort auf eigene Kosten Sommerhäuser bauen. So hatte er seine Berater auch in den Ferien in der Nähe.",
+   "short": [
+    "Ein Holzhaus mit Veranda, Tee, Beete, und die Stadt ist weit weg. Gemütlicher geht es kaum. Angefangen hat die Datscha allerdings ganz anders.",
+    "In dem Wort steckt das russische „geben“. Erst gab der Zar, später gab der Sowjetstaat: Wer treu war, bekam ein Häuschen. Und in den 1990er-Jahren ernährte der Garten viele Familien.",
+    "Über drei Jahrhunderte blieb eine Idee gleich: ein Ort, der so nah liegt, dass man hinkommt, und sich so weit weg anfühlt, dass man alles andere vergisst."
+   ],
    "terms": [
     {
      "term": "Nomenklatura",
@@ -3400,6 +3515,11 @@
    },
    "sum": "Müll verrät mehr als Umfragen. William Rathje verglich beides und fand in den Tonnen deutlich mehr Alkohol und Fertiggerichte, als die Leute zugaben. Das nennt man **soziale Erwünschtheit**, sein Fach **Garbologie**. Was als Abfall gilt, steht dabei nicht fest: Früher wurde fast alles weiterverwendet, heute landet sogar Gold in der Tonne.",
    "tell": "Ein Archäologe hat Mülldeponien ausgegraben und verglichen, was Leute über ihre Ernährung sagen und was in ihrer Tonne liegt. In Umfragen lebten alle gesund, im Müll lagen deutlich mehr Alkohol und Fertiggerichte.",
+   "short": [
+    "In den 1970er-Jahren hat ein Forscher eine seltsame Idee. Alte Abfallgruben verraten viel über frühere Zeiten. Warum also nicht den Müll von heute ausgraben?",
+    "Müll ist eine ehrliche Quelle, denn er war nie dafür gedacht, gelesen zu werden. In Umfragen dagegen sagen wir gern, was gut klingt. Das nennt man soziale Erwünschtheit.",
+    "Was Müll überhaupt ist, ändert sich ständig. Im 19. Jahrhundert verkaufte man in London sogar Hundekot, Gerber brauchten ihn. Heute landet dafür Gold in der Tonne, in alten Leiterplatten."
+   ],
    "terms": [
     {
      "term": "Garbologie",

@@ -183,6 +183,7 @@ function pruefeKarte(roh) {
     },
     sum: wert.sum ? text(wert.sum, `${vor}sum`) : '', // In Kürze, freiwillig
     tell: wert.tell ? text(wert.tell, `${vor}tell`) : '', // Zum Weitererzählen, freiwillig
+    short: liste(wert.short, `${vor}short`, text), // Kurz erzählt, freiwillig: die Blätter vor „tell“
     terms: liste(wert.terms, `${vor}terms`, begriff),
     quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),
     review: liste(wert.review, `${vor}review`, (eintrag, feld) => ({ q: text(eintrag?.q, feld), a: text(eintrag?.a, feld) })),

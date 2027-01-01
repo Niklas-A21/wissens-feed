@@ -10,6 +10,8 @@ import { baueFragenkarte } from './fragenkarte.js';
 import { setzeKarten } from './gelesenes.js';
 import { baueKartenzeile, vorbeigewischte } from './gemerkt.js';
 import { baueKarte, passeSchriftAn } from './karte.js';
+import { holeRaetsel } from './raetsel.js';
+import { baueRaetselkarte, waehleRaetsel } from './raetselkarte.js';
 import { alleKarten } from './karten.js';
 import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_AUFFRISCHUNG, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { oeffneLustwahl } from './lust.js';
@@ -25,7 +27,7 @@ import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
-import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, uebergangen } from './wiederholungen.js';
+import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, mitgenommene, uebergangen } from './wiederholungen.js';
 import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
 import { baueWortseite } from './wortseite.js';
 import { erinnerungFaellig, kartenZuWuenschen, neueWuensche } from './wuensche.js';
@@ -37,7 +39,7 @@ const fortschritt = document.querySelector('#fortschritt');
 
 // Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
 // Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
-// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "wuensche" oder "spiel", id, anlass, ids }]), position,
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "raetsel", "wuensche" oder "spiel", id, anlass, ids }]), position,
 // gezeigt (ids), umgedreht (ids der Karten, die du in dieser Runde umgedreht hast), fertig
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
@@ -100,6 +102,7 @@ const gibtEs = ({ typ, id, ids }) => {
   if (typ === 'fakten') return ids.some(holeFakt);
   if (['spiel', 'wuensche'].includes(typ)) return true;
   if (typ === 'wort') return Boolean(holeWort(id));
+  if (typ === 'raetsel') return Boolean(holeRaetsel(id));
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
@@ -185,6 +188,10 @@ function baueMischung(auswahl, rundenNr, thema) {
     if (ids.length > 0) dazwischen.push({ nach: 3, platz: { typ: 'fakten', id: 'fakten', ids } });
   }
 
+  // Einmal kurz mitraten, in der zweiten Hälfte, wenn die Runde sonst gleichförmig würde.
+  const raetsel = einstellungen.raetsel && plaetze.length > 4 && waehleRaetsel();
+  if (raetsel) dazwischen.push({ nach: Math.round(plaetze.length * 0.55), platz: { typ: 'raetsel', id: raetsel } });
+
   // Das erste Wort nach der zweiten Karte, die anderen gleichmäßig über die Runde verteilt.
   if (einstellungen.woerter) {
     const ids = waehleWoerter(rundenNr, Math.ceil(auswahl.length / KARTEN_PRO_WORT));
@@ -225,6 +232,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   }
   if (typ === 'spiel') return baueSpielseite();
   if (typ === 'wuensche') return baueErinnerung();
+  if (typ === 'raetsel') return baueRaetselkarte(id);
   if (typ === 'wort') return baueWortseite(id, () => setTimeout(weiter, 700));
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
@@ -350,6 +358,7 @@ function fuelleRuheseite(seite, amAnfang) {
   seite.querySelector('.ruhe-text').replaceChildren(...[
     baue('h2', {}, amAnfang ? 'Schön, dass du da bist' : 'Fertig für jetzt'),
     baue('p', {}, text),
+    !amAnfang && baueMitgenommenes(),
     !amAnfang && baueVorbeiknopf(),
     baueLesetipp(),
     nachId.size > 0 && baueZeitwahl([...nachId.values()]),
@@ -360,6 +369,16 @@ function fuelleRuheseite(seite, amAnfang) {
     baue('button', { type: 'button', class: 'textknopf', klick: oeffneWunschfeld }, 'Worüber willst du mehr wissen?'),
     backupWaereGut() && baue('button', { type: 'button', class: 'textknopf', klick: startBackup }, 'Notizen und Stellen mal wieder sichern?'),
   ].filter(Boolean));
+}
+
+// Was du gerade mitgenommen hast, steht zum Schluss noch einmal da. Wer etwas bald weitererzählt, behält es länger.
+function baueMitgenommenes() {
+  const karte = nachId.get(mitgenommene().find(({ karte: id, am }) => runde.gezeigt.includes(id) && Date.now() - am < 2 * 60 * 60 * 1000)?.karte);
+  if (!karte) return null;
+  const { tell, sprache } = texteVon(karte);
+  const kasten = baue('div', { class: 'mitgenommen' }, baue('h3', {}, 'Erzähl es heute jemandem'), baue('p', { lang: sprache }, tell));
+  faerbe(kasten, karte.topic);
+  return kasten;
 }
 
 function baueErinnerung() {

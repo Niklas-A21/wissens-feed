@@ -7,6 +7,7 @@ export const einstellungen = {
   wiederholungen: true, // „Weißt du noch?“ im Feed
   fakten: true, // Faktenstapel im Feed
   woerter: true, // Wörter und Redewendungen im Feed
+  raetsel: true, // „Echt oder erfunden?“ im Feed
   vorlesetempo: 1, // 1 = normal
   stimmen: {}, // ausgesuchte Stimmen beim Vorlesen: { de, en }
   sortierung: 'neu', // Reihenfolge der gelesenen Artikel, siehe bibliothek.js
