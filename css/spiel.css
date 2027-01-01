@@ -263,3 +263,14 @@
 .teilknopf { display: inline-flex; align-items: center; gap: 7px; min-height: 44px; padding: 0 14px 0 10px; border: 0; border-radius: 22px; background: rgb(255 255 255 / 0.16); color: inherit; font-size: 15px; font-weight: 600; }
 .teilknopf .symbol { width: 20px; height: 20px; }
 .erzaehlen .teilknopf { margin-top: 14px; }
+
+/* Karten, die es zu einem Wunsch schon gibt */
+.schonda { flex: 1 0 100%; min-width: 0; }
+.schonda:empty { display: none; }
+.schonda p { margin: 6px 0 0; color: var(--leise); font-size: 15px; }
+.wunschliste li:has(.schonda) { flex-wrap: wrap; }
+.wunschliste .schonda { margin-top: -8px; }
+.schonda .zeile { border: 0; }
+.schonda .zeile .bild { width: 56px; height: 56px; border-radius: 12px; }
+.schonda .zeile strong { font-size: 18px; }
+.wunschliste li > span:first-child { flex: 1; }

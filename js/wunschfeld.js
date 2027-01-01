@@ -6,6 +6,7 @@ import { linkAus } from './eintrag.js';
 import { alleKarten } from './karten.js';
 import { oeffneKartenblatt } from './kartenliste.js';
 import { ANLEITUNG } from './profil.js';
+import { baueSchonda } from './schonda.js';
 import { texteVon } from './sprache.js';
 import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, neueWuensche, offeneWuensche, wunschText } from './wuensche.js';
 
@@ -13,7 +14,9 @@ export async function oeffneWunschfeld() {
   const karten = await alleKarten();
   const feld = baue('input', { class: 'notizfeld', type: 'text', maxlength: '300', autocomplete: 'off', enterkeyhint: 'done', 'aria-label': 'Was willst du wissen?', placeholder: 'Zum Beispiel: Hannah Arendt' });
   const listen = baue('div', { class: 'wuensche' });
-  const formular = baue('form', { class: 'wunschformular' }, feld, baue('button', { type: 'submit', class: 'gross voll' }, 'Merken'));
+  const schonda = baueSchonda();
+  feld.addEventListener('input', () => schonda.zeige({ titel: feld.value }));
+  const formular = baue('form', { class: 'wunschformular' }, feld, schonda.kasten, baue('button', { type: 'submit', class: 'gross voll' }, 'Merken'));
   formular.addEventListener('submit', async (ereignis) => {
     ereignis.preventDefault();
     const eingabe = feld.value.trim();
@@ -23,6 +26,7 @@ export async function oeffneWunschfeld() {
       const ohneLink = eingabe.replace(/https?:\/\/\S+/i, '').trim();
       await merkeWunsch((link && ohneLink !== eingabe ? ohneLink : eingabe) || link, link);
       feld.value = '';
+      schonda.zeige(null);
       melde('Gemerkt');
       zeichne();
     } catch (fehler) {
@@ -52,7 +56,7 @@ export async function oeffneWunschfeld() {
     listen.replaceChildren(...[
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
       offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, titel, genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
-        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'))))),
+        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel }))))),
       offene.length > 0 && baue('p', { class: 'leise' }, 'Schick die Liste in irgendeinen Chat mit Claude und füge die Antwort hier ein. Die neuen Karten stehen dann ganz vorn in deinem Feed.'),
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => schicke(neue.length > 0 ? neue : offene) }, neue.length > 0 ? 'An Claude schicken' : 'Nochmal schicken'),
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport({ antwort: true }); } }, 'Antwort einfügen'),
@@ -70,11 +74,18 @@ export async function oeffneWunschfeld() {
   zeichne();
 }
 
+function baueVorhandene(wunsch) {
+  const { kasten, zeige } = baueSchonda();
+  zeige(wunsch);
+  return kasten;
+}
+
 const auftrag = (liste) => `Diese Dinge möchte ich gern wissen:
 ${liste}
 
 Such mir zu jedem Punkt einen guten Artikel oder eine andere verlässliche Quelle und schreib daraus eine Karte. Trag bei jeder Karte das angegebene Feld "wish" ein.
 Steht hinter „Genauer“ etwas, richte dich danach: Darum geht es mir vor allem. Brauchst du für einen Punkt mehrere Karten, bekommen alle dasselbe "wish", aber jede eine eigene "id".
+Steht dort „Habe ich schon“, kenne ich diese Karten. Such dann einen Artikel, der etwas Neues dazu erzählt.
 Steht dort ein Link zu einem Video: Nimm Titel, Beschreibung und Transkript, wenn du sie öffnen kannst, und gib das Video als "source" an, bei YouTube mit "platform":"YouTube". Kommst du nicht an den Inhalt, nimm einen freien Artikel zum selben Thema und schreib das in die Einordnung. Tu nie so, als hättest du das Video gesehen.
 
 ${ANLEITUNG}`;

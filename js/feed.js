@@ -28,7 +28,7 @@ import { faerbe } from './themen.js';
 import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, uebergangen } from './wiederholungen.js';
 import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
 import { baueWortseite } from './wortseite.js';
-import { erinnerungFaellig, istGewuenscht, neueWuensche } from './wuensche.js';
+import { erinnerungFaellig, kartenZuWuenschen, neueWuensche } from './wuensche.js';
 import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeitwahl } from './zeit.js';
 
@@ -114,11 +114,13 @@ function gewichte() {
 }
 
 function waehle(rundenNr) {
+  const karten = wahlkarten();
+  const passendZumWunsch = kartenZuWuenschen(karten);
   return waehleRunde({
-    karten: wahlkarten(), datenZu,
+    karten, datenZu,
     gewichtVon: gewichte(),
     groesse: einstellungen.kartenProRunde,
-    gewuenscht: ({ wish }) => Boolean(wish) && istGewuenscht(wish),
+    gewuenscht: (karte) => passendZumWunsch.has(karte),
     ueberraschung: rundenNr % UEBERRASCHUNG_JEDE === 0,
   });
 }

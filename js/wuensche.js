@@ -4,18 +4,22 @@ import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
 import { einstellungen } from './einstellungen.js';
 import { WUNSCHERINNERUNG } from './konfiguration.js';
+import { passendeKarten } from './passende.js';
 import { baueSammlung } from './sammlung.js';
+import { baueSchonda } from './schonda.js';
 
-const sammlung = baueSammlung('wuensche'); // Felder: titel, genauer (was daran interessiert), seit, link, geschicktAm. Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
+const sammlung = baueSammlung('wuensche'); // Felder: titel, genauer (was daran interessiert), seit, link, geschicktAm, kannte (Karten, die es beim Wünschen schon gab). Die id gehört zum Fakt oder Zeitpunkt oder beginnt mit "wunsch-".
 
 export const ladeWuensche = sammlung.lade;
 export const istGewuenscht = (id) => Boolean(sammlung.hole(id));
 export const vergissWunsch = sammlung.entferne;
 
-// Wünsche, zu denen es noch keine Karte gibt, der älteste zuerst.
+// Was es beim Wünschen schon gab, erfüllt den Wunsch nicht: Dann willst du etwas Neues dazu.
+const erfuellt = (wunsch, karte) => karte.wish === wunsch.id && !wunsch.kannte?.includes(karte.id);
+
+// Wünsche, zu denen noch keine neue Karte gekommen ist, der älteste zuerst.
 export function offeneWuensche(karten) {
-  const erfuellt = new Set(karten.map(({ wish }) => wish));
-  return sammlung.alle().filter(({ id }) => !erfuellt.has(id)).sort((a, b) => a.seit - b.seit);
+  return sammlung.alle().filter((wunsch) => !karten.some((karte) => erfuellt(wunsch, karte))).sort((a, b) => a.seit - b.seit);
 }
 
 // Wünsche, die Claude noch nicht kennt.
@@ -38,8 +42,11 @@ export const merkeWunsch = (titel, link = '') => sammlung.aendere(`wunsch-${Date
 
 // Wünsche, zu denen die Karte schon da ist: [{ id, karte }]
 export function erfuellteWuensche(karten) {
-  return karten.filter(({ wish }) => wish && istGewuenscht(wish)).map((karte) => ({ id: karte.wish, karte }));
+  return sammlung.alle().flatMap((wunsch) => karten.filter((karte) => erfuellt(wunsch, karte)).map((karte) => ({ id: wunsch.id, karte })));
 }
+
+// Alle Karten, die zu einem deiner Wünsche passen, auch wenn sie nicht eigens dafür geschrieben wurden.
+export const kartenZuWuenschen = (karten) => new Set(sammlung.alle().flatMap((wunsch) => passendeKarten(wunsch, karten)));
 
 // Zum Ändern eines Wunschs: worum es geht und was daran besonders interessiert. Gespeichert wird beim Tippen.
 // fertig() läuft nach „Fertig“ und nach „Wunsch entfernen“.
@@ -73,27 +80,35 @@ export function baueWunschknopf({ id, title }) {
   const wort = baue('span', {});
   const knopf = baue('button', { type: 'button', class: 'wunschknopf', klick: () => tippe() }, symbol('herz'), wort);
   const mehr = baue('button', { type: 'button', class: 'textknopf', klick: () => oeffne() });
+  const schonda = baueSchonda();
   const zeige = () => {
     const gewuenscht = istGewuenscht(id);
     knopf.setAttribute('aria-pressed', gewuenscht);
     wort.textContent = gewuenscht ? 'Karte gewünscht' : 'Dazu will ich mehr';
     mehr.hidden = !gewuenscht;
     mehr.textContent = sammlung.hole(id)?.genauer ? 'Ändern' : 'Was genau?';
+    return schonda.zeige(gewuenscht ? { id, titel: title } : null);
   };
   const oeffne = () => {
     const schliesse = oeffneBlatt({ titel: 'Dazu will ich mehr', inhalt: [baueWunschfelder(id, () => schliesse())], beimSchliessen: zeige });
   };
-  function tippe() {
+  async function tippe() {
     // Was du dazugeschrieben hast, soll nicht durch einen Tipp aufs Herz verschwinden.
     if (sammlung.hole(id)?.genauer) return oeffne();
     const neu = !istGewuenscht(id);
     versuche(neu ? sammlung.aendere(id, { titel: title, seit: Date.now() }) : sammlung.entferne(id));
-    zeige();
-    if (neu) melde('Gemerkt. Deine Wünsche stehen unter „Mein Wissen“.');
+    const vorhandene = await zeige();
+    if (!neu || !istGewuenscht(id)) return;
+    const kannte = vorhandene.filter(({ wish }) => wish === id).map((karte) => karte.id);
+    if (kannte.length > 0) versuche(sammlung.aendere(id, { kannte }));
+    // Die Meldung würde sonst die Karten verdecken, die es schon gibt.
+    if (vorhandene.length === 0) melde('Gemerkt. Deine Wünsche stehen unter „Mein Wissen“.');
   }
   zeige();
-  return baue('div', { class: 'wunschzeile' }, knopf, mehr);
+  return baue('div', { class: 'wunschzeile' }, knopf, mehr, schonda.kasten);
 }
 
-export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link, genauer }) =>
-  `- ${titel}${link && !titel.includes(link) ? ` ${link}` : ''}${genauer ? `. Genauer: ${genauer.replace(/\s+/g, ' ')}` : ''} ("wish":"${id}")`).join('\n');
+export const wunschText = (karten, wuensche = offeneWuensche(karten)) => wuensche.map(({ id, titel, link, genauer }) => {
+  const vorhandene = passendeKarten({ id, titel }, karten).map((karte) => `„${karte.title}“`);
+  return `- ${titel}${link && !titel.includes(link) ? ` ${link}` : ''}${genauer ? `. Genauer: ${genauer.replace(/\s+/g, ' ')}` : ''}${vorhandene.length > 0 ? `. Habe ich schon: ${vorhandene.join(' und ')}` : ''} ("wish":"${id}")`;
+}).join('\n');

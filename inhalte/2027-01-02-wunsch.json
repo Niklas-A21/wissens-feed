@@ -1,0 +1,330 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-marx-kapital-idee",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Gesellschaft",
+   "mood": [
+    "nachdenken"
+   ],
+   "subtopic": "Kapitalismus",
+   "type": "essay",
+   "typeLabel": "Essay einer Wirtschaftsjournalistin",
+   "title": "„Das Kapital“ und seine Bedeutung: Was Marx richtig sah und wo er sich irrte",
+   "source": {
+    "title": "„Das Kapital“ und seine Bedeutung",
+    "publication": "bpb, Aus Politik und Zeitgeschichte",
+    "platform": "bpb",
+    "url": "https://www.bpb.de/shop/zeitschriften/apuz/247633/das-kapital-und-seine-bedeutung/",
+    "minutes": 15,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum Dagobert Duck für Marx gar kein Kapitalist wäre",
+    "Wie aus sechs Stunden Arbeit der Gewinn eines anderen wird",
+    "Ein Fehler, den Marx kannte und nie lösen konnte"
+   ],
+   "blurb": "Kaum ein Buch ist so berühmt und wird so selten zu Ende gelesen. Dabei steckt im Kern ein einfacher Gedanke über Geld, das nie stillstehen darf. Die Wirtschaftsjournalistin Ulrike Herrmann erklärt, was Marx als Erster verstanden hat, warum seine Revolution ausblieb und weshalb sogar konservative Ökonomen bei ihm abgeschrieben haben.",
+   "explanation": {
+    "minutes": 4,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Was Dagobert Duck falsch macht"
+     },
+     {
+      "t": "p",
+      "text": "Stell dir Dagobert Duck vor, wie er in seinen Goldtalern badet. Er hält sich für unermesslich reich. Marx hätte darüber gelacht, meint Ulrike Herrmann. Denn Geld, das im Speicher liegt, ist für ihn bloß ein Schatz. Zu Kapital wird es erst, wenn es ihn verlässt, in Waren gesteckt wird und als mehr Geld zurückkommt."
+     },
+     {
+      "t": "p",
+      "text": "Dafür fand Marx eine kurze Formel: G-W-G'. Geld wird zu Ware, und die Ware wird zu mehr Geld. Das klingt harmlos, war aber neu. Andere Ökonomen behandelten Kapital wie einen Besitz, den man zählen kann. Bei Marx ist es eine Bewegung. Hört sie auf, ist auch das Kapital weg."
+     },
+     {
+      "t": "h",
+      "text": "Warum niemand aussteigen kann"
+     },
+     {
+      "t": "p",
+      "text": "Adlige bauten von ihrem Reichtum Schlösser und feierten Feste. Warum lehnt sich ein Fabrikant nicht genauso zurück? Marx spottete: „Akkumuliert, Akkumuliert! Das ist Moses und die Propheten.“ Akkumulieren heißt anhäufen und wieder investieren. Mit Gier allein erklärte er das aber nicht, sondern mit der Technik."
+     },
+     {
+      "t": "p",
+      "text": "Kauft eine Firma eine bessere Maschine, kann sie billiger herstellen und verdient eine Weile extra. Also müssen alle anderen nachziehen, sonst gehen sie unter. Der Vorsprung verschwindet, und das Rennen beginnt von vorn. Der einzelne Unternehmer glaubt zu entscheiden. In Wahrheit wird er getrieben."
+     },
+     {
+      "t": "easy",
+      "text": "Das ist wie im Konzert, wenn vorne jemand aufsteht, um besser zu sehen. Dahinter müssen alle auch aufstehen. Am Ende sieht keiner besser als vorher, aber alle stehen."
+     },
+     {
+      "t": "h",
+      "text": "Konkurrenz frisst Konkurrenz"
+     },
+     {
+      "t": "p",
+      "text": "Große Firmen überleben dieses Rennen am ehesten, weil sich teure Maschinen bei hohen Stückzahlen besser lohnen. Marx schloss daraus, dass am Ende wenige Riesen eine ganze Branche beherrschen. Fachleute nennen das ein Oligopol. In Deutschland machten Großunternehmen 2012 nur ein Prozent aller Firmen aus, aber 68 Prozent des Umsatzes. Hier behielt er recht, sagt Herrmann."
+     },
+     {
+      "t": "h",
+      "text": "Die sechs Stunden, die übrig bleiben"
+     },
+     {
+      "t": "p",
+      "text": "Und woher kommt der Gewinn? Marx übernahm von Adam Smith und David Ricardo die Annahme, dass allein Arbeit Wert schafft. Dann rechnete er weiter. Angenommen, eine Arbeiterin braucht sechs Stunden, um so viel herzustellen, wie sie mit ihrer Familie zum Leben braucht. Sie arbeitet aber zwölf. Was in den anderen sechs Stunden entsteht, behält der Fabrikant. Das nannte Marx den Mehrwert."
+     },
+     {
+      "t": "p",
+      "text": "Die Rechnung hat einen Haken, und Marx kannte ihn. Wenn nur menschliche Arbeit neuen Wert schafft, müsste eine Baufirma mit vielen Leuten viel mehr Gewinn machen als eine Autofabrik voller Maschinen. So ist es aber nicht, sonst würden alle nur noch bauen. Wie aus dem Wert einer Ware ihr Preis wird, konnte er nie zeigen. Das heißt heute Transformationsproblem. Der Sozialdemokrat Eduard Bernstein schlug deshalb 1898 vor, auf den Mehrwert ganz zu verzichten: Um Ungleichheit zu zeigen, genüge die Statistik der Einkommen."
+     },
+     {
+      "t": "h",
+      "text": "Die Revolution, die nicht kam"
+     },
+     {
+      "t": "p",
+      "text": "Marx erwartete, dass die Arbeiter immer ärmer werden und die wenigen übrigen Kapitalisten eines Tages einfach absetzen. Aus der Luft gegriffen war das nicht. Zwischen 1830 und 1860 schrumpften englische Soldaten im Schnitt um zwei Zentimeter, weil die Menschen schlecht ernährt waren."
+     },
+     {
+      "t": "p",
+      "text": "Doch ab etwa 1880, kurz vor und nach seinem Tod, stiegen die Löhne deutlich, vor allem dank der Gewerkschaften. Aus Arbeitern wurden Kunden. Gerade das hielt den Kapitalismus am Leben, denn erst der Massenkonsum machte neue Produkte möglich. Auch beim Geld lag Marx daneben: Er hielt es für eine Ware wie Gold. Dass es vor allem eine Vereinbarung ist und Kredite neues Geld schaffen, sah er nicht."
+     },
+     {
+      "t": "h",
+      "text": "Der heimliche Schüler"
+     },
+     {
+      "t": "p",
+      "text": "Berühmt für das Bild der kreativen Zerstörung ist ein anderer, der konservative Ökonom Joseph Schumpeter. Für Herrmann hat er Marx vor allem ausgeschmückt: derselbe Antrieb durch neue Technik, dieselben Nachahmer, nur ohne Mehrwert und mit dem Unternehmer als Helden. Schumpeter selbst machte kein Geheimnis daraus, wie viel er Marx verdankte."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Essay mit klarer Meinung, von einer Journalistin der „taz“. Viele Ökonomen lehnen die Lehre vom Wert der Arbeit ab, andere verteidigen Marx auch dort, wo Herrmann ihn für widerlegt hält. Was spätere Staaten in seinem Namen taten, ist hier kein Thema."
+     }
+    ]
+   },
+   "sum": "Kapital ist für Marx kein Besitz, sondern eine **Bewegung**: Geld wird investiert, damit mehr Geld zurückkommt, und die Konkurrenz zwingt alle mitzumachen. Den Gewinn erklärte er mit dem **Mehrwert**, also der Arbeit, die über den Lohn hinausgeht. Bei Technik und Großkonzernen behielt er recht, bei der Verarmung der Arbeiter nicht.",
+   "tell": "Für Marx wäre Dagobert Duck gar kein Kapitalist. Geld, das nur im Speicher liegt, ist bei ihm bloß ein Schatz. Kapital wird es erst, wenn man es investiert und mehr zurückbekommt. Hört die Bewegung auf, ist auch das Kapital weg.",
+   "terms": [
+    {
+     "term": "Mehrwert",
+     "main": true,
+     "text": "Bei Marx der Wert, den Beschäftigte über ihren eigenen Lohn hinaus schaffen und den der Unternehmer behält. Im Alltag meint das Wort heute nur noch einen zusätzlichen Nutzen."
+    },
+    {
+     "term": "Oligopol",
+     "text": "Wenige große Firmen beherrschen einen ganzen Markt. Man kennt es von Tankstellen oder Supermärkten."
+    },
+    {
+     "term": "Akkumulation",
+     "wort": "Akkumulieren",
+     "text": "Gewinne werden nicht verbraucht, sondern wieder investiert, damit daraus noch mehr wird."
+    },
+    {
+     "term": "Transformationsproblem",
+     "text": "Die offene Frage bei Marx, wie aus der Arbeit, die in einer Ware steckt, ihr Preis im Laden wird."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wann wird Geld für Marx zu Kapital?",
+     "options": [
+      "Wenn man genug davon besitzt",
+      "Wenn es investiert wird, um mehr Geld zu werden",
+      "Wenn es durch Gold gedeckt ist"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was hat Marx laut Herrmann nicht kommen sehen?",
+     "options": [
+      "Dass die Löhne der Arbeiter deutlich steigen",
+      "Dass große Firmen kleine verdrängen",
+      "Dass neue Technik alle unter Druck setzt"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum kann sich ein Unternehmer bei Marx nicht einfach zurücklehnen?",
+     "a": "Weil die Konkurrenz ständig bessere Maschinen anschafft. Wer nicht mitzieht, wird teurer als die anderen und geht unter."
+    },
+    {
+     "q": "Was ist der Mehrwert?",
+     "a": "Der Teil der Arbeit, der über das hinausgeht, was die Beschäftigten selbst zum Leben brauchen. Er bleibt beim Unternehmer."
+    }
+   ],
+   "related": [
+    "2027-01-marx-kapital-entstehung",
+    "2026-12-niemand-will-denken"
+   ],
+   "wish": "zeit-marx",
+   "flags": [],
+   "art": "muenze"
+  },
+  {
+   "id": "2027-01-marx-kapital-entstehung",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Geschichte",
+   "mood": [
+    "schmunzeln",
+    "staunen"
+   ],
+   "subtopic": "Karl Marx",
+   "type": "essay",
+   "typeLabel": "Aufsatz eines Wirtschaftshistorikers",
+   "title": "„Dies ewig unfertige Ding“: Wie Marx am „Kapital“ verzweifelte",
+   "source": {
+    "title": "„Dies ewig unfertige Ding“. „Das Kapital“ und seine Entstehungsgeschichte",
+    "publication": "bpb, Aus Politik und Zeitgeschichte",
+    "platform": "bpb",
+    "url": "https://www.bpb.de/shop/zeitschriften/apuz/247631/dies-ewig-unfertige-ding-das-kapital-und-seine-entstehungsgeschichte/",
+    "minutes": 17,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Verlagsvertrag, der nach zwei Jahren platzte",
+    "Algebra, Limonade und sehr viel Tabak statt Schreiben",
+    "Warum Bände zwei und drei erst nach seinem Tod erschienen"
+   ],
+   "blurb": "Fünf Wochen noch, dann sei er mit der Ökonomie fertig, schrieb Karl Marx an Friedrich Engels. Es wurden viele Jahre, und fertig wurde er nie. Der Historiker Werner Plumpe erzählt die Entstehung des „Kapital“ als Geschichte eines Mannes, der alles lesen, alles beweisen und nichts Halbes aus der Hand geben wollte.",
+   "explanation": {
+    "minutes": 4,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Mach endlich fertig!"
+     },
+     {
+      "t": "p",
+      "text": "Anfang 1845 drängt Friedrich Engels seinen neuen Freund Karl Marx: Das Buch über die Ökonomie müsse schnell heraus, am besten vor April, die Leute seien reif dafür. Er solle sich einfach eine Frist setzen, so mache er es auch. Marx unterschreibt tatsächlich einen Vertrag mit einem Verleger in Darmstadt, über zwei Bände und mit einem ordentlichen Vorschuss."
+     },
+     {
+      "t": "p",
+      "text": "Im Sommer kommt statt des Manuskripts ein Brief. Es sei fast fertig, liege aber schon so lange da, dass er es noch einmal umarbeiten müsse. Wer sich weiterentwickle, könne nach sechs Monaten nicht drucken lassen, was er vor sechs Monaten geschrieben habe. 1847 wird der Vertrag aufgelöst. Das Muster ist gesetzt."
+     },
+     {
+      "t": "h",
+      "text": "Ein Meer aus Büchern"
+     },
+     {
+      "t": "p",
+      "text": "Ein früherer Weggefährte, Arnold Ruge, hatte das schon kommen sehen: Marx lese ungeheuer viel, bringe aber nichts zu Ende und stürze sich immer wieder in neue Bücher. Nach der gescheiterten Revolution von 1848 landet Marx im Exil in London. Dort steht ihm das British Museum mit seinen Beständen offen. Für jemanden wie ihn ist das ein Paradies und eine Falle."
+     },
+     {
+      "t": "p",
+      "text": "Denn jedes neue Buch wirft neue Fragen auf. Für ungefähr zwanzig Seiten über die englischen Arbeitsschutzgesetze arbeitet er sich durch eine ganze Bibliothek amtlicher Berichte. Zwischendurch schreibt er als Korrespondent für eine New Yorker Zeitung, denn die Familie braucht Geld. Den Rest gibt oft Engels dazu."
+     },
+     {
+      "t": "easy",
+      "text": "Das kennt jeder, der eine Hausarbeit schreiben muss. Nur noch ein Buch lesen, dann fange ich wirklich an. Und auf einmal ist der Schreibtisch aufgeräumt, das Bad geputzt und immer noch keine Seite geschrieben."
+     },
+     {
+      "t": "h",
+      "text": "Algebra statt Ökonomie"
+     },
+     {
+      "t": "p",
+      "text": "1857 setzt er sich wieder ernsthaft daran, oft bis vier Uhr morgens, bei Limonade und sehr viel Tabak. Als er feststeckt, übt er erst einmal Algebra. Die Arbeit nennt er inzwischen einen Albtraum, das Werk später ein „Saubuch“. 1859 erscheint dann doch etwas: ein schmaler Band, der nur den Anfang des Anfangs enthält und kaum beachtet wird. Die Fortsetzungen, die er ankündigt, kommen nie."
+     },
+     {
+      "t": "h",
+      "text": "Ein Band, und alle atmen auf"
+     },
+     {
+      "t": "p",
+      "text": "1867 bringt Marx den ersten Band des „Kapital“ selbst zum Verleger nach Hamburg. Engels jubelt. In den Wochen danach wirkt Marx wie ausgewechselt. Engels schreibt ihm, er habe immer geahnt, dass dieses unfertige Buch der Kern seines ganzen Unglücks sei, körperlich, geistig und finanziell."
+     },
+     {
+      "t": "p",
+      "text": "Doch was da erschien, war höchstens ein Viertel des Plans. Und obwohl Engels ihm ab 1869 eine feste Rente von 350 Pfund im Jahr zahlt, rührt Marx das übrige Manuskript kaum noch an."
+     },
+     {
+      "t": "h",
+      "text": "Zitate auf Haufen"
+     },
+     {
+      "t": "p",
+      "text": "Als Marx 1883 stirbt, sichtet Engels den Nachlass und sieht das ganze Ausmaß. Fertige Stücke liegen neben bloßen Skizzen, Zitate auf Haufen, alles in einer Handschrift, die außer ihm kaum jemand entziffern kann. Hätte er das gewusst, schreibt er, er hätte Marx Tag und Nacht keine Ruhe gelassen. Aus diesen Papieren stellt er Band zwei zusammen, der 1885 erscheint, und Band drei, der 1894 folgt."
+     },
+     {
+      "t": "h",
+      "text": "Krank oder ratlos?"
+     },
+     {
+      "t": "p",
+      "text": "Marx selbst entschuldigte sich mit Krankheiten, und er war wirklich oft krank. Ein Biograf bemerkte allerdings, dass die Leiden auffällig pünktlich kamen, sobald ernste Arbeit drohte. Werner Plumpe hält eine andere Erklärung für die wichtigste: Marx steckte in Problemen fest, die er nicht lösen konnte. Das Buch sollte nichts weniger als das Gesetz enthüllen, nach dem sich die moderne Gesellschaft bewegt."
+     },
+     {
+      "t": "p",
+      "text": "An so einem Anspruch darf man nicht scheitern, also wird man nicht fertig. Plumpe sieht darin sogar etwas Ehrliches: Marx wollte nichts behaupten, wovon er nicht überzeugt war. Bekannt wurden seine Ideen ohnehin eher durch andere. Ein Einführungsbuch von Karl Kautsky lasen damals viel mehr Menschen als das Original."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Aufsatz eines Wirtschaftshistorikers, gestützt auf Briefe. Warum Marx nicht fertig wurde, bleibt eine Deutung, darüber streiten seine Biografen. Plumpe sieht die Theorie insgesamt als gescheitert an, andere Forschende urteilen freundlicher."
+     }
+    ]
+   },
+   "sum": "Marx arbeitete über zwanzig Jahre an seiner großen Kritik der Wirtschaft, doch nur **Band eins** des „Kapital“ erschien 1867 zu Lebzeiten. Den Rest stellte **Friedrich Engels** aus dem Nachlass zusammen. Nach Ansicht des Historikers Werner Plumpe lag das weniger an Krankheiten als an **ungelösten Problemen der Theorie** und einem übergroßen Anspruch.",
+   "tell": "Marx hat „Das Kapital“ nie zu Ende geschrieben. Bände zwei und drei stellte Engels nach seinem Tod aus Papieren zusammen, die außer ihm kaum jemand lesen konnte. Den ersten Vertrag für ein Ökonomiebuch hatte Marx schon 1845 unterschrieben, 22 Jahre vor Band eins.",
+   "terms": [
+    {
+     "term": "Politische Ökonomie",
+     "main": true,
+     "wort": "Ökonomie",
+     "text": "So hieß die Wirtschaftslehre früher. Der Name erinnert daran, dass Wirtschaft immer auch mit Macht, Gesetzen und Gesellschaft zu tun hat."
+    },
+    {
+     "term": "Exzerpt",
+     "wort": "Zitate",
+     "text": "Ein Auszug aus einem gelesenen Text, also abgeschriebene oder zusammengefasste Stellen zum Weiterverwenden."
+    },
+    {
+     "term": "Nachlass",
+     "text": "Was jemand nach dem Tod hinterlässt. Bei Schreibenden oft Manuskripte und Briefe, die andere dann herausgeben."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wer machte aus Marx’ Papieren die Bände zwei und drei?",
+     "options": [
+      "Karl Kautsky",
+      "Seine Tochter Eleanor",
+      "Friedrich Engels"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Woran lag es laut Plumpe vor allem, dass Marx nicht fertig wurde?",
+     "options": [
+      "An der preußischen Zensur",
+      "An Problemen seiner Theorie, die er nicht lösen konnte",
+      "Am fehlenden Verleger"
+     ],
+     "answer": 1
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum erschien zu Marx’ Lebzeiten nur ein Band des „Kapital“?",
+     "a": "Er wollte nichts Unfertiges herausgeben und blieb an Problemen seiner Theorie hängen. Die anderen Bände stellte Engels aus dem Nachlass zusammen."
+    }
+   ],
+   "related": [
+    "2027-01-marx-kapital-idee",
+    "2026-12-camus-gegen-sartre"
+   ],
+   "wish": "zeit-marx",
+   "flags": [],
+   "art": "feder"
+  }
+ ]
+}
