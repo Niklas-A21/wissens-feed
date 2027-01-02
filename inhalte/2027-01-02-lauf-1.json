@@ -1,0 +1,1091 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-doomscrolling-gehirn",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798843536205",
+   "topic": "Wissenschaft",
+   "mood": [
+    "nachdenken",
+    "nuetzlich"
+   ],
+   "subtopic": "Doomscrolling",
+   "type": "interview",
+   "typeLabel": "Gespräch mit einer Hirnforscherin",
+   "title": "Doomscrolling: Was dabei in deinem Gehirn passiert",
+   "source": {
+    "title": "Doomscrolling Again? Expert Explains Why We’re Wired for Worry",
+    "publication": "UC San Diego Today",
+    "platform": "UC San Diego Today",
+    "url": "https://today.ucsd.edu/story/doomscrolling-again-expert-explains-why-were-wired-for-worry",
+    "minutes": 7,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum schlechte Nachrichten stärker ziehen als gute",
+    "Alarm und Belohnung, beides gleichzeitig",
+    "Woran du merkst, dass es kippt"
+   ],
+   "blurb": "Nur kurz schauen, was in der Welt los ist. Eine Stunde später klopft das Herz, und der Daumen wischt immer noch. Die Psychiatrieprofessorin Susan Tapert erklärt, welche zwei Systeme im Kopf dabei zusammenarbeiten, was das mit Stimmung und Schlaf macht und wo informiert sein aufhört.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Nur eine Minute"
+     },
+     {
+      "t": "p",
+      "text": "Du wolltest nur kurz in die Nachrichten schauen. Ein Unwetter, dann ein Krieg, dann Kürzungen irgendwo, und plötzlich ist eine Stunde vorbei und dein Herz schlägt schneller. Dafür gibt es seit 2020 ein verbreitetes Wort: **Doomscrolling**, das endlose Lesen von Dingen, die einen ängstlich, traurig oder wütend machen. Seit 2023 steht es sogar im englischen Wörterbuch. Warum hört man nicht einfach auf? Das hat die Universität San Diego Susan Tapert gefragt. Sie ist dort Professorin für Psychiatrie und leitet einen Teil der größten Langzeitstudie zur Gehirnentwicklung von Jugendlichen."
+     },
+     {
+      "t": "h",
+      "text": "Ein Erbe aus gefährlichen Zeiten"
+     },
+     {
+      "t": "p",
+      "text": "Ihre erste Antwort führt weit zurück. Einiges spricht dafür, dass unser Gehirn eine Schlagseite hat, den **Negativitätsbias**: Bedrohliches bekommt mehr Aufmerksamkeit als Erfreuliches, und schlechte Nachrichten lösen mehr Hirnaktivität aus. Früher war das nützlich. Wer das Raubtier rechtzeitig bemerkte, lebte länger und bekam eher Kinder als jemand, der die schöne Aussicht genoss. Deshalb greift eine düstere Schlagzeile so zuverlässig nach uns, und deshalb verarbeiten wir sie auch gründlicher."
+     },
+     {
+      "t": "h",
+      "text": "Der Wächter schlägt Alarm"
+     },
+     {
+      "t": "p",
+      "text": "Trifft eine beunruhigende Nachricht ein, fährt das limbische System hoch, das Gefühlszentrum des Gehirns. Darin sitzt die **Amygdala**, zwei kleine, mandelförmige Kerne, die vor allem mit Angst zu tun haben. Sie sendet Stresssignale und drängt dazu, die Umgebung weiter nach Gefahren abzusuchen. Nur besteht die Umgebung heute aus einem Feed, der nie zu Ende ist. Jede neue Meldung befriedigt den Drang für einen Moment. Es fühlt sich an, als wäre man sicherer, solange man hinschaut."
+     },
+     {
+      "t": "h",
+      "text": "Und dann gibt es noch eine Belohnung"
+     },
+     {
+      "t": "p",
+      "text": "Dazu kommt das zweite System. Sobald wir etwas Neues erfahren, schüttet das Gehirn **Dopamin** aus, einen Botenstoff, der mit Belohnung zu tun hat. So entsteht eine Schleife: Man sucht nach schlechten Nachrichten, bekommt Angst, fühlt sich durch die neue Information kurz belohnt und sucht weiter. Alarm und Belohnung ziehen in dieselbe Richtung, und deshalb ist der Sog so stark."
+     },
+     {
+      "t": "easy",
+      "text": "Stell dir einen Rauchmelder vor, der bei jedem Piepen auch noch ein Stück Schokolade auswirft. Du hasst den Lärm. Trotzdem gehst du immer wieder hin und drückst auf den Testknopf."
+     },
+     {
+      "t": "h",
+      "text": "Was das mit dem Körper macht"
+     },
+     {
+      "t": "p",
+      "text": "Auf ständig schlechte Nachrichten kann der Körper reagieren, als wäre er selbst dauernd in Gefahr: mehr Stresshormone, schnellerer Puls, Anspannung, Erschöpfung. Auf Dauer kann das zu Angst oder Niedergeschlagenheit beitragen. Tapert nennt ein eindrückliches Beispiel. Nach dem Anschlag auf den Boston-Marathon 2013 berichteten Menschen, die täglich mehr als sechs Stunden Berichte darüber verfolgten, neunmal so häufig von starkem akutem Stress wie Menschen, die kaum etwas davon sahen."
+     },
+     {
+      "t": "p",
+      "text": "Besonders heikel ist der Abend. Wer im Bett düstere Meldungen liest, sagt seinem Gehirn: Bleib wach! Es bleibt angespannt, statt herunterzufahren. In der großen Jugendstudie hing Bildschirmzeit vor dem Einschlafen mit mehr Schlafstörungen und Albträumen zusammen. Wer ohnehin zu Ängsten neigt, kann in eine Spirale geraten, in der die Angst zum Scrollen führt und das Scrollen zur Angst."
+     },
+     {
+      "t": "h",
+      "text": "Informiert oder gefangen?"
+     },
+     {
+      "t": "p",
+      "text": "Wo verläuft die Grenze? Tapert schaut auf drei Dinge: die Absicht, das Gefühl und die Kontrolle. Wer sich informiert, will etwas Bestimmtes wissen, liest es und macht mit dem Tag weiter. Beim Doomscrolling fehlt das Ziel. Das Wichtige weiß man längst, und trotzdem wischt man weiter und fühlt sich hinterher schlechter. Helfen können feste Zeiten, etwa zwanzig Minuten morgens und abends, ausgeschaltete Mitteilungen und ein Bett ohne Handy. Und wenn es allein nicht geht, darf man mit jemandem darüber sprechen."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Interview mit einer Fachfrau, für alle verständlich gehalten und deshalb vereinfacht. Viele der genannten Studien zeigen nur Zusammenhänge: Vielleicht macht viel Scrollen ängstlich, vielleicht scrollen ängstliche Menschen mehr, wahrscheinlich beides. Tapert sagt das selbst dazu. Auch die Dopamin-Schleife ist eine gut begründete Erklärung, am Handy selbst aber schwer direkt zu messen. Dass das Gehirn dabei dauerhaft Schaden nimmt, behauptet sie nicht."
+     }
+    ]
+   },
+   "sum": "Beim **Doomscrolling** arbeiten zwei Systeme zusammen. Die **Amygdala** schlägt bei schlechten Nachrichten Alarm und will weitersuchen, und für jede Neuigkeit gibt es **Dopamin** als Belohnung. So hält die Schleife sich selbst am Laufen. Die Folgen können Stress, Angst und schlechter Schlaf sein. Entscheidend ist, ob du mit einer Absicht liest oder nicht mehr aufhören kannst.",
+   "tell": "Nach dem Anschlag auf den Boston-Marathon haben Forscher verglichen: Wer täglich über sechs Stunden Berichte darüber verfolgte, berichtete neunmal so häufig von starkem Stress wie Leute, die kaum etwas davon sahen.",
+   "short": [
+    "Du willst nur kurz die Nachrichten lesen. Eine Stunde später klopft dein Herz, dir geht es schlechter, und dein Daumen wischt weiter. Warum hörst du nicht auf, wenn es dir nicht guttut?",
+    "Ein Teil des Gehirns hält Ausschau nach Gefahren. Früher waren das Raubtiere, und irgendwann war das Gebüsch abgesucht. Ein Feed dagegen hat kein Ende, der Alarm geht also immer weiter.",
+    "Und für jede neue Meldung gibt es auch noch eine kleine Belohnung, selbst wenn sie schrecklich ist. Angst und Belohnung ziehen in dieselbe Richtung. Darum ist Aufhören so schwer."
+   ],
+   "terms": [
+    {
+     "term": "Doomscrolling",
+     "main": true,
+     "text": "Endlos durch schlechte Nachrichten wischen, obwohl man sich dabei immer schlechter fühlt. Aus dem Englischen: „doom“ heißt Verderben."
+    },
+    {
+     "term": "Negativitätsbias",
+     "text": "Die Neigung, Schlechtes stärker zu beachten und besser zu behalten als Gutes. Ein böser Kommentar wiegt mehr als zehn nette."
+    },
+    {
+     "term": "Amygdala",
+     "text": "Zwei mandelförmige Kerne tief im Gehirn. Sie sind wichtig für Angst und dafür, Bedrohungen schnell zu bemerken."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum fällt das Aufhören beim Doomscrolling so schwer?",
+     "options": [
+      "Weil Alarm und Belohnung zusammenwirken",
+      "Weil man die Texte nicht versteht",
+      "Weil das Gehirn dabei einschläft"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was unterscheidet Informieren von Doomscrolling?",
+     "options": [
+      "Die Länge der Artikel",
+      "Ob man am Computer oder am Handy liest",
+      "Absicht, Gefühl und Kontrolle"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Welche zwei Vorgänge im Gehirn halten das Doomscrolling am Laufen?",
+     "a": "Die Amygdala schlägt Alarm und will weiter nach Gefahren suchen. Gleichzeitig belohnt Dopamin jede neue Information."
+    }
+   ],
+   "related": [
+    "2026-12-social-media-sucht",
+    "2026-12-gehirn-filtert"
+   ],
+   "flags": [],
+   "art": "feed",
+   "en": {
+    "typeLabel": "Interview with a brain researcher",
+    "bullets": [
+     "Why bad news pulls harder than good news",
+     "Alarm and reward, both at once",
+     "How to tell when it tips over"
+    ],
+    "blurb": "Just a quick look at what is going on in the world. An hour later your heart is pounding and your thumb is still swiping. Psychiatry professor Susan Tapert explains which two systems in the head work together here, what that does to mood and sleep, and where staying informed ends.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Just a minute"
+      },
+      {
+       "t": "p",
+       "text": "You only meant to glance at the news. A storm, then a war, then cuts somewhere, and suddenly an hour has gone and your heart is beating faster. Since 2020 there has been a common word for this: **doomscrolling**, the endless reading of things that make you anxious, sad or angry. Since 2023 it has even been in the dictionary. Why don’t we simply stop? The University of California San Diego put that question to Susan Tapert. She is a professor of psychiatry there and helps run the largest long-term study of brain development in young people."
+      },
+      {
+       "t": "h",
+       "text": "A legacy of dangerous times"
+      },
+      {
+       "t": "p",
+       "text": "Her first answer goes back a long way. Some research suggests that our brain has a tilt, the **negativity bias**: threatening things get more attention than pleasant ones, and bad news sparks more brain activity. In the past that was useful. Whoever noticed the predator in time lived longer and was more likely to have children than someone enjoying the lovely view. That is why a gloomy headline grabs us so reliably, and why we process it more intensely too."
+      },
+      {
+       "t": "h",
+       "text": "The guard sounds the alarm"
+      },
+      {
+       "t": "p",
+       "text": "When alarming news arrives, the limbic system revs up, the emotional centre of the brain. It contains the **amygdala**, two small almond-shaped clusters that have a lot to do with fear. It sends stress signals and urges us to keep scanning our surroundings for danger. Only today those surroundings are a feed that never ends. Each new item satisfies the urge for a moment. It feels as if we were safer as long as we keep looking."
+      },
+      {
+       "t": "h",
+       "text": "And then there is a reward as well"
+      },
+      {
+       "t": "p",
+       "text": "Then the second system joins in. Whenever we discover something new, the brain releases **dopamine**, a messenger chemical linked to reward. This creates a loop: we look for bad news, feel anxious, feel briefly rewarded by the new information and look for more. Alarm and reward pull in the same direction, and that is why the pull is so strong."
+      },
+      {
+       "t": "easy",
+       "text": "Imagine a smoke alarm that drops a piece of chocolate every time it beeps. You hate the noise. And yet you keep going back to press the test button."
+      },
+      {
+       "t": "h",
+       "text": "What it does to the body"
+      },
+      {
+       "t": "p",
+       "text": "The body can respond to constant bad news as if it were in permanent danger itself: more stress hormones, a faster pulse, tension, exhaustion. Over time this may contribute to anxiety or low mood. Tapert gives a striking example. After the Boston Marathon bombing in 2013, people who followed more than six hours of coverage a day were nine times more likely to report high acute stress than people who saw very little of it."
+      },
+      {
+       "t": "p",
+       "text": "Evenings are especially tricky. Reading grim news in bed tells your brain: stay alert! It remains tense instead of winding down. In the big youth study, screens at bedtime went along with more sleep problems and nightmares. Those already prone to anxiety can slip into a spiral in which worry leads to scrolling and scrolling leads to worry."
+      },
+      {
+       "t": "h",
+       "text": "Informed or trapped?"
+      },
+      {
+       "t": "p",
+       "text": "Where is the line? Tapert looks at three things: intent, feeling and control. People who are informing themselves want to know something specific, read it and get on with the day. Doomscrolling has no goal. You have long since picked up the key points, and still you swipe on and feel worse afterwards. Fixed times can help, say twenty minutes in the morning and in the evening, along with switched-off notifications and a bed without a phone. And if you cannot manage it alone, you can talk to someone about it."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An interview with an expert, meant for everyone and therefore simplified. Many of the studies mentioned only show links: perhaps a lot of scrolling makes people anxious, perhaps anxious people scroll more, probably both. Tapert says so herself. The dopamine loop, too, is a well-founded explanation but hard to measure directly while someone uses a phone. She does not claim that the brain suffers permanent damage."
+      }
+     ]
+    },
+    "sum": "In **doomscrolling** two systems work together. The **amygdala** sounds the alarm at bad news and wants to keep searching, and every bit of novelty is rewarded with **dopamine**. So the loop keeps itself going. Stress, anxiety and poor sleep can follow. What matters is whether you read with a purpose or can no longer stop.",
+    "tell": "After the Boston Marathon bombing, researchers compared people: those who followed more than six hours of coverage a day were nine times more likely to report severe stress than those who saw hardly any of it.",
+    "short": [
+     "You only want a quick look at the news. An hour later your heart is pounding, you feel worse, and your thumb swipes on. Why don’t you stop if it isn’t doing you good?",
+     "One part of the brain keeps a lookout for danger. Once that meant predators, and at some point the bushes had been searched. A feed has no end, so the alarm goes on and on.",
+     "And every new item brings a small reward as well, even when it is dreadful. Fear and reward pull in the same direction. That is why stopping is so hard."
+    ],
+    "terms": [
+     {
+      "term": "Doomscrolling",
+      "main": true,
+      "text": "Endlessly swiping through bad news although it makes you feel worse and worse."
+     },
+     {
+      "term": "Negativity bias",
+      "text": "The tendency to notice bad things more and remember them better than good ones. One nasty comment outweighs ten kind ones."
+     },
+     {
+      "term": "Amygdala",
+      "text": "Two almond-shaped clusters deep in the brain. They matter for fear and for spotting threats quickly."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is it so hard to stop doomscrolling?",
+      "options": [
+       "Because alarm and reward work together",
+       "Because the texts are hard to understand",
+       "Because the brain falls asleep"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What separates staying informed from doomscrolling?",
+      "options": [
+       "The length of the articles",
+       "Whether you read on a computer or a phone",
+       "Intent, feeling and control"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "Which two processes in the brain keep doomscrolling going?",
+      "a": "The amygdala sounds the alarm and wants to keep looking for danger. At the same time dopamine rewards every new piece of information."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-doomscrolling-aufmerksamkeit",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798843536205",
+   "topic": "Psychologie",
+   "mood": [
+    "nachdenken",
+    "nuetzlich"
+   ],
+   "subtopic": "Aufmerksamkeit",
+   "type": "analyse",
+   "typeLabel": "Zwei Forschende erklären",
+   "title": "Wie schlechte Nachrichten deine Aufmerksamkeit kapern",
+   "source": {
+    "title": "Digital media is using negativity to steal our attention — here’s how to reclaim it",
+    "publication": "The Conversation",
+    "platform": "The Conversation",
+    "url": "https://theconversation.com/digital-media-is-using-negativity-to-steal-our-attention-heres-how-to-reclaim-it-274101",
+    "minutes": 4,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum Empörung sich besser verkauft als Freude",
+    "Wieso ein voller Kopf und Stress sich gegenseitig anfeuern",
+    "Ablenken mit dem, was einen ablenkt"
+   ],
+   "blurb": "Du bist gestresst und greifst zum Handy, um dich abzulenken. Dort wartet genau das, was dich noch mehr stresst. Zwei Forschende beschreiben, wie Plattformen eine uralte Schwäche ausnutzen, warum danach die Konzentration leidet und an welcher Stelle sich der Kreis unterbrechen lässt.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Platz in der ersten Reihe"
+     },
+     {
+      "t": "p",
+      "text": "Noch nie konnten so viele Menschen so viel Leid mitansehen, das sie gar nicht selbst betrifft. Krisen auf der ganzen Welt, rund um die Uhr, in der Hosentasche. Fachleute sprechen von einer **Polykrise**: Mehrere Krisen hängen zusammen und verstärken sich gegenseitig, das Klima etwa treibt Menschen zur Flucht, und wirtschaftliche Sorgen stärken die politischen Ränder. Wer sich davon überwältigt fühlt und sich kaum noch auf den Alltag konzentrieren kann, reagiert also verständlich. Die Neurowissenschaftlerin Megan Shipman und ihr Kollege Zachary Pierce-Messick wollen aber zeigen, dass dieses Gefühl nicht nur von der Weltlage kommt. Ein Teil davon ist gemacht."
+     },
+     {
+      "t": "h",
+      "text": "Empörung ist ein gutes Geschäft"
+     },
+     {
+      "t": "p",
+      "text": "Was wütend macht, Angst auslöst oder moralisch empört, bekommt mehr Klicks. Negative Schlagzeilen locken stärker als positive, also lohnt es sich, mehr davon zu bringen. Dazu kommt das Teilen: Laut einer Studie werden negative Nachrichten, die starke Gefühle wecken, in sozialen Netzwerken fast doppelt so häufig weitergeschickt. Jedes Herz, jeder Kommentar, jedes Weiterleiten sagt dem Algorithmus: mehr davon. Und wer mit düsteren Beiträgen Erfolg hat, schreibt den nächsten gleich hinterher. So schaukelt sich das Ganze hoch, und nebenbei verbreiten sich Falschmeldungen."
+     },
+     {
+      "t": "h",
+      "text": "Spinnen, Schlangen, Schlagzeilen"
+     },
+     {
+      "t": "p",
+      "text": "Dass das funktioniert, liegt auch an uns. Wir greifen sogar dann zu den düsteren Nachrichten, wenn gute danebenliegen. Schon kleine Kinder schauen auf Spinnen, Schlangen und wütende Gesichter stärker als auf Harmloses. Der Körper schaltet dabei auf **Kampf oder Flucht**, eine blitzschnelle Stressreaktion, die uns kämpfen oder wegrennen lässt. Für eine Schlange im Gras ist das großartig. Neu ist, dass die Schlange jetzt alle paar Sekunden erscheint und jemand daran verdient."
+     },
+     {
+      "t": "h",
+      "text": "Der Kopf hat nur begrenzt Platz"
+     },
+     {
+      "t": "p",
+      "text": "Hier kommt der zweite Teil der Erklärung. Wir können nur eine bestimmte Menge auf einmal aufnehmen. Wie viel davon gerade belegt ist, nennt die Psychologie **perzeptuelle Last**. Wer je neben einer Baustelle arbeiten wollte, kennt das Gefühl, wenn die Aufmerksamkeit zerbröselt. Beim Doomscrolling, dem zwanghaften Wischen durch schlechte Nachrichten, muss das Gehirn zweierlei gleichzeitig tun: auf jede Meldung mit Alarm reagieren und die Flut sortieren. Beides zehrt offenbar am selben Vorrat."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist wie eine Küche, in der ständig der Feueralarm schrillt, während dir jemand im Sekundentakt neue Zutaten reicht. Irgendwann brennt auch das Nudelwasser an."
+     },
+     {
+      "t": "h",
+      "text": "Der Kreis, der sich selbst antreibt"
+     },
+     {
+      "t": "p",
+      "text": "Daraus wird ein Teufelskreis. Stress verschlechtert die Aufmerksamkeit, also geht die Arbeit schlechter voran. Das macht noch mehr Stress. Dann greift man zum Handy, um sich kurz abzulenken, und dort wartet die nächste beunruhigende Meldung. Das Tückische ist, dass Trost und Ursache im selben Gerät stecken. Studien bringen Doomscrolling mit größerer seelischer Belastung und schlechterem Wohlbefinden in Verbindung."
+     },
+     {
+      "t": "h",
+      "text": "Wo man den Kreis durchbricht"
+     },
+     {
+      "t": "p",
+      "text": "Die beiden schlagen keine Flucht aus der Welt vor. Am meisten bringt es, die Kräfte hinter dem Bildschirm zu kennen, denn wer den Trick durchschaut, fällt seltener darauf herein. Dazu kommt ein Gedanke aus der Verhaltensökonomie: Eine unerwünschte Gewohnheit verschwindet leichter, wenn etwas Schönes an ihre Stelle tritt. Also nicht bloß weniger Handy, sondern Fahrrad, Puzzle oder Kochkurs. Freunde, Bewegung und Ruhe senken den Stress, und vor dem Schlafen bleibt der Bildschirm am besten aus, weil schlechter Schlaf und Stress sich ebenfalls gegenseitig füttern."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Zwei Forschende fassen verständlich zusammen, was andere Studien ergeben haben. Eigene Messungen zum Doomscrolling stellen sie nicht vor. Dass Negatives mehr Klicks bekommt, ist gut untersucht. Wie stark die Plattformen das absichtlich ausnutzen, ist schwerer zu belegen, und hier formulieren die beiden ziemlich entschieden. Auch gilt nicht alles für jeden: Manche Menschen lesen viele Nachrichten und schlafen gut."
+     }
+    ]
+   },
+   "sum": "Was Angst oder Wut auslöst, bekommt mehr Klicks und wird deshalb öfter gezeigt. Beim Doomscrolling muss das Gehirn zugleich Alarm schlagen und die Flut sortieren. Das füllt seine begrenzte Aufnahmefähigkeit, die **perzeptuelle Last** steigt, und die Konzentration leidet. Der **Teufelskreis**: Stress treibt uns ans Handy, und dort wartet neuer Stress.",
+   "tell": "Negative Nachrichten, die starke Gefühle wecken, werden in sozialen Netzwerken fast doppelt so häufig geteilt. Wir suchen uns die düsteren Meldungen sogar dann aus, wenn gleich daneben gute stehen.",
+   "short": [
+    "Du hattest einen anstrengenden Tag und greifst zum Handy, um abzuschalten. Zehn Minuten später bist du angespannter als vorher. Was ist da schiefgelaufen?",
+    "Dort steht oben, was am meisten Klicks bringt, und das ist oft, was Angst oder Wut macht. Dein Körper reagiert auf jede Meldung ein bisschen so, als läge eine Schlange im Gras.",
+    "Alarm schlagen und die Flut sortieren kostet dieselbe Kraft, die du zum Konzentrieren brauchst. Also wächst der Stress, und du greifst wieder zum Handy. Trost und Ursache stecken im selben Gerät."
+   ],
+   "terms": [
+    {
+     "term": "Perzeptuelle Last",
+     "main": true,
+     "text": "Wie viel das Gehirn gerade gleichzeitig wahrnehmen und sortieren muss. Ist sie hoch, bleibt für anderes wenig Aufmerksamkeit übrig.",
+     "wort": "perzeptuelle Last"
+    },
+    {
+     "term": "Kampf oder Flucht",
+     "text": "Die schnelle Stressreaktion des Körpers bei Gefahr: Puls hoch, Muskeln bereit, alles andere unwichtig."
+    },
+    {
+     "term": "Polykrise",
+     "text": "Mehrere Krisen, die zusammenhängen und einander verschlimmern."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum zeigen Plattformen so viel Negatives?",
+     "options": [
+      "Weil es mehr Reaktionen auslöst",
+      "Weil es billiger herzustellen ist",
+      "Weil gute Nachrichten verboten sind"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was macht den Kreis beim Doomscrolling so hartnäckig?",
+     "options": [
+      "Die Akkus halten länger",
+      "Man sucht Ablenkung genau dort, wo der Stress herkommt",
+      "Die Nachrichten werden immer kürzer"
+     ],
+     "answer": 1
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum leidet beim Doomscrolling die Konzentration?",
+     "a": "Das Gehirn muss gleichzeitig auf Alarmierendes reagieren und eine Flut sortieren. Beides verbraucht dieselbe begrenzte Aufmerksamkeit."
+    }
+   ],
+   "related": [
+    "2027-01-doomscrolling-gehirn",
+    "2026-12-zerstreut-seit-1710"
+   ],
+   "flags": [],
+   "art": "netz",
+   "en": {
+    "typeLabel": "Two researchers explain",
+    "bullets": [
+     "Why outrage sells better than joy",
+     "How a full head and stress fuel each other",
+     "Seeking distraction in the very thing that distracts you"
+    ],
+    "blurb": "You are stressed and reach for your phone to take your mind off things. Waiting there is exactly what stresses you further. Two researchers describe how platforms exploit an ancient weakness, why concentration suffers afterwards, and at which point the circle can be broken.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A seat in the front row"
+      },
+      {
+       "t": "p",
+       "text": "Never before have so many people been able to watch so much suffering that does not affect them directly. Crises from all over the world, around the clock, in your pocket. Scholars speak of a **polycrisis**: several crises are connected and make each other worse, so that climate change drives people from their homes and economic worries feed political extremes. If you feel overwhelmed and can hardly focus on everyday life, that is understandable. But neuroscientist Megan Shipman and her colleague Zachary Pierce-Messick want to show that this feeling does not come from the state of the world alone. Part of it is made."
+      },
+      {
+       "t": "h",
+       "text": "Outrage is good business"
+      },
+      {
+       "t": "p",
+       "text": "Whatever causes anger, fear or moral outrage gets more clicks. Negative headlines attract more than positive ones, so it pays to offer more of them. Then there is sharing: according to one study, negative news that stirs strong feelings is almost twice as likely to be passed on in social networks. Every heart, every comment, every share tells the algorithm: more of this. And people who do well with gloomy posts soon write the next one. So the whole thing builds up, and along the way false reports spread."
+      },
+      {
+       "t": "h",
+       "text": "Spiders, snakes, headlines"
+      },
+      {
+       "t": "p",
+       "text": "That this works is partly down to us. We pick the gloomy news even when good news lies right beside it. Even small children look more at spiders, snakes and threatening faces than at harmless things. The body switches to **fight or flight**, a lightning-fast stress response that makes us fight or run. For a snake in the grass that is splendid. What is new is that the snake now appears every few seconds and somebody earns money from it."
+      },
+      {
+       "t": "h",
+       "text": "The head has limited room"
+      },
+      {
+       "t": "p",
+       "text": "Here comes the second part of the explanation. We can only take in a certain amount at once. How much of that is currently occupied is what psychology calls **perceptual load**. Anyone who has tried to work next to a building site knows the feeling of attention crumbling. In doomscrolling, the compulsive swiping through bad news, the brain has to do two things at the same time: react to every item with alarm and sort through the flood. Both seem to draw on the same supply."
+      },
+      {
+       "t": "easy",
+       "text": "It is like a kitchen where the fire alarm keeps shrieking while somebody hands you new ingredients every second. Sooner or later even the pasta water burns."
+      },
+      {
+       "t": "h",
+       "text": "The circle that drives itself"
+      },
+      {
+       "t": "p",
+       "text": "This turns into a vicious circle. Stress worsens attention, so work goes less well. That causes more stress. Then you reach for your phone for a brief distraction, and the next alarming item is waiting there. The nasty part is that comfort and cause sit in the same device. Studies link doomscrolling with more psychological distress and poorer well-being."
+      },
+      {
+       "t": "h",
+       "text": "Where to break the circle"
+      },
+      {
+       "t": "p",
+       "text": "The two do not suggest fleeing from the world. What helps most is knowing the forces behind the screen, because those who see through the trick fall for it less often. Then there is an idea from behavioural economics: an unwanted habit disappears more easily when something enjoyable takes its place. So not just less phone, but a bicycle, a puzzle or a cooking class. Friends, exercise and calm lower stress, and before sleep the screen is best left off, because poor sleep and stress feed each other as well."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "Two researchers summarise in plain language what other studies have found. They do not present measurements of their own on doomscrolling. That negative content gets more clicks is well studied. How far platforms exploit this on purpose is harder to prove, and here the two speak rather firmly. Nor does everything apply to everyone: some people read a lot of news and sleep well."
+      }
+     ]
+    },
+    "sum": "Whatever causes fear or anger gets more clicks and is therefore shown more often. In doomscrolling the brain has to sound the alarm and sort the flood at the same time. That fills its limited capacity, the **perceptual load** rises, and concentration suffers. The **vicious circle**: stress drives us to the phone, and there new stress is waiting.",
+    "tell": "Negative news that stirs strong feelings is almost twice as likely to be shared on social networks. We even pick the gloomy stories when good ones are right beside them.",
+    "short": [
+     "You have had a tiring day and reach for your phone to switch off. Ten minutes later you are tenser than before. What went wrong there?",
+     "At the top sits whatever brings the most clicks, and that is often what causes fear or anger. Your body reacts to each item a little as if there were a snake in the grass.",
+     "Sounding the alarm and sorting the flood costs the same energy you need to concentrate. So stress grows and you reach for the phone again. Comfort and cause sit in the same device."
+    ],
+    "terms": [
+     {
+      "term": "Perceptual load",
+      "main": true,
+      "text": "How much the brain has to take in and sort at the same moment. When it is high, little attention is left for anything else.",
+      "wort": "perceptual load"
+     },
+     {
+      "term": "Fight or flight",
+      "text": "The body’s quick stress response to danger: pulse up, muscles ready, everything else unimportant.",
+      "wort": "fight or flight"
+     },
+     {
+      "term": "Polycrisis",
+      "text": "Several crises that are connected and make each other worse.",
+      "wort": "polycrisis"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why do platforms show so much negative content?",
+      "options": [
+       "Because it triggers more reactions",
+       "Because it is cheaper to make",
+       "Because good news is forbidden"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What makes the circle of doomscrolling so stubborn?",
+      "options": [
+       "Batteries last longer",
+       "You seek distraction exactly where the stress comes from",
+       "News items are getting shorter"
+      ],
+      "answer": 1
+     }
+    ],
+    "review": [
+     {
+      "q": "Why does concentration suffer during doomscrolling?",
+      "a": "The brain has to react to alarming items and sort a flood at the same time. Both use up the same limited attention."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-kant-ideen",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "zeit-kant",
+   "topic": "Philosophie",
+   "mood": [
+    "nachdenken"
+   ],
+   "subtopic": "Immanuel Kant",
+   "type": "ueberblick",
+   "typeLabel": "Überblick einer Ideenhistorikerin",
+   "title": "Kant in klein: Der Mann, der nie wegfuhr und alles umdrehte",
+   "source": {
+    "title": "Explainer: the ideas of Kant",
+    "publication": "The Conversation",
+    "platform": "The Conversation",
+    "url": "https://theconversation.com/explainer-the-ideas-of-kant-121881",
+    "minutes": 4,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum wir die Welt nie so sehen, wie sie ist",
+    "Ein Test für jede Entscheidung",
+    "Die dunkle Seite eines großen Aufklärers"
+   ],
+   "blurb": "Ein Professor in einer Stadt am Rand von Preußen, pünktlich wie eine Uhr und ohne große Reisen. Von dort aus verändert er, wie Europa über Wissen, Moral, Schönheit und Frieden nachdenkt. Ein Rundgang durch Kants wichtigste Ideen, auch durch die, für die man sich heute schämt.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die Uhr von Königsberg"
+     },
+     {
+      "t": "p",
+      "text": "Angeblich konnten die Nachbarn ihre Uhren nach ihm stellen: So regelmäßig machte Immanuel Kant seinen täglichen Spaziergang. Geboren wurde er 1724 in Königsberg, heute heißt die Stadt Kaliningrad und gehört zu Russland. Mit 16 ging er dort an die Universität, 1770 wurde er Professor für Logik und Metaphysik. Er heiratete nie, und seit Mitte der 1750er Jahre scheint er seine Heimat nicht mehr verlassen zu haben. Die Ideenhistorikerin Cat Moir zeigt, wie weit seine Gedanken trotzdem gereist sind."
+     },
+     {
+      "t": "h",
+      "text": "Die Brille, die man nicht abnehmen kann"
+     },
+     {
+      "t": "p",
+      "text": "Damals glaubten viele, Gott habe uns so geschaffen, dass wir die Welt vollkommen verstehen können. Kant widersprach 1781 in der „Kritik der reinen Vernunft“. Was wir sehen, hören und fühlen, formt unser Verstand erst zu einem Bild. Wissen ist also kein Abdruck der Wirklichkeit, sondern etwas **Gebautes**. Wie die Dinge unabhängig von uns sind, erfahren wir nie."
+     },
+     {
+      "t": "easy",
+      "text": "Denk an eine Brille mit gelben Gläsern, mit der du geboren wurdest. Alles sieht gelblich aus. Du kannst viel über diese Welt herausfinden, aber nie prüfen, wie sie ohne die Brille aussähe."
+     },
+     {
+      "t": "p",
+      "text": "Das hatte Folgen. Gott lässt sich nicht mit den Sinnen erfahren, also kann man laut Kant nicht wissen, ob es ihn gibt. Man kann nur glauben. Das ging vielen zu weit: 1793 drohte ihm der preußische König mit Strafe, falls er noch einmal über Religion schreibe."
+     },
+     {
+      "t": "h",
+      "text": "Ein Test für alles, was du tust"
+     },
+     {
+      "t": "p",
+      "text": "Woher wissen wir dann, was richtig ist? Kants Antwort ist der **kategorische Imperativ**. Handle so, dass du wollen kannst, dass alle nach derselben Regel handeln. Wer überlegt, ob er schwarzfahren darf, müsste also fragen: Will ich, dass das alle tun? Moir vergleicht das mit der goldenen Regel, andere so zu behandeln, wie man selbst behandelt werden möchte. Der Unterschied: Bei Kant kommt es nicht auf deine Wünsche an, sondern darauf, ob die Regel für alle taugt."
+     },
+     {
+      "t": "h",
+      "text": "Angenehmes Gruseln"
+     },
+     {
+      "t": "p",
+      "text": "Kant wollte auch wissen, warum uns die Natur so berührt. Gärten und Wiesen finden wir schön. Ein Gebirge oder der Nachthimmel lösen etwas anderes aus, eine ehrfürchtige Angst. Das nannte er das **Erhabene**. Es packt uns, weil wir plötzlich spüren, wie klein und vergänglich wir sind. Ganze Generationen von Künstlern haben danach gesucht."
+     },
+     {
+      "t": "h",
+      "text": "Selber denken, aber bitte ohne Aufstand"
+     },
+     {
+      "t": "p",
+      "text": "1784 beantwortete Kant die Frage „Was ist Aufklärung?“ so einprägsam, dass man ihn bis heute zitiert: Menschen sollen selbst denken, statt sich auf Autoritäten zu verlassen. Ein Demokrat war er trotzdem nicht. Er lobte im selben Text die Monarchie und verurteilte gewaltsame Revolutionen. Freiheit sollte langsam wachsen. In „Zum ewigen Frieden“ träumte er 1795 von einem Bund freier Republiken, in dem Kriege aufhören. In den Vereinten Nationen steckt etwas von dieser Idee."
+     },
+     {
+      "t": "h",
+      "text": "Was man nicht weglassen darf"
+     },
+     {
+      "t": "p",
+      "text": "Derselbe Mann schrieb 1775 über angebliche Menschenrassen. Er hielt die Menschheit zwar für eine einzige Art, sprach den Gruppen aber angeborene, unterschiedliche Fähigkeiten zu und stellte Europa an die Spitze. Solche Gedanken halfen, dem Rassismus einen wissenschaftlichen Anstrich zu geben, mit dem später koloniale Gewalt gerechtfertigt wurde. Wer Kant liest, hat es also mit beidem zu tun: mit dem Denker der Weltbürger und der Gastfreundschaft für Fremde, und mit jemandem, der nicht allen Menschen dasselbe zutraute."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein kurzer Überblick, der viel zusammenfasst. Dass Kants Spaziergang die Uhren stellte, ist eine Anekdote, und der Vergleich mit der goldenen Regel ist umstritten, denn Kant selbst wollte sein Prinzip nicht mit ihr verwechselt sehen. Auch die Brille ist ein beliebtes Bild, aber nicht von ihm. Wie sehr Kants Äußerungen über „Rassen“ seine übrige Philosophie berühren, wird bis heute heftig diskutiert. Die Beispiele mit dem Schwarzfahren und der Brille stammen nicht aus dem Artikel."
+     }
+    ]
+   },
+   "sum": "Für Kant ist Wissen kein Abbild der Welt, unser Verstand **baut** es aus den Sinneseindrücken. Was richtig ist, prüft der **kategorische Imperativ**: Könnte deine Regel für alle gelten? Dazu kamen der Aufruf, selbst zu denken, und der Plan für einen Bund gegen den Krieg. Seine Texte über „Rassen“ gehören aber auch zum Bild.",
+   "tell": "Der Philosoph, von dem die Idee eines friedlichen Weltbunds stammt, hat seine Heimatgegend fünfzig Jahre lang so gut wie nie verlassen. Und der König verbot ihm am Ende, weiter über Religion zu schreiben.",
+   "short": [
+    "Ein Professor geht jeden Tag so pünktlich spazieren, dass die Nachbarn angeblich ihre Uhren danach stellen. Er verreist nie. Wie kann ausgerechnet er das Denken Europas umkrempeln?",
+    "Er stellt eine unbequeme Frage: Woher wissen wir, dass die Welt so ist, wie sie aussieht? Seine Antwort: gar nicht. Wir sehen immer nur das Bild, das unser Kopf daraus baut.",
+    "Auch beim Richtigen und Falschen verlässt er sich auf keine Autorität. Jeder kann selbst prüfen: Was wäre, wenn es alle so machten? Selbst denken, das war für ihn Aufklärung."
+   ],
+   "terms": [
+    {
+     "term": "Kategorischer Imperativ",
+     "main": true,
+     "text": "Kants Prüffrage für jede Handlung: Kann ich wollen, dass alle nach dieser Regel handeln?",
+     "wort": "kategorische Imperativ"
+    },
+    {
+     "term": "Das Erhabene",
+     "text": "Das Gefühl vor einem Gebirge oder dem Nachthimmel: überwältigt, klein und trotzdem angezogen.",
+     "wort": "Erhabene"
+    },
+    {
+     "term": "Aufklärung",
+     "text": "Für Kant der Mut, den eigenen Verstand zu benutzen, statt andere für sich denken zu lassen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was ist Wissen nach Kant?",
+     "options": [
+      "Ein genauer Abdruck der Wirklichkeit",
+      "Ein Bild, das unser Verstand aus Sinneseindrücken baut",
+      "Eine Gabe, die nur Gelehrte haben"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wann ist eine Handlung nach Kant richtig?",
+     "options": [
+      "Wenn sie dir Freude macht",
+      "Wenn der König sie erlaubt",
+      "Wenn ihre Regel für alle gelten könnte"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Was verlangt der kategorische Imperativ?",
+     "a": "So zu handeln, dass man wollen kann, dass alle nach derselben Regel handeln."
+    }
+   ],
+   "related": [
+    "2026-12-schopenhauer-halb-zufrieden",
+    "2027-01-kant-rausch"
+   ],
+   "flags": [],
+   "art": "treppe",
+   "en": {
+    "typeLabel": "Overview by a historian of ideas",
+    "bullets": [
+     "Why we never see the world as it is",
+     "A test for every decision",
+     "The dark side of a great Enlightenment thinker"
+    ],
+    "blurb": "A professor in a town on the edge of Prussia, punctual as a clock and no great traveller. From there he changes how Europe thinks about knowledge, morality, beauty and peace. A tour of Kant’s most important ideas, including the ones we are ashamed of today.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The clock of Königsberg"
+      },
+      {
+       "t": "p",
+       "text": "Supposedly the neighbours could set their clocks by him, so regular was Immanuel Kant’s daily walk. He was born in 1724 in Königsberg, a city now called Kaliningrad that belongs to Russia. At 16 he went to university there, and in 1770 he became professor of logic and metaphysics. He never married, and since the mid-1750s he seems not to have left his home region again. The historian of ideas Cat Moir shows how far his thoughts travelled all the same."
+      },
+      {
+       "t": "h",
+       "text": "The glasses you cannot take off"
+      },
+      {
+       "t": "p",
+       "text": "At the time many believed that God had created us to understand the world perfectly. Kant disagreed in 1781 in his “Critique of Pure Reason”. What we see, hear and feel is first shaped into a picture by our mind. So knowledge is not an imprint of reality but something **constructed**. We never learn what things are like independently of us."
+      },
+      {
+       "t": "easy",
+       "text": "Think of a pair of glasses with yellow lenses that you were born wearing. Everything looks yellowish. You can find out a great deal about this world, but never check what it would look like without the glasses."
+      },
+      {
+       "t": "p",
+       "text": "This had consequences. God cannot be experienced through the senses, so according to Kant we cannot know whether he exists. We can only believe. For many that went too far: in 1793 the Prussian king threatened him with punishment if he wrote about religion again."
+      },
+      {
+       "t": "h",
+       "text": "A test for everything you do"
+      },
+      {
+       "t": "p",
+       "text": "So how do we know what is right? Kant’s answer is the **categorical imperative**. Act in such a way that you could want everyone to follow the same rule. Anyone wondering whether to dodge the fare would have to ask: do I want everyone to do that? Moir compares it with the golden rule of treating others as you would like to be treated. The difference: with Kant it is not your wishes that count, but whether the rule works for everyone."
+      },
+      {
+       "t": "h",
+       "text": "A pleasant shudder"
+      },
+      {
+       "t": "p",
+       "text": "Kant also wanted to know why nature moves us so much. We find gardens and meadows beautiful. Mountains or the night sky set off something else, an awestruck fear. He called this the **sublime**. It grips us because we suddenly feel how small and fleeting we are. Whole generations of artists went looking for it."
+      },
+      {
+       "t": "h",
+       "text": "Think for yourself, but no uprising please"
+      },
+      {
+       "t": "p",
+       "text": "In 1784 Kant answered the question “What is Enlightenment?” so memorably that he is quoted to this day: people should think for themselves instead of relying on authorities. He was no democrat all the same. In the same text he praised monarchy, and he condemned violent revolutions. Freedom was to grow slowly. In “Perpetual Peace” in 1795 he dreamed of a federation of free republics in which wars would cease. Something of that idea lives on in the United Nations."
+      },
+      {
+       "t": "h",
+       "text": "What must not be left out"
+      },
+      {
+       "t": "p",
+       "text": "The same man wrote in 1775 about supposed human races. He did regard humanity as a single species, but he credited the groups with inborn, differing abilities and placed Europe at the top. Such thoughts helped to give racism a scientific veneer that was later used to justify colonial violence. So anyone reading Kant meets both: the thinker of world citizenship and hospitality towards strangers, and someone who did not believe all people capable of the same."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A short overview that condenses a great deal. That Kant’s walk set the clocks is an anecdote, and the comparison with the golden rule is disputed, since Kant himself did not want his principle confused with it. The glasses, too, are a popular image but not his own. How far Kant’s remarks on “race” touch the rest of his philosophy is still hotly debated. The examples of fare dodging and the glasses are not from the article."
+      }
+     ]
+    },
+    "sum": "For Kant, knowledge is not a copy of the world; our mind **constructs** it from sense impressions. What is right is tested by the **categorical imperative**: could your rule hold for everyone? Then came the call to think for yourself and the plan for a federation against war. But his texts on “race” belong to the picture too.",
+    "tell": "The philosopher behind the idea of a peaceful federation of nations hardly ever left his home region for fifty years. And in the end the king forbade him to write any more about religion.",
+    "short": [
+     "A professor takes his daily walk so punctually that the neighbours supposedly set their clocks by it. He never travels. How can he, of all people, turn European thought upside down?",
+     "He asks an awkward question: how do we know that the world is the way it looks? His answer: we don’t. We only ever see the picture our head makes of it.",
+     "On right and wrong he trusts no authority either. Everyone can check for themselves: what if everybody did this? Thinking for yourself, that was Enlightenment to him."
+    ],
+    "terms": [
+     {
+      "term": "Categorical imperative",
+      "main": true,
+      "text": "Kant’s test question for every action: can I want everyone to act by this rule?",
+      "wort": "categorical imperative"
+     },
+     {
+      "term": "The sublime",
+      "text": "The feeling before a mountain range or the night sky: overwhelmed, small and still drawn to it.",
+      "wort": "sublime"
+     },
+     {
+      "term": "Enlightenment",
+      "text": "For Kant, the courage to use your own mind instead of letting others think for you."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is knowledge according to Kant?",
+      "options": [
+       "An exact imprint of reality",
+       "A picture our mind builds from sense impressions",
+       "A gift only scholars have"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "When is an action right according to Kant?",
+      "options": [
+       "When you enjoy it",
+       "When the king allows it",
+       "When its rule could hold for everyone"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "What does the categorical imperative demand?",
+      "a": "To act in such a way that you could want everyone to follow the same rule."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-kant-rausch",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "zeit-kant",
+   "topic": "Philosophie",
+   "mood": [
+    "schmunzeln",
+    "nachdenken"
+   ],
+   "subtopic": "Rausch",
+   "type": "essay",
+   "typeLabel": "Essay eines Philosophiehistorikers",
+   "title": "Kant und der Wein: Was der strenge Denker über den Rausch wusste",
+   "source": {
+    "title": "What can Kant tell us about the perils and promise of booze?",
+    "publication": "Psyche",
+    "platform": "Psyche",
+    "url": "https://psyche.co/ideas/what-can-kant-tell-us-about-the-perils-and-promise-of-booze",
+    "minutes": 8,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum Kant über Branntwein und Opium schrieb",
+    "Was ein Rausch mit einem Kunstwerk gemeinsam hat",
+    "Und wieso er trotzdem beim Glas Wein blieb"
+   ],
+   "blurb": "Kant gilt als der nüchternste Mensch der Philosophiegeschichte. Ausgerechnet er hat sich Gedanken darüber gemacht, was beim Trinken im Kopf geschieht. Seine Antwort ist überraschend freundlich: Im Rausch beginnt die Fantasie zu spielen. Warum er das spannend und gefährlich zugleich fand, erzählt dieser kleine Essay.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Der nüchternste Mann der Welt"
+     },
+     {
+      "t": "p",
+      "text": "Eine seiner Kapitelüberschriften handelt davon, dass die logische Form aller Urteile in der objektiven Einheit der Apperzeption bestehe. Wer so schreibt, den stellt man sich kaum mit einem Glas in der Hand vor. Immanuel Kant gilt als Inbegriff kühler Vernunft: nie verheiratet, kaum aus Königsberg herausgekommen, ein Leben für die schwersten Fragen. Und doch stehen in zwei späten Büchern, von 1797 und 1798, ein paar Seiten über Alkohol und Opium. Ein Philosophiehistoriker aus Kanada hat sie sich genau angesehen. Denn sie passen nicht zu dem Bild, das wir von Kant haben."
+     },
+     {
+      "t": "h",
+      "text": "Zu viel Braten, zu viel Branntwein"
+     },
+     {
+      "t": "p",
+      "text": "Zuerst klingt alles streng. Wer sich vollstopft oder betrinkt, missbraucht seinen Körper, bloß um etwas zu genießen. Damit setzt er aufs Spiel, was ihn für Kant zum Menschen macht: die Vernunft. Aber dann macht Kant einen Unterschied. Zu viel Essen lähmt, es macht die Sinne träge. Berauschende Mittel tun das Gegenteil. Sie wecken die **Einbildungskraft**, also die Fähigkeit, sich etwas vorzustellen, das gerade nicht da ist. Kant spricht von einem „aktiven Spiel“."
+     },
+     {
+      "t": "h",
+      "text": "Wenn die Fantasie das Steuer übernimmt"
+     },
+     {
+      "t": "p",
+      "text": "Was geschieht dabei? Normalerweise hilft die Einbildungskraft, aus Sinneseindrücken eine geordnete Welt zu machen. Im Rausch läuft sie von der Leine. Irgendwann überrollt sie die Sinne, und man kann das Erlebte nicht mehr richtig einordnen. Betrunken ist für Kant also jemand, der seine Eindrücke nicht mehr nach den Regeln der Erfahrung sortiert. Auch in der Wirkung unterschied er: Opium und Branntwein machen still und verschlossen, sie schenken nur ein erträumtes Wohlgefühl."
+     },
+     {
+      "t": "easy",
+      "text": "Stell dir eine Schulklasse vor, in der die Fantasie das lebhafteste Kind ist. Sonst bekommt es gute Ideen und die Lehrerin hört zu. Im Rausch hat die Lehrerin den Raum verlassen."
+     },
+     {
+      "t": "h",
+      "text": "Die Verwandtschaft mit der Kunst"
+     },
+     {
+      "t": "p",
+      "text": "Nun kommt der reizvolle Teil. Das Wort „Spiel“ verwendet Kant noch an einer anderen berühmten Stelle, nämlich dort, wo er erklärt, was Schönheit mit uns macht. Vor einem gelungenen Kunstwerk geraten Verstand und Fantasie in ein **freies Spiel**: Sie regen einander an, ohne dass eines bestimmt. Daraus schließt der Autor: Ein Rausch ist für Kant so etwas wie ein ästhetisches Erlebnis. Ganz gewöhnliche Menschen bekommen für kurze Zeit eine Fantasie, wie sie sonst Künstler haben. Daher auch der Genuss, den Kant als willkommene Pause vom anstrengenden zivilisierten Leben durchaus gelten lässt."
+     },
+     {
+      "t": "h",
+      "text": "Warum daraus kein Meisterwerk wird"
+     },
+     {
+      "t": "p",
+      "text": "Gleichgestellt hat er beides trotzdem nicht. Schön ist Kunst für ihn nur, wenn der Geschmack die Fantasie zügelt. Ein großes Werk folgt einer Regel, auch wenn der Künstler sie selbst erfunden hat. Dem Betrunkenen fehlt dieser Zügel. Er gleicht einem Genie, das sich gehen lässt: viel Feuer, kein Bild. Wer zu viel trinkt, verliert obendrein die Fähigkeit, vernünftig zu handeln. Deshalb rät Kant zu einem maßvollen Glas Wein und von Schnaps und Opium ab."
+     },
+     {
+      "t": "h",
+      "text": "Ein Arzt aus Schottland und die Lebenskraft"
+     },
+     {
+      "t": "p",
+      "text": "Dass er Opium und Alkohol in einen Topf warf, hatte mit der Medizin seiner Zeit zu tun. Ein Vertrauter Kants berichtet, er habe der Lehre des **Brownianismus** angehangen. Danach kommen fast alle Krankheiten von zu wenig Lebenskraft, und Rauschmittel sind besonders starke Anreger. Heute reden wir stattdessen von Botenstoffen und Rezeptoren. Der Autor findet, dabei gehe etwas verloren. Ein Bier unter Freunden sei nicht nur riskant, es könne auch ein Moment sein, in dem andere Möglichkeiten sichtbar werden."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Essay mit einer gewagten Pointe. Kant hat über den Rausch nur wenige Seiten geschrieben. Die Verbindung zur Kunst zieht vor allem der Autor, der das auch zugibt. Gesundheitlich ist das kein Ratgeber: Alkohol ist auch in kleinen Mengen nicht gesund, und Opium macht schwer abhängig. Die Lehre von der Lebenskraft ist längst widerlegt. Dass Kant nie aus Königsberg herauskam, stimmt nicht ganz, als junger Hauslehrer lebte er einige Jahre in der Umgebung."
+     }
+    ]
+   },
+   "sum": "Für Kant weckt ein Rausch die **Einbildungskraft** und lässt sie „aktiv spielen“. Der Autor sieht darin eine Verwandtschaft mit dem **freien Spiel** von Verstand und Fantasie vor schöner Kunst. Der Unterschied: In der Kunst zügelt der Geschmack die Fantasie, im Rausch zügelt sie niemand. Darum empfahl Kant Maß statt Verzicht.",
+   "tell": "Ausgerechnet Kant, der strengste aller Philosophen, hat über Schnaps und Opium geschrieben. Zu viel Essen macht dumpf, fand er, aber ein Rausch bringt die Fantasie zum Spielen. Sein Rat war nicht Verzicht, sondern ein Glas Wein.",
+   "short": [
+    "Immanuel Kant, das ist der Mann mit den endlosen Sätzen und der eisernen Vernunft. Kaum jemand weiß, dass er auch über Betrunkene nachgedacht hat. Was hat ihn daran bloß interessiert?",
+    "Ihm fiel auf, dass der Rausch nicht einfach betäubt. Er lässt die Fantasie los, bis sie die Sinne überrollt. Kant nannte das ein Spiel, und dieses Wort benutzte er auch für die Kunst.",
+    "Trotzdem ist ein Betrunkener noch kein Künstler. Bei einem Kunstwerk hält der Geschmack die Fantasie im Zaum. Im Rausch rennt sie einfach los, und am Ende steht kein Bild."
+   ],
+   "terms": [
+    {
+     "term": "Einbildungskraft",
+     "main": true,
+     "text": "Die Fähigkeit, sich etwas vorzustellen, das gerade nicht da ist. Bei Kant hilft sie, aus Eindrücken eine Welt zu machen."
+    },
+    {
+     "term": "Freies Spiel",
+     "text": "Kants Ausdruck dafür, was Schönes mit uns macht: Verstand und Fantasie regen sich gegenseitig an, ohne Ziel und Zwang.",
+     "wort": "freies Spiel"
+    },
+    {
+     "term": "Brownianismus",
+     "text": "Eine Modelehre der Medizin um 1800: Krankheit sei meist ein Mangel an Lebenskraft, also brauche man Anregendes."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was bewirkt ein Rausch nach Kant?",
+     "options": [
+      "Er schärft die Vernunft",
+      "Er lässt die Einbildungskraft los",
+      "Er macht satt"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was fehlt dem Rausch im Vergleich zur schönen Kunst?",
+     "options": [
+      "Der Geschmack, der die Fantasie zügelt",
+      "Die Fantasie",
+      "Der Genuss"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was haben Rausch und Kunst nach diesem Essay gemeinsam, und was trennt sie?",
+     "a": "Beide bringen die Fantasie ins Spiel. In der Kunst wird sie vom Geschmack gezügelt, im Rausch nicht."
+    }
+   ],
+   "related": [
+    "2027-01-kant-ideen",
+    "2026-12-bergson-lachen"
+   ],
+   "flags": [],
+   "art": "tasse",
+   "en": {
+    "typeLabel": "Essay by a historian of philosophy",
+    "bullets": [
+     "Why Kant wrote about brandy and opium",
+     "What intoxication and a work of art have in common",
+     "And why he stuck to a glass of wine all the same"
+    ],
+    "blurb": "Kant is regarded as the soberest person in the history of philosophy. Yet he of all people thought about what happens in the head when we drink. His answer is surprisingly friendly: in intoxication the imagination begins to play. This small essay tells why he found that exciting and dangerous at once.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The soberest man in the world"
+      },
+      {
+       "t": "p",
+       "text": "One of his chapter headings deals with the logical form of all judgements consisting in the objective unity of apperception. Someone who writes like that is hard to picture with a glass in his hand. Immanuel Kant is seen as the essence of cool reason: never married, hardly ever out of Königsberg, a life devoted to the hardest questions. And yet two late books, from 1797 and 1798, contain a few pages about alcohol and opium. A historian of philosophy from Canada has looked at them closely. Because they do not fit the picture we have of Kant."
+      },
+      {
+       "t": "h",
+       "text": "Too much roast, too much brandy"
+      },
+      {
+       "t": "p",
+       "text": "At first it all sounds stern. Anyone who stuffs themselves or gets drunk misuses the body merely for enjoyment. In doing so they put at risk what makes them human in Kant’s eyes: reason. But then Kant draws a distinction. Too much food paralyses, it makes the senses sluggish. Intoxicants do the opposite. They awaken the **imagination**, the ability to picture something that is not there. Kant speaks of “active play”."
+      },
+      {
+       "t": "h",
+       "text": "When fantasy takes the wheel"
+      },
+      {
+       "t": "p",
+       "text": "What is going on? Normally the imagination helps to turn sense impressions into an ordered world. In intoxication it slips its leash. At some point it overruns the senses, and you can no longer make proper sense of what you experience. For Kant, then, a drunk is someone who no longer sorts impressions by the laws of experience. He also distinguished between effects: opium and brandy make people quiet and withdrawn, and grant only a dreamt well-being."
+      },
+      {
+       "t": "easy",
+       "text": "Picture a school class in which fantasy is the liveliest child. Usually it has good ideas and the teacher listens. In intoxication the teacher has left the room."
+      },
+      {
+       "t": "h",
+       "text": "The kinship with art"
+      },
+      {
+       "t": "p",
+       "text": "Now comes the charming part. Kant uses the word “play” in another famous place, where he explains what beauty does to us. In front of a successful work of art, understanding and imagination enter into **free play**: they stimulate each other without either being in charge. From this the author concludes that for Kant intoxication is something like an aesthetic experience. Quite ordinary people are given, for a short time, an imagination that artists usually have. Hence the pleasure too, which Kant does accept as a welcome break from the strains of civilised life."
+      },
+      {
+       "t": "h",
+       "text": "Why it never becomes a masterpiece"
+      },
+      {
+       "t": "p",
+       "text": "He did not put the two on the same level, though. For him art is beautiful only when taste reins in the imagination. A great work follows a rule, even if the artist invented it. The drunk lacks this rein. He resembles a genius who lets himself go: plenty of fire, no picture. Those who drink too much also lose the ability to act rationally. That is why Kant recommends a moderate glass of wine and advises against spirits and opium."
+      },
+      {
+       "t": "h",
+       "text": "A Scottish doctor and the vital force"
+      },
+      {
+       "t": "p",
+       "text": "That he lumped opium and alcohol together had to do with the medicine of his time. A confidant of Kant reports that he was a follower of the **Brunonian system**. It held that almost all illnesses come from too little vital force, and that intoxicants are especially strong stimulants. Today we talk about neurotransmitters and receptors instead. The author feels that something gets lost there. A beer among friends is not only risky, it can also be a moment in which other possibilities come into view."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An essay with a daring twist. Kant wrote only a few pages about intoxication. The link to art is drawn mainly by the author, who admits as much. This is not health advice: alcohol is not healthy even in small amounts, and opium is highly addictive. The doctrine of vital force was refuted long ago. That Kant never left Königsberg is not quite true; as a young private tutor he lived in the surrounding area for some years."
+      }
+     ]
+    },
+    "sum": "For Kant, intoxication awakens the **imagination** and lets it “play actively”. The author sees a kinship here with the **free play** of understanding and fantasy in front of beautiful art. The difference: in art, taste reins in the imagination; in intoxication nobody does. So Kant recommended moderation rather than abstinence.",
+    "tell": "Kant of all people, the sternest of philosophers, wrote about spirits and opium. Too much food makes you dull, he thought, but intoxication sets the imagination playing. His advice was not abstinence but a glass of wine.",
+    "short": [
+     "Immanuel Kant is the man with the endless sentences and the iron reason. Hardly anyone knows that he also thought about drunk people. What on earth interested him about them?",
+     "He noticed that intoxication does not simply numb. It lets the imagination loose until it overruns the senses. Kant called this play, and he used the same word for art.",
+     "Still, a drunk is not yet an artist. In a work of art, taste keeps the imagination in check. In intoxication it simply runs off, and in the end there is no picture."
+    ],
+    "terms": [
+     {
+      "term": "Imagination",
+      "main": true,
+      "text": "The ability to picture something that is not there. In Kant it helps to make a world out of impressions."
+     },
+     {
+      "term": "Free play",
+      "text": "Kant’s phrase for what beauty does to us: understanding and fantasy stimulate each other, without aim or compulsion.",
+      "wort": "free play"
+     },
+     {
+      "term": "Brunonian system",
+      "text": "A fashionable medical doctrine around 1800: illness was mostly a lack of vital force, so one needed stimulants."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does intoxication do, according to Kant?",
+      "options": [
+       "It sharpens reason",
+       "It lets the imagination loose",
+       "It fills you up"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does intoxication lack compared with beautiful art?",
+      "options": [
+       "The taste that reins in the imagination",
+       "The imagination",
+       "The pleasure"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What do intoxication and art have in common in this essay, and what separates them?",
+      "a": "Both bring the imagination into play. In art it is reined in by taste, in intoxication it is not."
+     }
+    ]
+   }
+  }
+ ]
+}
