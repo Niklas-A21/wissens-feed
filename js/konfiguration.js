@@ -65,6 +65,8 @@ export const KARTEN_PRO_WORT = 5;
 
 // So viele Fakten kommen pro Runde. Danach ist Schluss, damit das Wischen kein Selbstzweck wird.
 export const FAKTEN_PRO_RUNDE = 5;
+// Ein Fakt, der dir gefallen hat, schaut nach so vielen Tagen wieder vorbei. Danach je nachdem, was du antippst.
+export const FAKT_WIEDER_NACH_TAGEN = { zuerst: 21, interessant: 45, mehr: 45, gewusst: 120, weiter: 3650 };
 
 // Die Spiele
 export const SPIEL = {

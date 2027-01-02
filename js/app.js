@@ -11,6 +11,7 @@ import { starteNavigation, zeigeBereich } from './navigation.js';
 import { ladeNutzerdaten } from './nutzerdaten.js';
 import { starteOfflineBetrieb } from './offline.js';
 import { frageNachOffenemOriginal } from './original.js';
+import { beiRueckkehr } from './rueckkehr.js';
 import { bitteUmDauerhaftenSpeicher } from './speicher.js';
 import { ladeSpiele } from './spiel.js';
 import { ladeRaetsel } from './raetsel.js';
@@ -39,8 +40,13 @@ try {
   const angefangen = zuletztOffene(await alleKarten());
   if (angefangen) oeffneLeseansicht(angefangen);
   frageNachOffenemOriginal(await alleKarten());
-  zeigeLadeprobleme(await neueKarten);
-  await uebernimmNeueKarten();
+  const nimmAuf = async (probleme) => {
+    zeigeLadeprobleme(probleme);
+    await uebernimmNeueKarten();
+  };
+  await nimmAuf(await neueKarten);
+  // Wird die App tagelang nicht geschlossen, kämen neue Karten sonst nie an.
+  beiRueckkehr(() => ladeKartenVonDerSeite().then(nimmAuf).catch((fehler) => console.error(fehler)));
   starteUebertragung(); // Erst jetzt ist klar, welche Wünsche schon eine Karte haben.
 } catch (fehler) {
   console.error(fehler);

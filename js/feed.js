@@ -4,7 +4,7 @@ import { backupWaereGut } from './backup.js';
 import { oeffneBlatt } from './blatt.js';
 import { baue, symbol } from './dom.js';
 import { einstellungen, setze } from './einstellungen.js';
-import { holeFakt, urteilZu, waehleFakten } from './fakten.js';
+import { holeFakt, istOffen, waehleFakten } from './fakten.js';
 import { baueFaktenstapel } from './faktenstapel.js';
 import { baueFragenkarte } from './fragenkarte.js';
 import { setzeKarten } from './gelesenes.js';
@@ -13,13 +13,14 @@ import { baueKarte, passeSchriftAn } from './karte.js';
 import { holeRaetsel } from './raetsel.js';
 import { baueRaetselkarte, waehleRaetsel } from './raetselkarte.js';
 import { alleKarten } from './karten.js';
-import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_AUFFRISCHUNG, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
+import { FAKTEN_PRO_RUNDE, KARTEN_PRO_AUFFRISCHUNG, KARTEN_PRO_WORT, NICHTS_DABEI_NACH, UEBERRASCHUNG_JEDE } from './konfiguration.js';
 import { oeffneLustwahl } from './lust.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
+import { beiRueckkehr } from './rueckkehr.js';
 import { mitFrischemAnfang, nachLust, waehleRunde, WUNSCHHINWEIS } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { istTagesspielOffen } from './spiel.js';
@@ -59,25 +60,13 @@ export async function starteFeed() {
     if (istPause()) fuelleRuheseite(feed.lastElementChild, feed.children.length === 1);
   });
 
-  document.addEventListener('visibilitychange', frischeAuf);
+  // Lag die App eine Weile im Hintergrund, beginnt eine neue Runde. Wer gerade liest, schreibt oder spielt, wird nicht unterbrochen.
+  beiRueckkehr(() => !document.querySelector('.lese, .blatt, .spiel') && sichere(neueRunde()));
 
   await merkeKarten();
   runde = einstellungen.offenesOriginal ? await lies('einstellungen', 'runde') : null;
   if (runde && !runde.fertig && runde.plaetze?.every(gibtEs)) zeigeRunde();
   else await neueRunde();
-}
-
-// Lag die App eine Weile im Hintergrund, fühlt sich das Zurückkommen an wie neu geöffnet.
-let wegSeit = null;
-function frischeAuf() {
-  if (document.hidden) {
-    wegSeit = Date.now();
-    return;
-  }
-  const lange = wegSeit && Date.now() - wegSeit > FRISCH_NACH_MINUTEN * 60 * 1000;
-  wegSeit = null;
-  // Wer gerade liest, schreibt oder spielt, wird nicht unterbrochen.
-  if (lange && !document.querySelector('.lese, .blatt, .spiel')) sichere(neueRunde());
 }
 
 // Gerade läuft keine Runde, zu sehen ist die ruhige Seite davor oder danach.
@@ -242,7 +231,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   if (typ === 'fakten') {
     // War nichts Interessantes dabei, geht es nach dem letzten Fakt von selbst weiter, außer du bist schon woanders.
     const seite = baueFaktenstapel(ids, () => setTimeout(() => {
-      if (seite.classList.contains('aktiv') && ids.every(urteilZu)) weiter();
+      if (seite.classList.contains('aktiv') && !ids.some(istOffen)) weiter();
     }, 1100));
     return seite;
   }

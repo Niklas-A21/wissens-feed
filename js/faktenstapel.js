@@ -2,7 +2,7 @@
 // Hoch und runter wischen bleibt dem Feed vorbehalten. Am Ende liegt noch einmal da, was dich interessiert hat,
 // und du kannst dir zu jedem Fakt eine ganze Karte wünschen.
 import { baue, melde, symbol } from './dom.js';
-import { beurteile, holeFakt, nimmUrteilZurueck, urteilZu } from './fakten.js';
+import { holeFakt, istOffen, istWiederDran, nimmWischenZurueck, urteilZu, wische } from './fakten.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { baueSorte } from './sorte.js';
 import { faerbe } from './themen.js';
@@ -22,17 +22,19 @@ export function baueFaktenstapel(ids, danach) {
     baue('header', { class: 'fakten-kopf' }, baueSorte('stapel', 'Fakten'), zaehler, zurueck), stapel, knoepfe);
   let letzter = null;
   let mitWunsch = false; // Kam der Wunsch zum letzten Fakt erst durch „Mehr wissen“ dazu?
+  let kannteSchon = false; // War der letzte Fakt einer von früher?
   let fliegt = false;
+  const wahl = new Map(); // id → was du eben gewählt hast
 
   function zeichne() {
     const alle = ids.map(holeFakt).filter(Boolean);
-    const offene = alle.filter(({ id }) => !urteilZu(id));
+    const offene = alle.filter(({ id }) => istOffen(id));
     zaehler.textContent = offene.length > 0 ? `${alle.length - offene.length + 1} von ${alle.length}` : '';
     zurueck.hidden = !letzter;
     knoepfe.classList.toggle('unsichtbar', offene.length === 0);
     knoepfe.inert = offene.length === 0;
     if (offene.length === 0) {
-      stapel.replaceChildren(baueEnde(alle.filter(({ id }) => urteilZu(id) === 'interessant')));
+      stapel.replaceChildren(baueEnde(alle.filter(({ id }) => ['interessant', 'mehr'].includes(wahl.get(id) ?? urteilZu(id)))));
       return;
     }
     // Die nächsten Fakten schauen schon hinter dem obersten hervor.
@@ -49,7 +51,9 @@ export function baueFaktenstapel(ids, danach) {
     stapel.classList.remove('frisch');
     letzter = oben.dataset.fakt;
     mitWunsch = urteil === 'mehr' && !istGewuenscht(letzter);
-    sichere(beurteile(letzter, urteil === 'mehr' ? 'interessant' : urteil));
+    kannteSchon = istWiederDran(letzter);
+    wahl.set(letzter, urteil);
+    sichere(wische(letzter, urteil));
     if (mitWunsch) {
       sichere(wuenscheMehr(holeFakt(letzter)));
       melde('Steht auf deiner Wunschliste.');
@@ -67,7 +71,8 @@ export function baueFaktenstapel(ids, danach) {
 
   function nimmZurueck() {
     if (fliegt || !letzter) return;
-    nimmUrteilZurueck(letzter);
+    wahl.delete(letzter);
+    sichere(nimmWischenZurueck(letzter, kannteSchon));
     if (mitWunsch) sichere(vergissWunsch(letzter));
     mitWunsch = false;
     // Der zurückgeholte Fakt soll wieder oben liegen.
@@ -105,7 +110,7 @@ function baueFaktkarte(fakt) {
   const karte = baue('div', { class: 'faktkarte', 'data-fakt': fakt.id },
     baue('div', { class: 'bild' }, motivFuer(fakt, 'YMid')),
     baue('div', { class: 'fakt-text' },
-      baue('p', { class: 'fakt-thema' }, fakt.topic),
+      baue('p', { class: 'fakt-thema' }, istWiederDran(fakt.id) ? `${fakt.topic} · Hat dir gefallen` : fakt.topic),
       baue('h2', {}, fakt.title),
       baue('p', {}, fakt.text),
       baue('a', { class: 'fakt-quelle', href: fakt.source.url, target: '_blank', rel: 'noopener noreferrer', draggable: 'false' }, `Quelle: ${fakt.source.title}`)),

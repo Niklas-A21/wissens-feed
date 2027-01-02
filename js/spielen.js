@@ -5,6 +5,7 @@ import { baueGelesenes, setzeKarten, waehleGelesenes } from './gelesenes.js';
 import { alleKarten } from './karten.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { zeichneMotiv } from './motive.js';
+import { beiRueckkehr } from './rueckkehr.js';
 import { istTagesspielOffen, laeuftEndlos, oeffneSpiel, punkteVon, SPIELE, tagesstand, zahl } from './spiel.js';
 import { rekordVon } from './spielplan.js';
 import { faerbe } from './themen.js';
@@ -19,6 +20,7 @@ export function starteSpielen() {
   bereich.append(plakate, baue('h2', {}, 'Einzeln spielen'), baue('p', { class: 'leise' }, 'Ein paar Runden am Tag oder endlos, bis deine drei Herzen weg sind.'), kacheln,
     baue('h2', {}, 'Schon gelesen'), baue('p', { class: 'leise' }, 'Zum Wiedererinnern und Weitererzählen, ohne Fragen.'), buehne);
   document.addEventListener('spielzu', zeichnePlakate);
+  beiRueckkehr(zeichnePlakate); // Vielleicht ist inzwischen ein neuer Tag.
   document.addEventListener('bereichswechsel', zeichne);
 }
 

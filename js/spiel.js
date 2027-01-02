@@ -224,7 +224,7 @@ export function oeffneSpiel(art, modus) {
           return baue('li', { 'aria-label': `Runde ${i + 1}: ${zahl(wert)} Punkte` }, baue('span', {}, saeule), stand.runden.length <= 6 && baue('b', {}, zahl(wert)));
         })),
         baue('p', { class: 'urteil' }, stand.geschafft ? 'Unglaublich, du hast alles durchgespielt.' : endlos ? `${serie() === 0 ? 'Das war eine harte Nuss.' : serie() >= 10 ? 'Starker Lauf.' : 'Schöner Lauf.'} Hier siehst du nochmal, was dabei war.` : URTEILE.find(([ab]) => summe >= ab * hoechstens)[1]),
-        abschnitt('Zum Einprägen', offene), abschnitt('Das saß', sichere)],
+        abschnitt('Gut zu wissen', offene), abschnitt('Das saß', sichere)],
       knopf: [
         SPIELE[art].kann() && baue('button', { type: 'button', class: 'spielknopf leer-knopf', klick: () => (endlos ? nochmal() : wechsleZuEndlos()) }, endlos ? 'Nochmal' : 'Endlos weiter'),
         hauptknopf('Fertig', schliesse)],

@@ -2,7 +2,7 @@
 // Das gilt nur für diese eine Runde und sagt nichts über deine Interessen aus.
 import { oeffneBlatt } from './blatt.js';
 import { baue } from './dom.js';
-import { neueFakten } from './fakten.js';
+import { gibtEsFakten } from './fakten.js';
 import { LANG_AB, KURZ_BIS, STIMMUNGEN, THEMEN } from './konfiguration.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu } from './nutzerdaten.js';
@@ -29,7 +29,7 @@ export function oeffneLustwahl(karten, waehle) {
       return kachel;
     });
 
-  const mengen = [neueFakten().length + offeneWoerter().length > 0 && haeppchen, gibtEs(kurz) && kurz, gibtEs(lang) && lang].filter(Boolean)
+  const mengen = [(gibtEsFakten() || offeneWoerter().length > 0) && haeppchen, gibtEs(kurz) && kurz, gibtEs(lang) && lang].filter(Boolean)
     .map((lust) => baue('button', { type: 'button', klick: nimm(lust) }, lust.name));
 
   const themen = Object.keys(THEMEN)

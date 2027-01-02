@@ -11,8 +11,10 @@ import { baueBewertung } from './sterne.js';
 import { baueErzaehlbox } from './teilen.js';
 import { entferneWiederholungen } from './wiederholungen.js';
 
+// Oft erinnert man sich an eine Einzelheit und nicht an den Titel. Deshalb zählen auch die Kurztexte, in beiden Sprachen.
+const kurztexte = (fassung) => (fassung ? [fassung.blurb, ...(fassung.bullets ?? []), ...(fassung.short ?? []), fassung.sum, fassung.tell] : []);
 export const suchtext = (karte) =>
-  [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms.map((eintrag) => alsBegriff(eintrag).term), datenZu(karte.id).notiz].join(' ').toLowerCase();
+  [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms.map((eintrag) => alsBegriff(eintrag).term), ...kurztexte(karte), ...kurztexte(karte.en), datenZu(karte.id).notiz].join(' ').replaceAll('**', '').toLowerCase();
 
 export function oeffneKartenblatt(karte) {
   if (istEigen(datenZu(karte.id))) return oeffneEigenesBlatt(karte);
