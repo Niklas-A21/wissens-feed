@@ -2,6 +2,7 @@
 import { baue, melde, symbol } from './dom.js';
 import { baueDrehkarte } from './karte.js';
 import { zeichneMotiv } from './motive.js';
+import { baueSorte } from './sorte.js';
 import { faerbe } from './themen.js';
 import { beantworte, inhaltVon } from './wiederholungen.js';
 
@@ -18,7 +19,7 @@ export function baueFragenkarte(wiederholung, karte, danach) {
     name: frage,
     vorne: baue('div', { class: 'seite vorne' },
       baue('div', { class: 'bild' }, zeichneMotiv('frage')),
-      baue('header', { class: 'kopf' }, baue('p', {}, baue('strong', {}, 'Weißt du noch?'), ` · ${thema}`)),
+      baue('header', { class: 'kopf' }, baueSorte('drehen', 'Weißt du noch?', thema)),
       baue('div', { class: 'karte-text', lang: sprache }, baue('h2', { class: 'frage' }, frage), zusatz && baue('p', { class: 'klappentext frage-zusatz' }, zusatz)),
       baue('footer', { class: 'fuss mittig' }, baue('button', { type: 'button', class: 'drehhinweis', 'data-drehen': '' }, symbol('drehen'), 'Tippen für die Antwort'))),
     hinten: baue('div', { class: 'seite hinten' },

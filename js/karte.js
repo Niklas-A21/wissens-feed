@@ -5,7 +5,8 @@ import { oeffneLeseansicht } from './leseansicht.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { oeffneNotiz } from './notiz.js';
 import { datenZu, merkeZurKarte } from './nutzerdaten.js';
-import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
+import { baueSorte } from './sorte.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 
@@ -45,7 +46,7 @@ function baueVorderseite(karte, texte, anlass) {
   return baue('div', { class: 'seite vorne' },
     baue('div', { class: 'bild' }, motivFuer(karte)),
     baue('header', { class: 'kopf' },
-      baue('p', {}, baue('strong', {}, karte.topic), karte.subtopic && ` · ${karte.subtopic}`),
+      istVideo(karte) ? baueSorte('artikel', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
       hatEnglisch(karte) && baueSprachknopf(karte)),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       anlass && baue('p', { class: 'anlass', lang: 'de' }, anlass),
@@ -71,7 +72,9 @@ function baueRueckseite(karte, texte) {
 
   return baue('div', { class: 'seite hinten' },
     baue('div', { class: 'bild' }, motivFuer(karte, 'YMid')),
-    baue('button', { type: 'button', class: 'nur-symbol umdrehen', 'data-drehen': '', 'aria-label': 'Umdrehen' }, symbol('drehen')),
+    baue('div', { class: 'kopf kopf-hinten' },
+      hatEnglisch(karte) && baueSprachknopf(karte),
+      baue('button', { type: 'button', class: 'nur-symbol umdrehen', 'data-drehen': '', 'aria-label': 'Umdrehen' }, symbol('drehen'))),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       baue('p', { class: 'herkunft', lang: texte.titelSprache }, texte.titel),
       // Eigene und ältere Karten haben noch keine Kurzgeschichte, dann steht hier der Klappentext.
@@ -114,6 +117,9 @@ function baueBewertungsknopf(id, wert, beschriftung) {
 
 // Lange Texte werden schrittweise verkleinert, bis sie auf den Bildschirm passen.
 export function passeSchriftAn(platz) {
+  const karteikarte = platz.querySelector('.wort-text');
+  platz.classList.remove('eng');
+  if (karteikarte) platz.classList.toggle('eng', karteikarte.scrollHeight > karteikarte.clientHeight + 1);
   for (const seite of platz.querySelectorAll('.seite')) {
     const text = seite.querySelector('.karte-text');
     if (!text) continue;

@@ -1,6 +1,8 @@
-// Ein Wort oder eine Redewendung im Feed: groß gesetzt wie auf einem Plakat, der Anfangsbuchstabe ist das Bild.
+// Ein Wort oder eine Redewendung im Feed: eine Karteikarte aus Papier, die auf farbigem Grund liegt.
+// So ist auf einen Blick klar, dass es kein Artikel ist und dass es nichts umzudrehen gibt.
 import { baue, melde, symbol } from './dom.js';
 import { THEMEN } from './konfiguration.js';
+import { baueSorte } from './sorte.js';
 import { faerbe } from './themen.js';
 import { baueAussprache } from './vorlesen.js';
 import { holeWort, setzeStand, standVon } from './woerter.js';
@@ -12,13 +14,15 @@ export const themaVonWort = ({ id, topic }) => topic || farbeVon(id);
 // Ungefähre Breite in Buchstaben, m und w zählen mehr.
 const breiteVon = (teil) => teil.length + (teil.match(/[mw]/gi)?.length ?? 0) * 0.8;
 
-// Das Plakat selbst. zeile: kleine Zeile ganz oben, zeichen: der riesige Buchstabe dahinter.
-export function bauePlakat({ name, zeile, wort, zeichen, sprache = 'de', aussprache = true, thema, inhalt, knoepfe }) {
-  const plakat = baue('h2', { class: /[\s-]/.test(wort) ? 'wort wort-lang' : 'wort', lang: sprache }, wort);
+// Die Karteikarte selbst. sorte: das Schild oben, [Symbol, Name, Zusatz], zeichen: der riesige Buchstabe hinter dem Wort.
+export function bauePlakat({ name, sorte, wort, zeichen, sprache = 'de', aussprache = true, thema, inhalt, knoepfe }) {
+  const plakat = baue('h2', { class: ['wort', /[\s-]/.test(wort) && 'wort-lang', wort.length > 30 && 'wort-titel'].filter(Boolean).join(' '), lang: sprache }, wort);
   plakat.style.setProperty('--zeichen', Math.max(...wort.split(/\s+|(?<=-)/).map(breiteVon)));
   const seite = baue('article', { class: 'platz wortseite', 'aria-label': name },
-    baue('header', { class: 'wort-kopf', 'data-zeichen': zeichen }, baue('div', { class: 'wort-zeile' }, baue('p', {}, zeile), aussprache && baueAussprache(wort, sprache)), plakat),
-    baue('div', { class: 'wort-text' }, ...inhalt),
+    baueSorte(...sorte),
+    baue('div', { class: 'wort-karte' },
+      baue('header', { class: 'wort-kopf', 'data-zeichen': zeichen }, plakat, aussprache && baueAussprache(wort, sprache)),
+      baue('div', { class: 'wort-text' }, ...inhalt)),
     baue('footer', { class: 'fuss' }, ...knoepfe));
   faerbe(seite, thema);
   return seite;
@@ -61,7 +65,7 @@ export function baueWortseite(id, danach) {
   zeige();
   return bauePlakat({
     name: `${istWort ? 'Wort' : 'Redewendung'}: ${word}`,
-    zeile: topic ? `Fachwort · ${topic}` : istWort ? 'Ein schönes Wort' : 'Eine Redewendung',
+    sorte: ['buch', topic ? 'Fachwort' : istWort ? 'Schönes Wort' : 'Redewendung', topic],
     wort: word, zeichen: istWort ? word[0] : '„', thema: themaVonWort(eintrag),
     inhalt: wortInhalt(eintrag), knoepfe: Object.values(knoepfe),
   });

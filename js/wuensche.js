@@ -3,6 +3,7 @@
 import { oeffneBlatt } from './blatt.js';
 import { baue, melde, symbol } from './dom.js';
 import { einstellungen } from './einstellungen.js';
+import { alleKarten } from './karten.js';
 import { WUNSCHERINNERUNG } from './konfiguration.js';
 import { passendeKarten } from './passende.js';
 import { baueSammlung } from './sammlung.js';
@@ -42,6 +43,13 @@ export function erinnerungFaellig(karten, jetzt = Date.now()) {
   if (einstellungen.wunschErinnertAm > vorTagen(WUNSCHERINNERUNG.pauseTage)) return false;
   const neue = neueWuensche(karten);
   return neue.length >= WUNSCHERINNERUNG.abAnzahl || neue[0]?.seit < vorTagen(WUNSCHERINNERUNG.nachTagen);
+}
+
+// Zu einem Fakt oder Zeitpunkt mehr wissen wollen.
+export async function wuenscheMehr({ id, title }) {
+  await sammlung.aendere(id, { titel: title, seit: Date.now() });
+  const kannte = (await alleKarten()).filter(({ wish }) => wish === id).map((karte) => karte.id);
+  if (kannte.length > 0 && istGewuenscht(id)) await sammlung.aendere(id, { kannte });
 }
 
 // Ein eigener Wunsch: ein Thema, ein Wort, eine Person oder nur ein Link.
@@ -103,11 +111,9 @@ export function baueWunschknopf({ id, title }) {
     // Was du dazugeschrieben hast, soll nicht durch einen Tipp aufs Herz verschwinden.
     if (sammlung.hole(id)?.genauer) return oeffne();
     const neu = !istGewuenscht(id);
-    versuche(neu ? sammlung.aendere(id, { titel: title, seit: Date.now() }) : sammlung.entferne(id));
+    versuche(neu ? wuenscheMehr({ id, title }) : sammlung.entferne(id));
     const vorhandene = await zeige();
     if (!neu || !istGewuenscht(id)) return;
-    const kannte = vorhandene.filter(({ wish }) => wish === id).map((karte) => karte.id);
-    if (kannte.length > 0) versuche(sammlung.aendere(id, { kannte }));
     // Die Meldung würde sonst die Karten verdecken, die es schon gibt.
     if (vorhandene.length === 0) melde('Gemerkt. Deine Wünsche stehen unter „Mein Wissen“.');
   }

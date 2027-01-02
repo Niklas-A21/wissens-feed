@@ -224,7 +224,7 @@ function zeigeRunde() {
 
 function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   if (typ === 'fakten') {
-    // Ist der Stapel leer, geht es kurz danach von selbst weiter, außer du bist schon woanders.
+    // War nichts Interessantes dabei, geht es nach dem letzten Fakt von selbst weiter, außer du bist schon woanders.
     const seite = baueFaktenstapel(ids, () => setTimeout(() => {
       if (seite.classList.contains('aktiv') && ids.every(urteilZu)) weiter();
     }, 1100));
@@ -268,7 +268,8 @@ function zeichneNeu() {
 function zeigeSeiten(seiten) {
   seitenwache.disconnect();
   feed.replaceChildren(...seiten);
-  fortschritt.replaceChildren(...(seiten.length > 1 ? seiten.slice(1).map(() => baue('i')) : []));
+  // Ein Strich für jeden Artikel, ein Punkt für alles dazwischen.
+  fortschritt.replaceChildren(...(seiten.length > 1 ? seiten.slice(1).map((_, i) => baue('i', runde.plaetze[i]?.typ === 'karte' ? {} : { class: 'punkt' })) : []));
   seiten.forEach(passeSchriftAn);
   springeZu(istPause() ? 0 : runde.position);
   seiten.forEach((seite) => seitenwache.observe(seite));
@@ -333,7 +334,8 @@ function zeigeLustknopf(position) {
 function hebeHervor(position) {
   [...feed.children].forEach((seite, i) => {
     seite.classList.toggle('aktiv', i === position);
-    seite.querySelector('.bild, .wort-kopf')?.toggleAttribute('data-statusfarbe', i === position);
+    const oben = seite.matches('.wortseite, .fakten') ? seite : seite.querySelector('.bild');
+    oben?.toggleAttribute('data-statusfarbe', i === position);
   });
   [...fortschritt.children].forEach((strich, i) => strich.classList.toggle('voll', i <= position));
   zeigeLustknopf(position);

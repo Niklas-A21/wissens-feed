@@ -1,0 +1,184 @@
+/* Alles, was im Feed kein Artikel ist. Artikel füllen den ganzen Bildschirm.
+   Fakten sind ein bunter Kartenstapel auf dunklem Tisch, Wörter eine Karteikarte aus Papier auf farbigem Grund. */
+
+/* Das Schild oben links, auf jeder Seite im Feed an derselben Stelle */
+.sorte { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.sorte b {
+  display: flex;
+  flex: none;
+  align-items: center;
+  gap: 5px;
+  height: 30px;
+  padding: 0 12px 0 8px;
+  border-radius: 15px;
+  background: var(--akzent);
+  color: var(--tief);
+  font-size: 14px;
+  font-weight: 700;
+}
+.sorte .symbol { width: 19px; height: 19px; stroke-width: 2; }
+.sorte p { display: grid; min-width: 0; margin: 0; font-size: 13px; line-height: 1.25; }
+.sorte p > * { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sorte strong { font-size: 14px; }
+/* Die Striche ganz oben: Artikel sind Striche, alles andere ist ein Punkt. */
+.fortschritt { align-items: center; }
+.fortschritt .punkt { flex: none; width: 5px; height: 5px; border-radius: 50%; }
+
+/* Fakten: Karten zum Wischen nach links und rechts */
+.fakten {
+  --tisch: #17130f;
+  display: flex;
+  flex-direction: column;
+  background: radial-gradient(circle at 12% 10%, rgb(255 199 90 / 0.2) 0 9%, transparent 9.3%), radial-gradient(circle at 96% 24%, rgb(91 63 214 / 0.5) 0 17%, transparent 17.3%), radial-gradient(circle at 4% 88%, rgb(194 65 12 / 0.5) 0 20%, transparent 20.3%) var(--tisch);
+  color: #fff;
+  perspective: none;
+  --akzent: #ffc75a;
+  --tief: #2b1c05;
+}
+.fakten-kopf { display: flex; align-items: center; gap: 12px; min-height: 44px; margin: calc(var(--rand-oben) + 20px) 22px 0; }
+.fakten-kopf .sorte b { height: 36px; padding: 0 16px 0 11px; border-radius: 18px; font-size: 18px; }
+.fakten-kopf .sorte .symbol { width: 22px; height: 22px; }
+.fakten-zaehler { margin: 0; font-size: 15px; font-weight: 600; }
+.fakten-kopf .textknopf { margin-left: auto; color: #fff; }
+/* Der Stapel wird auf den Tisch gelegt, sobald du dort ankommst. */
+.stapel { position: relative; flex: 1; min-height: 0; margin: 14px 22px 4px; transform: translateY(70px) rotate(-9deg) scale(0.86); transition: transform 0.6s cubic-bezier(0.2, 1.3, 0.35, 1); }
+.aktiv .stapel { transform: none; }
+.faktkarte {
+  position: absolute;
+  inset: 0 0 16px;
+  display: flex;
+  flex-direction: column;
+  max-width: 480px;
+  margin: 0 auto;
+  overflow: hidden;
+  border-radius: 26px;
+  background: var(--thema);
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.4);
+  cursor: grab;
+  touch-action: pan-y; /* Hoch und runter gehört dem Feed, seitlich dem Stapel. */
+  -webkit-user-select: none;
+  user-select: none;
+  transition: transform 0.28s ease-out;
+}
+.faktkarte:nth-last-child(2) { transform: translateY(12px) rotate(2.6deg) scale(0.97); filter: brightness(0.82); }
+.faktkarte:nth-last-child(3) { transform: translateY(14px) rotate(-2.6deg) scale(0.95); filter: brightness(0.66); }
+.faktkarte.gezogen { transition: none; cursor: grabbing; }
+.aktiv .frisch .faktkarte:last-child { animation: winken 1.3s 0.75s ease-in-out; }
+@keyframes winken { 30% { transform: translateX(26px) rotate(3deg); } 65% { transform: translateX(-20px) rotate(-2.4deg); } }
+.faktkarte .bild { flex: 1 1 0; min-height: 60px; background: color-mix(in oklab, var(--tief), var(--thema) 25%); }
+.platz .faktkarte .motiv { top: 0; height: 100%; -webkit-mask-image: none; mask-image: none; transform: none; }
+.fakt-text { padding: 20px 22px 14px; }
+.fakt-text p { margin: 10px 0 0; font-size: 17px; line-height: 1.45; }
+.fakt-text h2 { margin-top: 5px; font-size: clamp(22px, min(7.2vw, 3.7dvh), 32px); line-height: 1.12; hyphens: auto; }
+.fakt-text .fakt-thema { margin: 0; font-size: 14px; font-weight: 600; }
+.fakt-quelle { display: flex; align-items: center; min-height: 44px; margin-top: 4px; color: #fff; font-size: 14px; text-underline-offset: 3px; }
+.stempel { position: absolute; top: 22px; padding: 6px 16px; border-radius: 20px; background: #fff; color: var(--tief); font-weight: 700; opacity: 0; pointer-events: none; }
+.stempel-interessant, .stempel-mehr { left: 20px; background: var(--akzent); }
+.stempel-weiter { right: 20px; }
+.stempel-gewusst { left: 50%; transform: translateX(-50%); }
+.fakten .fuss { padding-top: 4px; }
+.fakten .fuss.unsichtbar { display: none; }
+.fakten .klein { flex: 1 1 0; min-width: 0; min-height: 64px; font-size: 13px; }
+.fakten .klein .symbol { box-sizing: content-box; width: 24px; height: 24px; padding: 8px; border: 1.5px solid rgb(255 255 255 / 0.45); }
+.fakten .wahl-interessant .symbol { border-color: var(--akzent); background: var(--akzent); color: var(--tief); }
+.fakten .wahl-mehr .symbol { border-color: var(--akzent); color: var(--akzent); }
+
+/* Am Ende liegt da, was dich interessiert hat. */
+.stapel-ende { max-width: 480px; max-height: calc(100% - 18px); margin: 0 auto; padding: 22px 20px; overflow-y: auto; border-radius: 26px; background: var(--papier); color: var(--tinte); }
+.stapel-ende h2 { font-size: 30px; }
+.stapel-ende p { margin: 8px 0 0; font-size: 16px; line-height: 1.4; }
+.stapel-ende.leer { padding: 40px 24px; text-align: center; }
+.fundliste { margin: 10px 0 14px; padding: 0; list-style: none; }
+.fundliste li { padding: 13px 0 7px; border-top: 1px solid var(--linie); }
+.fundliste strong { display: block; margin-bottom: 7px; padding-left: 12px; border-left: 4px solid var(--thema); font-family: var(--schrift-titel); font-size: 18px; font-weight: 600; line-height: 1.22; }
+.fundliste .textknopf { display: inline-flex; align-items: center; margin: 0; }
+.platz .zeile .motiv { top: 0; height: 100%; -webkit-mask-image: none; mask-image: none; transform: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .stapel { transform: none; transition: none; }
+  .faktkarte { transition: opacity 0.25s; }
+  .faktkarte.fliegt { opacity: 0; }
+  .aktiv .frisch .faktkarte:last-child { animation: none; }
+}
+@media (min-width: 700px) { .fakten .fuss { width: 100%; max-width: 480px; margin: 0 auto; padding-inline: 0 !important; } }
+/* Sehr kleine Bildschirme: Der Text geht vor, das Bild wird schmal. */
+@media (max-height: 700px) {
+  .faktkarte .bild { min-height: 0; }
+  .fakt-text { flex: 0 1 auto; overflow-y: auto; padding: 14px 18px 4px; }
+  .fakt-text p { margin-top: 7px; font-size: 15px; line-height: 1.35; }
+}
+
+/* Wörter, Redewendungen und Bekanntes zum Auffrischen: eine Karteikarte */
+.wortseite { display: flex; flex-direction: column; background: var(--thema); color: #fff; perspective: none; }
+.wortseite > .sorte { min-height: 44px; margin: calc(var(--rand-oben) + 20px) 22px 0; }
+.wort-karte {
+  position: relative;
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  width: calc(100% - 36px);
+  max-width: 560px;
+  min-height: 0;
+  margin: 12px auto 6px;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--papier);
+  color: var(--tinte);
+  box-shadow: 0 12px 30px rgb(0 0 0 / 0.28);
+  transform: translateY(46px) rotate(4deg);
+  transition: transform 0.55s cubic-bezier(0.2, 1.2, 0.35, 1);
+}
+.aktiv .wort-karte { transform: none; }
+.wort-kopf { position: relative; display: flex; flex: 1 0 auto; align-items: flex-end; justify-content: space-between; gap: 8px; min-height: 0; padding: 22px 22px 18px; overflow: hidden; border-bottom: 2px solid var(--thema-text); }
+.wort-kopf::before {
+  content: attr(data-zeichen);
+  position: absolute;
+  right: 0.02em;
+  top: -0.14em;
+  color: var(--thema-text);
+  font: 700 min(80vw, 40dvh, 430px)/1 var(--schrift-titel);
+  opacity: 0.13;
+}
+.wort-kopf[data-zeichen="„"]::before { top: -0.5em; }
+.wort-kopf > * { position: relative; }
+.wort-kopf .nur-symbol { position: absolute; top: 8px; right: 8px; color: var(--thema-text); }
+/* Das längste Wort soll die Zeile füllen, ohne umzubrechen. */
+.wort { --schrift: calc((min(100vw, 596px) - 84px) / var(--zeichen) * 1.6); margin: 0; color: var(--thema-text); font-size: clamp(21px, min(var(--schrift), 13dvh), 88px); line-height: 1; letter-spacing: -0.02em; }
+.wort-lang { font-size: clamp(28px, min(var(--schrift), 4.9dvh), 54px); line-height: 1.04; }
+/* Ganze Artikeltitel */
+.platz .wort-titel { font-size: clamp(23px, 3.5dvh, 36px); line-height: 1.1; letter-spacing: -0.01em; }
+.wort-text { flex: 0 1 auto; min-height: 0; overflow-y: auto; scrollbar-width: none; padding: 18px 22px 10px; }
+.wort-text p { margin: 0; font-size: 16px; line-height: 1.45; }
+.wort-text .wort-bedeutung { font-size: 20px; font-weight: 600; line-height: 1.3; }
+.wort-text .wort-beispiel { margin-top: 13px; font-family: var(--schrift-titel); font-size: 20px; line-height: 1.35; }
+.wort-text h3 { margin: 16px 0 3px; color: var(--leise); font: 600 14px/1.4 var(--schrift-text); }
+.wort-text .wort-beispiel b { color: var(--thema-text); font-weight: 700; }
+.wort-text .wort-notiz { margin-top: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.wort-text .wort-pointe { margin: 0 0 14px; font-size: 22px; }
+.wort-text .plakat-herkunft { margin-top: 8px; padding: 0; }
+.wort-text .plakat-lesen { display: block; }
+.wort-text .fakt-quelle { color: var(--leise); }
+.wort-text .teilknopf { background: var(--flaeche); }
+.wortseite .fuss { justify-content: space-evenly; }
+.wortseite .klein { min-width: 110px; min-height: 64px; color: #fff; font-size: 13px; }
+.wortseite .klein .symbol { box-sizing: content-box; width: 24px; height: 24px; padding: 8px; border: 1.5px solid rgb(255 255 255 / 0.45); }
+.wortseite .klein[aria-pressed="true"] .symbol { border-color: var(--akzent); background: var(--akzent); color: var(--tief); }
+/* „eng“ setzt karte.js, wenn der Text sonst nicht ganz auf die Karte passt. */
+.eng .wort-karte { margin-top: 6px; }
+.eng .wort-kopf { padding-block: 14px 11px; }
+.eng .wort-text { padding: 12px 22px 4px; }
+.eng .wort-lang { font-size: clamp(25px, min(var(--schrift), 4.3dvh), 38px); }
+.platz.eng .wort-titel { font-size: clamp(21px, 2.9dvh, 27px); }
+.eng .wort-text p { font-size: 15px; line-height: 1.38; }
+.eng .wort-text .wort-bedeutung { font-size: 17px; }
+.eng .wort-text .wort-beispiel { margin-top: 8px; font-size: 17px; line-height: 1.3; }
+.eng .wort-text .wort-pointe { margin: 0 0 9px; font-size: 19px; }
+.eng .wort-text h3 { margin-top: 9px; }
+.eng .wort-text .plakat-herkunft { margin-top: 2px; }
+@media (prefers-reduced-motion: reduce) { .wort-karte { transform: none; transition: none; } }
+
+/* „Echt oder erfunden?“: Die Frage steht groß über der Behauptung, damit sie nicht wie eine Überschrift wirkt. */
+.raetsel-frage { color: var(--akzent); font-family: var(--schrift-titel); font-size: 25px; font-weight: 700; line-height: 1.1; }
+.raetsel-vorne .frage { margin-top: 9px; }
+.raetsel-vorne .frage::before { content: "„"; }
+.raetsel-vorne .frage::after { content: "“"; }

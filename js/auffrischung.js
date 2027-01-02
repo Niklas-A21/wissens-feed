@@ -39,7 +39,7 @@ function ausArtikel({ nr }, karte) {
   const englisch = texte.sprache === 'en';
   const satz = findeSatz(texte, begriff);
   return {
-    name: `Zur Erinnerung: ${begriff.term}`, zeile: `Weißt du noch? · ${karte.topic}`, thema: karte.topic,
+    name: `Zur Erinnerung: ${begriff.term}`, sorte: ['drehen', 'Weißt du noch?', karte.topic], thema: karte.topic,
     wort: begriff.term.replace(/\s*\(.*\)/, ''), zeichen: begriff.term[0], sprache: texte.sprache,
     inhalt: [
       baue('p', { class: 'wort-bedeutung', lang: texte.sprache }, begriff.text),
@@ -53,13 +53,13 @@ function ausArtikel({ nr }, karte) {
 function ausLexikon({ karte: id }) {
   const wort = holeWort(id);
   const istWort = wort.kind === 'wort';
-  return { name: `Zur Erinnerung: ${wort.word}`, zeile: 'Aus deinem Lexikon', wort: wort.word, zeichen: istWort ? wort.word[0] : '„', thema: themaVonWort(wort), inhalt: wortInhalt(wort) };
+  return { name: `Zur Erinnerung: ${wort.word}`, sorte: ['drehen', 'Weißt du noch?', 'Aus deinem Lexikon'], wort: wort.word, zeichen: istWort ? wort.word[0] : '„', thema: themaVonWort(wort), inhalt: wortInhalt(wort) };
 }
 
 function ausPointe(_, karte) {
   const { titel, titelSprache, sprache, tell } = texteVon(karte);
   return {
-    name: 'Zum Weitererzählen', zeile: 'Schon weitererzählt?', thema: karte.topic, wort: titel, zeichen: '„', sprache: titelSprache, aussprache: false,
+    name: 'Zum Weitererzählen', sorte: ['teilen', 'Schon erzählt?', karte.topic], thema: karte.topic, wort: titel, zeichen: '„', sprache: titelSprache, aussprache: false,
     inhalt: [baue('p', { class: 'wort-beispiel wort-pointe', lang: sprache }, tell), baueTeilknopf(tell, karte.source),
       baue('button', { type: 'button', class: 'textknopf plakat-herkunft plakat-lesen', klick: () => oeffneLeseansicht(karte) }, 'Nochmal lesen')],
   };
@@ -70,7 +70,7 @@ function ausNotiz(eintrag, karte) {
   const texte = texteVon(karte);
   const istKurz = notiz.length <= KURZE_NOTIZ && !notiz.includes('\n');
   return {
-    name: 'Zur Erinnerung: deine Notiz', zeile: `Das hast du dir notiert · ${karte.topic}`, thema: karte.topic,
+    name: 'Zur Erinnerung: deine Notiz', sorte: ['notiz', 'Deine Notiz', karte.topic], thema: karte.topic,
     wort: istKurz ? notiz : 'Deine Notiz', zeichen: '„', aussprache: false,
     inhalt: [
       !istKurz && baue('p', { class: 'wort-beispiel wort-notiz' }, notiz),

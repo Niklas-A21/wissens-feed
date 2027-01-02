@@ -4,6 +4,7 @@ import { baue } from './dom.js';
 import { baueDrehkarte } from './karte.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { alleRaetsel, holeRaetsel } from './raetsel.js';
+import { baueSorte } from './sorte.js';
 import { merkeErgebnis, reihe } from './spielplan.js';
 import { faerbe } from './themen.js';
 
@@ -23,10 +24,10 @@ export function baueRaetselkarte(id) {
 
   const platz = baueDrehkarte({
     name: claim,
-    vorne: baue('div', { class: 'seite vorne' },
+    vorne: baue('div', { class: 'seite vorne raetsel-vorne' },
       baue('div', { class: 'bild' }, motivFuer(eintrag)),
-      baue('header', { class: 'kopf' }, baue('p', {}, baue('strong', {}, 'Echt oder erfunden?'), ` · ${topic}`)),
-      baue('div', { class: 'karte-text' }, baue('h2', { class: 'frage' }, claim)),
+      baue('header', { class: 'kopf' }, baueSorte('raten', 'Rätsel', topic)),
+      baue('div', { class: 'karte-text' }, baue('p', { class: 'raetsel-frage' }, 'Echt oder erfunden?'), baue('h2', { class: 'frage' }, claim)),
       baue('div', { class: 'wege unten nebeneinander' }, knopf(false), knopf(true))),
     hinten: baue('div', { class: 'seite hinten raetsel-hinten' },
       baue('div', { class: 'bild' }, motivFuer(eintrag, 'YMid')),
