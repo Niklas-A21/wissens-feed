@@ -63,7 +63,7 @@ export async function oeffneWunschfeld() {
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
       offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, titel, genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
         baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel }))))),
-      verbunden && baue('p', { class: 'leise' }, 'Deine Wünsche gehen von selbst an Claude. Sonntags kommen neue Karten dazu, bis zu drei Wünsche pro Woche.'),
+      verbunden && baue('p', { class: 'leise' }, 'Deine Wünsche gehen von selbst an Claude. Samstags kommen die Karten dazu.'),
       problemDerAblage() && baue('p', {}, problemDerAblage()),
       problemDerAblage() && baue('button', { type: 'button', class: 'gross voll', klick: richteEin }, 'Neu verbinden'),
       !verbunden && offene.length > 0 && baue('p', { class: 'leise' }, 'Schick die Liste in irgendeinen Chat mit Claude und füge die Antwort hier ein. Die neuen Karten stehen dann ganz vorn in deinem Feed.'),

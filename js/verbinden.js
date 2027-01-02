@@ -12,7 +12,7 @@ export function oeffneVerbinden(danach = () => {}) {
   const verbunden = istVerbunden() && !problemDerAblage();
   const schliesse = oeffneBlatt({
     titel: 'Wünsche automatisch schicken',
-    text: verbunden ? 'Ist eingerichtet. Deine offenen Wünsche liegen in deinem privaten GitHub-Repository, und Claude liest sie jeden Sonntag.'
+    text: verbunden ? 'Ist eingerichtet. Deine offenen Wünsche liegen in deinem privaten GitHub-Repository, und Claude liest sie jeden Samstag.'
       : 'Einmal einrichten, dann gehen deine Wünsche von selbst an Claude. Es kostet nichts und dauert etwa fünf Minuten.',
     inhalt: verbunden ? [baueTrennknopf(() => schliesse())] : baueAnleitung(() => schliesse()),
     beimSchliessen: danach,

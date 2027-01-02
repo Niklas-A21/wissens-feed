@@ -90,7 +90,7 @@ function baueEnde(interessante) {
   if (interessante.length === 0) return baue('div', { class: 'stapel-ende leer' }, baue('h2', {}, 'Das waren die Fakten'), baue('p', {}, 'Weiter geht es mit den Artikeln.'));
   return baue('div', { class: 'stapel-ende' },
     baue('h2', {}, interessante.length === 1 ? 'Der hat dir gefallen' : 'Die haben dir gefallen'),
-    baue('p', {}, 'Willst du zu etwas mehr wissen? Dann wird daraus an einem der nächsten Sonntage eine ganze Karte.'),
+    baue('p', {}, 'Willst du zu etwas mehr wissen? Dann kommt samstags eine ganze Karte dazu.'),
     baue('ul', { class: 'fundliste' }, ...interessante.map((fakt) => {
       const wunsch = baueWunschknopf(fakt);
       wunsch.querySelector('.schonda').before(baue('a', { class: 'textknopf', href: fakt.source.url, target: '_blank', rel: 'noopener noreferrer' }, 'Gleich nachlesen'));

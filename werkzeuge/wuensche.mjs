@@ -11,7 +11,7 @@ import { WUNSCHABLAGE } from '../js/konfiguration.js';
 const lies = async (datei) => JSON.parse(await readFile(datei, 'utf8'));
 const ordner = await mkdtemp(join(tmpdir(), 'wuensche-'));
 try {
-  // Nie nach einem Passwort fragen, sonst wartet der Lauf am Sonntag ewig.
+  // Nie nach einem Passwort fragen, sonst wartet der Lauf am Samstag ewig.
   const env = { ...process.env, GIT_TERMINAL_PROMPT: '0', GCM_INTERACTIVE: 'never' };
   await promisify(execFile)('git', ['clone', '--quiet', '--depth', '1', `https://github.com/${WUNSCHABLAGE.repository}.git`, ordner], { env, timeout: 60_000 });
   const { wuensche } = await lies(join(ordner, WUNSCHABLAGE.datei));

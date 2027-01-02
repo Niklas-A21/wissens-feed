@@ -1,4 +1,4 @@
-// Schickt deine offenen Wünsche von selbst in ein privates GitHub-Repository, aus dem Claude sonntags liest.
+// Schickt deine offenen Wünsche von selbst in ein privates GitHub-Repository, aus dem Claude samstags liest.
 // Nur wenn du es eingerichtet hast, und nur die Wünsche: Notizen, Sterne und alles andere bleiben auf dem Gerät.
 // Der Zugangsschlüssel steht in den Einstellungen auf dem Gerät und kommt in kein Backup.
 import { einstellungen, setze } from './einstellungen.js';

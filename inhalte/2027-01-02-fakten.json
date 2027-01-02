@@ -1,0 +1,711 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [],
+ "facts": [
+  {
+   "id": "fakt-brot-kuehlschrank",
+   "topic": "Alltag",
+   "title": "Im Kühlschrank wird Brot schneller altbacken",
+   "text": "Der Kühlschrank entzieht ihm Feuchtigkeit. Besser liegt es bei Zimmertemperatur. Nur wenn es schwül oder sehr heiß ist, hilft die Kälte gegen Schimmel.",
+   "source": {
+    "title": "Verbraucherzentrale NRW: Brot richtig lagern",
+    "url": "https://www.verbraucherzentrale.nrw/unsere-lebensmittel-brot"
+   },
+   "art": "kompass"
+  },
+  {
+   "id": "fakt-fettbrand",
+   "topic": "Alltag",
+   "title": "Brennendes Fett darfst du nie mit Wasser löschen",
+   "text": "Das Wasser verdampft schlagartig und reißt brennendes Fett mit. Aus der Flamme im Topf wird dann eine Fettexplosion.",
+   "source": {
+    "title": "Wikipedia: Fettbrand",
+    "url": "https://de.wikipedia.org/wiki/Fettbrand"
+   },
+   "art": "vulkan"
+  },
+  {
+   "id": "fakt-116116",
+   "topic": "Alltag",
+   "title": "Unter 116 116 kannst du deine verlorene Bankkarte sperren",
+   "text": "Der Sperr-Notruf ist Tag und Nacht erreichbar, in Deutschland kostenlos. Aus dem Ausland wählst du +49 davor.",
+   "source": {
+    "title": "Wikipedia: Sperr-Notruf",
+    "url": "https://de.wikipedia.org/wiki/Sperr-Notruf"
+   },
+   "art": "telefon"
+  },
+  {
+   "id": "fakt-116117",
+   "topic": "Alltag",
+   "title": "Wenn die Praxis zu ist und es kein Notfall ist, hilft die 116117",
+   "text": "Dort erreichst du rund um die Uhr den ärztlichen Bereitschaftsdienst, kostenlos und ohne Vorwahl. Bei Lebensgefahr gilt weiter die 112.",
+   "source": {
+    "title": "116117.de: Ärztlicher Bereitschaftsdienst",
+    "url": "https://www.116117.de/de/aerztlicher-bereitschaftsdienst.php"
+   },
+   "art": "telefon"
+  },
+  {
+   "id": "fakt-geldschein",
+   "topic": "Alltag",
+   "title": "Für einen zerrissenen Geldschein bekommst du einen neuen",
+   "text": "Die Bundesbank ersetzt ihn in der Regel kostenlos, wenn du mehr als die Hälfte vorlegst. Mit Absicht zerstörte Scheine sind ausgenommen.",
+   "source": {
+    "title": "Deutsche Bundesbank: Beschädigtes Geld",
+    "url": "https://www.bundesbank.de/de/aufgaben/bargeld/beschaedigtes-geld"
+   },
+   "art": "urkunde"
+  },
+  {
+   "id": "fakt-umtausch",
+   "topic": "Alltag",
+   "title": "Ein Recht auf Umtausch gibt es im Laden gar nicht",
+   "text": "Gefällt dir etwas nur nicht mehr, nimmt der Laden es freiwillig zurück. Anders ist es, wenn die Ware einen Mangel hat.",
+   "source": {
+    "title": "Wikipedia: Umtausch",
+    "url": "https://de.wikipedia.org/wiki/Umtausch"
+   },
+   "art": "waage"
+  },
+  {
+   "id": "fakt-zecke",
+   "topic": "Alltag",
+   "title": "Bei einer Zecke helfen weder Öl noch Klebstoff",
+   "text": "Beides kann dazu führen, dass die Zecke erst recht Erreger abgibt. Besser schnell herausziehen, ohne sie zu quetschen.",
+   "source": {
+    "title": "LGL Bayern: Wie wird eine Zecke richtig entfernt?",
+    "url": "https://www.lgl.bayern.de/gesundheit/infektionsschutz/infektionskrankheiten_a_z/borreliose/zecken_entfernen.htm"
+   },
+   "art": "spritze"
+  },
+  {
+   "id": "fakt-reis",
+   "topic": "Alltag",
+   "title": "Gekochter Reis sollte nicht lange lauwarm herumstehen",
+   "text": "Sporen des Bakteriums Bacillus cereus überleben das Kochen. Unter 60 Grad vermehren sie sich. Reiskocher halten ihn deshalb heißer.",
+   "source": {
+    "title": "Wikipedia: Bacillus cereus",
+    "url": "https://de.wikipedia.org/wiki/Bacillus_cereus"
+   },
+   "art": "schale"
+  },
+  {
+   "id": "fakt-schlaganfall",
+   "topic": "Alltag",
+   "title": "Vier Buchstaben helfen, einen Schlaganfall zu erkennen: FAST",
+   "text": "Face, Arms, Speech, Time: Hängt beim Lächeln eine Gesichtshälfte, sinkt ein Arm ab, klingt die Sprache seltsam? Dann zählt jede Minute, also 112.",
+   "source": {
+    "title": "Wikipedia: Schlaganfall",
+    "url": "https://de.wikipedia.org/wiki/Schlaganfall"
+   },
+   "art": "hand"
+  },
+  {
+   "id": "fakt-trampelpfad",
+   "topic": "Gesellschaft",
+   "title": "Eine Uni in Oregon ließ ihre Studenten die Wege selbst bestimmen",
+   "text": "Zwischen den Gebäuden wurde erst nur Rasen gesät. Nach Monaten sah man die Trampelpfade, und genau dort wurden die festen Wege gebaut.",
+   "source": {
+    "title": "Wikipedia: Trampelpfad",
+    "url": "https://de.wikipedia.org/wiki/Trampelpfad"
+   },
+   "art": "weiche"
+  },
+  {
+   "id": "fakt-braess",
+   "topic": "Gesellschaft",
+   "title": "Eine neue Straße kann den Verkehr langsamer machen",
+   "text": "In Stuttgart passierte das 1969. In New York gab es 1990 weniger Stau, als die 42. Straße gesperrt war. Das nennt sich Braess-Paradoxon.",
+   "source": {
+    "title": "Wikipedia: Braess-Paradoxon",
+    "url": "https://de.wikipedia.org/wiki/Braess-Paradoxon"
+   },
+   "art": "auto"
+  },
+  {
+   "id": "fakt-peter-prinzip",
+   "topic": "Gesellschaft",
+   "title": "Wer gut ist, wird befördert, bis er es nicht mehr ist",
+   "text": "Das ist das Peter-Prinzip von 1969: Auf einer Stelle, der man nicht gewachsen ist, endet der Aufstieg. Und dort bleibt man dann.",
+   "source": {
+    "title": "Wikipedia: Peter-Prinzip",
+    "url": "https://de.wikipedia.org/wiki/Peter-Prinzip"
+   },
+   "art": "treppe"
+  },
+  {
+   "id": "fakt-kleine-welt",
+   "topic": "Gesellschaft",
+   "title": "Dass sich alle über sechs Ecken kennen, stützte sich zuerst auf drei Pakete",
+   "text": "Stanley Milgram ließ Pakete von Bekannten zu Bekannten weiterreichen. Von den ersten 60 kamen nur drei an, im Schnitt nach 5,5 Stationen.",
+   "source": {
+    "title": "Wikipedia: Kleine-Welt-Phänomen",
+    "url": "https://de.wikipedia.org/wiki/Kleine-Welt-Ph%C3%A4nomen"
+   },
+   "art": "netz"
+  },
+  {
+   "id": "fakt-bhutan",
+   "topic": "Gesellschaft",
+   "title": "Der König von Bhutan fand Glück wichtiger als Wirtschaftskraft",
+   "text": "1979 fragte ihn ein Journalist nach dem Bruttoinlandsprodukt. Seine Antwort: Das Bruttonationalglück sei wichtiger. Daraus wurde ein Ziel der Politik.",
+   "source": {
+    "title": "Wikipedia: Bruttonationalglück",
+    "url": "https://de.wikipedia.org/wiki/Bruttonationalgl%C3%BCck"
+   },
+   "art": "ballon"
+  },
+  {
+   "id": "fakt-paris-syndrom",
+   "topic": "Gesellschaft",
+   "title": "Manche Reisende macht das echte Paris krank",
+   "text": "Das Paris-Syndrom trifft meist Gäste aus Japan, oft mit romantischen Vorstellungen von der Stadt. Die Botschaft nennt etwa 20 schwere Fälle im Jahr. Eine offizielle Diagnose ist es nicht.",
+   "source": {
+    "title": "Wikipedia: Paris-Syndrom",
+    "url": "https://de.wikipedia.org/wiki/Paris-Syndrom"
+   },
+   "art": "turm"
+  },
+  {
+   "id": "fakt-schopenhauer-pudel",
+   "topic": "Philosophie",
+   "title": "Schopenhauer hatte sein Leben lang einen Pudel, und jeder neue glich dem alten",
+   "text": "Er rief sie oft „Atman“, in Sanskrit der Lebenshauch. Starb einer, kaufte er einen, der fast genauso aussah.",
+   "source": {
+    "title": "Wikipedia: Arthur Schopenhauer",
+    "url": "https://de.wikipedia.org/wiki/Arthur_Schopenhauer"
+   },
+   "art": "hund"
+  },
+  {
+   "id": "fakt-diogenes-hahn",
+   "topic": "Philosophie",
+   "title": "Diogenes widerlegte Platon mit einem gerupften Hahn",
+   "text": "Platon hatte den Menschen als federloses Tier mit zwei Füßen bestimmt. Diogenes brachte, so wird erzählt, den Hahn mit: „Das ist Platons Mensch.“",
+   "source": {
+    "title": "Wikipedia: Diogenes von Sinope",
+    "url": "https://de.wikipedia.org/wiki/Diogenes_von_Sinope"
+   },
+   "art": "vogel"
+  },
+  {
+   "id": "fakt-descartes-fuenf",
+   "topic": "Philosophie",
+   "title": "Descartes musste der Königin morgens um fünf Philosophie erklären",
+   "text": "Christina von Schweden hatte ihn nach Stockholm geholt. Wenige Wochen später war er tot, vermutlich durch eine Lungenentzündung.",
+   "source": {
+    "title": "Wikipedia: René Descartes",
+    "url": "https://de.wikipedia.org/wiki/Ren%C3%A9_Descartes"
+   },
+   "art": "krone"
+  },
+  {
+   "id": "fakt-spinoza",
+   "topic": "Philosophie",
+   "title": "Spinoza lebte vom Linsenschleifen und lehnte eine Professur ab",
+   "text": "1673 rief ihn die Universität Heidelberg. Er sagte nein und blieb in Den Haag.",
+   "source": {
+    "title": "Wikipedia: Baruch de Spinoza",
+    "url": "https://de.wikipedia.org/wiki/Baruch_de_Spinoza"
+   },
+   "art": "teleskop"
+  },
+  {
+   "id": "fakt-achilles",
+   "topic": "Philosophie",
+   "title": "Nach Zenon holt Achilles die Schildkröte nie ein",
+   "text": "Immer wenn er dort ankommt, wo sie eben war, ist sie schon ein Stück weiter. Jeder weiß, dass das nicht stimmt. Den Fehler zu finden, ist schwer.",
+   "source": {
+    "title": "Wikipedia: Achilles und die Schildkröte",
+    "url": "https://de.wikipedia.org/wiki/Achilles_und_die_Schildkr%C3%B6te"
+   },
+   "art": "pendel"
+  },
+  {
+   "id": "fakt-nietzsche-schreibkugel",
+   "topic": "Philosophie",
+   "title": "Nietzsche war einer der ersten Deutschen mit Schreibmaschine",
+   "text": "Ab 1882 nutzte der halb blinde Philosoph eine dänische Schreibkugel. Sein Kommentar: „Unser Schreibzeug arbeitet mit an unseren Gedanken.“",
+   "source": {
+    "title": "Wikipedia: Schreibkugel",
+    "url": "https://de.wikipedia.org/wiki/Schreibkugel"
+   },
+   "art": "strichcode"
+  },
+  {
+   "id": "fakt-molyneux",
+   "topic": "Philosophie",
+   "title": "Würde ein geheilter Blinder den Würfel an seinem Aussehen erkennen?",
+   "text": "Er kennt Würfel und Kugel nur vom Tasten und kann plötzlich sehen. Diese Frage stellte William Molyneux 1688, und die Philosophie stritt lange darüber.",
+   "source": {
+    "title": "Wikipedia: Molyneux-Problem",
+    "url": "https://de.wikipedia.org/wiki/Molyneux-Problem"
+   },
+   "art": "auge"
+  },
+  {
+   "id": "fakt-pascal-wette",
+   "topic": "Philosophie",
+   "title": "Blaise Pascal machte aus dem Glauben eine Wette",
+   "text": "Gibt es Gott, gewinnt der Gläubige alles. Gibt es ihn nicht, verliert er nichts. Ein Beweis für Gott ist das nicht, nur ein Grund zu glauben.",
+   "source": {
+    "title": "Wikipedia: Pascalsche Wette",
+    "url": "https://de.wikipedia.org/wiki/Pascalsche_Wette"
+   },
+   "art": "wuerfel"
+  },
+  {
+   "id": "fakt-chinesisches-zimmer",
+   "topic": "Philosophie",
+   "title": "Man kann perfekt auf Chinesisch antworten, ohne ein Wort zu verstehen",
+   "text": "In John Searles Gedankenexperiment folgt jemand im Zimmer nur Anweisungen. Genau so, meint er, arbeiten Computer: ohne zu verstehen.",
+   "source": {
+    "title": "Wikipedia: Chinesisches Zimmer",
+    "url": "https://de.wikipedia.org/wiki/Chinesisches_Zimmer"
+   },
+   "art": "sprechblasen"
+  },
+  {
+   "id": "fakt-flamingo",
+   "topic": "Natur",
+   "title": "Flamingos sind rosa, weil sie so essen",
+   "text": "Die Farbe stammt aus Carotinoiden, die vor allem in Algen stecken. Die Leber baut sie um, und sie landen in Haut und Federn.",
+   "source": {
+    "title": "Wikipedia: Flamingos",
+    "url": "https://de.wikipedia.org/wiki/Flamingos"
+   },
+   "art": "vogel"
+  },
+  {
+   "id": "fakt-bienentanz",
+   "topic": "Natur",
+   "title": "Bienen tanzen sich den Weg zum Futter vor",
+   "text": "Der Winkel des Schwänzeltanzes zeigt die Richtung zur Sonne. Auch die Entfernung steckt im Tanz. Nur die Höhe können sie nicht mitteilen.",
+   "source": {
+    "title": "Wikipedia: Tanzsprache",
+    "url": "https://de.wikipedia.org/wiki/Tanzsprache"
+   },
+   "art": "biene"
+  },
+  {
+   "id": "fakt-zitteraal",
+   "topic": "Natur",
+   "title": "Der Zitteraal ist gar kein Aal",
+   "text": "Er gehört zu den Neuwelt-Messerfischen. Fast 250 Jahre kannte man nur eine Art, 2019 kamen zwei weitere dazu.",
+   "source": {
+    "title": "Wikipedia: Zitteraale",
+    "url": "https://de.wikipedia.org/wiki/Zitteraale"
+   },
+   "art": "blitz"
+  },
+  {
+   "id": "fakt-gluehwuermchen",
+   "topic": "Natur",
+   "title": "Glühwürmchen sind Käfer",
+   "text": "Weltweit gibt es etwa 2000 Arten. Das Leuchten ist ihre Sprache, aber nicht alle Arten beherrschen es.",
+   "source": {
+    "title": "Wikipedia: Leuchtkäfer",
+    "url": "https://de.wikipedia.org/wiki/Leuchtk%C3%A4fer"
+   },
+   "art": "kerze"
+  },
+  {
+   "id": "fakt-petrichor",
+   "topic": "Natur",
+   "title": "Der Duft von Regen auf trockener Erde hat einen Namen: Petrichor",
+   "text": "Pflanzen geben bei Trockenheit ein Öl ab, das sich im Boden sammelt. Der Regen setzt es frei, zusammen mit dem Stoff Geosmin.",
+   "source": {
+    "title": "Wikipedia: Petrichor",
+    "url": "https://de.wikipedia.org/wiki/Petrichor"
+   },
+   "art": "wolke"
+  },
+  {
+   "id": "fakt-gecko",
+   "topic": "Natur",
+   "title": "Geckos laufen kopfüber über Glas",
+   "text": "Ihre Füße tragen Milliarden winziger Härchen. Die kommen der Scheibe so nah, dass schwache Anziehungskräfte sie halten. Auf nassem Glas klappt es schlecht.",
+   "source": {
+    "title": "Wikipedia: Geckos",
+    "url": "https://de.wikipedia.org/wiki/Geckos"
+   },
+   "art": "hand"
+  },
+  {
+   "id": "fakt-seeotter",
+   "topic": "Natur",
+   "title": "Seeotter knacken Muscheln auf ihrem Bauch",
+   "text": "Sie schwimmen auf dem Rücken, legen sich einen Stein auf die Brust und schlagen die Beute darauf. Der Stein ist ihr Amboss.",
+   "source": {
+    "title": "Wikipedia: Seeotter",
+    "url": "https://de.wikipedia.org/wiki/Seeotter"
+   },
+   "art": "schale"
+  },
+  {
+   "id": "fakt-axolotl",
+   "topic": "Natur",
+   "title": "Der Axolotl lässt sich ein verlorenes Bein nachwachsen",
+   "text": "Sogar Organe und Teile von Herz und Gehirn kann er wiederherstellen. Ob das neue Stück Gehirn genauso arbeitet, weiß man noch nicht.",
+   "source": {
+    "title": "Wikipedia: Axolotl",
+    "url": "https://de.wikipedia.org/wiki/Axolotl"
+   },
+   "art": "formen"
+  },
+  {
+   "id": "fakt-erdnuss",
+   "topic": "Natur",
+   "title": "Die Erdnuss ist mit Erbsen verwandt",
+   "text": "Botanisch zählt sie zu den Hülsenfrüchten. Im Englischen hört man es noch: „Peanut“ heißt Erbsennuss.",
+   "source": {
+    "title": "Wikipedia: Erdnuss",
+    "url": "https://de.wikipedia.org/wiki/Erdnuss"
+   },
+   "art": "blaetter"
+  },
+  {
+   "id": "fakt-moebius",
+   "topic": "Wissenschaft",
+   "title": "Es gibt ein Blatt Papier mit nur einer Seite",
+   "text": "Nimm einen Streifen, dreh ein Ende einmal um und kleb ihn zum Ring. Fährst du mit dem Stift darüber, kommst du überall hin. Das ist ein Möbiusband.",
+   "source": {
+    "title": "Wikipedia: Möbiusband",
+    "url": "https://de.wikipedia.org/wiki/M%C3%B6biusband"
+   },
+   "art": "schlauch"
+  },
+  {
+   "id": "fakt-benford",
+   "topic": "Wissenschaft",
+   "title": "In vielen Zahlenlisten beginnt fast jede dritte Zahl mit einer 1",
+   "text": "Mit 9 beginnen nur rund 5 Prozent. Erfundene Zahlen fallen dadurch auf. So kamen auch Bilanztricks bei Enron ans Licht.",
+   "source": {
+    "title": "Wikipedia: Benfordsches Gesetz",
+    "url": "https://de.wikipedia.org/wiki/Benfordsches_Gesetz"
+   },
+   "art": "kurve"
+  },
+  {
+   "id": "fakt-ziegenproblem",
+   "topic": "Wissenschaft",
+   "title": "Beim Ziegenproblem verdoppelt Wechseln deine Chance",
+   "text": "Drei Türen, ein Auto. Du wählst eine, der Moderator öffnet eine andere mit Ziege. Wechselst du nun, gewinnst du in zwei von drei Fällen.",
+   "source": {
+    "title": "Wikipedia: Ziegenproblem",
+    "url": "https://de.wikipedia.org/wiki/Ziegenproblem"
+   },
+   "art": "huette"
+  },
+  {
+   "id": "fakt-pluto-jahr",
+   "topic": "Wissenschaft",
+   "title": "Seit Pluto entdeckt wurde, ist dort noch kein Jahr vergangen",
+   "text": "Entdeckt wurde er 1930, für eine Runde um die Sonne braucht er fast 248 Jahre. Sein erstes Jahr seitdem ist 2178 vorbei.",
+   "source": {
+    "title": "Wikipedia: Pluto",
+    "url": "https://de.wikipedia.org/wiki/Pluto"
+   },
+   "art": "planet"
+  },
+  {
+   "id": "fakt-diamant",
+   "topic": "Wissenschaft",
+   "title": "Diamanten können verbrennen",
+   "text": "Sie bestehen aus Kohlenstoff. In der Flamme eines Bunsenbrenners geht es ab etwa 800 Grad los, und übrig bleibt Kohlendioxid.",
+   "source": {
+    "title": "Wikipedia: Diamant",
+    "url": "https://de.wikipedia.org/wiki/Diamant"
+   },
+   "art": "krone"
+  },
+  {
+   "id": "fakt-klettverschluss",
+   "topic": "Wissenschaft",
+   "title": "Der Klettverschluss wurde aus einem Hundefell abgeschaut",
+   "text": "Nach Spaziergängen hingen Kletten im Fell. George de Mestral legte sie unters Mikroskop und sah winzige Häkchen. 1951 meldete er das Patent an.",
+   "source": {
+    "title": "Wikipedia: Klettverschluss",
+    "url": "https://de.wikipedia.org/wiki/Klettverschluss"
+   },
+   "art": "hund"
+  },
+  {
+   "id": "fakt-mikrowelle",
+   "topic": "Wissenschaft",
+   "title": "Die Mikrowelle begann mit einem geschmolzenen Schokoriegel",
+   "text": "Percy Spencer arbeitete an einem Radargerät, als der Riegel in seiner Tasche weich wurde. Danach machte er Popcorn und ließ ein Ei explodieren.",
+   "source": {
+    "title": "Wikipedia: Mikrowellenherd",
+    "url": "https://de.wikipedia.org/wiki/Mikrowellenherd"
+   },
+   "art": "blitz"
+  },
+  {
+   "id": "fakt-foucault",
+   "topic": "Wissenschaft",
+   "title": "Ein Pendel zeigt dir, dass die Erde sich dreht",
+   "text": "1851 hängte Léon Foucault im Pariser Panthéon 28 Kilo an 67 Meter Draht. Die Spur im Sand drehte sich langsam weiter. In Wahrheit drehte sich der Boden.",
+   "source": {
+    "title": "Wikipedia: Foucaultsches Pendel",
+    "url": "https://de.wikipedia.org/wiki/Foucaultsches_Pendel"
+   },
+   "art": "pendel"
+  },
+  {
+   "id": "fakt-kluger-hans",
+   "topic": "Psychologie",
+   "title": "Das Pferd, das rechnen konnte, las in Gesichtern",
+   "text": "Der Kluge Hans klopfte mit dem Huf richtige Ergebnisse, aber nur, wenn der Fragende sie kannte. Der verriet sie unbewusst durch seine Haltung.",
+   "source": {
+    "title": "Wikipedia: Kluger Hans",
+    "url": "https://de.wikipedia.org/wiki/Kluger_Hans"
+   },
+   "art": "menge"
+  },
+  {
+   "id": "fakt-franklin-effekt",
+   "topic": "Psychologie",
+   "title": "Wer dir einen Gefallen tut, mag dich danach womöglich mehr",
+   "text": "Benjamin Franklin lieh sich von einem Rivalen ein Buch. Danach war der freundlicher zu ihm. Heute heißt das Benjamin-Franklin-Effekt.",
+   "source": {
+    "title": "Wikipedia: Benjamin-Franklin-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Benjamin-Franklin-Effekt"
+   },
+   "art": "buch"
+  },
+  {
+   "id": "fakt-barnum",
+   "topic": "Psychologie",
+   "title": "Darum erkennen sich so viele in Horoskopen wieder",
+   "text": "Bertram Forer gab 1948 jedem Studenten eine persönliche Beschreibung nach einem Test. In Wahrheit bekamen alle denselben Text. Das ist der Barnum-Effekt.",
+   "source": {
+    "title": "Wikipedia: Barnum-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Barnum-Effekt"
+   },
+   "art": "krake"
+  },
+  {
+   "id": "fakt-mcgurk",
+   "topic": "Psychologie",
+   "title": "Deine Augen hören mit",
+   "text": "Zeigt ein Video Lippen, die „ga“ sagen, und der Ton ist „ba“, hören fast alle „da“. Das Gehirn mischt beides. Das ist der McGurk-Effekt.",
+   "source": {
+    "title": "Wikipedia: McGurk-Effekt",
+    "url": "https://de.wikipedia.org/wiki/McGurk-Effekt"
+   },
+   "art": "sprechblasen"
+  },
+  {
+   "id": "fakt-besitztum",
+   "topic": "Psychologie",
+   "title": "Was uns gehört, halten wir für wertvoller",
+   "text": "Wer eine Tasse geschenkt bekam, wollte im Schnitt 7,12 Dollar dafür. Wer sie kaufen sollte, bot 2,87. Der Versuch ist von 1990.",
+   "source": {
+    "title": "Wikipedia: Besitztumseffekt",
+    "url": "https://de.wikipedia.org/wiki/Besitztumseffekt"
+   },
+   "art": "tasse"
+  },
+  {
+   "id": "fakt-eselsbruecke",
+   "topic": "Sprache",
+   "title": "Eselsbrücken gab es wirklich",
+   "text": "Esel gehen ungern durch Wasser, weil sie nicht sehen, wie tief es ist. Also baute man ihnen kleine Brücken. Ein Umweg, der schneller zum Ziel führt.",
+   "source": {
+    "title": "Wikipedia: Eselsbrücke",
+    "url": "https://de.wikipedia.org/wiki/Eselsbr%C3%BCcke"
+   },
+   "art": "bogen"
+  },
+  {
+   "id": "fakt-et-zeichen",
+   "topic": "Sprache",
+   "title": "Im Zeichen & stecken zwei Buchstaben",
+   "text": "Es ist das lateinische „et“, also „und“, in einem Zug geschrieben. In älteren Texten steht deshalb auch „&c.“ für „etc.“",
+   "source": {
+    "title": "Wikipedia: Et-Zeichen",
+    "url": "https://de.wikipedia.org/wiki/Et-Zeichen"
+   },
+   "art": "worte"
+  },
+  {
+   "id": "fakt-at-zeichen",
+   "topic": "Sprache",
+   "title": "In Tschechien heißt das @ Rollmops",
+   "text": "Dort sagt man „zavináč“. In Ungarn ist es ein Wurm, im Türkischen ein A mit Schwanz und bei uns manchmal ein Klammeraffe.",
+   "source": {
+    "title": "Wikipedia: At-Zeichen",
+    "url": "https://de.wikipedia.org/wiki/At-Zeichen"
+   },
+   "art": "nachricht"
+  },
+  {
+   "id": "fakt-nicaragua",
+   "topic": "Sprache",
+   "title": "In Nicaragua haben Schulkinder eine neue Sprache erfunden",
+   "text": "Gehörlose Kinder trafen dort erst Ende der 1970er in Schulen aufeinander. Aus ihren Gesten wurde eine eigene Gebärdensprache, und Forscher konnten zusehen.",
+   "source": {
+    "title": "Wikipedia: Nicaraguanische Gebärdensprache",
+    "url": "https://de.wikipedia.org/wiki/Nicaraguanische_Geb%C3%A4rdensprache"
+   },
+   "art": "hand"
+  },
+  {
+   "id": "fakt-toki-pona",
+   "topic": "Sprache",
+   "title": "Es gibt eine Sprache mit nur rund 120 Grundwörtern",
+   "text": "Die Kanadierin Sonja Lang stellte Toki Pona 2001 ins Netz. Lernen geht schnell, aber für „Sozialdemokratie“ braucht man einen halben Satz.",
+   "source": {
+    "title": "Wikipedia: Toki Pona",
+    "url": "https://de.wikipedia.org/wiki/Toki_Pona"
+   },
+   "art": "menge"
+  },
+  {
+   "id": "fakt-grosses-sz",
+   "topic": "Sprache",
+   "title": "Ein großes ß gibt es amtlich erst seit 2017",
+   "text": "Am Wortanfang steht das ß nie. Gebraucht wird der Großbuchstabe ẞ nur, wenn man ein Wort ganz in Großbuchstaben schreibt, wie STRAẞE.",
+   "source": {
+    "title": "Wikipedia: Großes ß",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fes_%C3%9F"
+   },
+   "art": "feder"
+  },
+  {
+   "id": "fakt-silhouette",
+   "topic": "Sprache",
+   "title": "Die Silhouette ist nach einem Finanzminister benannt",
+   "text": "Étienne de Silhouette galt als geizig. Man spottete, er hänge Scherenschnitte auf, weil ihm Gemälde zu teuer seien. Im Amt war er 1759 nur gut acht Monate.",
+   "source": {
+    "title": "Wikipedia: Étienne de Silhouette",
+    "url": "https://de.wikipedia.org/wiki/%C3%89tienne_de_Silhouette"
+   },
+   "art": "rahmen"
+  },
+  {
+   "id": "fakt-boykott",
+   "topic": "Sprache",
+   "title": "Der Boykott hat seinen Namen von Herrn Boycott",
+   "text": "Charles Boycott verwaltete in Irland Land für einen Grafen. 1880 wollte niemand mehr etwas mit ihm zu tun haben. Die Ernte mussten Soldaten schützen.",
+   "source": {
+    "title": "Wikipedia: Charles Cunningham Boycott",
+    "url": "https://de.wikipedia.org/wiki/Charles_Cunningham_Boycott"
+   },
+   "art": "apfel"
+  },
+  {
+   "id": "fakt-sideburns",
+   "topic": "Sprache",
+   "title": "Koteletten heißen auf Englisch nach einem General",
+   "text": "Ambrose Burnside trug im Amerikanischen Bürgerkrieg besonders prächtige. Aus Burnside wurden „sideburns“.",
+   "source": {
+    "title": "Wikipedia: Ambrose Burnside",
+    "url": "https://de.wikipedia.org/wiki/Ambrose_Burnside"
+   },
+   "art": "fahne"
+  },
+  {
+   "id": "fakt-mayday",
+   "topic": "Sprache",
+   "title": "Mayday hat nichts mit dem Mai zu tun",
+   "text": "Der Notruf klingt wie das französische „m’aidez“, also „helft mir“. Genau so soll er entstanden sein.",
+   "source": {
+    "title": "Wikipedia: Mayday (Notruf)",
+    "url": "https://de.wikipedia.org/wiki/Mayday_(Notruf)"
+   },
+   "art": "flugzeug"
+  },
+  {
+   "id": "fakt-sos",
+   "topic": "Sprache",
+   "title": "SOS war ursprünglich keine Abkürzung",
+   "text": "„Save our souls“ dachte man sich erst später als Merkhilfe aus. Festgelegt wurde das Notsignal 1906.",
+   "source": {
+    "title": "Wikipedia: SOS (Notsignal)",
+    "url": "https://de.wikipedia.org/wiki/SOS_(Notsignal)"
+   },
+   "art": "schiff"
+  },
+  {
+   "id": "fakt-gestank",
+   "topic": "Geschichte",
+   "title": "1858 stank die Themse so sehr, dass das Parlament einen Umzug erwog",
+   "text": "Die Vorhänge wurden in Chlorkalk getränkt. Erst heftiger Regen half. London nennt den Sommer bis heute den Großen Gestank.",
+   "source": {
+    "title": "Wikipedia: Der Große Gestank",
+    "url": "https://de.wikipedia.org/wiki/Der_Gro%C3%9Fe_Gestank"
+   },
+   "art": "schiff"
+  },
+  {
+   "id": "fakt-bertha-benz",
+   "topic": "Geschichte",
+   "title": "Als erste Tankstelle der Welt gilt eine Apotheke",
+   "text": "Bertha Benz kaufte 1888 in Wiesloch Ligroin als Treibstoff. Sie war auf der ersten Überlandfahrt mit einem Auto.",
+   "source": {
+    "title": "Wikipedia: Bertha Benz",
+    "url": "https://de.wikipedia.org/wiki/Bertha_Benz"
+   },
+   "art": "auto"
+  },
+  {
+   "id": "fakt-schabowski",
+   "topic": "Geschichte",
+   "title": "Die Berliner Mauer ging durch eine unbedachte Antwort auf",
+   "text": "Ab wann die neue Reiseregel gelte? „Sofort, unverzüglich“, sagte Günter Schabowski 1989. Noch am Abend drängten so viele an die Grenze, dass sie geöffnet wurde.",
+   "source": {
+    "title": "Wikipedia: Günter Schabowski",
+    "url": "https://de.wikipedia.org/wiki/G%C3%BCnter_Schabowski"
+   },
+   "art": "mauerfall"
+  },
+  {
+   "id": "fakt-pyramiden",
+   "topic": "Geschichte",
+   "title": "Die Pyramiden bauten wohl keine Sklaven",
+   "text": "In Gräbern der Arbeiter steht, dass der Pharao für sie sorgt. Ihre Knochen zeigen, dass sie ärztlich versorgt wurden. Davon gehen heute die meisten Forscher aus.",
+   "source": {
+    "title": "Wikipedia: Pyramide (Bauwerk)",
+    "url": "https://de.wikipedia.org/wiki/Pyramide_(Bauwerk)"
+   },
+   "art": "pyramide"
+  },
+  {
+   "id": "fakt-kaffeeriecher",
+   "topic": "Geschichte",
+   "title": "In Preußen gab es Kaffeeriecher, die nach verbotenem Kaffee schnüffelten",
+   "text": "Friedrich der Große stellte rund 400 kriegsversehrte Soldaten ein. Sie sollten riechen, wo jemand heimlich Bohnen röstete.",
+   "source": {
+    "title": "Wikipedia: Kaffeeriecher",
+    "url": "https://de.wikipedia.org/wiki/Kaffeeriecher"
+   },
+   "art": "tasse"
+  },
+  {
+   "id": "fakt-teebeutel",
+   "topic": "Geschichte",
+   "title": "Der Teebeutel entstand aus einem Missverständnis",
+   "text": "Thomas Sullivan verschickte Teeproben in kleinen Seidenbeuteln, um Gewicht zu sparen. Seine Kunden tauchten sie einfach ganz ins Wasser.",
+   "source": {
+    "title": "Wikipedia: Teebeutel",
+    "url": "https://de.wikipedia.org/wiki/Teebeutel"
+   },
+   "art": "tasse"
+  },
+  {
+   "id": "fakt-ketchup",
+   "topic": "Geschichte",
+   "title": "Ketchup hatte am Anfang nichts mit Tomaten zu tun",
+   "text": "Wahrscheinlich kommt das Wort aus Asien. In alten englischen Rezepten war es eine ganz andere Würzsauce. Deshalb sagt man noch Tomatenketchup.",
+   "source": {
+    "title": "Wikipedia: Ketchup",
+    "url": "https://de.wikipedia.org/wiki/Ketchup"
+   },
+   "art": "tonne"
+  }
+ ]
+}
