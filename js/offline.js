@@ -10,7 +10,7 @@ export function starteOfflineBetrieb() {
   navigator.serviceWorker.addEventListener('controllerchange', () => {
     // Kommt gleich nach dem Öffnen eine neue Version, laden wir sie sofort.
     // Später nicht mehr, sonst würde die App mitten im Lesen neu starten.
-    const nochNichtsOffen = !document.querySelector('.lese, .blatt');
+    const nochNichtsOffen = !document.querySelector('.lese, .blatt, .spiel');
     if (hatteSchonEinen && nochNichtsOffen && Date.now() - gestartet < 6000) location.reload();
   });
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch((fehler) => console.error(fehler));

@@ -17,10 +17,10 @@ import { FAKTEN_PRO_RUNDE, FRISCH_NACH_MINUTEN, KARTEN_PRO_AUFFRISCHUNG, KARTEN_
 import { oeffneLustwahl } from './lust.js';
 import { startBackup } from './mehr.js';
 import { zeichneMotiv } from './motive.js';
-import { datenZu, istEigen, merkeZurKarte } from './nutzerdaten.js';
+import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
-import { mitFrischemAnfang, nachLust, waehleRunde } from './runde.js';
+import { mitFrischemAnfang, nachLust, waehleRunde, WUNSCHHINWEIS } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { istTagesspielOffen } from './spiel.js';
 import { baueSpielseite } from './spielen.js';
@@ -40,7 +40,7 @@ const fortschritt = document.querySelector('#fortschritt');
 // Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
 // Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
 // Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "raetsel", "wuensche" oder "spiel", id, anlass, ids }]), position,
-// gezeigt (ids), umgedreht (ids der Karten, die du in dieser Runde umgedreht hast), fertig
+// gezeigt (ids), umgedreht (ids der Karten, die du in dieser Runde umgedreht hast), fertig, gemischt (false nach „Worauf hast du Lust?“)
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
 
@@ -89,7 +89,22 @@ export async function uebernimmNeueKarten() {
   await merkeKarten();
   if (istPause()) return fuelleRuheseite(feed.lastElementChild, feed.children.length === 1);
   const geaendert = runde.plaetze.some(({ id }) => JSON.stringify(vorher.get(id)) !== JSON.stringify(nachId.get(id)));
-  if (geaendert) zeichneNeu();
+  const getauscht = vorher.size > 0 && tauscheNeueEin([...nachId.values()].filter(({ id }) => !vorher.has(id) && !istEigen(datenZu(id))));
+  if (geaendert || getauscht) zeichneNeu();
+}
+
+// Ganz neue Artikel sollen nicht bis zur nächsten Runde warten. Sie nehmen die Plätze von Karten ein,
+// die noch nicht zu sehen waren. Die aktuelle und die nächste Seite bleiben, wie sie sind.
+function tauscheNeueEin(neue) {
+  if (neue.length === 0 || !runde.gemischt) return false; // Wer sich etwas Bestimmtes gewünscht hat, bekommt auch das.
+  const gewuenschte = kartenZuWuenschen(neue);
+  const reihenfolge = [...neue].sort((a, b) => gewuenschte.has(b) - gewuenschte.has(a));
+  const frei = runde.plaetze.filter(({ typ, id, anlass }, i) => typ === 'karte' && i > runde.position + 1 && !anlass && !runde.gezeigt.includes(id) && !istUmgedreht(id));
+  frei.slice(0, reihenfolge.length).forEach((platz, i) => {
+    platz.id = reihenfolge[i].id;
+    platz.anlass = gewuenschte.has(reihenfolge[i]) ? WUNSCHHINWEIS : 'Ganz neu';
+  });
+  return frei.length > 0;
 }
 
 async function merkeKarten() {
@@ -171,13 +186,14 @@ async function neueRunde(lust = null) {
 
   const erste = auswahl.slice(0, 1).map(({ karte }) => karte.id);
   sichere(setze({ rundenNr, letzteErste: [...erste, ...einstellungen.letzteErste].slice(0, 5) }));
-  runde = { name: 'runde', plaetze, position: 0, gezeigt: [], umgedreht: [], fertig: false };
+  runde = { name: 'runde', plaetze, position: 0, gezeigt: [], umgedreht: [], fertig: false, gemischt: !lust };
   zeigeRunde();
 }
 
 // Die Karten, dazwischen Fragen, Fakten und Wörter.
 function baueMischung(auswahl, rundenNr, thema) {
-  const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass }));
+  // Ist alles gelesen, kommen bekannte Artikel wieder. Das soll man sehen und nicht erst beim Lesen merken.
+  const plaetze = auswahl.map(({ karte, anlass }) => ({ typ: 'karte', id: karte.id, anlass: anlass || (istGelesen(datenZu(karte.id)) ? 'Kennst du schon' : '') }));
   if (plaetze.length === 0) return [];
   const dazwischen = [];
 
@@ -233,10 +249,14 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   if (typ === 'spiel') return baueSpielseite();
   if (typ === 'wuensche') return baueErinnerung();
   if (typ === 'raetsel') return baueRaetselkarte(id);
-  if (typ === 'wort') return baueWortseite(id, () => setTimeout(weiter, 700));
+  if (typ === 'wort') {
+    const seite = baueWortseite(id, () => gleichWeiter(seite));
+    return seite;
+  }
   if (typ === 'frage') {
     const frage = holeWiederholung(id);
-    return (istPlakat(frage) ? baueAuffrischung : baueFragenkarte)(frage, nachId.get(frage.karte), () => setTimeout(weiter, 700));
+    const seite = (istPlakat(frage) ? baueAuffrischung : baueFragenkarte)(frage, nachId.get(frage.karte), () => gleichWeiter(seite));
+    return seite;
   }
   return baueKarte(nachId.get(id), {
     anlass, umgedreht,
@@ -281,6 +301,14 @@ function springeZu(position) {
 }
 
 const weiter = () => feed.scrollBy({ top: feed.clientHeight, behavior: 'smooth' });
+
+// Nach einer Antwort von selbst weiter. Wer schon selbst gewischt hat, soll keine Seite verpassen.
+function gleichWeiter(seite) {
+  const von = feed.scrollTop;
+  setTimeout(() => {
+    if (seite.classList.contains('aktiv') && Math.abs(feed.scrollTop - von) < 4) weiter();
+  }, 700);
+}
 
 // Meldet, welche Seite gerade den Bildschirm füllt.
 const seitenwache = new IntersectionObserver((eintraege) => {

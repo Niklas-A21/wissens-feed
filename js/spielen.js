@@ -16,7 +16,7 @@ const buehne = baue('div', { class: 'buehne' });
 let zuletzt = null;
 
 export function starteSpielen() {
-  bereich.append(plakate, baue('h2', {}, 'Einzeln spielen'), baue('p', { class: 'leise' }, 'Ein paar Runden am Tag oder endlos, bis du danebenliegst.'), kacheln,
+  bereich.append(plakate, baue('h2', {}, 'Einzeln spielen'), baue('p', { class: 'leise' }, 'Ein paar Runden am Tag oder endlos, bis deine drei Herzen weg sind.'), kacheln,
     baue('h2', {}, 'Schon gelesen'), baue('p', { class: 'leise' }, 'Zum Wiedererinnern und Weitererzählen, ohne Fragen.'), buehne);
   document.addEventListener('spielzu', zeichnePlakate);
   document.addEventListener('bereichswechsel', zeichne);

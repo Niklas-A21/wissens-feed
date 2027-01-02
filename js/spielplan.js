@@ -15,12 +15,9 @@ export function merkeErgebnis(id, gewusst) {
 
 export const rekordVon = (spiel) => daten.hole(`rekord-${spiel}`) ?? {};
 
-// Gibt true zurück, wenn ein früherer Rekord übertroffen ist. Das erste Spiel zählt noch nicht als Rekord.
 export function meldeRekord(spiel, modus, wert) {
   const bisher = rekordVon(spiel)[modus] ?? 0;
-  if (wert <= bisher) return false;
-  daten.aendere(`rekord-${spiel}`, { [modus]: wert }).catch((fehler) => console.error(fehler));
-  return bisher > 0;
+  if (wert > bisher) daten.aendere(`rekord-${spiel}`, { [modus]: wert }).catch((fehler) => console.error(fehler));
 }
 
 // Bringt Einträge in die Reihenfolge, in der sie drankommen sollen: etwa halb Bekanntes, halb Neues.

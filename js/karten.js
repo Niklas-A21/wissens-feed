@@ -79,6 +79,7 @@ async function holeJson(name) {
   } catch {
     throw new KeineVerbindung();
   }
+  if (antwort.status >= 500) throw new KeineVerbindung(); // Der Server hat gerade selbst Probleme, beim nächsten Mal klappt es.
   if (!antwort.ok) throw new Error(`Die Datei wurde nicht gefunden (Fehler ${antwort.status}).`);
   try {
     return await antwort.json();

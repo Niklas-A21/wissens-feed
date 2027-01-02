@@ -69,6 +69,7 @@ export const FAKTEN_PRO_RUNDE = 5;
 // Die Spiele
 export const SPIEL = {
   runden: 5, // so viele Runden hat jedes Tagesspiel
+  herzen: 3, // so oft kannst du im Endlos-Modus danebenliegen, dann ist Schluss
   ordnen: 4, // so viele Karten liegen beim Tagesspiel „Der Reihe nach“ in einer Runde
   wiederNachTagen: [2, 5, 14, 40, 90], // was daneben lag, beginnt wieder vorne
 };

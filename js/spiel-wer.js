@@ -79,10 +79,10 @@ export const werspiel = {
     };
   },
 
-  bewerte({ id, antwort: { hinweise, erkannt }, falsch }) {
+  bewerte({ id, antwort: { hinweise, erkannt } }) {
     const { clues } = holeZeitpunkt(id);
     merkeErgebnis(planId(id), erkannt && hinweise < clues.length);
-    return { punkte: erkannt ? wert(hinweise, clues.length) : 0, richtig: erkannt && falsch.length === 0 };
+    return { punkte: erkannt ? wert(hinweise, clues.length) : 0, richtig: erkannt }; // Ein falscher Name kostet nur Punkte, dafür gibt es ja die Hinweise.
   },
 
   aufloesung({ id, antwort: { hinweise, erkannt }, punkte }) {

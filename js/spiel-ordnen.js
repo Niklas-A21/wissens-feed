@@ -10,6 +10,7 @@ import { alleZeitpunkte, holeZeitpunkt, jahrText, richtigeReihenfolge, stelleVon
 
 // Es wird von Runde zu Runde kniffliger: erst alle Zeiten, dann nur noch die jüngeren, die dichter liegen.
 const STUFEN = [{ ab: -3000, abstand: 0.15 }, { ab: -3000, abstand: 0.08 }, { ab: 1400, abstand: 0.06 }, { ab: 1700, abstand: 0.05 }, { ab: 1800, abstand: 0.04 }];
+const GENUG = 600; // Ein vertauschtes Nachbarpaar kostet im Endlos-Modus noch kein Herz.
 const ENDLOS_KARTEN = [3, 3, 4, 4, 5]; // danach bleibt es bei der letzten Zahl
 
 // Punkte von 0 bis 1000. Jedes Paar, das falsch herum liegt, kostet etwas: wenig, wenn es zeitlich nah beieinander
@@ -96,7 +97,7 @@ export const ordnungsspiel = {
     const punkte = punkteFuer(antwort.map((id) => holeZeitpunkt(id).year));
     const gut = richtigEingeordnet(antwort, richtig);
     richtig.forEach((id) => merkeErgebnis(id, gut.has(id)));
-    return { punkte, richtig: punkte === 1000 };
+    return { punkte, richtig: punkte >= GENUG };
   },
 
   aufloesung({ ids, antwort, punkte }) {

@@ -17,6 +17,8 @@ export const einstellungen = {
   wunschErinnertAm: null, // wann der Feed zuletzt an offene Wünsche erinnert hat
   ablage: null, // automatische Übertragung der Wünsche: { schluessel, stand (zuletzt übertragen), problem }, siehe uebertragung.js
   entwurf: null, // angefangener eigener Eintrag: { id, werte }, siehe eigenes.js
+  leseorte: [], // angefangene Erklärungen, die neueste zuerst: [{ id, abschnitt, am }], siehe leseort.js
+  offeneErklaerung: null, // die Erklärung, die gerade offen ist: { id, am }
   offenesOriginal: null, // id der Karte, deren Originalartikel gerade offen ist
 };
 

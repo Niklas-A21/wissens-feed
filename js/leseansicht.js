@@ -5,6 +5,7 @@ import { baue, melde, symbol } from './dom.js';
 import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
 import { einstellungen } from './einstellungen.js';
 import { alleKarten } from './karten.js';
+import { leseortVon, merkeLeseort, merkeOffen } from './leseort.js';
 import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierungenZu } from './markierungen.js';
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
@@ -45,6 +46,8 @@ export function oeffneLeseansicht(karte) {
 
   const schliesse = () => {
     vorleser?.stoppe();
+    sichereOrt();
+    merkeOffen(null);
     ende.abort();
     offen = false;
     dahinter.forEach((element) => (element.inert = false));
@@ -74,18 +77,44 @@ export function oeffneLeseansicht(karte) {
   };
   zeichne();
 
+  // Der oberste Absatz auf dem Bildschirm, undefined unterhalb des Texts.
+  const obersterAbschnitt = () => {
+    const oben = rolle.getBoundingClientRect().top;
+    return [...rolle.querySelectorAll('[data-abschnitt]')].find((element) => element.getBoundingClientRect().bottom > oben)?.dataset.abschnitt;
+  };
+  const geheZu = (abschnitt) => rolle.querySelector(`[data-abschnitt="${abschnitt}"]`)?.scrollIntoView({ block: 'start' });
+
   // Beim Sprachwechsel bleiben wir am selben Absatz. Beide Fassungen sind gleich aufgebaut.
   document.addEventListener('sprachwechsel', () => {
-    const oben = rolle.getBoundingClientRect().top;
-    const block = [...rolle.querySelectorAll('[data-abschnitt]')].find((element) => element.getBoundingClientRect().bottom > oben);
+    const abschnitt = obersterAbschnitt();
     zeichne();
-    if (rolle.scrollTop > 0) rolle.querySelector(`[data-abschnitt="${block?.dataset.abschnitt}"]`)?.scrollIntoView({ block: 'start' });
+    if (rolle.scrollTop > 0) geheZu(abschnitt);
   }, { signal: ende.signal });
+
+  // Die Stelle wird beim Lesen laufend gemerkt, denn iOS kündigt nicht an, wenn es die App beendet.
+  let ortUhr;
+  const sichereOrt = () => {
+    clearTimeout(ortUhr);
+    if (!rolle.isConnected) return;
+    const abschnitt = Number(obersterAbschnitt() ?? 0);
+    const letzter = rolle.querySelectorAll('[data-abschnitt]').length - 1;
+    merkeLeseort(karte.id, abschnitt < letzter ? abschnitt : 0); // Wer beim letzten Absatz ist, hat den Text durch.
+  };
+  rolle.addEventListener('scroll', () => {
+    clearTimeout(ortUhr);
+    ortUhr = setTimeout(sichereOrt, 600);
+  }, { signal: ende.signal, passive: true });
+  merkeOffen(karte.id);
   document.addEventListener('keydown', (ereignis) => ereignis.key === 'Escape' && !document.querySelector('.blatt') && schliesse(), { signal: ende.signal });
   starteMarkieren(karte, rolle, markierknopf, ende.signal);
 
   document.body.append(huelle);
   rolle.focus({ preventScroll: true });
+  const ort = leseortVon(karte.id);
+  if (ort > 0) {
+    geheZu(ort);
+    melde('Hier hast du aufgehört.');
+  }
 }
 
 // Gelesen ist eine Erklärung erst, wenn du sie bewertest, „Fertig gelesen“ antippst oder sie zu Ende

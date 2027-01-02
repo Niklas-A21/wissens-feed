@@ -3,6 +3,8 @@ import { ladeEinstellungen } from './einstellungen.js';
 import { ladeFakten } from './fakten.js';
 import { starteFeed, uebernimmNeueKarten } from './feed.js';
 import { alleKarten, ladeKartenVonDerSeite } from './karten.js';
+import { oeffneLeseansicht } from './leseansicht.js';
+import { zuletztOffene } from './leseort.js';
 import { ladeMarkierungen } from './markierungen.js';
 import { starteMehr, zeigeLadeprobleme } from './mehr.js';
 import { starteNavigation, zeigeBereich } from './navigation.js';
@@ -34,6 +36,8 @@ try {
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;
   await starteFeed();
+  const angefangen = zuletztOffene(await alleKarten());
+  if (angefangen) oeffneLeseansicht(angefangen);
   frageNachOffenemOriginal(await alleKarten());
   zeigeLadeprobleme(await neueKarten);
   await uebernimmNeueKarten();

@@ -24,6 +24,7 @@ function zug(seite) {
 
 async function spieleDurch(art, modus) {
   const arten = new Set();
+  let herzen = 0;
   oeffneSpiel(art, modus);
   for (let i = 0; i < 400; i++) {
     const seite = huelle();
@@ -32,6 +33,9 @@ async function spieleDurch(art, modus) {
     const name = seite.querySelector('.mix-art')?.textContent;
     if (name) arten.add(name);
     const fertig = seite.querySelector('.endstand');
+    // Endlos darf erst Schluss sein, wenn alle Herzen weg sind.
+    if (fertig && herzen > 0) throw new Error(`Schluss trotz ${herzen} Herzen`);
+    herzen = seite.querySelectorAll('.herzen .voll').length;
     const gedrueckt = zug(seite);
     if (gedrueckt === 'kein Knopf') throw new Error('Es geht nicht weiter');
     if (fertig && huelle()) throw new Error('„Fertig“ schließt das Spiel nicht');

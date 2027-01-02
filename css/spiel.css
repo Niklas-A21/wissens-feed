@@ -50,6 +50,15 @@
 .spiel-punkte { min-width: 58px; font-size: 19px; font-variant-numeric: tabular-nums; text-align: right; }
 .spiel-punkte:empty { display: none; }
 .serie { font-size: 18px; font-weight: 700; }
+.herzen { display: flex; gap: 3px; align-self: center; }
+.herzen .symbol { width: 22px; height: 22px; opacity: 0.35; }
+.herzen .voll { fill: #ff5d6c; stroke: #ff5d6c; opacity: 1; }
+.herzen .bricht { animation: herzbruch 0.9s 0.25s backwards; }
+@keyframes herzbruch {
+  from { fill: #ff5d6c; stroke: #ff5d6c; opacity: 1; }
+  35% { transform: scale(1.5) rotate(-12deg); fill: #ff5d6c; stroke: #ff5d6c; opacity: 1; }
+}
+.herzhinweis { padding: 10px 14px; border-radius: 12px; background: rgb(255 255 255 / 0.12); font-size: 15px; line-height: 1.35; }
 .spiel .leise { font-size: 15px; }
 .rundenanzeige { display: flex; flex: 1; gap: 6px; align-self: center; }
 .rundenanzeige i { flex: 1; height: 8px; overflow: hidden; border-radius: 4px; background: rgb(255 255 255 / 0.2); }
