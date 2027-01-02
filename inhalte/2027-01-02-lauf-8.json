@@ -1,0 +1,775 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "facts": [
+  {
+   "id": "fakt-notruf-ohne-sim",
+   "topic": "Alltag",
+   "title": "Ohne SIM-Karte erreichst du in Deutschland keinen Notruf",
+   "text": "Seit 2009 geht das nicht mehr, weil zeitweise bis zu 80 Prozent dieser Anrufe Missbrauch waren. In Österreich und vielen anderen Ländern klappt es noch.",
+   "source": {
+    "title": "Wikipedia: Notruf",
+    "url": "https://de.wikipedia.org/wiki/Notruf"
+   },
+   "art": "handy"
+  },
+  {
+   "id": "fakt-schuhschleife",
+   "topic": "Alltag",
+   "title": "Wenn deine Schuhe ständig aufgehen, bindest du wohl den falschen Knoten",
+   "text": "Liegt die Schleife schräg statt quer, ist es ein Altweiberknoten, der sich schnell löst. Mach den ersten Knoten andersherum, dann hält es.",
+   "source": {
+    "title": "Wikipedia: Schleife (Knoten)",
+    "url": "https://de.wikipedia.org/wiki/Schleife_(Knoten)"
+   },
+   "art": "hand"
+  },
+  {
+   "id": "fakt-pomodoro",
+   "topic": "Alltag",
+   "title": "Die Pomodoro-Technik heißt so, weil der Küchenwecker eine Tomate war",
+   "text": "Francesco Cirillo teilte sich in den Achtzigern damit seine Zeit ein. Pomodoro ist das italienische Wort für Tomate.",
+   "source": {
+    "title": "Wikipedia: Pomodoro-Technik",
+    "url": "https://de.wikipedia.org/wiki/Pomodoro-Technik"
+   },
+   "art": "sanduhr"
+  },
+  {
+   "id": "fakt-reifen-alter",
+   "topic": "Alltag",
+   "title": "Auf jedem Autoreifen steht, in welcher Woche er gebaut wurde",
+   "text": "Such an der Seite nach DOT. Die letzten vier Ziffern verraten es: 2203 heißt 22. Woche im Jahr 2003. Praktisch beim Gebrauchtwagenkauf.",
+   "source": {
+    "title": "Wikipedia: Autoreifen",
+    "url": "https://de.wikipedia.org/wiki/Autoreifen"
+   },
+   "art": "auto"
+  },
+  {
+   "id": "fakt-quersumme",
+   "topic": "Wissenschaft",
+   "title": "Ob eine Zahl durch 3 teilbar ist, siehst du an ihren Ziffern",
+   "text": "Zähl sie zusammen. Ist die Summe durch 3 teilbar, ist es auch die Zahl: 7 + 4 + 1 macht 12, also geht 741 auf. Mit der 9 klappt derselbe Trick.",
+   "source": {
+    "title": "Wikipedia: Quersumme",
+    "url": "https://de.wikipedia.org/wiki/Quersumme"
+   },
+   "art": "formen"
+  },
+  {
+   "id": "fakt-iban-pruefziffer",
+   "topic": "Alltag",
+   "title": "Die IBAN hat eine eingebaute Kontrolle gegen Tippfehler",
+   "text": "Die zwei Ziffern nach dem DE werden aus allen anderen berechnet. Passt die Rechnung nicht, erkennt der Computer, dass etwas falsch eingegeben wurde.",
+   "source": {
+    "title": "Wikipedia: Internationale Bankkontonummer",
+    "url": "https://de.wikipedia.org/wiki/Internationale_Bankkontonummer"
+   },
+   "art": "muenze"
+  },
+  {
+   "id": "fakt-grillen-thermometer",
+   "topic": "Natur",
+   "title": "Eine amerikanische Grille verrät dir die Temperatur",
+   "text": "Zähl 15 Sekunden lang, wie oft die Thermometergrille zirpt, und addiere 40. Das ergibt ungefähr die Temperatur in Grad Fahrenheit. Entdeckt hat das 1897 ein Physiker.",
+   "source": {
+    "title": "Wikipedia: Dolbearsches Gesetz",
+    "url": "https://de.wikipedia.org/wiki/Dolbearsches_Gesetz"
+   },
+   "art": "blaetter"
+  },
+  {
+   "id": "fakt-leitpfosten-pfeil",
+   "topic": "Alltag",
+   "title": "Der kleine Pfeil am Leitpfosten zeigt zur nächsten Notrufsäule",
+   "text": "Nach einer Panne musst du also nicht raten, in welche Richtung du läufst. Einfach dem schwarzen Pfeil folgen, hinter der Leitplanke.",
+   "source": {
+    "title": "Wikipedia: Leitpfosten",
+    "url": "https://de.wikipedia.org/wiki/Leitpfosten"
+   },
+   "art": "kompass"
+  },
+  {
+   "id": "fakt-muskelkater",
+   "topic": "Wissenschaft",
+   "title": "Muskelkater kommt nicht von Milchsäure",
+   "text": "Das glaubte man früher. Heute geht man von winzigen Rissen im Muskel aus. Sie entstehen vor allem beim Abbremsen, darum schmerzt Bergabgehen am nächsten Tag mehr.",
+   "source": {
+    "title": "Wikipedia: Muskelkater",
+    "url": "https://de.wikipedia.org/wiki/Muskelkater"
+   },
+   "art": "kurve"
+  },
+  {
+   "id": "fakt-e300",
+   "topic": "Alltag",
+   "title": "E 300 auf der Zutatenliste ist einfach Vitamin C",
+   "text": "Ascorbinsäure macht Lebensmittel haltbarer und sorgt bei Brühwurst für die rötliche Farbe. Nicht jede E-Nummer ist etwas Unheimliches.",
+   "source": {
+    "title": "Wikipedia: Ascorbinsäure",
+    "url": "https://de.wikipedia.org/wiki/Ascorbins%C3%A4ure"
+   },
+   "art": "teller"
+  },
+  {
+   "id": "fakt-kolibri-rueckwaerts",
+   "topic": "Natur",
+   "title": "Kolibris können rückwärts fliegen",
+   "text": "Seitwärts auch. Ihr Herz schlägt dabei 400 bis 500 Mal in der Minute. Im Schlaf fahren viele Arten den Puls stark herunter, um Energie zu sparen.",
+   "source": {
+    "title": "Wikipedia: Kolibris",
+    "url": "https://de.wikipedia.org/wiki/Kolibris"
+   },
+   "art": "vogel"
+  },
+  {
+   "id": "fakt-schnabeltier-schere",
+   "topic": "Natur",
+   "title": "Das erste Schnabeltier in England hielt man für eine Bastelei",
+   "text": "1799 suchte der Zoologe George Shaw an dem präparierten Tier sogar mit der Schere nach Nähten. Entenschnabel, Fell und Schwimmfüße, das konnte nicht echt sein.",
+   "source": {
+    "title": "Wikipedia (englisch): Platypus",
+    "url": "https://en.wikipedia.org/wiki/Platypus"
+   },
+   "art": "formen"
+  },
+  {
+   "id": "fakt-kraehen-gesichter",
+   "topic": "Natur",
+   "title": "Krähen merken sich dein Gesicht",
+   "text": "Wer sie einmal bedroht hat, wird wiedererkannt. Und sie geben die Warnung an andere Krähen weiter, die dir noch nie begegnet sind.",
+   "source": {
+    "title": "Wikipedia (englisch): Corvus",
+    "url": "https://en.wikipedia.org/wiki/Corvus"
+   },
+   "art": "vogel"
+  },
+  {
+   "id": "fakt-baarle",
+   "topic": "Gesellschaft",
+   "title": "In Baarle läuft die Grenze zwischen zwei Ländern mitten durch Häuser",
+   "text": "Der Ort gehört teils zu Belgien, teils zu den Niederlanden. 20 belgische Inseln liegen dort auf niederländischem Gebiet.",
+   "source": {
+    "title": "Wikipedia: Baarle-Hertog",
+    "url": "https://de.wikipedia.org/wiki/Baarle-Hertog"
+   },
+   "art": "fahne"
+  },
+  {
+   "id": "fakt-kuerzester-linienflug",
+   "topic": "Alltag",
+   "title": "Der kürzeste Linienflug der Welt dauert rund eineinhalb Minuten",
+   "text": "Er verbindet die schottischen Inseln Westray und Papa Westray. In der Luft ist man oft nur gut eine Minute.",
+   "source": {
+    "title": "Wikipedia (englisch): Westray to Papa Westray flight",
+    "url": "https://en.wikipedia.org/wiki/Westray_to_Papa_Westray_flight"
+   },
+   "art": "flugzeug"
+  },
+  {
+   "id": "fakt-nachos",
+   "topic": "Alltag",
+   "title": "Nachos heißen nach einem Kellner namens Ignacio",
+   "text": "Ignacio Anaya soll sie 1943 in der mexikanischen Grenzstadt Piedras Negras erfunden haben. Nacho ist die Koseform seines Namens.",
+   "source": {
+    "title": "Wikipedia: Nachos",
+    "url": "https://de.wikipedia.org/wiki/Nachos"
+   },
+   "art": "chips"
+  },
+  {
+   "id": "fakt-quark-joyce",
+   "topic": "Wissenschaft",
+   "title": "Die kleinsten Bausteine der Materie heißen nach einem Romanwort",
+   "text": "Den Namen Quark fand der Physiker Murray Gell-Mann bei James Joyce, in „Finnegans Wake“. Ob Joyce dabei an deutschen Quark dachte, ist umstritten.",
+   "source": {
+    "title": "Wikipedia (englisch): Quark",
+    "url": "https://en.wikipedia.org/wiki/Quark"
+   },
+   "art": "atom"
+  },
+  {
+   "id": "fakt-epikur-garten",
+   "topic": "Philosophie",
+   "title": "In Epikurs Garten durften auch Frauen und Sklaven mitphilosophieren",
+   "text": "Im alten Athen war das unerhört. Die Schule des Philosophen hieß nach ihrem Treffpunkt schlicht Kepos, Garten.",
+   "source": {
+    "title": "Wikipedia: Epikur",
+    "url": "https://de.wikipedia.org/wiki/Epikur"
+   },
+   "art": "blaetter"
+  },
+  {
+   "id": "fakt-voltaire-lotterie",
+   "topic": "Philosophie",
+   "title": "Voltaire wurde mit einem Lotterietrick reich",
+   "text": "Ein Mathematiker hatte bemerkt, dass alle Lose zusammen weniger kosteten, als es zu gewinnen gab. Also kauften sie sie auf. Voltaires Anteil war vielleicht eine Million Livres.",
+   "source": {
+    "title": "Wikipedia (englisch): Voltaire",
+    "url": "https://en.wikipedia.org/wiki/Voltaire"
+   },
+   "art": "muenze"
+  },
+  {
+   "id": "fakt-wittgenstein-erbe",
+   "topic": "Philosophie",
+   "title": "Der Philosoph Wittgenstein verschenkte sein riesiges Erbe",
+   "text": "100.000 Kronen gingen schon 1914 an bedürftige Künstler in Österreich. Den Rest des Vermögens teilte er später unter seinen Geschwistern auf.",
+   "source": {
+    "title": "Wikipedia: Ludwig Wittgenstein",
+    "url": "https://de.wikipedia.org/wiki/Ludwig_Wittgenstein"
+   },
+   "art": "muenze"
+  },
+  {
+   "id": "fakt-motte-im-computer",
+   "topic": "Wissenschaft",
+   "title": "In einem der ersten Computer steckte ein echter Bug: eine Motte",
+   "text": "Man klebte sie in den 1940ern ins Logbuch und schrieb dazu, hier sei zum ersten Mal wirklich ein Käfer gefunden worden. Das Wort Bug für Fehler gab es da schon.",
+   "source": {
+    "title": "Wikipedia: Programmfehler",
+    "url": "https://de.wikipedia.org/wiki/Programmfehler"
+   },
+   "art": "biene"
+  },
+  {
+   "id": "fakt-erste-webcam",
+   "topic": "Gesellschaft",
+   "title": "Die erste Webcam der Welt filmte eine Kaffeemaschine",
+   "text": "Forscher in Cambridge wollten 1991 vom Schreibtisch aus sehen, ob noch Kaffee da ist. Später schaute das halbe Internet dabei zu.",
+   "source": {
+    "title": "Wikipedia: Trojan-Room-Kaffeemaschine",
+    "url": "https://de.wikipedia.org/wiki/Trojan-Room-Kaffeemaschine"
+   },
+   "art": "tasse"
+  },
+  {
+   "id": "fakt-tetris-effekt",
+   "topic": "Psychologie",
+   "title": "Wer lange Tetris spielt, sieht beim Einschlafen Steine fallen",
+   "text": "Das nennt man Tetris-Effekt. Sogar Menschen, die sich wegen einer Gedächtnisstörung nicht mehr ans Spielen erinnerten, träumten davon.",
+   "source": {
+    "title": "Wikipedia (englisch): Tetris effect",
+    "url": "https://en.wikipedia.org/wiki/Tetris_effect"
+   },
+   "art": "wuerfel"
+  },
+  {
+   "id": "fakt-stroop",
+   "topic": "Psychologie",
+   "title": "Steht „Rot“ in blauer Schrift da, kommt dein Kopf ins Stolpern",
+   "text": "Sag schnell die Farbe, nicht das Wort. Das dauert länger, und du machst mehr Fehler, weil sich Lesen kaum abschalten lässt. Das ist der Stroop-Effekt.",
+   "source": {
+    "title": "Wikipedia: Stroop-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Stroop-Effekt"
+   },
+   "art": "palette"
+  },
+  {
+   "id": "fakt-gorilla-uebersehen",
+   "topic": "Psychologie",
+   "title": "Man kann einen Gorilla übersehen, der mitten durchs Bild läuft",
+   "text": "In einem berühmten Experiment war ein Teil der Zuschauer so mit Zählen beschäftigt, dass ihnen der Mensch im Gorillakostüm entging.",
+   "source": {
+    "title": "Wikipedia: Unaufmerksamkeitsblindheit",
+    "url": "https://de.wikipedia.org/wiki/Unaufmerksamkeitsblindheit"
+   },
+   "art": "auge"
+  },
+  {
+   "id": "fakt-point-nemo",
+   "topic": "Natur",
+   "title": "Am einsamsten Punkt im Meer sind die nächsten Menschen oft Astronauten",
+   "text": "Point Nemo liegt im Südpazifik, weiter weg von jedem Land als jeder andere Ort im Ozean. Fliegt die Raumstation darüber hinweg, ist sie näher als jedes Schiff.",
+   "source": {
+    "title": "Wikipedia (englisch): Pole of inaccessibility",
+    "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+   },
+   "art": "satellit"
+  },
+  {
+   "id": "fakt-guerteltier-vierlinge",
+   "topic": "Natur",
+   "title": "Neunbinden-Gürteltiere bekommen eineiige Vierlinge",
+   "text": "Aus einer einzigen befruchteten Eizelle werden vier gleiche Embryos. Die Geschwister bleiben dann rund drei Monate zusammen im Bau.",
+   "source": {
+    "title": "Wikipedia (englisch): Nine-banded armadillo",
+    "url": "https://en.wikipedia.org/wiki/Nine-banded_armadillo"
+   },
+   "art": "helix"
+  },
+  {
+   "id": "fakt-halley-twain",
+   "topic": "Sprache",
+   "title": "Mark Twain kam und ging mit demselben Kometen",
+   "text": "Er wurde 1835 kurz nach dem Besuch des Halleyschen Kometen geboren und sagte voraus, mit ihm wieder zu gehen. 1910 starb er, einen Tag nachdem der Komet der Sonne am nächsten war.",
+   "source": {
+    "title": "Wikipedia (englisch): Mark Twain",
+    "url": "https://en.wikipedia.org/wiki/Mark_Twain"
+   },
+   "art": "planet"
+  },
+  {
+   "id": "fakt-prozent-tauschen",
+   "topic": "Alltag",
+   "title": "Prozente darfst du umdrehen: 8 Prozent von 50 sind 50 Prozent von 8",
+   "text": "Beides ist 4, aber das zweite rechnest du im Kopf. Es klappt immer, weil beim Malnehmen die Reihenfolge egal ist.",
+   "source": {
+    "title": "Wikipedia (englisch): Percentage",
+    "url": "https://en.wikipedia.org/wiki/Percentage"
+   },
+   "art": "formen"
+  },
+  {
+   "id": "fakt-koeder-effekt",
+   "topic": "Psychologie",
+   "title": "Manche Angebote stehen nur da, damit ein anderes gut aussieht",
+   "text": "Eine Zeitschrift bot das Heft allein so teuer an wie Heft und Internet zusammen. Keiner nahm es, doch viel mehr Leute griffen zum teuren Paket. Das heißt Köder-Effekt.",
+   "source": {
+    "title": "Wikipedia (englisch): Decoy effect",
+    "url": "https://en.wikipedia.org/wiki/Decoy_effect"
+   },
+   "art": "regal"
+  }
+ ],
+ "times": [
+  {
+   "id": "zeit-pele",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Pelé",
+   "hint": "Fußballer aus Brasilien",
+   "roles": [
+    "sport",
+    "politik"
+   ],
+   "clues": [
+    "Als Kind putzte ich am Bahnhof Schuhe. Unser Ball bestand aus zusammengebundenen Socken.",
+    "Später war ich in meinem Land Sportminister.",
+    "Mit 16 spielte ich zum ersten Mal für die Nationalmannschaft.",
+    "Ich bin Brasilianer und wurde dreimal Fußball-Weltmeister."
+   ],
+   "year": 1940,
+   "end": 2022,
+   "text": "Seine Kindermannschaft nannte man die Schuhlosen, weil sich keiner Fußballschuhe leisten konnte. Woher sein Spitzname kommt, ist bis heute ungeklärt. Eigentlich hieß er Edson.",
+   "art": "ball",
+   "source": {
+    "title": "Wikipedia: Pelé",
+    "url": "https://de.wikipedia.org/wiki/Pel%C3%A9"
+   }
+  },
+  {
+   "id": "zeit-mutter-teresa",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Mutter Teresa",
+   "hint": "Ordensschwester in Kalkutta",
+   "roles": [
+    "glaube"
+   ],
+   "clues": [
+    "Geboren wurde ich im Osmanischen Reich, in der heutigen Hauptstadt von Nordmazedonien.",
+    "Siebzehn Jahre lang arbeitete ich an einer Schule, am Ende als Leiterin.",
+    "1979 bekam ich den Friedensnobelpreis.",
+    "In Kalkutta kümmerte ich mich um Arme und Sterbende."
+   ],
+   "year": 1910,
+   "end": 1997,
+   "text": "Sie hieß eigentlich Agnes und war Albanerin. Bevor sie sich um Sterbende kümmerte, war sie in Kalkutta viele Jahre Lehrerin und Schulleiterin.",
+   "art": "kerze",
+   "source": {
+    "title": "Wikipedia: Mutter Teresa",
+    "url": "https://de.wikipedia.org/wiki/Mutter_Teresa"
+   }
+  },
+  {
+   "id": "zeit-karl-lagerfeld",
+   "kind": "person",
+   "topic": "Gesellschaft",
+   "title": "Karl Lagerfeld",
+   "hint": "Modeschöpfer aus Hamburg",
+   "roles": [
+    "mode"
+   ],
+   "clues": [
+    "Mein Vater stellte in Hamburg Kondensmilch her.",
+    "Einmal nahm ich in dreizehn Monaten 42 Kilo ab.",
+    "Meine Katze heißt Choupette und ist selbst berühmt.",
+    "Zopf, Sonnenbrille, hoher Kragen: So kannte man mich als Chef von Chanel."
+   ],
+   "year": 1933,
+   "end": 2019,
+   "text": "2004 entwarf er als erster großer Modeschöpfer eine Kollektion für H&M. Die dunkle Brille war nicht nur Schau, sie glich einen Sehfehler aus.",
+   "art": "draht",
+   "source": {
+    "title": "Wikipedia: Karl Lagerfeld",
+    "url": "https://de.wikipedia.org/wiki/Karl_Lagerfeld"
+   }
+  },
+  {
+   "id": "zeit-james-cook",
+   "kind": "person",
+   "topic": "Geschichte",
+   "title": "James Cook",
+   "hint": "Britischer Seefahrer",
+   "roles": [
+    "entdeckung"
+   ],
+   "clues": [
+    "Mit 17 war ich Lehrling in einem Gemischtwarenladen.",
+    "Gegen Skorbut nahm ich Sauerkraut mit auf See.",
+    "Nach Tahiti fuhr ich, um die Venus vor der Sonne vorbeiziehen zu sehen.",
+    "Ich erreichte 1770 die Ostküste Australiens und starb auf Hawaii."
+   ],
+   "year": 1728,
+   "end": 1779,
+   "text": "Auf seiner ersten großen Reise trug er einen geheimen Befehl bei sich, den er erst nach der Arbeit auf Tahiti öffnen durfte: Such den unbekannten Südkontinent.",
+   "art": "kompass",
+   "source": {
+    "title": "Wikipedia: James Cook",
+    "url": "https://de.wikipedia.org/wiki/James_Cook"
+   }
+  },
+  {
+   "id": "zeit-bagdad",
+   "kind": "ereignis",
+   "topic": "Geschichte",
+   "title": "Gründung von Bagdad",
+   "hint": "Neue Hauptstadt des Kalifats",
+   "year": 762,
+   "text": "Der Kalif al-Mansur nannte sie Stadt des Friedens. Der Überlieferung nach war sie kreisrund angelegt, doch ob das stimmt, diskutieren Fachleute bis heute.",
+   "art": "tempel",
+   "source": {
+    "title": "Wikipedia: Bagdad",
+    "url": "https://de.wikipedia.org/wiki/Bagdad"
+   }
+  },
+  {
+   "id": "zeit-tenochtitlan",
+   "kind": "ereignis",
+   "topic": "Geschichte",
+   "title": "Die Hauptstadt der Azteken fällt",
+   "hint": "Mexiko",
+   "year": 1521,
+   "text": "Die Stadt lag mitten in einem See. Den Spaniern half eine Pockenepidemie, die auch viele Anführer der Azteken tötete. Sie selbst waren gegen die Krankheit weitgehend immun.",
+   "art": "pyramide",
+   "source": {
+    "title": "Wikipedia (englisch): Fall of Tenochtitlan",
+    "url": "https://en.wikipedia.org/wiki/Fall_of_Tenochtitlan"
+   }
+  },
+  {
+   "id": "zeit-meiji",
+   "kind": "ereignis",
+   "topic": "Geschichte",
+   "title": "Japans Kaiser übernimmt die Macht vom Shogun",
+   "hint": "Beginn der Meiji-Zeit",
+   "year": 1868,
+   "text": "Offiziell wurde nur eine alte Ordnung wiederhergestellt. In Wahrheit begann ein völliger Umbau: Staat und Gesellschaft wurden nach westlichen Vorbildern neu aufgebaut.",
+   "art": "fahne",
+   "source": {
+    "title": "Wikipedia: Meiji-Restauration",
+    "url": "https://de.wikipedia.org/wiki/Meiji-Restauration"
+   }
+  },
+  {
+   "id": "zeit-spanische-grippe",
+   "kind": "ereignis",
+   "topic": "Geschichte",
+   "title": "Die Spanische Grippe bricht aus",
+   "hint": "Weltweite Seuche",
+   "year": 1918,
+   "text": "In drei Wellen starben nach Schätzung der WHO zwischen 20 und 50 Millionen Menschen. Auf der ganzen Erde lebten damals nur etwa 1,8 Milliarden.",
+   "art": "virus",
+   "source": {
+    "title": "Wikipedia: Spanische Grippe",
+    "url": "https://de.wikipedia.org/wiki/Spanische_Grippe"
+   }
+  },
+  {
+   "id": "zeit-woodstock",
+   "kind": "ereignis",
+   "topic": "Gesellschaft",
+   "title": "Das Woodstock-Festival",
+   "hint": "Musik auf einer Kuhweide bei New York",
+   "year": 1969,
+   "text": "Es fand gar nicht in Woodstock statt, sondern rund 70 Kilometer entfernt auf den Weiden eines Milchbauern. Geschätzt 400.000 Menschen kamen, und es regnete in Strömen.",
+   "art": "note",
+   "source": {
+    "title": "Wikipedia: Woodstock-Festival",
+    "url": "https://de.wikipedia.org/wiki/Woodstock-Festival"
+   }
+  },
+  {
+   "id": "zeit-suedafrika-wahl",
+   "kind": "ereignis",
+   "topic": "Gesellschaft",
+   "title": "Erste Wahl für alle in Südafrika",
+   "hint": "Ende der Apartheid",
+   "year": 1994,
+   "text": "Millionen Menschen standen in langen Schlangen an. Als Erstes wählte das neue Parlament Nelson Mandela zum Präsidenten. Der 27. April ist dort seitdem Feiertag.",
+   "art": "wahlurne",
+   "source": {
+    "title": "Wikipedia (englisch): 1994 South African general election",
+    "url": "https://en.wikipedia.org/wiki/1994_South_African_general_election"
+   }
+  }
+ ],
+ "claims": [
+  {
+   "id": "echt-karotten-nachtsicht",
+   "topic": "Alltag",
+   "art": "auge",
+   "claim": "Wer viele Möhren isst, kann im Dunkeln besser sehen.",
+   "real": false,
+   "truth": "Das war britische Kriegspropaganda.",
+   "text": "Im Zweiten Weltkrieg erklärte man so, warum britische Piloten nachts trafen. In Wirklichkeit hatten sie ein neues Radar.",
+   "source": {
+    "title": "Wikipedia (englisch): Carrot",
+    "url": "https://en.wikipedia.org/wiki/Carrot"
+   }
+  },
+  {
+   "id": "echt-sphinx-nase",
+   "topic": "Geschichte",
+   "art": "pyramide",
+   "claim": "Napoleons Soldaten haben der Sphinx die Nase weggeschossen.",
+   "real": false,
+   "truth": "Die Nase fehlte schon lange vor Napoleon.",
+   "text": "Eine Zeichnung von 1755 zeigt sie bereits ohne. Ein arabischer Historiker berichtet, ein Bilderstürmer habe sie 1378 abgeschlagen.",
+   "source": {
+    "title": "Wikipedia: Große Sphinx von Gizeh",
+    "url": "https://de.wikipedia.org/wiki/Gro%C3%9Fe_Sphinx_von_Gizeh"
+   }
+  },
+  {
+   "id": "echt-spanische-grippe-name",
+   "topic": "Geschichte",
+   "art": "virus",
+   "claim": "Die Spanische Grippe heißt so, weil sie in Spanien ausbrach.",
+   "real": false,
+   "truth": "Spanien berichtete nur als Erstes offen darüber.",
+   "text": "Das Land war im Ersten Weltkrieg neutral und zensierte kaum. Anderswo hielt man Nachrichten über die Seuche zurück.",
+   "source": {
+    "title": "Wikipedia: Spanische Grippe",
+    "url": "https://de.wikipedia.org/wiki/Spanische_Grippe"
+   }
+  },
+  {
+   "id": "echt-pinguin-generalmajor",
+   "topic": "Natur",
+   "art": "vogel",
+   "claim": "In Norwegens königlicher Garde gibt es einen Pinguin im Rang eines Generalmajors.",
+   "real": true,
+   "text": "Er heißt Sir Nils Olav und lebt im Zoo von Edinburgh. Den Rang hat er von zwei Vorgängern gleichen Namens geerbt.",
+   "source": {
+    "title": "Wikipedia: Nils Olav",
+    "url": "https://de.wikipedia.org/wiki/Nils_Olav"
+   }
+  },
+  {
+   "id": "echt-fasaneninsel",
+   "topic": "Gesellschaft",
+   "art": "fahne",
+   "claim": "Eine kleine Flussinsel gehört abwechselnd sechs Monate zu Spanien und sechs zu Frankreich.",
+   "real": true,
+   "text": "Auf der unbewohnten Fasaneninsel wechselt die Verwaltung jeden Februar und jeden August. 1659 verhandelten die beiden Länder dort in 24 Treffen.",
+   "source": {
+    "title": "Wikipedia (englisch): Pheasant Island",
+    "url": "https://en.wikipedia.org/wiki/Pheasant_Island"
+   }
+  },
+  {
+   "id": "echt-pi-gesetz",
+   "topic": "Wissenschaft",
+   "art": "formen",
+   "claim": "1897 hätte Indiana fast ein Gesetz mit einem falschen Wert für Pi beschlossen.",
+   "real": true,
+   "text": "Ein Arzt glaubte, den Kreis ins Quadrat verwandeln zu können. Ein zufällig anwesender Mathematiker warnte die Senatoren, und sie vertagten die Sache für immer.",
+   "source": {
+    "title": "Wikipedia (englisch): Indiana pi bill",
+    "url": "https://en.wikipedia.org/wiki/Indiana_pi_bill"
+   }
+  }
+ ],
+ "estimates": [
+  {
+   "id": "zahl-kola-bohrung",
+   "topic": "Wissenschaft",
+   "art": "schichten",
+   "question": "Wie tief ist die tiefste Bohrung der Welt auf der Halbinsel Kola?",
+   "answer": 12262,
+   "unit": "Meter",
+   "min": 100,
+   "max": 20000,
+   "text": "Fast zwanzig Jahre lang bohrte man dort im Norden Russlands, nur um mehr über die Erde zu erfahren. Zum Erdmittelpunkt wären es noch über 6.000 Kilometer.",
+   "source": {
+    "title": "Wikipedia: Kola-Bohrung",
+    "url": "https://de.wikipedia.org/wiki/Kola-Bohrung"
+   }
+  },
+  {
+   "id": "zahl-blitz-hitze",
+   "topic": "Wissenschaft",
+   "art": "blitz",
+   "question": "Wie heiß kann die Luft in einem Blitz werden?",
+   "answer": 30000,
+   "unit": "Grad Celsius",
+   "min": 300,
+   "max": 50000,
+   "text": "Das ist ungefähr fünfmal so heiß wie die Oberfläche der Sonne, aber nur für einen winzigen Augenblick.",
+   "source": {
+    "title": "Wikipedia: Blitz",
+    "url": "https://de.wikipedia.org/wiki/Blitz"
+   }
+  },
+  {
+   "id": "zahl-kuestenseeschwalbe",
+   "topic": "Natur",
+   "art": "vogel",
+   "question": "Wie weit fliegt eine Küstenseeschwalbe aus Grönland oder Island im Schnitt pro Jahr?",
+   "answer": 70900,
+   "unit": "Kilometer",
+   "min": 500,
+   "max": 500000,
+   "text": "Sie zieht von der Arktis in die Antarktis und zurück. So erlebt sie zweimal im Jahr Sommer. Ein einzelner Vogel aus England kam sogar auf 96.000 Kilometer.",
+   "source": {
+    "title": "Wikipedia (englisch): Arctic tern",
+    "url": "https://en.wikipedia.org/wiki/Arctic_tern"
+   }
+  },
+  {
+   "id": "zahl-lego-steine",
+   "topic": "Alltag",
+   "art": "wuerfel",
+   "question": "Auf wie viele Arten lassen sich sechs gleiche Legosteine mit acht Noppen verbinden?",
+   "answer": 915103765,
+   "unit": "Möglichkeiten",
+   "min": 100000,
+   "max": 1000000000,
+   "text": "Über 900 Millionen, mit nur sechs Steinen. Würdest du jede Sekunde eine bauen, wärst du fast 30 Jahre beschäftigt.",
+   "source": {
+    "title": "Wikipedia (englisch): Lego",
+    "url": "https://en.wikipedia.org/wiki/Lego"
+   }
+  }
+ ],
+ "words": [
+  {
+   "id": "wort-anachronismus",
+   "kind": "wort",
+   "topic": "Geschichte",
+   "word": "Anachronismus",
+   "meaning": "etwas, das nicht in die Zeit passt, in der es auftaucht",
+   "example": "Der Ritter im Film trägt eine Armbanduhr, ein herrlicher Anachronismus.",
+   "origin": "Vom griechischen „chronos“, Zeit, und „ana“, hier im Sinn von gegen. Gemeint ist eine Verwechslung der Zeiten.",
+   "source": {
+    "title": "Wikipedia: Anachronismus",
+    "url": "https://de.wikipedia.org/wiki/Anachronismus"
+   }
+  },
+  {
+   "id": "wort-synaesthesie",
+   "kind": "wort",
+   "topic": "Wissenschaft",
+   "word": "Synästhesie",
+   "meaning": "wenn ein Sinnesreiz einen zweiten mit auslöst, etwa Farben beim Lesen",
+   "example": "Für sie ist das B blau und der Dienstag gelb. Das ist Synästhesie.",
+   "origin": "Vom griechischen „synaisthanesthai“, zugleich wahrnehmen. Manche Menschen sehen Buchstaben tatsächlich immer in bestimmten Farben.",
+   "source": {
+    "title": "Wikipedia: Synästhesie",
+    "url": "https://de.wikipedia.org/wiki/Syn%C3%A4sthesie"
+   }
+  },
+  {
+   "id": "wort-anthropomorphismus",
+   "kind": "wort",
+   "topic": "Natur",
+   "word": "Anthropomorphismus",
+   "meaning": "Tieren oder Dingen menschliche Eigenschaften zuschreiben",
+   "example": "Der Drucker hasst mich nicht, das ist nur mein Anthropomorphismus.",
+   "origin": "Aus den griechischen Wörtern für Mensch und Gestalt. Auch viele Götter wurden so gedacht, mit menschlichem Aussehen und menschlichen Launen.",
+   "source": {
+    "title": "Wikipedia: Anthropomorphismus",
+    "url": "https://de.wikipedia.org/wiki/Anthropomorphismus"
+   }
+  },
+  {
+   "id": "wort-dialektik",
+   "kind": "wort",
+   "topic": "Philosophie",
+   "word": "Dialektik",
+   "meaning": "Erkenntnis aus Gegensätzen: Behauptung, Widerspruch, gemeinsame Lösung",
+   "example": "Erst streiten, dann gemeinsam klüger werden: Das ist gelebte Dialektik am Küchentisch.",
+   "origin": "Vom griechischen Wort für „ein Gespräch führen“. In der Antike war es die Kunst der Unterredung: These, Gegenthese, im besten Fall eine Synthese.",
+   "source": {
+    "title": "Wikipedia: Dialektik",
+    "url": "https://de.wikipedia.org/wiki/Dialektik"
+   }
+  },
+  {
+   "id": "wort-palindrom",
+   "kind": "wort",
+   "topic": "Sprache",
+   "word": "Palindrom",
+   "meaning": "ein Wort oder Satz, der rückwärts gelesen gleich lautet",
+   "example": "Anna hat es gut, ihr Name ist ein Palindrom.",
+   "origin": "Vom griechischen „palindromos“, rückwärts laufend. Ein besonders langes deutsches Beispiel ist der Reliefpfeiler, noch länger ist der Retsinakanister.",
+   "source": {
+    "title": "Wikipedia: Palindrom",
+    "url": "https://de.wikipedia.org/wiki/Palindrom"
+   }
+  },
+  {
+   "id": "wort-pygmalion-effekt",
+   "kind": "wort",
+   "topic": "Psychologie",
+   "word": "Pygmalion-Effekt",
+   "meaning": "wenn jemand besser wird, weil andere viel von ihm erwarten",
+   "example": "Seit alle sagen, ich koche gut, koche ich gut. Ein klarer Pygmalion-Effekt.",
+   "origin": "Robert Rosenthal und Lenore Jacobson beschrieben ihn in den 1960ern an einer Grundschule. Wie stark er wirklich ist, wurde später viel diskutiert.",
+   "source": {
+    "title": "Wikipedia: Pygmalion-Effekt",
+    "url": "https://de.wikipedia.org/wiki/Pygmalion-Effekt"
+   }
+  },
+  {
+   "id": "wort-panopticon",
+   "kind": "wort",
+   "topic": "Gesellschaft",
+   "word": "Panopticon",
+   "meaning": "ein Ort, an dem man jederzeit beobachtet werden könnte und sich deshalb benimmt",
+   "example": "Großraumbüro mit Glaswand zum Chef? Willkommen im Panopticon.",
+   "origin": "Der Philosoph Jeremy Bentham entwarf so ein Gefängnis mit einem einzigen Wächter. Das Wort kommt vom griechischen „alles“ und „zum Sehen gehörend“.",
+   "source": {
+    "title": "Wikipedia: Panopticon",
+    "url": "https://de.wikipedia.org/wiki/Panopticon"
+   }
+  },
+  {
+   "id": "wort-hanebuechen",
+   "kind": "wort",
+   "word": "hanebüchen",
+   "meaning": "so abwegig, dass es einem die Haare aufstellt",
+   "example": "Seine Ausrede mit dem entlaufenen Fahrrad war hanebüchen.",
+   "origin": "Eigentlich: aus dem Holz der Hainbuche, die früher Hagebuche hieß. Es ist hart und knorrig. Erst nannte man grobe Menschen so, dann grobe Behauptungen.",
+   "source": {
+    "title": "Wikipedia: Hanebüchen",
+    "url": "https://de.wikipedia.org/wiki/Haneb%C3%BCchen"
+   }
+  },
+  {
+   "id": "rede-nullachtfuenfzehn",
+   "kind": "redewendung",
+   "word": "nullachtfünfzehn sein",
+   "meaning": "ganz gewöhnlich, ohne jede eigene Note",
+   "example": "Das Hotel war sauber, aber völlig nullachtfünfzehn.",
+   "origin": "Von einem deutschen Maschinengewehr, benannt nach den Jahren 1908 und 1915. Vielleicht wegen des eintönigen Drills damit, vielleicht wegen seiner genormten Teile.",
+   "source": {
+    "title": "Wikipedia: 08/15 (Redewendung)",
+    "url": "https://de.wikipedia.org/wiki/08/15_(Redewendung)"
+   }
+  }
+ ]
+}
