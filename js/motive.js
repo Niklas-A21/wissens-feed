@@ -579,6 +579,126 @@ const MOTIVE = {
     pfad('M132 204l22 11M132 232l46 23', { l: 'hell', 'stroke-width': 7 }), pfad('M264 208l-34 17', { l: 'thema', 'stroke-width': 7 }),
     pfad('M92 214c-22-60 20-114 108-150 88 36 130 90 108 150M200 64V34', { l: 'hell', 'stroke-width': 11 }), kreis(200, 66, 12, { f: 'akzent' }))],
 
+  // Eine geflammte Tulpe.
+  tulpe: () => [
+    kreis(200, 150, 124, { f: 'thema' }),
+    pfad('M200 190v130', { l: 'hell', 'stroke-width': 12 }),
+    pfad('M200 312c-10-62-54-88-92-92 2 52 36 92 92 92z', { f: 'hell' }), pfad('M200 312c8-50 44-76 84-82 0 46-30 82-84 82z', { f: 'hell' }),
+    pfad('M138 84c16 8 30 22 36 38 4-26 14-46 26-58 12 12 22 32 26 58 6-16 20-30 36-38 14 62-6 122-62 122s-76-60-62-122z', { f: 'akzent' }),
+    pfad('M200 96c-8 30-8 62 0 92M166 128c-2 24 6 42 16 54M234 128c2 24-6 42-16 54', { l: 'hell', 'stroke-width': 7 }),
+  ],
+
+  // Eine dampfende Tasse.
+  tasse: () => [
+    kreis(200, 168, 126, { f: 'thema' }),
+    pfad('M160 116c-16-20 16-32 0-54M200 110c-16-20 16-32 0-54M240 116c-16-20 16-32 0-54', { l: 'hell', 'stroke-width': 9 }),
+    pfad('M276 164h22a30 30 0 0 1 0 60h-26', { l: 'akzent', 'stroke-width': 15 }),
+    pfad('M118 142h164v62a58 58 0 0 1-58 58h-48a58 58 0 0 1-58-58z', { f: 'akzent' }),
+    form('ellipse', { cx: 200, cy: 142, rx: 82, ry: 15, f: 'tief' }),
+    pfad('M84 276h232c-8 18-26 24-46 24H130c-20 0-38-6-46-24z', { f: 'hell' }),
+  ],
+
+  // Eine scharfe Schote.
+  chili: () => [
+    kreis(200, 164, 128, { f: 'thema' }),
+    pfad('M250 100c42 24 28 104-38 148-40 27-88 34-114 22 52-10 82-38 96-76 14-40 20-76 56-94z', { f: 'akzent' }),
+    pfad('M222 206c-12 18-28 32-46 42', { l: 'hell', 'stroke-width': 8 }),
+    pfad('M212 112c12-24 54-28 68 4-14-4-20 2-28 10-10-10-22-16-40-14z', { f: 'hell' }), pfad('M248 98c0-20 8-34 26-42', { l: 'hell', 'stroke-width': 12 }),
+    ...[[98, 108], [318, 208], [126, 72]].map(([x, y]) => pfad(`M${x} ${y}c-14 12-14 30 0 34 14-4 14-22 0-34z`, { f: 'hell' })),
+  ],
+
+  // Eine Katze, die sitzt und schaut.
+  katze: () => [
+    kreis(200, 158, 128, { f: 'thema' }),
+    pfad('M262 288c56 4 74-44 46-72-14-14-32 0-22 14', { l: 'akzent', 'stroke-width': 18 }),
+    pfad('M132 300c-4-70 20-120 68-120s72 50 68 120z', { f: 'akzent' }),
+    pfad('M138 64l38 26h48l38-26v72c0 34-28 56-62 56s-62-22-62-56z', { f: 'akzent' }),
+    form('ellipse', { cx: 174, cy: 130, rx: 13, ry: 16, f: 'hell' }), form('ellipse', { cx: 226, cy: 130, rx: 13, ry: 16, f: 'hell' }),
+    kasten(171, 117, 6, 26, 3, { f: 'tief' }), kasten(223, 117, 6, 26, 3, { f: 'tief' }),
+    pfad('M193 152h14l-7 8z', { f: 'tief' }), pfad('M152 156l-44-6M152 166l-42 8M248 156l44-6M248 166l42 8', { l: 'hell', 'stroke-width': 4 }),
+    pfad('M184 298v-38M216 298v-38', { l: 'tief', 'stroke-width': 5 }), kasten(-10, 298, 420, 40, 0, { f: 'hell' }),
+  ],
+
+  // Eine Ratte vor der Grenze.
+  ratte: () => [
+    kreis(176, 166, 124, { f: 'thema' }), kasten(-10, 270, 420, 60, 0, { f: 'hell' }),
+    pfad('M92 252c-52 6-76-22-58-52 10-18 32-14 30 4', { l: 'akzent', 'stroke-width': 9 }),
+    pfad('M82 270c-8-64 36-104 92-100 44 2 92 36 110 78 4 12-6 22-20 22z', { f: 'akzent' }),
+    kreis(206, 172, 24, { f: 'akzent' }), kreis(206, 172, 13, { f: 'hell' }), kreis(242, 222, 7, { f: 'tief' }), kreis(284, 252, 7, { f: 'tief' }),
+    pfad('M262 246l34-20M264 252l40-6', { l: 'hell', 'stroke-width': 4 }),
+    kasten(330, 92, 16, 190, 3, { f: 'hell' }), ...[104, 152, 200, 248].map((y) => kasten(330, y, 16, 22, 0, { f: 'akzent' })),
+  ],
+
+  // Drei, die nicht aufhören können zu tanzen.
+  tanz: () => [
+    kreis(200, 150, 122, { f: 'thema' }), kasten(-10, 288, 420, 40, 0, { f: 'thema' }),
+    ...[[92, 178, 'hell', -8, 0.86], [308, 178, 'hell', 10, 0.86], [200, 156, 'akzent', 0, 1]].map(([x, y, f, winkel, s]) =>
+      form('g', { transform: `translate(${x} ${y}) rotate(${winkel}) scale(${s})` },
+        kreis(0, -72, 21, { f }), pfad('M0-44L-46-82M0-44L44-20 62-56M-12 44L-34 82-22 128M12 44L50 74 30 104', { l: f, 'stroke-width': 15, 'stroke-linejoin': 'round' }),
+        pfad('M-18-50h36l20 102h-76z', { f }))),
+  ],
+
+  // Ein Teller mit Gabel und Messer.
+  teller: () => [
+    kreis(200, 160, 142, { f: 'thema' }),
+    kreis(200, 160, 88, { f: 'hell' }), kreis(200, 160, 58, { l: 'thema', 'stroke-width': 5 }),
+    pfad('M200 192c-40-26-34-60-14-60 8 0 12 6 14 12 2-6 6-12 14-12 20 0 26 34-14 60z', { f: 'akzent' }),
+    pfad('M76 62v44c0 30 44 30 44 0V62M98 62v200', { l: 'akzent', 'stroke-width': 10 }), pfad('M310 262V62c-26 16-32 66-26 110h26', { f: 'akzent' }), pfad('M308 166v96', { l: 'akzent', 'stroke-width': 12 }),
+  ],
+
+  // Ein Fußball auf dem Rasen, dahinter die Ränge.
+  ball: (z) => [
+    ...[56, 92, 128].flatMap((y, reihe) => Array.from({ length: 11 }, (_, i) => kreis(i * 40 + (reihe % 2) * 20, y, 13, { f: z.zahl() > 0.72 ? 'akzent' : 'thema' }))),
+    kasten(-10, 168, 420, 150, 0, { f: 'thema' }), pfad('M-10 196h420', { l: 'hell', 'stroke-width': 5 }),
+    kreis(200, 208, 74, { f: 'hell' }), pfad('M200 180l27 20-10 32h-34l-10-32z', { f: 'akzent' }),
+    pfad('M200 180v-44M227 200l42-14M217 232l26 36M183 232l-26 36M173 200l-42-14', { l: 'akzent', 'stroke-width': 7 }),
+  ],
+
+  // Ein Schlauch, der gegen die Flammen spritzt.
+  schlauch: () => [
+    kreis(290, 176, 100, { f: 'thema' }),
+    pfad('M292 74c42 46 68 78 58 128-8 38-32 54-60 54s-54-18-58-52c-4-30 14-44 22-68 10 10 14 18 16 28 16-24 26-54 22-90z', { f: 'akzent' }),
+    pfad('M292 166c18 22 28 38 22 60-4 14-12 20-24 20s-22-8-22-22c0-20 18-30 24-58z', { f: 'hell' }),
+    pfad('M130 176c40-38 78-42 112-16M132 186c38-18 66-16 94 6', { l: 'hell', 'stroke-width': 8 }),
+    pfad('M118 190C70 214 40 222 46 250s96-4 128 12-20 38-184 34', { l: 'akzent', 'stroke-width': 17 }), pfad('M110 196l24-16', { l: 'hell', 'stroke-width': 24, 'stroke-linecap': 'butt' }),
+  ],
+
+  // Eine Mango unter Glas, wie ein Heiligtum.
+  mango: () => [
+    ...Array.from({ length: 13 }, (_, i) => pfad('M200 160L190-60h20z', { f: 'thema', transform: `rotate(${i * 27.7} 200 160)` })),
+    pfad('M168 214c-46-8-52-66-12-92 36-24 92-14 100 28 8 40-34 72-88 64z', { f: 'akzent' }), pfad('M170 138c-16 10-22 24-18 40', { l: 'hell', 'stroke-width': 8 }),
+    pfad('M224 118c2-22 20-34 44-30-4 22-20 34-44 30z', { f: 'hell' }),
+    pfad('M112 232V134a88 88 0 0 1 176 0v98', { l: 'hell', 'stroke-width': 7 }), kreis(200, 38, 9, { f: 'hell' }),
+    kasten(92, 230, 216, 22, 4, { f: 'hell' }), kasten(116, 252, 168, 80, 0, { f: 'akzent' }),
+  ],
+
+  // Ein Hund, der geduldig wartet.
+  hund: () => [
+    kasten(92, 28, 216, 246, 6, { f: 'thema' }), kasten(92, 28, 216, 246, 6, { l: 'akzent', 'stroke-width': 13 }),
+    pfad('M258 258c34-6 44-30 36-52', { l: 'hell', 'stroke-width': 15 }),
+    pfad('M138 300c-2-66 18-118 62-118s66 52 62 118z', { f: 'hell' }),
+    pfad('M150 104c0-32 22-48 50-48s50 16 50 48c0 20-8 30-16 42-4 30-14 48-34 48s-30-18-34-48c-8-12-16-22-16-42z', { f: 'hell' }),
+    pfad('M156 70c-28 0-40 36-30 72 4 14 20 14 24 0 4-20 2-50 6-72zM244 70c28 0 40 36 30 72-4 14-20 14-24 0-4-20-2-50-6-72z', { f: 'akzent' }),
+    kreis(181, 110, 6, { f: 'tief' }), kreis(219, 110, 6, { f: 'tief' }), form('ellipse', { cx: 200, cy: 150, rx: 15, ry: 11, f: 'tief' }), pfad('M200 160v12', { l: 'tief', 'stroke-width': 5 }),
+    form('ellipse', { cx: 224, cy: 238, rx: 17, ry: 23, f: 'akzent' }), pfad('M184 300v-36M216 300v-28', { l: 'tief', 'stroke-width': 5 }), kasten(-10, 298, 420, 40, 0, { f: 'akzent' }),
+  ],
+
+  // Ein Kopf, in dem die Wolken ziehen.
+  wolke: () => [
+    pfad('M140 330v-54c-46-26-66-68-60-112C88 104 138 66 198 68c66 2 112 46 114 104l26 46c4 8 0 14-8 16l-18 4v34c0 14-10 22-24 20l-34-4v42z', { f: 'thema' }),
+    pfad('M138 196c-28 0-32-38-6-42 2-34 46-42 60-14 26-12 50 12 38 34 18 2 18 22-2 22z', { f: 'hell' }),
+    kreis(222, 118, 19, { f: 'akzent' }), pfad('M322 76l12-8 12 8M350 112l10-7 10 7M296 44l10-7 10 7', { l: 'hell', 'stroke-width': 5 }),
+    ...[[56, 74], [40, 210], [370, 180]].map(([x, y]) => kreis(x, y, 5, { f: 'akzent' })),
+  ],
+
+  // Zwei Klammern, dazwischen ein kleiner Mond.
+  klammer: () => [
+    kreis(200, 160, 132, { f: 'thema' }),
+    pfad('M136 50c-66 62-66 158 0 220', { l: 'akzent', 'stroke-width': 25 }), pfad('M264 50c66 62 66 158 0 220', { l: 'akzent', 'stroke-width': 25 }),
+    pfad('M218 112a50 50 0 1 0 18 82 42 42 0 1 1-18-82z', { f: 'hell' }),
+    ...[[226, 138, 5], [176, 96, 4], [246, 222, 4]].map(([x, y, r]) => kreis(x, y, r, { f: 'hell' })),
+  ],
+
   // Für „Fertig für jetzt“: Die Sonne geht unter.
   feierabend: () => [
     kreis(200, 226, 104, { f: 'akzent' }),

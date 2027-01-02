@@ -1,0 +1,3035 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "cards": [
+    {
+      "id": "2027-01-mona-lisa",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "subtopic": "Kunst",
+      "type": "essay",
+      "typeLabel": "Essay zweier Kunstkenner",
+      "title": "Was ist an der Mona Lisa eigentlich so besonders?",
+      "source": {
+        "title": "What’s so special about the Mona Lisa?",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/whats-so-special-about-the-mona-lisa-117180",
+        "minutes": 5,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Dieb, ein Kittel und ein Versteck für zwei Jahre",
+        "Warum feine Leute sich nicht lachend malen ließen",
+        "Vielleicht hängt im Louvre gar nicht Lisa"
+      ],
+      "blurb": "Täglich laufen Tausende im Louvre an Meisterwerken vorbei, um vor einem einzigen Bild zu stehen. Warum gerade vor diesem? Die Antwort hat weniger mit dem Lächeln zu tun, als man denkt, und mehr mit einem Handgriff nach Feierabend, einer Postkarte und sehr viel Werbung.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Vorbei an allen anderen"
+          },
+          {
+            "t": "p",
+            "text": "Ein kahler, beiger Raum im Pariser Louvre. Jeden Tag drängen sich hier Tausende vor einem einzigen Gemälde. Auf dem Weg dorthin sind sie an unzähligen Meisterwerken der Renaissance vorbeigelaufen, ohne stehen zu bleiben. Warum will alle Welt ausgerechnet die Mona Lisa sehen? Zwei Fachleute aus Australien gehen der Frage nach und stoßen zuerst auf ein Problem: Man weiß nicht einmal sicher, wer auf dem Bild zu sehen ist."
+          },
+          {
+            "t": "h",
+            "text": "Ist das überhaupt Lisa?"
+          },
+          {
+            "t": "p",
+            "text": "Die bekannte Geschichte stammt von Giorgio Vasari, einem der ersten Biografen Leonardo da Vincis. Danach zeigt das Bild Lisa Gherardini, die zweite Frau des reichen Seidenhändlers Francesco del Giocondo. Daher der italienische Name „La Gioconda“. Dafür spricht eine Randnotiz aus dem Jahr 1503: Leonardo arbeite gerade an einem Bild der „Lisa del Giocondo“."
+          },
+          {
+            "t": "p",
+            "text": "Nur passt die Malweise des Bildes im Louvre viel besser zu Leonardos späteren Werken, ab etwa 1510. Und ein Besucher, der 1517 in Leonardos Haus war, sah dort das Porträt einer Florentinerin, das angeblich ein Medici bestellt hatte. War das dasselbe Bild oder ein zweites, von einer anderen Frau? Bis heute ist das offen."
+          },
+          {
+            "t": "h",
+            "text": "Warum sie nicht richtig lächelt"
+          },
+          {
+            "t": "p",
+            "text": "Rätselhaft wirkt vor allem ihr Gesicht. Auf anderen Porträts vornehmer Leute verraten Schmuck und Symbole, aus welcher Familie jemand kommt. Hier fehlt das fast ganz. Der Blick hat nichts, woran er sich festhalten kann, außer diesem Ausdruck."
+          },
+          {
+            "t": "p",
+            "text": "Die Menschen damals hätten darüber wohl weniger gegrübelt als wir. Gefühle zeigte man in der Malerei vor dem 18. Jahrhundert eher mit Händen und Körperhaltung. Ein Porträt sollte Tugenden wie Mut oder Demut ausdrücken, nicht gute Laune. Wer vornehm war, hatte seine Gefühle im Griff. Ein breites Lachen galt als Zeichen schlechter Erziehung oder als Spott. Die Frage, was sie wohl gerade denkt, ist also ziemlich modern."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir vor, jemand findet in 500 Jahren dein Passfoto und rätselt, welche geheime Trauer dahintersteckt. Dabei durftest du beim Fotografen nur nicht lachen."
+          },
+          {
+            "t": "h",
+            "text": "Der Mann mit dem Kittel"
+          },
+          {
+            "t": "p",
+            "text": "Wie wurde aus einem geschätzten Gemälde das berühmteste der Welt? Der Historiker Donald Sassoon meint: vor allem durch Vervielfältigung. Im 20. Jahrhundert tauchte das Gesicht überall auf, auf Drucken und in jeder Art von Werbung. Ob sich vorher viele Menschen Gedanken über die Mona Lisa gemacht haben, ist fraglich."
+          },
+          {
+            "t": "p",
+            "text": "Kräftig nachgeholfen hat ein Verbrechen. 1911 spazierte Vincenzo Peruggia, ein ehemaliger Mitarbeiter des Louvre, nach Feierabend mit dem Bild aus dem Museum. Er hatte es einfach in seinen Arbeitskittel gewickelt. Zwei Jahre lang lag es versteckt in seiner Unterkunft."
+          },
+          {
+            "t": "h",
+            "text": "Berühmt, weil alle sie benutzen"
+          },
+          {
+            "t": "p",
+            "text": "Kurz nach der Rückkehr begann das Spiel der Künstler. Marcel Duchamp nahm 1919 eine Postkarte der Mona Lisa und gab ihr einen Titel aus fünf Buchstaben, der auf Französisch vorgelesen ziemlich unanständig klingt. Salvador Dalí porträtierte sich 1954 selbst als Mona Lisa. Und Beyoncé und Jay-Z tanzten für ein Musikvideo vor ihr im Louvre."
+          },
+          {
+            "t": "p",
+            "text": "So wird das Bild mit jeder Anspielung bekannter, und weil es bekannt ist, kommt die nächste Anspielung. Für die beiden Autoren liegt genau darin sein Reiz: Es lässt so viele Deutungen zu, dass jeder in der Mona Lisa sehen kann, was er möchte."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein kurzer Essay einer Historikerin und eines Kunstkenners, eher Streifzug als Beweisführung. Dass der Ruhm stark mit Diebstahl und Werbung zusammenhängt, ist gut begründet, lässt sich aber nicht messen. Zur Frage, wen das Bild zeigt, halten viele weiter an Lisa Gherardini fest. Die Autoren geben hier den Zweifeln viel Raum."
+          }
+        ]
+      },
+      "sum": "Die Mona Lisa ist nicht allein wegen ihres Lächelns so berühmt. Nach dem **Diebstahl von 1911** und durch endlose **Vervielfältigung** in Werbung und Kunst wurde sie zur **Ikone**, also zu einem Bild, das alle kennen und mit eigener Bedeutung füllen. Wer genau darauf zu sehen ist, bleibt sogar umstritten.",
+      "tell": "Die Mona Lisa wurde auch deshalb so berühmt, weil sie geklaut wurde. 1911 wickelte ein früherer Mitarbeiter des Louvre sie in seinen Kittel, spazierte nach Feierabend hinaus und versteckte sie zwei Jahre lang in seiner Unterkunft.",
+      "short": [
+        "Jeden Tag laufen Tausende im Louvre an großen Meisterwerken vorbei, nur um vor einem einzigen Bild zu stehen. Was hat die Mona Lisa, was die anderen nicht haben?",
+        "Am geheimnisvollen Lächeln allein liegt es nicht. Ein breites Lachen galt auf Porträts damals als schlecht erzogen. Und bis heute streiten Fachleute, ob darauf überhaupt Lisa zu sehen ist.",
+        "Weltberühmt machte sie vor allem das 20. Jahrhundert. Ihr Gesicht landete in der Werbung, auf Postkarten und in immer neuen Parodien. Sie ist berühmt, weil alle sie benutzen."
+      ],
+      "terms": [
+        {
+          "term": "Ikone",
+          "main": true,
+          "text": "Ursprünglich ein Heiligenbild. Heute ein Bild oder ein Mensch, den fast alle sofort erkennen und der für etwas Größeres steht.",
+          "wort": "das berühmteste der Welt"
+        },
+        {
+          "term": "La Gioconda",
+          "text": "Der italienische Name der Mona Lisa, nach dem Nachnamen ihres Mannes: del Giocondo."
+        },
+        {
+          "term": "Tugend",
+          "text": "Eine gute Eigenschaft, die man sich zum Vorbild nimmt, etwa Mut oder Demut. Darauf kam es bei alten Porträts an.",
+          "wort": "Tugenden"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum lachen vornehme Leute auf alten Porträts kaum?",
+          "options": [
+            "Sie hatten schlechte Zähne",
+            "Ein breites Lachen galt als schlecht erzogen",
+            "Die Maler konnten es nicht malen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wie kam die Mona Lisa 1911 aus dem Louvre?",
+          "options": [
+            "In einen Kittel gewickelt",
+            "Durch ein Fenster abgeseilt",
+            "In einer Kiste mit Postkarten"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Was machte die Mona Lisa im 20. Jahrhundert so berühmt?",
+          "a": "Der Diebstahl von 1911 und die ständige Wiederholung in Werbung, Kunst und Parodien."
+        }
+      ],
+      "related": [
+        "2026-12-kein-gluecklicher-zufall",
+        "2027-01-tulpenwahn"
+      ],
+      "flags": [],
+      "art": "rahmen",
+      "en": {
+        "typeLabel": "Essay by two art experts",
+        "bullets": [
+          "A thief, a smock and a two-year hiding place",
+          "Why refined people were not painted laughing",
+          "Perhaps it is not Lisa hanging in the Louvre at all"
+        ],
+        "blurb": "Every day thousands of people walk past masterpieces in the Louvre to stand before a single picture. Why this one? The answer has less to do with the smile than you might think, and more with a bit of handiwork after closing time, a postcard and a great deal of advertising.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Past all the others"
+            },
+            {
+              "t": "p",
+              "text": "A bare, beige room in the Louvre in Paris. Every day thousands of people crowd in front of a single painting. On the way there they have walked past countless Renaissance masterpieces without stopping. Why does the whole world want to see the Mona Lisa, of all pictures? Two experts from Australia take up the question and first run into a problem: nobody even knows for certain who is in the picture."
+            },
+            {
+              "t": "h",
+              "text": "Is that Lisa at all?"
+            },
+            {
+              "t": "p",
+              "text": "The familiar story comes from Giorgio Vasari, one of Leonardo da Vinci’s first biographers. According to him the picture shows Lisa Gherardini, second wife of the rich silk merchant Francesco del Giocondo. Hence the Italian name, La Gioconda. A note in a margin from 1503 supports this: it says Leonardo was working on a picture of “Lisa del Giocondo”."
+            },
+            {
+              "t": "p",
+              "text": "Yet the way the Louvre picture is painted fits Leonardo’s later work, from about 1510 on, far better. And a visitor to Leonardo’s house in 1517 saw a portrait of a Florentine woman there that a Medici had supposedly ordered. Was it the same picture or a second one, of another woman? The question is still open."
+            },
+            {
+              "t": "h",
+              "text": "Why she does not really smile"
+            },
+            {
+              "t": "p",
+              "text": "What seems most puzzling is her face. In other portraits of the elite, jewels and symbols reveal which family someone belongs to. Here that is almost entirely missing. The eye has nothing to hold on to except that expression."
+            },
+            {
+              "t": "p",
+              "text": "People at the time probably brooded over it less than we do. Before the 18th century painters tended to show feeling through hands and posture. A portrait was meant to express virtues such as courage or humility, not a good mood. Anyone of rank kept their feelings under control. A broad laugh was a sign of bad manners, or of mockery. So the question of what she might be thinking is a rather modern one."
+            },
+            {
+              "t": "easy",
+              "text": "Imagine someone finding your passport photo in 500 years and wondering what secret sorrow lies behind it. In fact the photographer simply told you not to smile."
+            },
+            {
+              "t": "h",
+              "text": "The man with the smock"
+            },
+            {
+              "t": "p",
+              "text": "How did a respected painting become the most famous in the world? The historian Donald Sassoon argues that it was mostly through reproduction. In the 20th century the face turned up everywhere, in prints and in every kind of advertising. Whether many people thought much about the Mona Lisa before then is doubtful."
+            },
+            {
+              "t": "p",
+              "text": "A crime gave it a strong push. In 1911 Vincenzo Peruggia, a former employee of the Louvre, strolled out of the museum after closing time with the picture. He had simply wrapped it in his work smock. For two years it lay hidden in his lodgings."
+            },
+            {
+              "t": "h",
+              "text": "Famous because everyone uses her"
+            },
+            {
+              "t": "p",
+              "text": "Soon after its return the artists began to play. In 1919 Marcel Duchamp took a postcard of the Mona Lisa and gave it a title of five letters that sounds rather indecent when read aloud in French. Salvador Dalí portrayed himself as the Mona Lisa in 1954. And Beyoncé and Jay-Z danced in front of her in the Louvre for a music video."
+            },
+            {
+              "t": "p",
+              "text": "So every allusion makes the picture better known, and because it is well known the next allusion follows. For the two authors this is exactly its charm: it allows so many readings that everyone can see in the Mona Lisa whatever they wish."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A short essay by a historian and an art expert, more a ramble than a proof. That the fame is closely tied to theft and advertising is well argued but cannot be measured. As to who is shown, many still hold to Lisa Gherardini. The authors give the doubts a good deal of room here."
+            }
+          ]
+        },
+        "sum": "The Mona Lisa is not famous for her smile alone. After the **theft of 1911** and through endless **reproduction** in advertising and art she became an **icon**, a picture that everyone knows and fills with meaning of their own. Even who exactly is shown remains disputed.",
+        "tell": "One reason the Mona Lisa became so famous is that she was stolen. In 1911 a former Louvre employee wrapped her in his smock, strolled out after closing time and kept her hidden in his lodgings for two years.",
+        "short": [
+          "Every day thousands of people walk past great masterpieces in the Louvre just to stand in front of one picture. What does the Mona Lisa have that the others lack?",
+          "The mysterious smile alone is not the answer. In portraits of the time a broad laugh counted as bad manners. And experts still argue about whether the picture shows Lisa at all.",
+          "It was mainly the 20th century that made her world-famous. Her face ended up in advertising, on postcards and in ever new parodies. She is famous because everyone uses her."
+        ],
+        "terms": [
+          {
+            "term": "Icon",
+            "text": "Originally a picture of a saint. Today an image or person that almost everyone recognises at once and that stands for something larger.",
+            "wort": "the most famous in the world"
+          },
+          {
+            "term": "La Gioconda",
+            "text": "The Italian name for the Mona Lisa, after her husband’s surname: del Giocondo."
+          },
+          {
+            "term": "Virtue",
+            "text": "A good quality taken as a model, such as courage or humility. That was what mattered in old portraits.",
+            "wort": "virtues"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why do people of rank hardly ever laugh in old portraits?",
+            "options": [
+              "They had bad teeth",
+              "A broad laugh counted as bad manners",
+              "Painters could not paint it"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "How did the Mona Lisa leave the Louvre in 1911?",
+            "options": [
+              "Wrapped in a smock",
+              "Lowered from a window",
+              "In a crate of postcards"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "What made the Mona Lisa so famous in the 20th century?",
+            "a": "The theft of 1911 and constant repetition in advertising, art and parodies."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-tulpenwahn",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Wirtschaft",
+      "type": "essay",
+      "typeLabel": "Artikel einer Historikerin",
+      "title": "Der Tulpenwahn, der so nie stattfand",
+      "source": {
+        "title": "Tulip mania: the classic story of a Dutch financial bubble is mostly wrong",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/tulip-mania-the-classic-story-of-a-dutch-financial-bubble-is-mostly-wrong-91413",
+        "minutes": 5,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Eine Zwiebel zum Preis eines Hauses",
+        "Nur 37 große Käufer in den Archiven",
+        "Wie Spottlieder zu Geschichtsbüchern wurden"
+      ],
+      "blurb": "1637 drehte ganz Holland wegen Tulpen durch, verlor alles und sprang in die Grachten. So steht es in Büchern über Geld, und so wird es bei jedem neuen Börsenrausch erzählt. Eine Historikerin hat jahrelang in den Archiven nach den Ruinierten gesucht. Gefunden hat sie etwas anderes.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Die Geschichte, die jeder erzählt"
+          },
+          {
+            "t": "p",
+            "text": "Holland in den 1630er-Jahren. Vom Schornsteinfeger bis zum Adligen kaufen alle Tulpenzwiebeln. Eine einzige Zwiebel wechselt zehnmal am Tag den Besitzer und kostet so viel wie ein Haus. Im Februar 1637 platzt der Traum. Verzweifelte stürzen sich in die Kanäle, die Wirtschaft liegt am Boden. Ob Internetaktien oder Bitcoin: Bei jedem neuen Rausch wird vor dem „Tulpenwahn“ gewarnt."
+          },
+          {
+            "t": "p",
+            "text": "Es ist eine großartige Geschichte. Sie ist nur zum größten Teil falsch, sagt die Historikerin Anne Goldgar. Sie hat für ein Buch jahrelang in niederländischen Archiven gearbeitet."
+          },
+          {
+            "t": "h",
+            "text": "Schön, selten und neu"
+          },
+          {
+            "t": "p",
+            "text": "Verrückt war es nämlich nicht, für Tulpen viel zu bezahlen. Die Niederlande wurden gerade reich, und plötzlich konnten sich mehr Menschen Luxus leisten. Tulpen waren neu, fremd und galten als Zeichen von gutem Geschmack. Wer sie kaufte, sammelte oft auch Gemälde oder seltene Muscheln."
+          },
+          {
+            "t": "p",
+            "text": "Besonders begehrt waren Blüten mit Streifen und Flecken, und die ließen sich nur schwer züchten. Etwas Seltenes und Begehrtes teuer zu kaufen, weil der Nächste vielleicht noch mehr dafür gibt, ist nicht dumm. So läuft es auf vielen Märkten."
+          },
+          {
+            "t": "h",
+            "text": "Was in den Archiven steht"
+          },
+          {
+            "t": "p",
+            "text": "Die teuersten Zwiebeln kosteten wirklich rund 5.000 Gulden, so viel wie ein gut ausgestattetes Haus. Aber Goldgar fand nur 37 Menschen, die mehr als 300 Gulden für Zwiebeln ausgaben. Das war etwa der Jahreslohn eines Handwerksmeisters. Fast alle diese Käufer waren wohlhabende Kaufleute. Viele Tulpen waren viel billiger."
+          },
+          {
+            "t": "p",
+            "text": "Gehandelt wurde meist ruhig, in Wirtshäusern und unter Nachbarn, und oft kannte man sich. Es gab Firmen und Ausschüsse von Fachleuten, die aufpassten. Die längste Kette von Weiterverkäufen, die Goldgar entdeckte, umfasste fünf Käufer."
+          },
+          {
+            "t": "h",
+            "text": "Ein Absturz auf dem Papier"
+          },
+          {
+            "t": "p",
+            "text": "In den ersten fünf Wochen des Jahres 1637 schossen die Preise hoch, im Februar brachen sie ein. Wahrscheinlich fürchteten die Händler, es gebe bald zu viele Zwiebeln, und hielten die Preise nicht mehr für haltbar."
+          },
+          {
+            "t": "p",
+            "text": "Doch die Zwiebeln steckten noch in der Erde. Bezahlt werden sollte erst bei der Übergabe im Mai oder Juni. Verloren ging also vor allem Geld, das noch niemand in der Hand hatte. Ärger bekam, wer auf seine Bezahlung wartete, und das waren meist Leute, die es verkraften konnten."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist, als hättest du dein Fahrrad für eine Traumsumme verkauft und der Käufer springt vor der Übergabe ab. Das ist bitter. Aber ärmer als gestern bist du nicht."
+          },
+          {
+            "t": "p",
+            "text": "Goldgar fand keinen einzigen Menschen, den die Tulpen nachweislich in den Bankrott getrieben hatten, und niemanden, der in einen Kanal gesprungen war. Der niederländischen Wirtschaft schadete das Ganze nicht. Auch ein Eingreifen des Staates gab es kaum. Das Gericht riet den Leuten, sich untereinander zu einigen."
+          },
+          {
+            "t": "h",
+            "text": "Aus Spottliedern wird Geschichte"
+          },
+          {
+            "t": "p",
+            "text": "Woher kommt dann das Märchen? Nach dem Absturz erschienen Hefte mit Spottliedern über die Händler. Spätere Autoren nahmen sie für bare Münze. Ein deutscher Schriftsteller trug sie in seine Geschichte der Erfindungen, und von dort schrieb Charles Mackay ab. Sein Buch über den Wahn der Massen wurde 1841 ein Riesenerfolg, und viele Finanzbücher schöpfen bis heute daraus."
+          },
+          {
+            "t": "p",
+            "text": "Für Goldgar hören wir darin die Ängste der Menschen von damals: vor Gier, vor Neureichen und davor, dass sich die Gesellschaft zu schnell ändert. Diese Ängste kennen wir immer noch. Darum wird die Geschichte so gern weitererzählt."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Artikel der Historikerin, die die Quellen dazu wohl am gründlichsten ausgewertet hat. Dass die Geschichte stark übertrieben ist, sehen heute viele Fachleute so. Ob man den Preissturz trotzdem eine Spekulationsblase nennen sollte, bleibt umstritten, denn hoch und wieder herunter gingen die Preise tatsächlich."
+          }
+        ]
+      },
+      "sum": "Der **Tulpenwahn** von 1637 ist vor allem eine gute Geschichte. Es gab einen kurzen **Preissturz**, aber nur wenige, meist wohlhabende Käufer, keine nachweisbare Pleitewelle und keinen Schaden für die Wirtschaft. Das Bild vom verrückten Holland stammt aus **Spottliedern**, die spätere Autoren für Tatsachen hielten.",
+      "tell": "Beim berühmten Tulpenwahn in Holland soll sich halb Holland ruiniert haben. Eine Historikerin hat jahrelang in den Archiven gesucht und keinen einzigen gefunden, den die Tulpen in den Bankrott trieben. Das meiste stammt aus Spottliedern von 1637.",
+      "short": [
+        "Holland, 1637: Alle kaufen Tulpen, eine Zwiebel kostet so viel wie ein Haus, dann platzt der Traum. Ruinierte springen in die Kanäle. So wird es erzählt. Stimmt es auch?",
+        "Eine Historikerin hat in den Archiven nachgesehen. Nur 37 Menschen gaben richtig viel Geld für Zwiebeln aus. Und als die Preise fielen, steckte die Ware noch in der Erde.",
+        "Verloren ging vor allem Geld, das noch niemand in der Hand hatte. Der große Wahn entstand später, in Büchern, die voneinander abschrieben. Die Angst vor der Gier passte einfach zu gut."
+      ],
+      "terms": [
+        {
+          "term": "Spekulationsblase",
+          "main": true,
+          "text": "Die Preise steigen nur noch, weil alle auf noch höhere Preise hoffen. Irgendwann will keiner mehr kaufen, und sie platzt.",
+          "wort": "Im Februar 1637 platzt der Traum"
+        },
+        {
+          "term": "Termingeschäft",
+          "text": "Man einigt sich heute auf einen Preis, geliefert und bezahlt wird erst später. So wurden auch die Tulpenzwiebeln gehandelt.",
+          "wort": "Bezahlt werden sollte erst bei der Übergabe"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum verloren viele beim Preissturz kein echtes Geld?",
+          "options": [
+            "Der Staat ersetzte den Schaden",
+            "Bezahlt wurde erst bei der Übergabe der Zwiebeln",
+            "Sie hatten alles in Gold angelegt"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Woher stammt das Bild vom Tulpenwahn vor allem?",
+          "options": [
+            "Aus Gerichtsakten",
+            "Aus Briefen von Gärtnern",
+            "Aus Spottliedern und späteren Büchern"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was fand Anne Goldgar in den Archiven zum Tulpenwahn?",
+          "a": "Nur wenige große, meist wohlhabende Käufer, keinen nachweisbaren Bankrott wegen Tulpen und keinen Schaden für die Wirtschaft."
+        }
+      ],
+      "related": [
+        "2026-12-maerchen-vom-kartoffelchip",
+        "2027-01-marx-kapital-idee"
+      ],
+      "flags": [],
+      "art": "tulpe",
+      "en": {
+        "typeLabel": "Article by a historian",
+        "bullets": [
+          "One bulb for the price of a house",
+          "Only 37 big buyers in the archives",
+          "How satirical songs became history books"
+        ],
+        "blurb": "In 1637 the whole of Holland went mad over tulips, lost everything and jumped into the canals. That is what books about money say, and it is retold with every new craze on the markets. A historian spent years in the archives looking for the ruined. What she found was something else.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "The story everyone tells"
+            },
+            {
+              "t": "p",
+              "text": "Holland in the 1630s. Everyone from chimney sweeps to nobles is buying tulip bulbs. A single bulb changes hands ten times a day and costs as much as a house. In February 1637 the dream bursts. Desperate people throw themselves into the canals, the economy is in ruins. Internet shares or Bitcoin: with each new craze someone warns of “tulip mania”."
+            },
+            {
+              "t": "p",
+              "text": "It is a wonderful story. It is just mostly wrong, says the historian Anne Goldgar. For a book she spent years working in Dutch archives."
+            },
+            {
+              "t": "h",
+              "text": "Beautiful, rare and new"
+            },
+            {
+              "t": "p",
+              "text": "For there was nothing mad about paying a lot for tulips. The Netherlands were growing rich, and suddenly more people could afford luxuries. Tulips were new, exotic and regarded as a sign of good taste. Those who bought them often collected paintings or rare shells as well."
+            },
+            {
+              "t": "p",
+              "text": "Flowers with stripes and speckles were especially sought after, and these were hard to grow. Paying a high price for something rare and desired, because the next person may pay even more, is not stupid. It is how many markets work."
+            },
+            {
+              "t": "h",
+              "text": "What the archives say"
+            },
+            {
+              "t": "p",
+              "text": "The most expensive bulbs really did cost around 5,000 guilders, as much as a well-appointed house. But Goldgar found only 37 people who spent more than 300 guilders on bulbs. That was roughly the yearly wage of a master craftsman. Almost all of these buyers were wealthy merchants. Many tulips were far cheaper."
+            },
+            {
+              "t": "p",
+              "text": "Trading was mostly calm, in taverns and among neighbours, and people often knew one another. There were companies, and committees of experts who kept an eye on things. The longest chain of resales that Goldgar discovered involved five buyers."
+            },
+            {
+              "t": "h",
+              "text": "A crash on paper"
+            },
+            {
+              "t": "p",
+              "text": "In the first five weeks of 1637 prices shot up; in February they collapsed. Traders probably feared there would soon be too many bulbs and no longer believed the prices could last."
+            },
+            {
+              "t": "p",
+              "text": "But the bulbs were still in the ground. Payment was due only when they were handed over in May or June. So what was lost was mostly money that nobody had yet held in their hands. Those in trouble were the ones waiting to be paid, and they were mostly people who could bear it."
+            },
+            {
+              "t": "easy",
+              "text": "It is as if you had sold your bicycle for a dream price and the buyer pulls out before the handover. That is a bitter moment. But you are no poorer than you were yesterday."
+            },
+            {
+              "t": "p",
+              "text": "Goldgar did not find a single person who could be shown to have been driven into bankruptcy by tulips, and nobody who had jumped into a canal. The Dutch economy took no harm from it all. Nor did the state really step in. The court advised people to settle matters among themselves."
+            },
+            {
+              "t": "h",
+              "text": "Satirical songs turn into history"
+            },
+            {
+              "t": "p",
+              "text": "So where does the fairy tale come from? After the crash, pamphlets appeared with songs mocking the traders. Later authors took them at face value. A German writer put them into his history of inventions, and from there Charles Mackay copied them. His book on the madness of crowds was a huge success in 1841, and many books about finance still draw on it."
+            },
+            {
+              "t": "p",
+              "text": "For Goldgar, what we hear in it are the fears of people at the time: of greed, of the newly rich and of a society changing too fast. We still know these fears. That is why the story is so gladly passed on."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "An article by the historian who has probably studied the sources most thoroughly. Many experts now agree that the story is greatly exaggerated. Whether the fall in prices should still be called a speculative bubble remains disputed, because prices did in fact go up and come down again."
+            }
+          ]
+        },
+        "sum": "The **tulip mania** of 1637 is above all a good story. There was a brief **price crash**, but only a few, mostly wealthy buyers, no provable wave of bankruptcies and no harm to the economy. The picture of a mad Holland comes from **satirical songs** that later authors took for fact.",
+        "tell": "The famous tulip mania in Holland is supposed to have ruined half the country. A historian searched the archives for years and did not find a single person bankrupted by tulips. Most of the tale comes from satirical songs of 1637.",
+        "short": [
+          "Holland, 1637: everyone is buying tulips, one bulb costs as much as a house, then the dream bursts. The ruined jump into the canals. That is how it is told. Is it true?",
+          "A historian looked it up in the archives. Only 37 people spent really large sums on bulbs. And when prices fell, the goods were still in the ground.",
+          "What was lost was mostly money nobody had yet held. The great mania was made later, in books that copied from one another. The fear of greed simply fitted too well."
+        ],
+        "terms": [
+          {
+            "term": "Speculative bubble",
+            "text": "Prices rise only because everyone hopes for even higher prices. At some point nobody wants to buy any more, and it bursts.",
+            "wort": "In February 1637 the dream bursts"
+          },
+          {
+            "term": "Futures trade",
+            "text": "You agree on a price today, but delivery and payment come later. That is how tulip bulbs were traded too.",
+            "wort": "Payment was due only when they were handed over"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why did many lose no real money in the crash?",
+            "options": [
+              "The state made good the loss",
+              "Payment was due only when bulbs were handed over",
+              "They had put everything into gold"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Where does the picture of tulip mania mainly come from?",
+            "options": [
+              "Court records",
+              "Gardeners’ letters",
+              "Satirical songs and later books"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What did Anne Goldgar find in the archives about tulip mania?",
+            "a": "Only a few big, mostly wealthy buyers, no provable bankruptcy caused by tulips and no harm to the economy."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-loeslicher-kaffee",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Alltag",
+      "mood": [
+        "staunen",
+        "schmunzeln"
+      ],
+      "subtopic": "Essen und Trinken",
+      "type": "essay",
+      "typeLabel": "Technikgeschichte",
+      "title": "Löslicher Kaffee: Warum das Einfachste so schwer war",
+      "source": {
+        "title": "A brief history of instant coffee",
+        "publication": "Works in Progress",
+        "platform": "Works in Progress",
+        "url": "https://worksinprogress.co/issue/a-brief-history-of-instant-coffee/",
+        "minutes": 12,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Kaffeekuchen aus Butter und Rindertalg",
+        "Der Chemiker, der heimlich zu Hause weiterforschte",
+        "Was die Inka mit deinem Kaffeepulver zu tun haben"
+      ],
+      "blurb": "Pulver, heißes Wasser, fertig. Nichts wirkt einfacher als löslicher Kaffee. Dabei haben Tüftler mehr als 160 Jahre daran gearbeitet, mit ranzigem Fett, Sirup und einem Gebräu, das Soldaten an Achsenfett erinnerte. Am Ende brachten ein Börsenkrach und ein Dickkopf aus der Schweiz den Durchbruch.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Kuchen zum Auflösen"
+          },
+          {
+            "t": "p",
+            "text": "London, 1771. John Dring meldet ein Patent auf eine „Kaffeemasse“ an. Er vermischt gemahlenen Kaffee mit Butter und Talg, erhitzt alles auf einer Eisenplatte und formt kleine Kuchen daraus. Die soll man in heißem Wasser auflösen. Leider wird das Fett schnell ranzig. Es ist der erste Versuch, Kaffee zum sofortigen Aufgießen herzustellen, und der Anfang einer langen Reihe ziemlich scheußlicher Getränke."
+          },
+          {
+            "t": "h",
+            "text": "Gekocht ist verdorben"
+          },
+          {
+            "t": "p",
+            "text": "Das Problem steckt im Duft. Kaffee schmeckt nach Kaffee, weil er Hunderte flüchtige Stoffe enthält, und genau die verschwinden, sobald man das Wasser herauskocht. Im 19. Jahrhundert verkauften Firmen deshalb nur dicken Sirup. Eine schottische Sorte wurde mit Zichorie und gebranntem Zucker gestreckt und schmeckte eher nach Melasse."
+          },
+          {
+            "t": "p",
+            "text": "Im Amerikanischen Bürgerkrieg wollte die Armee Gewicht sparen und bestellte eingedickten Kaffee mit gesüßter Kondensmilch. Die Soldaten verglichen ihn mit Achsenfett. Erst 1889 gelang dem Gewürzhändler David Strang in Neuseeland ein echtes Pulver. Er blies warme Luft über den Kaffee, statt ihn zu kochen. Gut geschmeckt hat vermutlich auch das nicht."
+          },
+          {
+            "t": "h",
+            "text": "Ein Dankgebet im Schützengraben"
+          },
+          {
+            "t": "p",
+            "text": "Ein Geschäft wurde daraus 1909 durch den Erfinder George Washington, der wirklich so hieß. Seine Fabrik in Brooklyn lieferte bald alles an das Militär, denn im Ersten Weltkrieg zählte nicht der Geschmack. Ein Soldat schrieb nach Hause, trotz Ratten, Regen und Granaten sei er glücklich, und jeden Abend bete er für das Wohl von Mr. Washington."
+          },
+          {
+            "t": "h",
+            "text": "Millionen Tonnen im Feuer"
+          },
+          {
+            "t": "p",
+            "text": "1929 stürzte die Börse ab, und der Kaffeepreis fiel innerhalb eines Jahres um 90 Prozent. Brasilien lebte zur Hälfte seiner Ausfuhr vom Kaffee. Um den Preis zu stützen, ließ die Regierung über mehrere Jahre 4,6 Millionen Tonnen verbrennen, so viel, wie die ganze Welt in drei Jahren erntete."
+          },
+          {
+            "t": "p",
+            "text": "Auch eine Bank saß auf vollen Lagerhäusern. Sie fragte bei Nestlé an, ob man daraus nicht besseren löslichen Kaffee machen könne. 1932 bekam der Schweizer Chemiker Max Morgenthaler den Auftrag. Drei Jahre später gab es noch kein Ergebnis, und die Firma strich das Geld. Morgenthaler kaufte sich die Bohnen einfach selbst und forschte zu Hause weiter. Im April 1937 hatte er es geschafft."
+          },
+          {
+            "t": "h",
+            "text": "Nebel, der zu Pulver wird"
+          },
+          {
+            "t": "p",
+            "text": "Seine Lösung heißt Sprühtrocknung. Starker Kaffee wird als feiner Nebel in eine heiße Kammer gesprüht. Die Tröpfchen trocknen in Sekunden, so schnell, dass sie selbst kaum heiß werden. Weil Kaffee dabei zu einer Paste verklebt, mischte Morgenthaler Kohlenhydrate dazu. 1938 kam das Pulver als Nescafé in die Läden. Der Vorrat für ein Jahr war nach zwei Monaten ausverkauft. Seit 1952 kommt es ohne den Zusatz aus, weil man die nötigen Kohlenhydrate aus der Bohne selbst gewinnt."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie mit nasser Wäsche. Ein dicker Pullover am Stück braucht ewig. Zerlegst du ihn in lauter einzelne Fäden, ist jeder im Nu trocken."
+          },
+          {
+            "t": "h",
+            "text": "Gefroren statt erhitzt"
+          },
+          {
+            "t": "p",
+            "text": "Noch schonender ist die Gefriertrocknung. Man friert den Kaffee ein und senkt den Luftdruck. Dann wird das Eis direkt zu Dampf, ohne vorher zu schmelzen, was Fachleute Sublimation nennen. Die Inka machten so schon im 13. Jahrhundert Kartoffeln haltbar, im Zweiten Weltkrieg trocknete man auf diese Weise Blutplasma. 1963 kam der erste gefriergetrocknete Kaffee auf den Markt. In einer Untersuchung blieben dabei 77 Prozent der flüchtigen Stoffe erhalten, beim Sprühen nur 57. Dafür dauert es bis zu 16 Stunden und kostet etwa das Doppelte."
+          },
+          {
+            "t": "p",
+            "text": "Inzwischen gibt es löslichen Kaffee sogar für Feinschmecker, für rund zweieinhalb Dollar die Tasse. Das ist etwa das 35-Fache des normalen Preises."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein gut recherchierter Überblick eines technikbegeisterten Autors, kein Werbetext. Wie die ganz frühen Sorten schmeckten, weiß man nur aus wenigen Berichten. Der Messwert zu den flüchtigen Stoffen stammt aus einer einzelnen Studie, und wie viel Aroma übrig bleibt, hängt auch von Bohne und Verfahren ab."
+          }
+        ]
+      },
+      "sum": "Löslicher Kaffee war schwer zu erfinden, weil seine **flüchtigen Aromen** beim Kochen verschwinden. Der Durchbruch gelang Max Morgenthaler 1937 mit der **Sprühtrocknung**, bei der feiner Kaffeenebel in Sekunden trocknet. Noch mehr Geschmack rettet die **Gefriertrocknung**, bei der Eis direkt zu Dampf wird. Sie ist aber teurer.",
+      "tell": "Nescafé gibt es auch wegen des Börsenkrachs von 1929. Auf einmal war viel zu viel Kaffee da, und eine Bank bat Nestlé um eine Idee. Der Firma dauerte es zu lange, also forschte der Chemiker zu Hause weiter, mit selbst gekauften Bohnen.",
+      "short": [
+        "1771 mischt ein Londoner gemahlenen Kaffee mit Butter und Talg und formt kleine Kuchen zum Auflösen. Sie werden ranzig. Warum ist ausgerechnet das einfachste Getränk so schwer zu erfinden?",
+        "Kocht man das Wasser heraus, verschwindet auch der Duft. Übrig bleibt Sirup, den Soldaten mit Achsenfett vergleichen. Man müsste den Kaffee trocknen, ohne dass er es merkt.",
+        "1937 klappt es: Kaffee wird als feiner Nebel in eine heiße Kammer gesprüht und ist in Sekunden trocken. Die Tröpfchen selbst werden dabei kaum heiß, deshalb bleibt Geschmack übrig."
+      ],
+      "terms": [
+        {
+          "term": "Sublimation",
+          "main": true,
+          "text": "Ein fester Stoff wird direkt zu Gas, ohne vorher flüssig zu werden. So verschwindet auch Eis aus gefrorener Wäsche im Winter."
+        },
+        {
+          "term": "Flüchtige Stoffe",
+          "text": "Stoffe, die schon bei milder Wärme in die Luft entweichen. Ohne sie gäbe es keinen Kaffeeduft.",
+          "wort": "flüchtige Stoffe"
+        },
+        {
+          "term": "Sprühtrocknung",
+          "text": "Eine Flüssigkeit wird als Nebel in heiße Luft gesprüht und fällt als Pulver zu Boden. So entsteht auch Milchpulver."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was machte Max Morgenthaler, als ihm das Geld gestrichen wurde?",
+          "options": [
+            "Er ging zur Konkurrenz",
+            "Er gab auf",
+            "Er forschte zu Hause mit eigenen Bohnen weiter"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum schmeckten die frühen Sorten so schlecht?",
+          "options": [
+            "Beim Einkochen verschwinden die flüchtigen Aromen",
+            "Man nahm unreife Bohnen",
+            "Das Wasser war zu kalt"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum bleibt beim Sprühtrocknen Geschmack erhalten?",
+          "a": "Die feinen Tröpfchen trocknen in Sekunden und werden selbst kaum heiß."
+        }
+      ],
+      "related": [
+        "2026-12-maerchen-vom-kartoffelchip",
+        "2026-12-kuenstliches-eis"
+      ],
+      "flags": [],
+      "art": "tasse",
+      "en": {
+        "typeLabel": "History of technology",
+        "bullets": [
+          "Coffee cakes made of butter and tallow",
+          "The chemist who carried on his research at home",
+          "What the Inca have to do with your coffee powder"
+        ],
+        "blurb": "Powder, hot water, done. Nothing seems simpler than instant coffee. Yet tinkerers worked on it for more than 160 years, with rancid fat, syrup and a brew that reminded soldiers of axle grease. In the end a stock market crash and a stubborn man from Switzerland brought the breakthrough.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A cake to dissolve"
+            },
+            {
+              "t": "p",
+              "text": "London, 1771. John Dring files a patent for a “coffee compound”. He mixes ground coffee with butter and tallow, heats it all on an iron plate and shapes it into little cakes. You are meant to dissolve them in hot water. Unfortunately the fat soon goes rancid. It is the first attempt at coffee for instant use, and the start of a long line of rather horrible drinks."
+            },
+            {
+              "t": "h",
+              "text": "Boiled is spoiled"
+            },
+            {
+              "t": "p",
+              "text": "The trouble lies in the aroma. Coffee tastes of coffee because it contains hundreds of volatile compounds, and these are just what vanishes when you boil the water away. So in the 19th century firms sold only thick syrup. One Scottish kind was mixed with chicory and burnt sugar and tasted more of molasses."
+            },
+            {
+              "t": "p",
+              "text": "In the American Civil War the army wanted to save weight and ordered thickened coffee with sweetened condensed milk. The soldiers compared it to axle grease. Only in 1889 did the spice merchant David Strang in New Zealand manage a real powder. He blew warm air over the coffee instead of boiling it. It probably did not taste good either."
+            },
+            {
+              "t": "h",
+              "text": "A prayer of thanks in the trenches"
+            },
+            {
+              "t": "p",
+              "text": "It became big business in 1909 through the inventor George Washington, who really was called that. His factory in Brooklyn was soon supplying everything it made to the military, because in the First World War taste was not what counted. One soldier wrote home that he was happy in spite of rats, rain and shells, and that every night he prayed for the well-being of Mr Washington."
+            },
+            {
+              "t": "h",
+              "text": "Millions of tonnes on fire"
+            },
+            {
+              "t": "p",
+              "text": "In 1929 the stock market crashed, and the price of coffee fell by 90 per cent within a year. Coffee made up half of Brazil’s exports. To prop up the price, the government had 4.6 million tonnes burned over several years, as much as the whole world harvested in three."
+            },
+            {
+              "t": "p",
+              "text": "A bank was sitting on full warehouses too. It asked Nestlé whether they could not be turned into a better instant coffee. In 1932 the Swiss chemist Max Morgenthaler was given the job. Three years later there was still no result, and the company cut the money. Morgenthaler simply bought the beans himself and carried on at home. In April 1937 he had done it."
+            },
+            {
+              "t": "h",
+              "text": "Mist that turns to powder"
+            },
+            {
+              "t": "p",
+              "text": "His solution is called spray drying. Strong coffee is sprayed as a fine mist into a hot chamber. The droplets dry within seconds, so quickly that they hardly get hot themselves. Because coffee clumps into a paste in the process, Morgenthaler mixed in carbohydrates. In 1938 the powder reached the shops as Nescafé. A year’s stock sold out in two months. Since 1952 it has managed without the additive, because the carbohydrates needed are drawn from the bean itself."
+            },
+            {
+              "t": "easy",
+              "text": "It is like wet laundry. A thick jumper in one piece takes for ever. Take it apart into single threads, and each of them is dry in no time."
+            },
+            {
+              "t": "h",
+              "text": "Frozen instead of heated"
+            },
+            {
+              "t": "p",
+              "text": "Freeze drying is gentler still. You freeze the coffee and lower the air pressure. The ice then turns straight into vapour without melting first, which experts call sublimation. The Inca preserved potatoes this way as early as the 13th century, and in the Second World War blood plasma was dried like this. The first freeze-dried coffee came on the market in 1963. In one study 77 per cent of the volatile compounds survived, compared with only 57 for spraying. In return it takes up to 16 hours and costs about twice as much."
+            },
+            {
+              "t": "p",
+              "text": "By now there is even instant coffee for gourmets, at around two and a half dollars a cup. That is some 35 times the normal price."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A well-researched overview by an author with a passion for technology, not an advertisement. How the very early kinds tasted is known only from a few reports. The figure on volatile compounds comes from a single study, and how much aroma is left also depends on the bean and the process."
+            }
+          ]
+        },
+        "sum": "Instant coffee was hard to invent because its **volatile aromas** vanish when it is boiled. Max Morgenthaler made the breakthrough in 1937 with **spray drying**, in which a fine mist of coffee dries within seconds. **Freeze drying**, in which ice turns straight into vapour, saves even more flavour. But it costs more.",
+        "tell": "Nescafé exists partly because of the crash of 1929. Suddenly there was far too much coffee, and a bank asked Nestlé for an idea. It took too long for the company, so the chemist carried on at home, with beans he had bought himself.",
+        "short": [
+          "In 1771 a Londoner mixes ground coffee with butter and tallow and shapes little cakes to dissolve. They go rancid. Why is the simplest of drinks so hard to invent?",
+          "If you boil the water away, the aroma goes too. What remains is a syrup that soldiers compare to axle grease. You would have to dry the coffee without it noticing.",
+          "In 1937 it works: coffee is sprayed as a fine mist into a hot chamber and is dry in seconds. The droplets themselves hardly get hot, so some flavour remains."
+        ],
+        "terms": [
+          {
+            "term": "Sublimation",
+            "text": "A solid turns straight into gas without becoming liquid first. Ice also vanishes from frozen laundry in winter this way."
+          },
+          {
+            "term": "Volatile compounds",
+            "text": "Substances that escape into the air even at mild warmth. Without them coffee would have no smell.",
+            "wort": "volatile compounds"
+          },
+          {
+            "term": "Spray drying",
+            "text": "A liquid is sprayed as a mist into hot air and falls as powder. Milk powder is made this way too."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What did Max Morgenthaler do when his money was cut?",
+            "options": [
+              "He joined a rival",
+              "He gave up",
+              "He carried on at home with his own beans"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "Why did the early kinds taste so bad?",
+            "options": [
+              "Boiling down drives off the volatile aromas",
+              "Unripe beans were used",
+              "The water was too cold"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "Why does spray drying preserve flavour?",
+            "a": "The fine droplets dry in seconds and hardly get hot themselves."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-lust-am-chili",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Psychologie",
+      "mood": [
+        "staunen",
+        "schmunzeln"
+      ],
+      "subtopic": "Essen und Schmerz",
+      "type": "essay",
+      "typeLabel": "Essay einer Wissenschaftsautorin",
+      "title": "Warum wir uns mit Chili freiwillig den Mund verbrennen",
+      "source": {
+        "title": "What kind of masochists want to burn their mouths off?",
+        "publication": "Aeon",
+        "platform": "Aeon",
+        "url": "https://aeon.co/essays/what-kind-of-masochists-want-to-burn-their-mouths-off",
+        "minutes": 10,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Eine Frucht, die uns loswerden will",
+        "Warum Vögel jede Chili essen können",
+        "Was Achterbahn, Horrorfilm und Curry gemeinsam haben"
+      ],
+      "blurb": "Die Chili hat sich eine Waffe zugelegt, um Tiere wie uns fernzuhalten. Bei Mäusen und Hunden klappt das. Wir dagegen züchten immer schärfere Sorten und filmen uns beim Leiden. Warum genießt ausgerechnet der Mensch etwas, das sich wie Feuer anfühlt? Ein Psychologe hat dafür einen wunderbaren Namen gefunden.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Tausend brennende Nadeln"
+          },
+          {
+            "t": "p",
+            "text": "Im Internet gibt es eine eigene Sorte Film. Jemand hält eine unscheinbare Schote in die Kamera, stellt ein Glas Milch bereit, atmet tief durch und beißt zu. Eine kurze Pause. Dann Tränen, Flüche, manchmal Schlimmeres. Einer beschreibt es als tausend brennende Nadeln im Mund. Die Milch scheint ihnen nie zu helfen. Die Autorin Kendra Pierre-Louis schaut sich das an verregneten Sonntagen stundenlang an und fragt sich: Warum tun Menschen das?"
+          },
+          {
+            "t": "h",
+            "text": "Heiß, ohne heiß zu sein"
+          },
+          {
+            "t": "p",
+            "text": "Scharf ist genau genommen kein Geschmack, sondern Schmerz. Der Stoff Capsaicin dockt an Fühler in unserem Mund an, die sonst erst bei Speisen über 43 Grad anschlagen. Das Gehirn meldet deshalb Hitze, obwohl gar nichts heiß ist."
+          },
+          {
+            "t": "p",
+            "text": "Wie scharf eine Schote ist, misst man seit 1912 mit der Skala des Apothekers Wilbur Scoville. Er verdünnte Chiliauszug so lange mit Zuckerwasser, bis fünf Testpersonen nichts mehr spürten. Paprika liegt bei null, eine Jalapeño bei ungefähr 10.000. Die Schoten aus den Videos haben über eine Million."
+          },
+          {
+            "t": "h",
+            "text": "Eine Waffe mit Lücke"
+          },
+          {
+            "t": "p",
+            "text": "Wozu betreibt eine Pflanze diesen Aufwand? Wahrscheinlich, um Säugetiere abzuschrecken, denn unsere flachen Zähne zermahlen die Samen. Vögel dagegen spüren Capsaicin nicht. Sie schlucken die Samen ganz und verteilen sie mit ihrem Kot über das Land."
+          },
+          {
+            "t": "p",
+            "text": "Bei Mäusen funktioniert der Trick: Haben sie etwas anderes, lassen sie Chili liegen. Auch Hunde in Mexiko, die ständig scharfe Reste bekommen, entwickeln keine Vorliebe dafür. Nur den Menschen hat die Pflanze nicht kommen sehen. In Mexiko wird seit mehr als 9.000 Jahren mit Chili gewürzt, und nach Kolumbus eroberte sie die ganze Welt."
+          },
+          {
+            "t": "h",
+            "text": "Was es nicht erklärt"
+          },
+          {
+            "t": "p",
+            "text": "Eine beliebte Antwort lautet: In heißen Ländern verdirbt Essen schnell, und Chili tötet Keime. Das stimmt, aber Knoblauch, Zwiebeln oder Nelken können das besser und tun nicht weh. Außerdem essen wir nicht weniger Chili, seit es Kühlschränke gibt, sondern mehr."
+          },
+          {
+            "t": "p",
+            "text": "Eine andere Antwort: Auf Schmerz reagiert der Körper mit eigenen Opiaten, also mit Stoffen, die wie ein mildes Rauschmittel wirken. Auch das gehört wohl dazu. Doch dann müssten es die Hunde in Mexiko eigentlich auch mögen, denn ihr Körper arbeitet ganz ähnlich. Süchtig macht Chili übrigens nicht. Man kann sie vermissen, aber es gibt keinen Entzug."
+          },
+          {
+            "t": "h",
+            "text": "Harmloser Masochismus"
+          },
+          {
+            "t": "p",
+            "text": "Der Psychologe Paul Rozin hat eine dritte Erklärung. Kleine Kinder mögen fast nie scharfes Essen, wir müssen es lernen. Und was wir dabei lernen, ist ein Kunststück: etwas zu genießen, vor dem der Körper warnt, weil der Kopf weiß, dass nichts passiert. Rozin nennt das gutartigen Masochismus."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie in der Achterbahn. Der Bauch ist überzeugt, dass du gleich stirbst. Der Kopf weiß, dass der Bügel hält. Der Spaß steckt genau in der Lücke dazwischen."
+          },
+          {
+            "t": "p",
+            "text": "Auf einmal passt vieles zusammen: bitterer Kaffee und dunkle Schokolade, der Horrorfilm, das Weinen bei einem traurigen Film. Immer spüren wir etwas Unangenehmes und wissen zugleich, dass es uns nichts tut. Soweit man weiß, können das nur Menschen. Manche treiben es auf die Spitze, bis hin zum Krankenhaus. Die meisten aber finden ihre Lieblingsschärfe und bleiben dabei."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein persönlicher, witziger Essay, gestützt auf Gespräche mit Forschern. Rozins Idee ist bekannt und einleuchtend, aber schwer zu beweisen. Dass nur Menschen so etwas genießen, ist ein Eindruck aus wenigen Beobachtungen an Tieren. Auch die Angaben zu den schärfsten Sorten sind inzwischen veraltet, sie werden ständig übertroffen."
+          }
+        ]
+      },
+      "sum": "Scharf ist kein Geschmack, sondern ein falscher Hitzealarm durch **Capsaicin**, mit dem sich die Pflanze vor Säugetieren schützt. Dass wir es trotzdem lieben, nennt der Psychologe Paul Rozin **gutartigen Masochismus**: Der Körper warnt, der Kopf weiß, dass nichts passiert, und genau das macht Spaß.",
+      "tell": "Vögel spüren die Schärfe von Chilis überhaupt nicht. Die Pflanze will, dass sie die Früchte fressen und die Samen verteilen. Das Brennen richtet sich gegen Säugetiere wie uns. Und wir sind die Einzigen, die davon Nachschlag wollen.",
+      "short": [
+        "Jemand beißt in eine winzige Schote. Kurze Pause, dann Tränen und Flüche. Die Pflanze hat diese Schärfe entwickelt, um Tiere abzuschrecken. Warum essen wir sie erst recht?",
+        "An den Keimen liegt es nicht, die tötet Knoblauch besser. Süchtig macht Chili auch nicht. Und kleine Kinder mögen sie fast nie. Irgendwann lernen wir also, den Schmerz zu mögen.",
+        "Es ist wie in der Achterbahn: Der Körper schlägt Alarm, der Kopf weiß, dass nichts passiert. Dieser Genuss heißt gutartiger Masochismus. Er steckt auch in Horrorfilmen und bitterem Kaffee."
+      ],
+      "terms": [
+        {
+          "term": "Gutartiger Masochismus",
+          "main": true,
+          "text": "Der Spaß an etwas, das sich unangenehm oder gefährlich anfühlt, von dem man aber weiß, dass es harmlos ist: Achterbahn, Horrorfilm, scharfes Essen.",
+          "wort": "gutartigen Masochismus"
+        },
+        {
+          "term": "Capsaicin",
+          "text": "Der Stoff, der Chilis scharf macht. Er löst im Mund dieselben Fühler aus wie große Hitze."
+        },
+        {
+          "term": "Scoville-Skala",
+          "text": "Das Maß für Schärfe. Paprika hat null, eine Jalapeño etwa 10.000, die schärfsten Sorten mehr als eine Million.",
+          "wort": "Skala des Apothekers Wilbur Scoville"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum haben Vögel kein Problem mit Chili?",
+          "options": [
+            "Sie trinken danach viel Wasser",
+            "Sie spüren Capsaicin nicht",
+            "Sie fressen nur unreife Schoten"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was spricht gegen die Erklärung mit den Keimen?",
+          "options": [
+            "Andere Gewürze töten Keime besser und brennen nicht",
+            "Chili tötet gar keine Keime",
+            "In kalten Ländern isst man schärfer"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Was versteht Paul Rozin unter gutartigem Masochismus?",
+          "a": "Etwas zu genießen, vor dem der Körper warnt, weil der Kopf weiß, dass es harmlos ist."
+        }
+      ],
+      "related": [
+        "2026-12-langeweile-auf-dem-mars",
+        "2026-12-bergson-lachen"
+      ],
+      "flags": [],
+      "art": "chili",
+      "en": {
+        "typeLabel": "Essay by a science writer",
+        "bullets": [
+          "A fruit that wants to get rid of us",
+          "Why birds can eat any chili",
+          "What roller coasters, horror films and curry have in common"
+        ],
+        "blurb": "The chili has acquired a weapon to keep animals like us away. With mice and dogs it works. We, by contrast, breed ever hotter kinds and film ourselves suffering. Why does the human being, of all creatures, enjoy something that feels like fire? A psychologist has found a wonderful name for it.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A thousand burning needles"
+            },
+            {
+              "t": "p",
+              "text": "There is a special kind of film on the internet. Someone holds an unremarkable pod up to the camera, sets a glass of milk beside them, takes a deep breath and bites. A short pause. Then tears, curses, sometimes worse. One describes it as a thousand burning needles in the mouth. The milk never seems to help them. The author Kendra Pierre-Louis watches these for hours on rainy Sundays and wonders: why do people do it?"
+            },
+            {
+              "t": "h",
+              "text": "Hot without being hot"
+            },
+            {
+              "t": "p",
+              "text": "Strictly speaking, chili heat is not a taste but pain. The substance capsaicin docks on to sensors in our mouths that normally respond only to food above 43 degrees. So the brain reports heat although nothing is hot at all."
+            },
+            {
+              "t": "p",
+              "text": "How fierce a pod is has been measured since 1912 on the scale of the pharmacist Wilbur Scoville. He diluted chili extract with sugar water until five testers could no longer feel anything. A bell pepper scores zero, a jalapeño roughly 10,000. The pods in the videos have more than a million."
+            },
+            {
+              "t": "h",
+              "text": "A weapon with a gap"
+            },
+            {
+              "t": "p",
+              "text": "Why does a plant go to such trouble? Probably to put off mammals, because our flat teeth grind up the seeds. Birds, on the other hand, do not feel capsaicin. They swallow the seeds whole and spread them over the land in their droppings."
+            },
+            {
+              "t": "p",
+              "text": "With mice the trick works: if they have anything else, they leave chili alone. Dogs in Mexico that are constantly given spicy leftovers develop no liking for it either. Only humans were something the plant did not see coming. In Mexico food has been spiced with chili for more than 9,000 years, and after Columbus it conquered the whole world."
+            },
+            {
+              "t": "h",
+              "text": "What does not explain it"
+            },
+            {
+              "t": "p",
+              "text": "One popular answer goes: in hot countries food spoils quickly, and chili kills germs. That is true, but garlic, onions or cloves do it better and do not hurt. Besides, we have not eaten less chili since fridges came along, but more."
+            },
+            {
+              "t": "p",
+              "text": "Another answer: the body responds to pain with opiates of its own, substances that act like a mild drug. That is probably part of it too. But then the dogs in Mexico ought to like it as well, since their bodies work in much the same way. Chili, by the way, is not addictive. You may miss it, but there is no withdrawal."
+            },
+            {
+              "t": "h",
+              "text": "Harmless masochism"
+            },
+            {
+              "t": "p",
+              "text": "The psychologist Paul Rozin has a third explanation. Small children almost never like hot food; we have to learn it. And what we learn is quite a feat: to enjoy something the body warns us about, because the mind knows nothing will happen. Rozin calls this benign masochism."
+            },
+            {
+              "t": "easy",
+              "text": "It is like a roller coaster. Your stomach is convinced you are about to die. Your head knows the bar will hold. The fun lies exactly in the gap between the two."
+            },
+            {
+              "t": "p",
+              "text": "Suddenly a lot falls into place: bitter coffee and dark chocolate, the horror film, crying over a sad movie. Each time we feel something unpleasant and know at once that it cannot hurt us. As far as anyone knows, only humans can do this. Some take it to extremes, all the way to hospital. But most find their favourite level of heat and stay there."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A personal and witty essay, backed by conversations with researchers. Rozin’s idea is well known and convincing, but hard to prove. That only humans enjoy such things is an impression drawn from a few observations of animals. The figures on the hottest varieties are also out of date by now, since they are constantly being surpassed."
+            }
+          ]
+        },
+        "sum": "Chili heat is not a taste but a false alarm caused by **capsaicin**, with which the plant protects itself from mammals. That we love it all the same is what the psychologist Paul Rozin calls **benign masochism**: the body warns, the mind knows nothing will happen, and that is exactly the fun.",
+        "tell": "Birds do not feel the heat of chilis at all. The plant wants them to eat the fruit and spread the seeds. The burning is aimed at mammals like us. And we are the only ones who ask for seconds.",
+        "short": [
+          "Someone bites into a tiny pod. A short pause, then tears and curses. The plant developed this heat to put animals off. Why do we eat it all the more?",
+          "Germs are not the reason; garlic kills them better. Chili is not addictive either. And small children almost never like it. So at some point we learn to like the pain.",
+          "It is like a roller coaster: the body sounds the alarm, the mind knows nothing will happen. This pleasure is called benign masochism. You find it in horror films and bitter coffee too."
+        ],
+        "terms": [
+          {
+            "term": "Benign masochism",
+            "text": "Enjoying something that feels unpleasant or dangerous while knowing it is harmless: roller coasters, horror films, spicy food.",
+            "wort": "benign masochism"
+          },
+          {
+            "term": "Capsaicin",
+            "text": "The substance that makes chilis hot. In the mouth it sets off the same sensors as great heat."
+          },
+          {
+            "term": "Scoville scale",
+            "text": "The measure of chili heat. Bell peppers have zero, a jalapeño about 10,000, the hottest kinds more than a million.",
+            "wort": "scale of the pharmacist Wilbur Scoville"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why do birds have no trouble with chili?",
+            "options": [
+              "They drink a lot afterwards",
+              "They do not feel capsaicin",
+              "They eat only unripe pods"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What speaks against the germ explanation?",
+            "options": [
+              "Other spices kill germs better and do not burn",
+              "Chili kills no germs at all",
+              "People in cold countries eat hotter food"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "What does Paul Rozin mean by benign masochism?",
+            "a": "Enjoying something the body warns against because the mind knows it is harmless."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-gedichte-an-eine-katze",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Philosophie",
+      "mood": [
+        "schmunzeln",
+        "nachdenken"
+      ],
+      "subtopic": "Tiere",
+      "type": "essay",
+      "typeLabel": "Artikel eines Literaturprofessors",
+      "title": "Der Dichter, der seiner Katze Gedichte schenkte",
+      "source": {
+        "title": "The 12th-century Chinese poet who was among the first to explore the inner lives of cats",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/the-12th-century-chinese-poet-who-was-among-the-first-to-explore-the-inner-lives-of-cats-294738",
+        "minutes": 5,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Eine Katze, die jede Nacht die Decke klaut",
+        "Warum ein Name mehr ist als ein Name",
+        "Was ein alter Mann von einer schlafenden Katze lernt"
+      ],
+      "blurb": "China im 12. Jahrhundert. Ein Dichter hat über 9.000 Gedichte geschrieben, und drei davon überreicht er feierlich seiner Katze. Er beschwert sich über die geklaute Decke, schämt sich für den fehlenden Fisch und fragt sich am Ende seines Lebens, wer von beiden eigentlich der Klügere ist.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Keine Decke, kein Fisch"
+          },
+          {
+            "t": "p",
+            "text": "China, 12. Jahrhundert. Der Dichter Lu You holt sich eine Katze ins Haus, damit sie seine Bücher vor Mäusen schützt. Dann schaut er sich um und schämt sich ein bisschen. Er ist arm und hat es nicht weit gebracht. Wenn der Katze kalt ist, gibt es keine Decke, und im Napf fehlt der Fisch. Also schreibt er ihr ein Gedicht."
+          },
+          {
+            "t": "p",
+            "text": "Das war ungewöhnlicher, als es klingt. Im Titel steht das Zeichen „zeng“, das „überreichen“ bedeutet. So nannte man Gedichte, die gebildete Leute einander schickten, als eine Art höflichen Austausch. Dass vor Lu You jemand ein solches Gedicht an eine Katze gerichtet hätte, ist nicht bekannt."
+          },
+          {
+            "t": "h",
+            "text": "Lange ein Tier unter Verdacht"
+          },
+          {
+            "t": "p",
+            "text": "Heute ist das Internet voller Katzen. Doch die große Zuneigung ist in der Geschichte eher neu. Die alten Ägypter liebten sie zwar, aber in vielen Gegenden der Welt begegnete man Katzen mit Misstrauen und behandelte sie grausam."
+          },
+          {
+            "t": "p",
+            "text": "Dichter gehörten zu den Ersten, die sich fragten, was in einer Katze vorgeht. Im 9. Jahrhundert beschrieb ein irischer Mönch seinen Kater Pangur Bán. Der jagt Mäuse, der Mönch jagt den Sinn schwieriger Texte, und beide sind ganz bei der Sache. Der Mönch stellt sich nicht über das Tier. Er setzt sich neben es, wie neben einen Kollegen."
+          },
+          {
+            "t": "h",
+            "text": "Kleiner Tiger"
+          },
+          {
+            "t": "p",
+            "text": "In Lu Yous zweitem Gedicht wird es häuslich. Die Katze berauscht sich an Katzenminze und nimmt jede Nacht die Decke in Beschlag. Andererseits hat sie Mäuse gefangen, und dafür steht ihr Fisch zu. Zum Schluss bekommt sie einen Namen: Kleiner Tiger."
+          },
+          {
+            "t": "p",
+            "text": "So hießen damals vermutlich unzählige Katzen in China. Trotzdem ist der Moment wichtig. Mit einem Namen wird aus irgendeiner Katze diese eine, die man kennt und die niemand ersetzen kann."
+          },
+          {
+            "t": "easy",
+            "text": "Im Supermarkt ist ein Apfel wie der andere. Aber wer einmal einen Hefeteig angesetzt und ihm einen Namen gegeben hat, bringt es kaum übers Herz, ihn wegzuwerfen."
+          },
+          {
+            "t": "h",
+            "text": "Wer rennt hier eigentlich herum?"
+          },
+          {
+            "t": "p",
+            "text": "Das dritte Gedicht schrieb Lu You in seinem letzten Lebensjahr. Auch die Katze ist inzwischen alt und fängt keine Mäuse mehr. Er beklagt sich nicht. Zur gewohnten Zeit bekommt sie ihren Löffel Fisch mit Reis. Andere Autoren seiner Zeit hätten geraten, sie gegen eine jüngere auszutauschen, denn für sie waren Katzen vor allem Mäusefänger."
+          },
+          {
+            "t": "p",
+            "text": "Dann dreht sich der Blick. Die Katze schläft den ganzen Tag friedlich, und der alte Mann fragt sich, warum er selbst ständig hin und her läuft. Er sieht sich mit ihren Augen: einer, der noch immer Zielen und Lob nachjagt, statt mit dem zufrieden zu sein, was er hat."
+          },
+          {
+            "t": "h",
+            "text": "Mitgefühl, das sich verheddert"
+          },
+          {
+            "t": "p",
+            "text": "Die Philosophin Lori Gruen spricht von verflochtener Empathie. Gemeint ist Mitgefühl, das aus einer Beziehung wächst: Wir leben mit anderen Wesen zusammen, hängen voneinander ab und lernen dabei, die Welt auch von ihrer Seite zu sehen. Das tut nicht nur dem Tier gut, sondern macht auch das Leben der Menschen reicher."
+          },
+          {
+            "t": "p",
+            "text": "Lu You hätte solche Worte nicht gekannt. Über Tierrechte hat er nicht nachgedacht. Aber er hat seine Katze wie ein Gegenüber behandelt. Er hat ihr geschrieben, sie im Alter gefüttert und sich gefragt, was sie wohl von ihm hält."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Literaturprofessor deutet drei alte Gedichte, und er sagt offen, dass er vier Katzen hat. Was Lu You wirklich gedacht hat, wissen wir nicht. Unklar ist auch, ob alle drei Gedichte derselben Katze galten, denn er hatte im Lauf seines Lebens mehrere. Die Deutung mit heutiger Philosophie ist ein Vorschlag."
+          }
+        ]
+      },
+      "sum": "Der chinesische Dichter **Lu You** widmete seiner Katze im 12. Jahrhundert Gedichte, wie man sie sonst nur Menschen überreichte. Er gab ihr einen Namen, versorgte sie im Alter und sah sich selbst mit ihren Augen. Die Philosophin Lori Gruen nennt so etwas **verflochtene Empathie**: Mitgefühl, das aus dem Zusammenleben wächst.",
+      "tell": "Im 12. Jahrhundert hat ein chinesischer Dichter seiner Katze Gedichte überreicht, mit demselben höflichen Titel wie für vornehme Bekannte. In einem beschwert er sich, dass sie sich an Katzenminze berauscht und ihm jede Nacht die Decke klaut.",
+      "short": [
+        "Ein armer Dichter in China holt sich eine Katze, damit sie seine Bücher vor Mäusen schützt. Im 12. Jahrhundert ist das nichts Besonderes. Was er dann tut, schon.",
+        "Er schreibt ihr, wie man sonst nur Menschen schrieb, und gibt ihr einen Namen: Kleiner Tiger. Als sie alt ist und keine Mäuse mehr fängt, füttert er sie einfach weiter.",
+        "In seinem letzten Lebensjahr sieht er ihr beim Schlafen zu und fragt sich, warum er selbst immer noch herumrennt. Wer sich ehrlich in ein Tier hineinversetzt, entdeckt dabei auch sich selbst."
+      ],
+      "terms": [
+        {
+          "term": "Verflochtene Empathie",
+          "main": true,
+          "text": "Mitgefühl, das aus einer Beziehung entsteht: Man lebt mit jemandem zusammen, auch mit einem Tier, und lernt, die Welt von dessen Seite zu sehen.",
+          "wort": "verflochtener Empathie"
+        },
+        {
+          "term": "Pangur Bán",
+          "text": "Der Kater eines irischen Mönchs aus dem 9. Jahrhundert und Held eines der frühesten Katzengedichte."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was war an Lu Yous Gedichten so ungewöhnlich?",
+          "options": [
+            "Sie waren an eine Katze gerichtet wie an einen Bekannten",
+            "Sie waren auf Seide geschrieben",
+            "Sie hatten keine Reime"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machte er, als die Katze keine Mäuse mehr fing?",
+          "options": [
+            "Er holte eine jüngere",
+            "Er schenkte sie einem Freund",
+            "Er fütterte sie weiter wie immer"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was erkennt Lu You, als er seine schlafende Katze beobachtet?",
+          "a": "Dass sie zufrieden ist, während er selbst noch immer rastlos Zielen und Lob nachläuft."
+        }
+      ],
+      "related": [
+        "2026-12-lob-der-nutzlosigkeit",
+        "2026-12-tiere-als-aerzte"
+      ],
+      "flags": [],
+      "art": "katze",
+      "en": {
+        "typeLabel": "Article by a professor of literature",
+        "bullets": [
+          "A cat that steals the blanket every night",
+          "Why a name is more than a name",
+          "What an old man learns from a sleeping cat"
+        ],
+        "blurb": "China in the 12th century. A poet has written over 9,000 poems, and three of them he solemnly presents to his cat. He complains about the stolen blanket, is ashamed of the missing fish and, at the end of his life, wonders which of the two is actually the wiser.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "No blanket, no fish"
+            },
+            {
+              "t": "p",
+              "text": "China, 12th century. The poet Lu You takes a cat into his house to protect his books from mice. Then he looks around and feels a little ashamed. He is poor and has not got far in life. When the cat is cold there is no rug, and there is no fish in her bowl. So he writes her a poem."
+            },
+            {
+              "t": "p",
+              "text": "That was more unusual than it sounds. The title contains the word “zeng”, meaning “to present”. This was the name for poems that educated people sent to one another as a kind of polite exchange. There is no record of anyone before Lu You addressing such a poem to a cat."
+            },
+            {
+              "t": "h",
+              "text": "Long an animal under suspicion"
+            },
+            {
+              "t": "p",
+              "text": "Today the internet is full of cats. Yet this great affection is rather new in history. The ancient Egyptians did love them, but in many parts of the world cats met with mistrust and were treated cruelly."
+            },
+            {
+              "t": "p",
+              "text": "Poets were among the first to wonder what goes on inside a cat. In the 9th century an Irish monk described his cat Pangur Bán. The cat hunts mice, the monk hunts the meaning of difficult texts, and both are wholly absorbed. The monk does not place himself above the animal. He sits down beside it, as beside a colleague."
+            },
+            {
+              "t": "h",
+              "text": "Little Tiger"
+            },
+            {
+              "t": "p",
+              "text": "In Lu You’s second poem things turn domestic. The cat gets drunk on catnip and takes over the blanket every night. On the other hand she has caught mice, and for that she is owed fish. At the end she is given a name: Little Tiger."
+            },
+            {
+              "t": "p",
+              "text": "Countless cats in China were probably called that at the time. Still, the moment matters. With a name, any old cat becomes this one, the one you know and nobody can replace."
+            },
+            {
+              "t": "easy",
+              "text": "In the supermarket one apple is like another. But anyone who has made a sourdough starter and given it a name can hardly bear to throw it away."
+            },
+            {
+              "t": "h",
+              "text": "Who is doing the running around here?"
+            },
+            {
+              "t": "p",
+              "text": "Lu You wrote the third poem in the last year of his life. By now the cat is old too and no longer catches mice. He does not complain. At the usual time she gets her ladle of fish and rice. Other writers of his day would have advised replacing her with a younger one, since to them cats were mainly mouse-catchers."
+            },
+            {
+              "t": "p",
+              "text": "Then the view turns round. The cat sleeps peacefully all day, and the old man wonders why he himself is always coming and going. He sees himself through her eyes: someone still chasing goals and praise instead of being content with what he has."
+            },
+            {
+              "t": "h",
+              "text": "Empathy that gets entangled"
+            },
+            {
+              "t": "p",
+              "text": "The philosopher Lori Gruen speaks of entangled empathy. She means a sympathy that grows out of a relationship: we live with other beings, depend on one another and in doing so learn to see the world from their side as well. That is good not only for the animal; it makes human lives richer too."
+            },
+            {
+              "t": "p",
+              "text": "Lu You would not have known such words. He did not think about animal rights. But he treated his cat as someone facing him. He wrote to her, fed her in old age and wondered what she might make of him."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A professor of literature interprets three old poems, and he openly says that he has four cats. What Lu You really thought we do not know. Nor is it clear whether all three poems were meant for the same cat, since he had several over his lifetime. Reading them through today’s philosophy is a suggestion."
+            }
+          ]
+        },
+        "sum": "In the 12th century the Chinese poet **Lu You** dedicated poems to his cat of the kind otherwise presented only to people. He gave her a name, cared for her in old age and saw himself through her eyes. The philosopher Lori Gruen calls this **entangled empathy**: sympathy that grows out of living together.",
+        "tell": "In the 12th century a Chinese poet presented poems to his cat, with the same polite title used for distinguished acquaintances. In one of them he complains that she gets drunk on catnip and steals his blanket every night.",
+        "short": [
+          "A poor poet in China takes in a cat to protect his books from mice. In the 12th century that is nothing special. What he does next is.",
+          "He writes to her the way people otherwise wrote only to other people, and gives her a name: Little Tiger. When she is old and catches no more mice, he simply goes on feeding her.",
+          "In the last year of his life he watches her sleep and wonders why he is still running around. Whoever honestly puts themselves in an animal’s place discovers something about themselves too."
+        ],
+        "terms": [
+          {
+            "term": "Entangled empathy",
+            "text": "Sympathy that arises from a relationship: you live with someone, even an animal, and learn to see the world from their side.",
+            "wort": "entangled empathy"
+          },
+          {
+            "term": "Pangur Bán",
+            "text": "The cat of an Irish monk in the 9th century and the hero of one of the earliest poems about a cat."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What was so unusual about Lu You’s poems?",
+            "options": [
+              "They were addressed to a cat as if to an acquaintance",
+              "They were written on silk",
+              "They did not rhyme"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What did he do when the cat caught no more mice?",
+            "options": [
+              "He got a younger one",
+              "He gave her to a friend",
+              "He went on feeding her as always"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What does Lu You realise as he watches his sleeping cat?",
+            "a": "That she is content while he himself is still restlessly chasing goals and praise."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-aeltester-witz",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Sprache",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
+      "subtopic": "Humor",
+      "type": "essay",
+      "typeLabel": "Artikel eines Humorforschers",
+      "title": "Der älteste Witz der Welt ist ein Furzwitz",
+      "source": {
+        "title": "What is the oldest joke in the world? Humans have been letting fart jokes rip for thousands of years",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/what-is-the-oldest-joke-in-the-world-humans-have-been-letting-fart-jokes-rip-for-thousands-of-years-295836",
+        "minutes": 5,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Witz in Keilschrift, 4.000 Jahre alt",
+        "Warum Kitzeln lustig ist und ein Busunfall nicht",
+        "Ein Furz, drei Reaktionen am Esstisch"
+      ],
+      "blurb": "Die Sumerer haben Städte gebaut und die Schrift mit erfunden. Und jemand fand, auch ein Furzwitz müsse unbedingt in Ton gedrückt werden. Ein Humorforscher erklärt, warum darüber noch immer gelacht wird, und liefert nebenbei eine verblüffend einfache Formel dafür, was überhaupt komisch ist.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Für die Ewigkeit in Ton gedrückt"
+          },
+          {
+            "t": "p",
+            "text": "Ein Zehnjähriger aus Washington wollte wissen, was der älteste Witz der Welt ist. Der Humorforscher Peter McGraw konnte ihm eine Antwort geben, die ihm gefallen haben dürfte: Der älteste Witz, der bis heute überliefert ist, handelt vom Furzen."
+          },
+          {
+            "t": "p",
+            "text": "Aufgeschrieben haben ihn die Sumerer vor rund 4.000 Jahren, im heutigen Irak. Schreiben war mühsam. Man drückte ein Schilfrohr in feuchten Ton, bis lauter kleine Keile entstanden, die Keilschrift. Trotzdem fand jemand, dieser Scherz sei die Arbeit wert."
+          },
+          {
+            "t": "h",
+            "text": "Und so geht er"
+          },
+          {
+            "t": "p",
+            "text": "Der Witz beginnt feierlich: Es gebe etwas, das seit Urzeiten noch nie geschehen sei. Man erwartet ein Wunder. Dann kommt es: Eine junge Frau furzte nicht in den Armen ihres Mannes. Das Unerhörte ist also, dass sie es nicht tat."
+          },
+          {
+            "t": "p",
+            "text": "Ganz sicher ist der Wortlaut nicht. Im Original stehen zwei Verneinungen, die das Übersetzen schwer machen, und die Fachleute streiten, ob die Frau in den Armen oder auf dem Schoß ihres Mannes sitzt. Jahrtausende später wird also noch immer um eine Pointe über Blähungen gerungen. Und natürlich ist es nicht der erste Witz überhaupt. Gescherzt wurde bestimmt schon lange, bevor jemand schreiben konnte."
+          },
+          {
+            "t": "h",
+            "text": "Falsch, aber harmlos"
+          },
+          {
+            "t": "p",
+            "text": "Warum ist überhaupt etwas komisch? Darüber grübeln Philosophen seit mindestens 2.300 Jahren. McGraw hat mit seinem Kollegen Caleb Warren eine Antwort vorgeschlagen: Lustig ist, was falsch oder bedrohlich wirkt und zugleich in Ordnung ist. Beides muss gleichzeitig da sein. Die beiden nennen das die Theorie der harmlosen Regelverletzung."
+          },
+          {
+            "t": "p",
+            "text": "Überraschung allein genügt nicht. Von einem Schulbus angefahren zu werden, wäre sehr überraschend, aber kein bisschen lustig. Kitzeln und Raufen dagegen sind kleine, harmlose Angriffe. Es lacht meistens der, der angegriffen wird. Das Lachen sagt den anderen: Keine Sorge, es ist nichts passiert."
+          },
+          {
+            "t": "easy",
+            "text": "Ein guter Witz ist wie ein Hund, der wild bellt und dabei mit dem Schwanz wedelt. Ohne das Bellen passiert nichts, ohne das Wedeln bekommst du Angst."
+          },
+          {
+            "t": "h",
+            "text": "Warum Witze danebengehen"
+          },
+          {
+            "t": "p",
+            "text": "Damit lässt sich erklären, wie Witze scheitern. Ist nichts daran verboten, sind sie langweilig. Ist nichts daran harmlos, sind sie verletzend. Komisch wird es nur auf dem schmalen Streifen dazwischen, und der liegt nicht für alle an derselben Stelle."
+          },
+          {
+            "t": "p",
+            "text": "McGraw erzählt dazu eine Szene am Esstisch. Das Baby furzt. Es selbst findet nichts dabei, denn es kennt die Regel nicht. Die große Schwester kennt sie, nimmt sie aber nicht ernst, und prustet los. Die Mutter kennt sie auch, und weil gerade Gäste da sind, möchte sie im Boden versinken. Ein Furz, drei Reaktionen."
+          },
+          {
+            "t": "h",
+            "text": "Warum manche Witze altern"
+          },
+          {
+            "t": "p",
+            "text": "Was als anstößig gilt und was als harmlos, ändert sich mit der Zeit. Deshalb werden die meisten Witze schwächer. Mal regt sich niemand mehr über den Regelbruch auf, mal ist er inzwischen zu verletzend. Gut möglich, dass Forscher schon alte Witze übersetzt haben, ohne zu merken, dass es welche waren."
+          },
+          {
+            "t": "p",
+            "text": "Der Furz dagegen hält sich. Er ist unhöflich und riecht, also falsch. Er passiert jedem und schadet kaum, also in Ordnung. Sprachen, Sitten und ganze Reiche vergehen, aber der menschliche Körper macht weiter peinliche Geräusche, am liebsten im falschen Moment."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Der Text stammt aus einer Reihe, in der Forscher Fragen von Kindern beantworten, und ist entsprechend locker. Die vorgestellte Theorie hat der Autor selbst mitentwickelt. Sie ist beliebt, aber nur eine von mehreren Erklärungen für Humor. Ob die Sumerer den Satz wirklich zum Lachen fanden, kann niemand mit Sicherheit sagen."
+          }
+        ]
+      },
+      "sum": "Der älteste überlieferte Witz ist rund 4.000 Jahre alt, in **Keilschrift** geschrieben und handelt vom Furzen. Komisch ist nach Peter McGraw, was als **harmlose Regelverletzung** durchgeht: etwas wirkt falsch und ist zugleich in Ordnung. Fehlt das eine, ist der Witz langweilig, fehlt das andere, verletzt er.",
+      "tell": "Der älteste Witz, den wir kennen, ist ungefähr 4.000 Jahre alt und ein Furzwitz. Er geht etwa so: Etwas, das seit Urzeiten noch nie passiert ist? Eine junge Frau, die nicht in den Armen ihres Mannes furzt.",
+      "short": [
+        "Vor rund 4.000 Jahren drückt jemand mit einem Schilfrohr Zeichen in feuchten Ton. Mühsame Arbeit. Was er festhält, ist kein Gesetz und kein Gebet, sondern ein Witz. Worüber?",
+        "Übers Furzen. Darüber wird noch immer gelacht. Von einem Bus angefahren zu werden ist dagegen gar nicht komisch, obwohl es überrascht. Was macht den Unterschied?",
+        "Lustig ist, was falsch wirkt und zugleich harmlos ist. Nur falsch, das verletzt. Nur harmlos, das langweilt. Deshalb ist es so schwer, einen Witz zu machen, der allen gefällt."
+      ],
+      "terms": [
+        {
+          "term": "Harmlose Regelverletzung",
+          "main": true,
+          "text": "Eine Erklärung für Humor: Komisch ist, was gegen eine Regel verstößt und trotzdem in Ordnung ist. Auf Englisch „benign violation“.",
+          "wort": "harmlosen Regelverletzung"
+        },
+        {
+          "term": "Keilschrift",
+          "text": "Eine der ältesten Schriften der Welt. Mit einem Schilfrohr wurden keilförmige Zeichen in feuchten Ton gedrückt."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wann scheitert ein Witz nach McGraw?",
+          "options": [
+            "Wenn er zu kurz ist",
+            "Wenn er nur falsch oder nur harmlos ist",
+            "Wenn man ihn schon kennt"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum lacht jemand, der gekitzelt wird?",
+          "options": [
+            "Aus Höflichkeit",
+            "Weil es wehtut",
+            "Es ist ein Angriff, aber ein harmloser"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was ist nach der Theorie der harmlosen Regelverletzung lustig?",
+          "a": "Etwas, das falsch oder bedrohlich wirkt und gleichzeitig in Ordnung ist."
+        }
+      ],
+      "related": [
+        "2026-12-bergson-lachen",
+        "2026-12-warum-fluchen-so-klingt"
+      ],
+      "flags": [],
+      "art": "sprechblasen",
+      "en": {
+        "typeLabel": "Article by a humour researcher",
+        "bullets": [
+          "A joke in cuneiform, 4,000 years old",
+          "Why tickling is funny and a bus accident is not",
+          "One fart, three reactions at the dinner table"
+        ],
+        "blurb": "The Sumerians built cities and helped invent writing. And someone felt that a fart joke, too, simply had to be pressed into clay. A humour researcher explains why people still laugh about it, and along the way offers a surprisingly simple formula for what makes anything funny.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Pressed into clay for eternity"
+            },
+            {
+              "t": "p",
+              "text": "A ten-year-old from Washington wanted to know what the oldest joke in the world is. The humour researcher Peter McGraw could give him an answer he will probably have enjoyed: the oldest joke to have come down to us is about farting."
+            },
+            {
+              "t": "p",
+              "text": "It was written down by the Sumerians some 4,000 years ago, in what is now Iraq. Writing was hard work. You pressed a reed into wet clay until you had lots of little wedges: cuneiform. Even so, someone thought this joke was worth the trouble."
+            },
+            {
+              "t": "h",
+              "text": "And this is how it goes"
+            },
+            {
+              "t": "p",
+              "text": "The joke begins solemnly: there is something that has never happened since time began. You expect a wonder. Then it comes: a young woman did not fart in her husband’s arms. So the outrageous thing is that she did not do it."
+            },
+            {
+              "t": "p",
+              "text": "The wording is not quite certain. The original has two negatives that make it hard to translate, and experts argue over whether the woman is in her husband’s arms or on his lap. Thousands of years later, people are still wrestling with a punchline about wind. And of course it is not the first joke ever. People were surely joking long before anyone could write."
+            },
+            {
+              "t": "h",
+              "text": "Wrong, but harmless"
+            },
+            {
+              "t": "p",
+              "text": "Why is anything funny at all? Philosophers have been puzzling over this for at least 2,300 years. With his colleague Caleb Warren, McGraw has proposed an answer: what is funny seems wrong or threatening and at the same time is all right. Both must be there at once. They call it the benign violation theory."
+            },
+            {
+              "t": "p",
+              "text": "Surprise alone is not enough. Being hit by a school bus would be very surprising, but not the least bit funny. Tickling and play-fighting, by contrast, are small, harmless attacks. Usually it is the one being attacked who laughs. The laughter tells the others: do not worry, nothing has happened."
+            },
+            {
+              "t": "easy",
+              "text": "A good joke is like a dog that barks wildly while wagging its tail. Without the barking nothing happens, without the wagging you are scared."
+            },
+            {
+              "t": "h",
+              "text": "Why jokes misfire"
+            },
+            {
+              "t": "p",
+              "text": "This explains how jokes fail. If nothing about them is forbidden, they are boring. If nothing about them is harmless, they hurt. It gets funny only on the narrow strip in between, and that is not in the same place for everyone."
+            },
+            {
+              "t": "p",
+              "text": "McGraw describes a scene at the dinner table. The baby farts. It sees nothing in it, because it does not know the rule. The big sister knows the rule but does not take it seriously, and bursts out laughing. The mother knows it too, and because there are guests, she wishes the ground would swallow her. One fart, three reactions."
+            },
+            {
+              "t": "h",
+              "text": "Why some jokes age"
+            },
+            {
+              "t": "p",
+              "text": "What counts as offensive and what as harmless changes over time. That is why most jokes grow weaker. Sometimes nobody minds the broken rule any more, sometimes it has become too hurtful. It is quite possible that scholars have translated ancient jokes without noticing that they were jokes."
+            },
+            {
+              "t": "p",
+              "text": "The fart, however, endures. It is rude and it smells, so it is wrong. It happens to everyone and does little harm, so it is all right. Languages, customs and whole empires pass away, but the human body goes on making embarrassing noises, preferably at the wrong moment."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "The text comes from a series in which researchers answer children’s questions, and it is accordingly relaxed. The author helped develop the theory he presents. It is popular, but only one of several explanations of humour. Whether the Sumerians really found the line funny nobody can say for certain."
+            }
+          ]
+        },
+        "sum": "The oldest surviving joke is some 4,000 years old, written in **cuneiform** and about farting. According to Peter McGraw, things are funny when they are a **benign violation**: something seems wrong and yet is all right. Without the one the joke is boring, without the other it hurts.",
+        "tell": "The oldest joke we know of is about 4,000 years old, and it is a fart joke. It goes roughly like this: something that has never happened since time began? A young woman who does not fart in her husband’s arms.",
+        "short": [
+          "Some 4,000 years ago someone presses signs into wet clay with a reed. Hard work. What they record is no law and no prayer, but a joke. What is it about?",
+          "Farting. People still laugh about it. Being hit by a bus, on the other hand, is not funny at all, although it is surprising. What makes the difference?",
+          "Funny is what seems wrong and is harmless at the same time. Only wrong, and it hurts. Only harmless, and it bores. That is why a joke that pleases everyone is so hard to make."
+        ],
+        "terms": [
+          {
+            "term": "Benign violation",
+            "text": "An explanation of humour: what is funny breaks a rule and yet is all right.",
+            "wort": "benign violation theory"
+          },
+          {
+            "term": "Cuneiform",
+            "text": "One of the oldest scripts in the world. Wedge-shaped signs were pressed into wet clay with a reed."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "When does a joke fail, according to McGraw?",
+            "options": [
+              "When it is too short",
+              "When it is only wrong or only harmless",
+              "When you already know it"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why does someone laugh when tickled?",
+            "options": [
+              "Out of politeness",
+              "Because it hurts",
+              "It is an attack, but a harmless one"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What is funny according to the benign violation theory?",
+            "a": "Something that seems wrong or threatening and at the same time is all right."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-gruselmusik",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Psychologie",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Filmmusik",
+      "type": "essay",
+      "typeLabel": "Artikel eines Filmmusikforschers",
+      "title": "Warum uns Filmmusik das Fürchten lehrt",
+      "source": {
+        "title": "What makes a film score frightening? Expert explains the techniques that build tension and make us jump",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/what-makes-a-film-score-frightening-expert-explains-the-techniques-that-build-tension-and-make-us-jump-216121",
+        "minutes": 3,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Geigen, die schreien wie ein Mensch",
+        "Warum Stille lauter sein kann als ein Knall",
+        "Was Spieluhren im Horrorfilm zu suchen haben"
+      ],
+      "blurb": "Eine Dusche, ein Vorhang, und dann diese Geigen. Gute Gruselmusik wirkt, bevor du überhaupt etwas gesehen hast. Ein Forscher erklärt die Tricks dahinter: Töne, die nie ankommen, Instrumente, die wie Schreie klingen, und eine Spieluhr, die genau im falschen Moment einsetzt.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Erst nichts, dann die Geigen"
+          },
+          {
+            "t": "p",
+            "text": "Eine Frau duscht in einem Motel. Man hört das Wasser, sonst nichts. Keine Musik. Dann wird der Vorhang aufgerissen, und im selben Moment kreischen die Geigen los. Die Duschszene aus „Psycho“ von 1960 haben selbst viele im Ohr, die den Film nie gesehen haben. Der Komponist Bernard Herrmann brauchte dafür nicht einmal eine Melodie. Gerade das ist einer der Tricks, sagt der Musikforscher David Ireland."
+          },
+          {
+            "t": "h",
+            "text": "Musik, die nicht ankommt"
+          },
+          {
+            "t": "p",
+            "text": "Normalerweise führt Musik irgendwohin. Eine Melodie steigt, fällt und kommt zur Ruhe, und unser Ohr ahnt schon vorher, wie es weitergeht. Spannungsmusik verweigert das. Statt einer Melodie hören wir kurze Bruchstücke, immer wieder dieselben. Dazu kommen Dissonanzen, also Klänge, die sich aneinander reiben, und sie lösen sich nicht auf."
+          },
+          {
+            "t": "p",
+            "text": "Dann wird an der Schraube gedreht. Die Bruchstücke werden lauter, schneller oder mit jedem Mal höher, und neue Instrumente kommen dazu. Man spürt, dass gleich etwas passieren muss, aber es passiert einfach nicht. Sehr beliebt ist auch das Tremolo, bei dem ein Ton so schnell wiederholt wird, dass er buchstäblich zittert."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie bei jemandem, der tief Luft holt, um zu niesen, und dann nicht niest. Alle im Raum warten mit."
+          },
+          {
+            "t": "h",
+            "text": "Das Brummen unter dem Boden"
+          },
+          {
+            "t": "p",
+            "text": "Ein zweiter Trick liegt ganz unten. Sehr tiefe, lang gehaltene Töne, im Englischen „drones“ genannt, legen sich wie ein Nebel unter die Szene, oft zusammen mit einem Grollen. Weit darüber schweben ein paar hohe, dünne Töne. Dazwischen ist nichts. Diese Lücke klingt nach einem großen, leeren Raum, in dem man nicht weiß, was lauert. In „Oppenheimer“ kann man das rund um den ersten Atombombentest hören."
+          },
+          {
+            "t": "h",
+            "text": "Der Körper hört mit"
+          },
+          {
+            "t": "p",
+            "text": "Der Musikforscher K. J. Donnelly glaubt, dass solche Klänge an unseren Körper erinnern. Die hohen, rauen Geigen in „Psycho“ ähneln einem Schrei. In anderen Filmen wird geflüstert, oder ein dumpfes Pochen klingt wie ein Herzschlag. Gleichzeitig mischen Komponisten elektronische und technische Geräusche darunter, in „Oppenheimer“ etwa das Ticken eines Geigerzählers, der Strahlung misst. So schwankt der Klang zwischen verletzlichem Mensch und kalter Maschine, und wir wissen nicht recht, womit wir es zu tun haben."
+          },
+          {
+            "t": "h",
+            "text": "Der Schlag und die Stille"
+          },
+          {
+            "t": "p",
+            "text": "Und dann gibt es noch den plötzlichen Schlag, den „Stinger“, das musikalische Gegenstück zum Schreckmoment im Bild. Hier denkt niemand nach. Auf einen plötzlichen Lärm reagiert der Hirnstamm, ein uralter Teil des Gehirns, wie mit einem Reflex. Versuche haben gezeigt, dass laute Musikstöße kurz vor oder mit dem Schreckbild den Stress der Zuschauer erhöhen."
+          },
+          {
+            "t": "p",
+            "text": "Fast genauso stark wirkt das Gegenteil. Plötzliche Stille lässt uns den Atem anhalten, und der nächste Ton trifft uns umso härter. Deshalb ist es vor dem Einsatz der Geigen in „Psycho“ so ruhig."
+          },
+          {
+            "t": "h",
+            "text": "Wenn das Schlaflied falsch klingt"
+          },
+          {
+            "t": "p",
+            "text": "Besonders gemein ist der letzte Trick: etwas Vertrautes am falschen Ort. Eine Spieluhr, ein Schlaflied, eine Kirchenorgel. An sich ist daran nichts unheimlich. Aber neben einem dunklen Bild kippt die Geborgenheit ins Gegenteil. Im Actionfilm „Face/Off“ begleitet ausgerechnet das sanfte „Over the Rainbow“ eine Schießerei."
+          },
+          {
+            "t": "p",
+            "text": "Warum tun wir uns das an? Herzklopfen und Gänsehaut sind für Ireland gerade der Grund, aus dem wir immer wieder gruselige Filme einschalten."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein kurzer Überblick eines Fachmanns für Filmmusik. Die Beispiele lassen sich gut nachhören. Vieles davon haben Filmforscher über Jahrzehnte beobachtet, in Versuchen gemessen wird es erst seit einiger Zeit. Dass hohe Geigen uns wegen ihrer Ähnlichkeit mit Schreien erschrecken, ist eine einleuchtende Deutung, aber nicht die einzige mögliche."
+          }
+        ]
+      },
+      "sum": "Gruselmusik spielt mit unseren Erwartungen. **Dissonanzen** und kurze, wiederholte Bruchstücke lösen sich nicht auf, tiefe Dauertöne lassen den Raum leer wirken. Plötzliche Schläge, die **Stinger**, lösen einen Reflex im Hirnstamm aus, und Stille davor verstärkt sie. Vertraute Klänge wie Spieluhren werden unheimlich, wenn sie am falschen Ort auftauchen.",
+      "tell": "Achte beim nächsten Gruselfilm auf die Musik, bevor etwas passiert. In der berühmten Duschszene von „Psycho“ ist es vorher absichtlich ganz still, damit die Geigen richtig einschlagen. Und ihr Kreischen klingt nicht zufällig fast wie ein Schrei.",
+      "short": [
+        "Eine Frau duscht. Man hört nur Wasser. Dann wird der Vorhang aufgerissen, und die Geigen kreischen los. Warum fährt uns das in die Knochen, selbst wenn wir die Szene längst kennen?",
+        "Normale Musik kommt irgendwann zur Ruhe. Gruselmusik hält uns hin: kurze Töne, immer wieder, lauter, höher, ohne Auflösung. Und dann, ganz plötzlich, nichts mehr.",
+        "Auf den Schlag nach der Stille antwortet der Hirnstamm wie mit einem Reflex. Zum Nachdenken bleibt keine Zeit. Deshalb hilft es auch nicht, dass wir wissen, es ist nur ein Film."
+      ],
+      "terms": [
+        {
+          "term": "Dissonanz",
+          "main": true,
+          "text": "Töne, die zusammen gespannt und unfertig klingen, als müssten sie sich noch auflösen.",
+          "wort": "Dissonanzen"
+        },
+        {
+          "term": "Stinger",
+          "text": "Ein plötzlicher, lauter Schlag in der Filmmusik, der uns zusammenzucken lässt."
+        },
+        {
+          "term": "Hirnstamm",
+          "text": "Ein sehr alter Teil des Gehirns. Er steuert Atmung, Herzschlag und Reflexe, ohne dass wir etwas dazutun."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum ist es vor den Geigen in „Psycho“ so still?",
+          "options": [
+            "Die Tonspur war kaputt",
+            "Die Stille verstärkt den folgenden Schreck",
+            "Der Komponist wurde nicht fertig"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was macht eine Spieluhr im Horrorfilm unheimlich?",
+          "options": [
+            "Etwas Vertrautes taucht am falschen Ort auf",
+            "Sie spielt besonders tiefe Töne",
+            "Sie ist lauter als alles andere"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Wie erzeugt Filmmusik Spannung, ohne dass etwas passiert?",
+          "a": "Sie wiederholt kurze, unaufgelöste Klänge und steigert sie, sodass die erwartete Auflösung ausbleibt."
+        }
+      ],
+      "related": [
+        "2026-12-musik-und-erinnerung",
+        "2027-01-lust-am-chili"
+      ],
+      "flags": [],
+      "art": "note",
+      "en": {
+        "typeLabel": "Article by a film music researcher",
+        "bullets": [
+          "Violins that scream like a human being",
+          "Why silence can be louder than a bang",
+          "What music boxes are doing in horror films"
+        ],
+        "blurb": "A shower, a curtain, and then those violins. Good scary music works before you have seen anything at all. A researcher explains the tricks behind it: notes that never arrive, instruments that sound like screams, and a music box that starts at exactly the wrong moment.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "First nothing, then the violins"
+            },
+            {
+              "t": "p",
+              "text": "A woman is taking a shower in a motel. You hear the water, nothing else. No music. Then the curtain is torn aside, and at the same moment the violins begin to shriek. Even many who have never seen the film can hear the shower scene from Psycho (1960) in their heads. The composer Bernard Herrmann did not even need a tune for it. That is precisely one of the tricks, says the music researcher David Ireland."
+            },
+            {
+              "t": "h",
+              "text": "Music that never arrives"
+            },
+            {
+              "t": "p",
+              "text": "Normally music leads somewhere. A melody rises, falls and comes to rest, and our ear guesses in advance how it will go on. Music of suspense refuses this. Instead of a melody we hear short fragments, the same ones again and again. Then there are dissonances, sounds that grate against one another, and they do not resolve."
+            },
+            {
+              "t": "p",
+              "text": "Next the screw is turned. The fragments grow louder, faster or higher each time, and new instruments join in. You feel that something must happen any moment, but it simply does not. Another favourite is the tremolo, in which a note is repeated so quickly that it literally trembles."
+            },
+            {
+              "t": "easy",
+              "text": "It is like someone drawing a deep breath to sneeze and then not sneezing. Everyone in the room is waiting too."
+            },
+            {
+              "t": "h",
+              "text": "The hum beneath the floor"
+            },
+            {
+              "t": "p",
+              "text": "A second trick lies right at the bottom. Very low, long-held notes, known as drones, settle under the scene like fog, often together with a rumble. Far above them float a few high, thin notes. In between there is nothing. This gap sounds like a large, empty room in which you do not know what is lurking. In Oppenheimer you can hear it around the first test of the atomic bomb."
+            },
+            {
+              "t": "h",
+              "text": "The body listens too"
+            },
+            {
+              "t": "p",
+              "text": "The music researcher K. J. Donnelly believes that such sounds remind us of our bodies. The high, rough violins in Psycho resemble a scream. In other films there is whispering, or a dull thud sounds like a heartbeat. At the same time composers mix in electronic and technical noises; in Oppenheimer it is the ticking of a Geiger counter, which measures radiation. So the sound wavers between vulnerable human and cold machine, and we are not quite sure what we are dealing with."
+            },
+            {
+              "t": "h",
+              "text": "The blow and the silence"
+            },
+            {
+              "t": "p",
+              "text": "And then there is the sudden blow, the stinger, the musical counterpart of the jump scare. Nobody thinks here. To a sudden noise the brainstem, a very ancient part of the brain, responds as if by reflex. Experiments have shown that loud bursts of music just before or together with the shocking image increase viewers’ stress."
+            },
+            {
+              "t": "p",
+              "text": "The opposite is almost as powerful. Sudden silence makes us hold our breath, and the next sound hits us all the harder. That is why it is so quiet before the violins enter in Psycho."
+            },
+            {
+              "t": "h",
+              "text": "When the lullaby sounds wrong"
+            },
+            {
+              "t": "p",
+              "text": "The last trick is especially mean: something familiar in the wrong place. A music box, a lullaby, a church organ. There is nothing eerie about them in themselves. But next to a dark image, comfort tips over into its opposite. In the action film Face/Off it is the gentle Over the Rainbow, of all things, that accompanies a gunfight."
+            },
+            {
+              "t": "p",
+              "text": "Why do we do this to ourselves? For Ireland, a pounding heart and goosebumps are the very reason we keep switching on scary films."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A short overview by a specialist in film music. The examples are easy to listen to for yourself. Much of this has been observed by film scholars for decades; only for some time has it been measured in experiments. That high violins frighten us because they resemble screams is a convincing reading, but not the only possible one."
+            }
+          ]
+        },
+        "sum": "Scary music plays with our expectations. **Dissonances** and short, repeated fragments do not resolve, and low drones make the space feel empty. Sudden blows, called **stingers**, set off a reflex in the brainstem, and silence beforehand makes them stronger. Familiar sounds such as music boxes turn eerie when they appear in the wrong place.",
+        "tell": "Next time you watch a scary film, listen to the music before anything happens. In the famous shower scene in Psycho it is deliberately silent beforehand so that the violins really strike. And it is no accident that their shrieking sounds almost like a scream.",
+        "short": [
+          "A woman is taking a shower. You hear only water. Then the curtain is torn aside and the violins shriek. Why does that go right through us, even when we have long known the scene?",
+          "Normal music comes to rest at some point. Scary music keeps us waiting: short notes, again and again, louder, higher, with no release. And then, quite suddenly, nothing more.",
+          "To the blow after the silence the brainstem responds as if by reflex. There is no time to think. That is why it does not help to know that it is only a film."
+        ],
+        "terms": [
+          {
+            "term": "Dissonance",
+            "text": "Notes that sound tense and unfinished together, as if they still had to resolve.",
+            "wort": "dissonances"
+          },
+          {
+            "term": "Stinger",
+            "text": "A sudden, loud blow in film music that makes us jump."
+          },
+          {
+            "term": "Brainstem",
+            "text": "A very old part of the brain. It controls breathing, heartbeat and reflexes without any help from us."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why is it so quiet before the violins in Psycho?",
+            "options": [
+              "The soundtrack was damaged",
+              "The silence heightens the shock that follows",
+              "The composer did not finish"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What makes a music box eerie in a horror film?",
+            "options": [
+              "Something familiar appears in the wrong place",
+              "It plays especially low notes",
+              "It is louder than everything else"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "How does film music create tension without anything happening?",
+            "a": "It repeats and intensifies short, unresolved sounds, so that the expected release never comes."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-ohrwurm",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Wissenschaft",
+      "mood": [
+        "nuetzlich",
+        "staunen"
+      ],
+      "subtopic": "Musik",
+      "type": "essay",
+      "typeLabel": "Artikel eines Musikpsychologen",
+      "title": "Der Ohrwurm: Warum ein Lied im Kopf hängen bleibt",
+      "source": {
+        "title": "Why do some songs get stuck in our heads so easily? The science of earworms",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/why-do-some-songs-get-stuck-in-our-heads-so-easily-the-science-of-earworms-265863",
+        "minutes": 4,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Musik liegt im Kopf nicht als Aufnahme",
+        "Wer im Gehirn auf „noch mal“ drückt",
+        "Warum „Happy Birthday“ helfen kann"
+      ],
+      "blurb": "Ein einziges Wort genügt manchmal, und schon läuft das Lied. Immer dieselbe Stelle, immer wieder von vorn. Fast alle Menschen kennen Ohrwürmer. Ein Musikpsychologe erklärt, warum im Kopf nie das ganze Lied hängen bleibt, und verrät, wie man es wieder loswird.",
+      "explanation": {
+        "minutes": 2,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Nur ein Wort"
+          },
+          {
+            "t": "p",
+            "text": "Denk kurz an „Baby Shark“. Hörst du es schon? Dann tut es mir leid. Genau so beginnt ein Ohrwurm: Ein Wort, ein ähnlicher Klang oder der Bus, in dem du sonst Musik hörst, und schon läuft das Lied los. In der Forschung heißt das unwillkürliche musikalische Vorstellung. Mehr als 90 Prozent der Menschen kennen es. Der Musikpsychologe Emery Schubert findet, dass Ohrwürmer viel darüber verraten, wie Musik im Kopf gespeichert ist."
+          },
+          {
+            "t": "h",
+            "text": "Keine Aufnahme, sondern ein Bauplan"
+          },
+          {
+            "t": "p",
+            "text": "Man könnte meinen, ein Lied liege im Gedächtnis wie eine Tonaufnahme, die man von Anfang bis Ende abspielt. So ist es aber nicht. Das Gehirn ist sparsam. Es zerlegt Musik in kleine Päckchen, und was sich wiederholt, speichert es nur einmal."
+          },
+          {
+            "t": "p",
+            "text": "Dazu merkt es sich eine Art Anleitung: erst das Vorspiel, dann zweimal die Strophe, dann viermal der Refrain, dann zurück zur Strophe. Je öfter wir das Lied hören, desto fester sitzen Päckchen und Anleitung zusammen."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie in einem Strickmuster. Da steht auch nicht jede Masche einzeln, sondern: Reihe zwei bis fünf wiederholen, insgesamt achtmal."
+          },
+          {
+            "t": "h",
+            "text": "Welche Lieder hängen bleiben"
+          },
+          {
+            "t": "p",
+            "text": "Am gefährlichsten sind deshalb Lieder, in denen ein Stück sofort und ohne Pause noch einmal kommt, wie bei vielen Refrains. Kylie Minogues „Can’t Get You Out of My Head“ ist so ein Fall, und der Titel passt ja auch. Dazu kommt Gewohnheit. Läuft ein Lied wochenlang überall, hat es gute Chancen."
+          },
+          {
+            "t": "h",
+            "text": "Wenn niemand mitzählt"
+          },
+          {
+            "t": "p",
+            "text": "Warum hört es dann nicht auf? Schubert verweist auf das Ruhezustandsnetzwerk. So heißt eine Gruppe von Hirnregionen, die besonders aktiv ist, wenn wir vor uns hin träumen und die Gedanken schweifen. Unter der Dusche zum Beispiel, oder beim Abwaschen."
+          },
+          {
+            "t": "p",
+            "text": "In diesem Zustand fehlt der Teil, der aufpasst. Er wüsste, wie oft der Refrain drankommt und was danach folgt. Ohne ihn bleibt von der Anleitung nur noch übrig: Am Ende angekommen, zurück zum Anfang. Also dreht sich das Bruchstück im Kreis, weil ihm niemand sagt, dass Schluss ist."
+          },
+          {
+            "t": "h",
+            "text": "Wie man ihn loswird"
+          },
+          {
+            "t": "p",
+            "text": "Viele Menschen mögen ihre Ohrwürmer übrigens. Manchmal hängt ein Fetzen aber stunden- oder tagelang fest. Dann hilft es, das träumende Netzwerk zu unterbrechen."
+          },
+          {
+            "t": "p",
+            "text": "Eine Möglichkeit ist, das Lied anderen laut vorzusingen. Das verlangt Aufmerksamkeit und wirkt, kann aber peinlich werden. Unauffälliger ist ein Tausch: Denk an ein anderes Lied, das sich kaum wiederholt. Schubert nennt „Happy Birthday“. Da gibt es kein Stück, das sofort noch einmal kommt, also findet die Schleife keinen Halt. Eine Firma hat nach diesem Prinzip sogar ein 40 Sekunden langes Stück gegen Ohrwürmer veröffentlicht."
+          },
+          {
+            "t": "p",
+            "text": "Und wenn nichts davon hilft? Dann rät der Forscher, möglichst viel verschiedene Musik zu hören und den Ohrwurm ein wenig lieb zu gewinnen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein lockerer Artikel eines Forschers, der selbst über Ohrwürmer arbeitet. Dass Wiederholung und Vertrautheit eine große Rolle spielen, ist gut belegt. Die Erklärung mit dem Ruhezustandsnetzwerk ist plausibel, aber noch nicht abschließend geklärt. Auch für die Tipps gibt es keine Garantie, nicht bei jedem wirkt dasselbe."
+          }
+        ]
+      },
+      "sum": "Ein **Ohrwurm** entsteht, weil das Gehirn Musik in Päckchen speichert und Wiederholungen nur einmal ablegt. Träumen wir vor uns hin, ist das **Ruhezustandsnetzwerk** aktiv, und der Teil, der mitzählt, fehlt. Also läuft das Bruchstück im Kreis. Dagegen hilft Aufmerksamkeit oder ein Lied, das sich kaum wiederholt.",
+      "tell": "Gegen einen Ohrwurm hilft angeblich „Happy Birthday“. Hängen bleiben vor allem Lieder, in denen sich ein Stück sofort wiederholt. Bei „Happy Birthday“ gibt es das nicht, also findet die Schleife im Kopf keinen Halt.",
+      "short": [
+        "Ein Wort reicht, und schon läuft das Lied im Kopf. Aber nie das ganze, sondern immer dieselben paar Takte. Warum spielt das Gehirn nicht einfach weiter?",
+        "Ein Lied liegt im Kopf nicht als Aufnahme, sondern als Päckchen mit Anleitung: Strophe zweimal, Refrain viermal. Jemand muss also mitzählen. Und wenn gerade keiner aufpasst?",
+        "Beim Tagträumen pausiert genau dieser Teil. Übrig bleibt nur: am Ende zurück zum Anfang. Darum kommt der Ohrwurm so gern unter der Dusche und verschwindet, wenn du dich konzentrierst."
+      ],
+      "terms": [
+        {
+          "term": "Ruhezustandsnetzwerk",
+          "main": true,
+          "text": "Hirnregionen, die besonders aktiv sind, wenn wir nichts Bestimmtes tun und die Gedanken schweifen. Auf Englisch „default mode network“."
+        },
+        {
+          "term": "Unwillkürliche musikalische Vorstellung",
+          "text": "Der Fachname für den Ohrwurm: Musik, die von selbst im Kopf läuft, ohne dass man es will.",
+          "wort": "unwillkürliche musikalische Vorstellung"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welche Lieder werden besonders leicht zum Ohrwurm?",
+          "options": [
+            "Lieder, die man nur einmal gehört hat",
+            "Lieder, in denen ein Stück sofort wiederholt wird",
+            "Lieder ohne Text"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum hört der Ohrwurm nicht von selbst auf?",
+          "options": [
+            "Das Ohr sendet weiter Signale",
+            "Das Lied ist noch nicht zu Ende",
+            "Beim Tagträumen zählt niemand im Kopf mit"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was hilft gegen einen Ohrwurm?",
+          "a": "Die Aufmerksamkeit wecken, etwa durch lautes Vorsingen, oder an ein Lied ohne direkte Wiederholungen denken."
+        }
+      ],
+      "related": [
+        "2026-12-musik-und-erinnerung",
+        "2026-12-gehirn-braucht-pausen"
+      ],
+      "flags": [],
+      "art": "note",
+      "en": {
+        "typeLabel": "Article by a music psychologist",
+        "bullets": [
+          "Music is not stored in the head as a recording",
+          "Who presses “again” in the brain",
+          "Why Happy Birthday can help"
+        ],
+        "blurb": "Sometimes a single word is enough, and the song is off. Always the same passage, over and over again. Almost everyone knows earworms. A music psychologist explains why it is never the whole song that gets stuck, and reveals how to get rid of it.",
+        "explanation": {
+          "minutes": 2,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Just one word"
+            },
+            {
+              "t": "p",
+              "text": "Think of Baby Shark for a moment. Can you hear it already? Then I am sorry. That is just how an earworm starts: a word, a similar sound or the bus on which you usually listen to music, and off goes the song. Researchers call it involuntary musical imagery. More than 90 per cent of people know it. The music psychologist Emery Schubert thinks earworms reveal a lot about how music is stored in the mind."
+            },
+            {
+              "t": "h",
+              "text": "Not a recording but a plan"
+            },
+            {
+              "t": "p",
+              "text": "You might think a song lies in memory like a recording that is played from beginning to end. But that is not so. The brain is thrifty. It breaks music down into small packets, and whatever repeats is stored only once."
+            },
+            {
+              "t": "p",
+              "text": "It also remembers a kind of set of instructions: first the introduction, then the verse twice, then the chorus four times, then back to the verse. The more often we hear the song, the more firmly packets and instructions are bound together."
+            },
+            {
+              "t": "easy",
+              "text": "It is like a knitting pattern. That does not list every stitch either, but says: repeat rows two to five, eight times in all."
+            },
+            {
+              "t": "h",
+              "text": "Which songs get stuck"
+            },
+            {
+              "t": "p",
+              "text": "So the most dangerous songs are those in which a passage comes again at once and without a pause, as in many choruses. Kylie Minogue’s Can’t Get You Out of My Head is such a case, and the title fits too. Habit adds to it. If a song is playing everywhere for weeks, its chances are good."
+            },
+            {
+              "t": "h",
+              "text": "When nobody is counting"
+            },
+            {
+              "t": "p",
+              "text": "Why does it not stop, then? Schubert points to the default mode network. This is a group of brain regions that is especially active when we daydream and our thoughts wander. In the shower, for example, or while washing up."
+            },
+            {
+              "t": "p",
+              "text": "In this state the part that pays attention is missing. It would know how often the chorus comes and what follows. Without it, all that is left of the instructions is: when you reach the end, go back to the start. So the fragment goes round in circles, because nobody tells it that it is over."
+            },
+            {
+              "t": "h",
+              "text": "How to get rid of it"
+            },
+            {
+              "t": "p",
+              "text": "Many people like their earworms, by the way. But sometimes a scrap stays stuck for hours or even days. Then it helps to interrupt the daydreaming network."
+            },
+            {
+              "t": "p",
+              "text": "One way is to sing the song aloud to other people. This demands attention and works, but it can be embarrassing. A swap is less conspicuous: think of another song that hardly repeats itself. Schubert mentions Happy Birthday. It has no passage that comes again at once, so the loop finds nothing to hold on to. One company has even published a 40-second piece against earworms based on this principle."
+            },
+            {
+              "t": "p",
+              "text": "And if none of it helps? Then the researcher advises listening to lots of different music and growing a little fond of the earworm."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A relaxed article by a researcher who works on earworms himself. That repetition and familiarity play a large part is well supported. The explanation involving the default mode network is plausible but not finally settled. Nor is there any guarantee for the tips; the same thing does not work for everyone."
+            }
+          ]
+        },
+        "sum": "An **earworm** arises because the brain stores music in packets and files repetitions only once. When we daydream, the **default mode network** is active, and the part that keeps count is missing. So the fragment goes round in circles. What helps is attention, or a song that hardly repeats itself.",
+        "tell": "Happy Birthday is said to help against an earworm. The songs that get stuck are mostly those in which a passage repeats at once. Happy Birthday has nothing of the kind, so the loop in your head finds nothing to hold on to.",
+        "short": [
+          "One word is enough, and the song is running in your head. But never the whole of it, always the same few bars. Why does the brain not simply play on?",
+          "A song is not stored in the mind as a recording but as packets with instructions: verse twice, chorus four times. So someone has to keep count. And if nobody is paying attention?",
+          "While you daydream, that very part takes a break. All that is left is: at the end, back to the start. That is why earworms love the shower and vanish when you concentrate."
+        ],
+        "terms": [
+          {
+            "term": "Default mode network",
+            "text": "Brain regions that are especially active when we are doing nothing in particular and our thoughts wander."
+          },
+          {
+            "term": "Involuntary musical imagery",
+            "text": "The technical name for an earworm: music that plays in the head by itself, without our wanting it.",
+            "wort": "involuntary musical imagery"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Which songs turn into earworms most easily?",
+            "options": [
+              "Songs you have heard only once",
+              "Songs in which a passage repeats at once",
+              "Songs without words"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why does an earworm not stop by itself?",
+            "options": [
+              "The ear keeps sending signals",
+              "The song is not over yet",
+              "Nobody keeps count while we daydream"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What helps against an earworm?",
+            "a": "Waking up your attention, for instance by singing aloud, or thinking of a song without immediate repetitions."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-land-ohne-ratten",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Natur",
+      "mood": [
+        "staunen",
+        "schmunzeln"
+      ],
+      "subtopic": "Tiere und Menschen",
+      "type": "essay",
+      "typeLabel": "Reportage aus der Geschichte",
+      "title": "Das Land ohne Ratten",
+      "source": {
+        "title": "How Alberta eradicated rats",
+        "publication": "Works in Progress",
+        "platform": "Works in Progress",
+        "url": "https://worksinprogress.co/issue/albertas-war-on-rats/",
+        "minutes": 11,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Bürgermeister, der jede Ratte essen wollte",
+        "875 Meldungen, 47 echte Ratten",
+        "Warum elf Cent im Jahr genügen"
+      ],
+      "blurb": "Wo Menschen leben, leben Ratten. Nur nicht in Alberta. Die kanadische Provinz ist fast doppelt so groß wie Deutschland und seit mehr als siebzig Jahren rattenfrei. Gelungen ist das mit einem schmalen Streifen Land, einer Radiosendung, viel Gift und einer Ausdauer, die nie Feierabend macht.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein weißer Fleck auf der Karte"
+          },
+          {
+            "t": "p",
+            "text": "Auf einer Weltkarte der Ratten ist fast alles gefüllt, wo Menschen wohnen. New York zählt etwa drei Millionen, ungefähr eine auf drei Einwohner. Und dann gibt es einen großen weißen Fleck: Alberta in Kanada. Fast fünf Millionen Menschen leben dort, es gibt zwei Millionenstädte, Farmen und volle Getreidespeicher. Nur Ratten haben sich dort nie festgesetzt. Nach der Antarktis ist es das größte rattenfreie Gebiet der Erde."
+          },
+          {
+            "t": "h",
+            "text": "24 Kilometer im Jahr"
+          },
+          {
+            "t": "p",
+            "text": "Amerika hatte ursprünglich gar keine Ratten. Die Wanderratte kam um 1775 auf Schiffen aus Europa. Sie lebt von dem, was wir wegwerfen, und ein Weibchen kann im Jahr 50 bis 80 Junge durchbringen. Von den Häfen zog sie nach Westen, als blinder Passagier in Zügen und Lastwagen, rund 24 Kilometer pro Jahr."
+          },
+          {
+            "t": "p",
+            "text": "1950 entdeckten Fachleute, die eigentlich eine Krankheit bei wilden Nagetieren untersuchten, auf einer Farm an Albertas Ostgrenze die ersten Wanderratten. Die Regierung rief den Notstand aus."
+          },
+          {
+            "t": "h",
+            "text": "Nur eine Tür zu bewachen"
+          },
+          {
+            "t": "p",
+            "text": "Die rettende Idee hatte William Lobay vom Landwirtschaftsamt. Im Norden war es den Ratten zu kalt, im Westen standen die Berge, im Süden wohnte kaum jemand. Kommen konnten sie nur aus dem Osten. Also musste man nicht das ganze Land verteidigen, sondern einen Streifen von 600 Kilometern Länge und 29 Kilometern Breite."
+          },
+          {
+            "t": "p",
+            "text": "Dort wurde jeder Hof, jeder Speicher und jede Scheune kontrolliert. Und weil Ratten in der kargen Prärie zwischen den Höfen kaum überleben, kamen sie fast nur mit Menschen voran, versteckt in Heu und Fracht."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie bei einem Wasserschaden. Du musst nicht jedes Zimmer abdichten, wenn du das eine Rohr findest, aus dem es tropft. Du musst nur schnell sein."
+          },
+          {
+            "t": "h",
+            "text": "Krieg den Ratten"
+          },
+          {
+            "t": "p",
+            "text": "Die meisten Menschen in Alberta hatten noch nie eine Ratte gesehen. Die Beamten verteilten deshalb konservierte Tiere, damit man sie erkennt. Es gab Plakate, eine Radiosendung und Telefonnummern für Meldungen. Der Ton erinnerte an den Kalten Krieg: Der Feind sickert aus dem Osten ein. Ein Gesetz verpflichtete jeden, Ratten zu vernichten, und wer trotz Mahnung nichts tat, musste zahlen."
+          },
+          {
+            "t": "p",
+            "text": "Nicht alle machten sofort mit. Ein Bürgermeister war sicher, dass es bei ihm keine gab, und versprach, jede zu essen, die man finde. Man brachte ihm einen ganzen Korb aus dem örtlichen Schlachthof. Danach änderte er seine Meinung."
+          },
+          {
+            "t": "h",
+            "text": "Der Preis"
+          },
+          {
+            "t": "p",
+            "text": "Sauber war der Anfang nicht. Mehr als 63 Tonnen Arsenpulver wurden in 8.000 Gebäuden ausgestreut, und daran starben auch Haustiere und Vieh. Manchen Bewohnern wurde gesagt, das Mittel sei nur für Nagetiere gefährlich. Das war falsch."
+          },
+          {
+            "t": "p",
+            "text": "Später kam Warfarin, ein Gift, das langsam wirkt und für andere weniger gefährlich ist. Ein Beamter aß bei Versammlungen selbst davon, um die Leute zu überzeugen. In geringer Menge dient der Stoff sogar als Blutverdünner für Menschen."
+          },
+          {
+            "t": "h",
+            "text": "Ein Sieg, der nie fertig ist"
+          },
+          {
+            "t": "p",
+            "text": "Rattenfrei heißt nicht, dass nie eine kommt. Jedes Jahr schaffen es einige über die Grenze. Entscheidend ist, dass sie sich nicht vermehren. Noch heute werden Tausende Gebäude im Streifen mindestens einmal im Jahr kontrolliert. Selbst als Haustier sind Ratten verboten, und ein Besitzer flog auf, weil auf einem Foto im Netz sein Nummernschild zu sehen war."
+          },
+          {
+            "t": "p",
+            "text": "Die Menschen haben sich so an das Leben ohne Ratten gewöhnt, dass sie Eichhörnchen melden. Von 875 Hinweisen im Jahr 2025 waren 47 echt. Das Ganze kostet weniger als elf kanadische Cent pro Kopf und Jahr. Die Nachbarprovinz gibt mehr als doppelt so viel aus und hat trotzdem überall Ratten."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein gründlich recherchierter Text in einem Magazin, das sich für technische und politische Lösungen begeistert. Die Schattenseiten, vor allem das Arsen, kommen offen vor. Übertragen lässt sich das Beispiel kaum: Alberta handelte, bevor die Ratten da waren, und hatte mit Bergen, Kälte und leerer Prärie viel Glück mit der Lage."
+          }
+        ]
+      },
+      "sum": "Die kanadische Provinz **Alberta** ist seit über siebzig Jahren rattenfrei, weil sie früh handelte und nur einen schmalen Streifen an der Ostgrenze überwachen musste. Entscheidend ist **Vorbeugung**: Einzelne Ratten kommen weiter herein, dürfen sich aber nicht festsetzen. Das kostet viel weniger als der Kampf gegen eine Plage, die schon da ist.",
+      "tell": "In der kanadischen Provinz Alberta gibt es seit siebzig Jahren keine Ratten. Die Leute dort kennen sie so wenig, dass sie Eichhörnchen melden. Von 875 gemeldeten Ratten waren zuletzt nur 47 wirklich welche.",
+      "short": [
+        "Wo Menschen leben, leben auch Ratten. Nur in einer kanadischen Provinz, fast doppelt so groß wie Deutschland, nicht. Was haben die Leute in Alberta anders gemacht als der Rest der Welt?",
+        "1950 tauchten an der Ostgrenze die ersten auf. Im Norden war es ihnen zu kalt, im Westen standen Berge, im Süden wohnte kaum jemand. Es gab also nur eine einzige Tür.",
+        "Diese Tür bewacht Alberta bis heute. Jedes Jahr kommen Ratten herein, aber keine darf sich vermehren. Der Sieg besteht darin, nie mit dem Aufpassen aufzuhören."
+      ],
+      "terms": [
+        {
+          "term": "Invasive Art",
+          "main": true,
+          "text": "Ein Tier oder eine Pflanze, die der Mensch in ein fremdes Gebiet bringt und die sich dort stark ausbreitet und Schaden anrichtet.",
+          "wort": "Die Wanderratte kam um 1775 auf Schiffen aus Europa"
+        },
+        {
+          "term": "Warfarin",
+          "text": "Ein Mittel, das die Blutgerinnung hemmt. In hoher Dosis ist es Rattengift, in kleiner ein Medikament gegen Blutgerinnsel."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum reichte ein schmaler Streifen zur Abwehr?",
+          "options": [
+            "Ratten konnten nur von Osten her kommen",
+            "Mehr Geld war nicht da",
+            "Ratten meiden breite Straßen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was heißt „rattenfrei“ in Alberta?",
+          "options": [
+            "Es kommt nie eine Ratte über die Grenze",
+            "Ratten leben nur im Zoo",
+            "Es gibt keine Ratten, die sich dort vermehren"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum gelang Alberta, was sonst kaum gelingt?",
+          "a": "Es handelte früh, musste nur eine Grenze bewachen und hat nie aufgehört zu kontrollieren."
+        }
+      ],
+      "related": [
+        "2026-12-kluge-stadtvoegel",
+        "2026-12-schaetze-im-muell"
+      ],
+      "flags": [],
+      "art": "ratte",
+      "en": {
+        "typeLabel": "Report from history",
+        "bullets": [
+          "A mayor who promised to eat every rat",
+          "875 reports, 47 actual rats",
+          "Why eleven cents a year are enough"
+        ],
+        "blurb": "Where people live, rats live. Just not in Alberta. The Canadian province is almost twice the size of Germany and has been rat-free for more than seventy years. It managed this with a narrow strip of land, a radio show, a lot of poison and a persistence that never clocks off.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A blank spot on the map"
+            },
+            {
+              "t": "p",
+              "text": "On a world map of rats almost everything is filled in where people live. New York counts about three million, roughly one for every three residents. And then there is a large blank spot: Alberta in Canada. Almost five million people live there; there are two cities of over a million, farms and full grain stores. Only rats have never settled there. After Antarctica it is the largest rat-free area on earth."
+            },
+            {
+              "t": "h",
+              "text": "24 kilometres a year"
+            },
+            {
+              "t": "p",
+              "text": "Originally America had no rats at all. The brown rat came around 1775 on ships from Europe. It lives on what we throw away, and a female can raise 50 to 80 young in a year. From the ports it moved west, as a stowaway on trains and lorries, about 24 kilometres a year."
+            },
+            {
+              "t": "p",
+              "text": "In 1950 experts who were actually studying a disease in wild rodents discovered the first brown rats on a farm on Alberta’s eastern border. The government declared an emergency."
+            },
+            {
+              "t": "h",
+              "text": "Only one door to guard"
+            },
+            {
+              "t": "p",
+              "text": "The idea that saved the day came from William Lobay of the agriculture department. In the north it was too cold for the rats, in the west stood the mountains, in the south hardly anyone lived. They could come only from the east. So you did not have to defend the whole country but a strip 600 kilometres long and 29 kilometres wide."
+            },
+            {
+              "t": "p",
+              "text": "Every farm, every grain store and every barn there was inspected. And because rats hardly survive on the bare prairie between the farms, they got ahead almost only with people, hidden in hay and freight."
+            },
+            {
+              "t": "easy",
+              "text": "It is like water damage. You do not have to seal every room if you find the one pipe that drips. You just have to be quick."
+            },
+            {
+              "t": "h",
+              "text": "War on rats"
+            },
+            {
+              "t": "p",
+              "text": "Most people in Alberta had never seen a rat. So officials handed out preserved ones to show what they looked like. There were posters, a radio show and telephone numbers for reports. The tone recalled the Cold War: the enemy is seeping in from the east. A law obliged everyone to destroy rats, and anyone who did nothing despite warnings had to pay."
+            },
+            {
+              "t": "p",
+              "text": "Not everybody joined in at once. One mayor was sure there were none in his town and promised to eat any that were found. He was presented with a whole basketful from the local slaughterhouse. After that he changed his mind."
+            },
+            {
+              "t": "h",
+              "text": "The price"
+            },
+            {
+              "t": "p",
+              "text": "The beginning was not clean. More than 63 tonnes of arsenic powder were spread in 8,000 buildings, and pets and livestock died of it too. Some residents were told the stuff was dangerous only to rodents. That was false."
+            },
+            {
+              "t": "p",
+              "text": "Later came warfarin, a poison that works slowly and is less dangerous to others. One official ate some himself at public meetings to convince people. In small amounts the substance even serves as a blood thinner for humans."
+            },
+            {
+              "t": "h",
+              "text": "A victory that is never finished"
+            },
+            {
+              "t": "p",
+              "text": "Rat-free does not mean that none ever arrives. Every year some make it across the border. What matters is that they do not breed. Even today thousands of buildings in the strip are checked at least once a year. Rats are banned even as pets, and one owner was found out because a photo online showed the number plate of their car."
+            },
+            {
+              "t": "p",
+              "text": "People have grown so used to life without rats that they report squirrels. Of 875 tips in 2025, 47 were genuine. The whole thing costs less than eleven Canadian cents per head a year. The neighbouring province spends more than twice as much and still has rats everywhere."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A thoroughly researched piece in a magazine that is enthusiastic about technical and political solutions. The dark sides, above all the arsenic, are dealt with openly. The example can hardly be copied: Alberta acted before the rats were there, and with mountains, cold and empty prairie it was very lucky in its location."
+            }
+          ]
+        },
+        "sum": "The Canadian province of **Alberta** has been rat-free for over seventy years because it acted early and had to watch only a narrow strip along its eastern border. What counts is **prevention**: single rats still get in but must not settle. That costs far less than fighting a plague that has already arrived.",
+        "tell": "The Canadian province of Alberta has had no rats for seventy years. People there know them so little that they report squirrels. Of 875 reported rats recently, only 47 really were.",
+        "short": [
+          "Where people live, rats live too. Except in one Canadian province, almost twice the size of Germany. What did the people of Alberta do differently from the rest of the world?",
+          "In 1950 the first ones turned up on the eastern border. In the north it was too cold for them, in the west stood mountains, in the south hardly anyone lived. So there was only one door.",
+          "Alberta guards that door to this day. Every year rats get in, but none may breed. The victory consists in never ceasing to keep watch."
+        ],
+        "terms": [
+          {
+            "term": "Invasive species",
+            "text": "An animal or plant that humans bring to a foreign area, where it spreads strongly and does damage.",
+            "wort": "The brown rat came around 1775 on ships from Europe"
+          },
+          {
+            "term": "Warfarin",
+            "text": "A substance that stops blood from clotting. In high doses it is rat poison, in small ones a medicine against blood clots."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why was a narrow strip enough for defence?",
+            "options": [
+              "Rats could come only from the east",
+              "There was no more money",
+              "Rats avoid wide roads"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What does “rat-free” mean in Alberta?",
+            "options": [
+              "No rat ever crosses the border",
+              "Rats live only in the zoo",
+              "There are no rats breeding there"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "Why did Alberta manage what hardly anyone else does?",
+            "a": "It acted early, had to guard only one border and has never stopped checking."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-tanzwut",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Geschichte",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Seltsame Ereignisse",
+      "type": "essay",
+      "typeLabel": "Essay zur Kulturgeschichte",
+      "title": "Als eine ganze Stadt nicht aufhören konnte zu tanzen",
+      "source": {
+        "title": "The Dancing Plague of 1518",
+        "publication": "The Public Domain Review",
+        "platform": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/essay/the-dancing-plague-of-1518/",
+        "minutes": 11,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Eine Frau tanzt los, ohne Musik",
+        "Der Stadtrat bestellt ein Orchester",
+        "Rote Schuhe gegen den Fluch"
+      ],
+      "blurb": "Straßburg, Juli 1518. Eine Frau beginnt auf der Gasse zu tanzen und hört nicht mehr auf. Nach einem Monat sind es vierhundert. Die Ärzte raten, noch mehr zu tanzen, und die Stadt baut dafür sogar eine Bühne. Was war da los? Die beste Erklärung führt tief in die Köpfe der Menschen.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Frau Troffea tanzt"
+          },
+          {
+            "t": "p",
+            "text": "Straßburg, 14. Juli 1518. Vor ihrem Fachwerkhaus beginnt Frau Troffea zu tanzen. Musik gibt es keine. Ihr Mann fleht sie an aufzuhören, sie tanzt weiter, bis sie bei Dunkelheit zusammenbricht. Am nächsten Morgen steht sie mit geschwollenen Füßen wieder auf der Gasse. Händler, Bettler, Priester und Nonnen schauen zu."
+          },
+          {
+            "t": "p",
+            "text": "Nach vier bis sechs Tagen lässt die Stadt sie auf einem Wagen fortbringen, zu einem Schrein des heiligen Vitus bei Zabern. Da ist es schon zu spät. Andere haben angefangen, es ihr nachzutun. Binnen Tagen sind es mehr als dreißig."
+          },
+          {
+            "t": "h",
+            "text": "Die Kur: noch mehr tanzen"
+          },
+          {
+            "t": "p",
+            "text": "Die Geistlichen sehen darin die Strafe eines zornigen Heiligen. Der Stadtrat hört lieber auf die Ärzte. Die sprechen von einer natürlichen Krankheit durch überhitztes Blut und empfehlen, die Kranken sollten sich den Anfall aus dem Leib tanzen."
+          },
+          {
+            "t": "p",
+            "text": "Also werden Zunfthäuser zu Tanzsälen, und auf dem Pferdemarkt entsteht eine Bühne. Die Stadt bezahlt Dutzende Musiker und dazu gesunde Tänzer, damit niemand stehen bleibt. Es geht furchtbar schief. Wer zuschaut, sieht keine Heilung, sondern die Wut des Heiligen, und fürchtet um sich selbst. Nach einem Monat zählt eine Chronik vierhundert Betroffene. In den schlimmsten Tagen sollen bis zu fünfzehn Menschen gestorben sein."
+          },
+          {
+            "t": "h",
+            "text": "Rote Schuhe und Weihwasser"
+          },
+          {
+            "t": "p",
+            "text": "Der Rat macht eine Kehrtwende. Die Bühnen verschwinden, Tanz und Musik sind bis September fast überall verboten. Nur auf Hochzeiten und ähnlichen Feiern darf man noch tanzen, aber bitte zu Saiteninstrumenten und ohne Trommeln."
+          },
+          {
+            "t": "p",
+            "text": "Die schwersten Fälle fährt man zum Schrein. Priester stellen sie unter eine Figur des Vitus, geben ihnen kleine Kreuze in die Hand und ziehen ihnen rote Schuhe an, mit Weihwasser besprengt und mit geweihtem Öl bemalt. Dazu Weihrauch und lateinische Formeln. Und tatsächlich: Es hilft. Nach gut einem Monat ist der Spuk vorbei."
+          },
+          {
+            "t": "h",
+            "text": "War es der Pilz?"
+          },
+          {
+            "t": "p",
+            "text": "Lange hieß es, Mutterkorn sei schuld, ein giftiger Pilz auf feuchtem Roggen. Er löst Zuckungen und Wahnbilder aus. Der Historiker John Waller hält das für ausgeschlossen. Mutterkorn drosselt nämlich auch die Durchblutung in Armen und Beinen. Wer damit vergiftet ist, kann nicht tagelang tanzen."
+          },
+          {
+            "t": "p",
+            "text": "Der berühmte Arzt Paracelsus, der acht Jahre später in die Stadt kam, hatte eine andere Idee: Frau Troffea habe nur ihren Mann ärgern wollen. Das sagt vermutlich mehr über Paracelsus als über sie."
+          },
+          {
+            "t": "h",
+            "text": "Eine Krankheit, an die alle glaubten"
+          },
+          {
+            "t": "p",
+            "text": "Waller sieht die Ursache in den Köpfen. Hinter den Menschen lagen Missernten und politische Unruhe, und mit der Syphilis war eine neue, schreckliche Krankheit gekommen. Dazu glaubten sie fest, dass der heilige Vitus Sünder mit einem Tanzfluch bestraft. Ähnliche Fälle hatte es in der Gegend schon gegeben. Die Not suchte sich also eine Form, und diese Form kannte jeder."
+          },
+          {
+            "t": "easy",
+            "text": "Gähnt im Zug jemand, gähnt bald der halbe Wagen. Keiner hat es beschlossen, und keiner spielt es vor. Nur ist ein Gähnen schnell vorbei."
+          },
+          {
+            "t": "p",
+            "text": "Waller spricht von seelischer Ansteckung. In Trance spüren Menschen Schmerz und Müdigkeit kaum, das kennt man aus Zeremonien in vielen Ländern. Und er verweist auf einen Fall aus Ostafrika im 20. Jahrhundert: An einer Missionsschule bekamen zwei Mädchen einen Lachanfall. Bald lachten und weinten zwei Drittel der Schülerinnen und Schüler, die Schule musste schließen, und die Kinder trugen es in ihre Dörfer. Mehrere hundert Fälle zählten die Ärzte."
+          },
+          {
+            "t": "p",
+            "text": "Das erklärt auch, warum die roten Schuhe halfen. Was der Glaube ausgelöst hatte, konnte der Glaube beenden."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein anschaulich erzählter Essay, der sich stark auf das Buch des Historikers John Waller stützt. Dass es die Tanzwut gab, ist durch viele Quellen belegt. Die Zahl der Toten ist dagegen unsicher, und Wallers Erklärung ist die überzeugendste, aber nicht beweisbar. Viele Chroniken entstanden erst Jahrzehnte später."
+          }
+        ]
+      },
+      "sum": "1518 tanzten in Straßburg Hunderte tagelang bis zum Umfallen. Der Historiker John Waller erklärt die **Tanzwut** mit **seelischer Ansteckung**: Hunger und Angst hatten die Menschen mürbe gemacht, und alle glaubten an den Tanzfluch des heiligen Vitus. Das giftige **Mutterkorn** scheidet aus, denn damit könnte niemand tagelang tanzen.",
+      "tell": "1518 konnten in Straßburg Hunderte Menschen nicht mehr aufhören zu tanzen. Die Ärzte rieten, sie sollten sich einfach ausleben. Also baute die Stadt eine Bühne und bezahlte Musiker. Danach tanzten noch viel mehr.",
+      "short": [
+        "Straßburg, Juli 1518. Eine Frau beginnt auf der Straße zu tanzen, ganz ohne Musik. Sie tanzt tagelang. Dann fangen die Zuschauer auch an. Was ist hier los?",
+        "Die Ärzte glauben an überhitztes Blut, die Priester an einen Fluch. Später verdächtigt man einen giftigen Pilz im Brot. Doch mit dieser Vergiftung könnte niemand tagelang tanzen.",
+        "Wahrscheinlich war es der Glaube selbst. Die Menschen waren verzweifelt, und jeder kannte den Tanzfluch des heiligen Vitus. So griff die Angst von einem auf den anderen über."
+      ],
+      "terms": [
+        {
+          "term": "Massenpsychogene Erkrankung",
+          "main": true,
+          "text": "Beschwerden, die sich in einer Gruppe ausbreiten, ohne dass es einen Erreger oder ein Gift gibt. Früher sagte man Massenhysterie.",
+          "wort": "seelischer Ansteckung"
+        },
+        {
+          "term": "Mutterkorn",
+          "text": "Ein giftiger Pilz, der auf Roggen wächst. Im Mittelalter vergiftete er viele Menschen, die davon verdorbenes Brot aßen."
+        },
+        {
+          "term": "Veitstanz",
+          "text": "Der alte Name für die Tanzwut, nach dem heiligen Veit, lateinisch Vitus.",
+          "wort": "Tanzfluch"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum kann Mutterkorn nicht die Ursache gewesen sein?",
+          "options": [
+            "Es wächst nicht bei Straßburg",
+            "Es drosselt die Durchblutung, so könnte man nicht tagelang tanzen",
+            "Niemand aß damals Roggen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was machte der Stadtrat zuerst?",
+          "options": [
+            "Er verbot jede Musik",
+            "Er schloss die Stadttore",
+            "Er bezahlte Musiker und baute eine Bühne"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Wie erklärt John Waller die Tanzwut von 1518?",
+          "a": "Mit großer Not und dem festen Glauben an den Tanzfluch des heiligen Vitus, der sich von Mensch zu Mensch übertrug."
+        }
+      ],
+      "related": [
+        "2026-12-falscher-formosaner",
+        "2026-12-tiere-als-aerzte"
+      ],
+      "flags": [],
+      "art": "tanz",
+      "en": {
+        "typeLabel": "Essay in cultural history",
+        "bullets": [
+          "A woman starts to dance, with no music",
+          "The city council hires an orchestra",
+          "Red shoes against the curse"
+        ],
+        "blurb": "Strasbourg, July 1518. A woman begins to dance in the street and does not stop. A month later there are four hundred. The doctors advise even more dancing, and the city actually builds a stage for it. What was going on? The best explanation leads deep into people’s minds.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Frau Troffea dances"
+            },
+            {
+              "t": "p",
+              "text": "Strasbourg, 14 July 1518. Outside her half-timbered house Frau Troffea starts to dance. There is no music. Her husband begs her to stop; she dances on until she collapses at nightfall. The next morning she is back in the street on swollen feet. Traders, beggars, priests and nuns look on."
+            },
+            {
+              "t": "p",
+              "text": "After four to six days the city has her taken away on a cart, to a shrine of Saint Vitus near Saverne. By then it is too late. Others have begun to do as she did. Within days there are more than thirty."
+            },
+            {
+              "t": "h",
+              "text": "The cure: more dancing"
+            },
+            {
+              "t": "p",
+              "text": "The clergy see it as the punishment of an angry saint. The city council prefers to listen to the doctors. They speak of a natural disease caused by overheated blood and recommend that the sick should dance the fit out of their bodies."
+            },
+            {
+              "t": "p",
+              "text": "So guildhalls are turned into dance halls, and a stage goes up on the horse market. The city pays dozens of musicians, and healthy dancers as well, so that nobody stops. It goes horribly wrong. Those watching see not a cure but the saint’s fury, and fear for themselves. After a month a chronicle counts four hundred affected. On the worst days as many as fifteen people are said to have died."
+            },
+            {
+              "t": "h",
+              "text": "Red shoes and holy water"
+            },
+            {
+              "t": "p",
+              "text": "The council makes a U-turn. The stages vanish, and dancing and music are banned almost everywhere until September. Only at weddings and similar celebrations may people still dance, but to stringed instruments, please, and without drums."
+            },
+            {
+              "t": "p",
+              "text": "The worst cases are driven to the shrine. Priests place them beneath a figure of Vitus, put small crosses in their hands and red shoes on their feet, sprinkled with holy water and painted with consecrated oil. Add incense and Latin formulas. And indeed, it helps. After a good month the nightmare is over."
+            },
+            {
+              "t": "h",
+              "text": "Was it the fungus?"
+            },
+            {
+              "t": "p",
+              "text": "For a long time people blamed ergot, a poisonous fungus on damp rye. It causes twitching and hallucinations. The historian John Waller thinks that is impossible. Ergot also restricts the flow of blood to arms and legs. Anyone poisoned by it cannot dance for days."
+            },
+            {
+              "t": "p",
+              "text": "The famous physician Paracelsus, who came to the city eight years later, had another idea: Frau Troffea had only wanted to annoy her husband. That probably tells us more about Paracelsus than about her."
+            },
+            {
+              "t": "h",
+              "text": "A disease that everyone believed in"
+            },
+            {
+              "t": "p",
+              "text": "Waller sees the cause in people’s minds. Behind them lay bad harvests and political unrest, and with syphilis a new and terrible disease had arrived. On top of that they firmly believed that Saint Vitus punished sinners with a dancing curse. There had been similar cases in the area before. So their distress looked for a form, and it was a form everyone knew."
+            },
+            {
+              "t": "easy",
+              "text": "If someone yawns on a train, soon half the carriage is yawning. Nobody has decided to, and nobody is acting. Only, a yawn is quickly over."
+            },
+            {
+              "t": "p",
+              "text": "Waller speaks of psychic contagion. In a trance people hardly feel pain or tiredness; this is known from ceremonies in many countries. And he points to a case from East Africa in the 20th century: at a mission school two girls got the giggles. Soon two thirds of the pupils were laughing and crying, the school had to close, and the children carried it to their villages. Doctors counted several hundred cases."
+            },
+            {
+              "t": "p",
+              "text": "That also explains why the red shoes helped. What belief had set off, belief could bring to an end."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A vividly told essay that leans heavily on the book by the historian John Waller. That the dancing plague happened is confirmed by many sources. The number of dead is uncertain, however, and Waller’s explanation is the most convincing one but cannot be proved. Many chronicles were written only decades later."
+            }
+          ]
+        },
+        "sum": "In 1518 hundreds of people in Strasbourg danced for days until they dropped. The historian John Waller explains the **dancing plague** by **psychic contagion**: hunger and fear had worn people down, and everyone believed in the dancing curse of Saint Vitus. Poisonous **ergot** is ruled out, because nobody could dance for days with it.",
+        "tell": "In 1518 hundreds of people in Strasbourg could not stop dancing. The doctors advised letting them dance it out. So the city built a stage and paid musicians. After that, far more people danced.",
+        "short": [
+          "Strasbourg, July 1518. A woman starts to dance in the street, with no music at all. She dances for days. Then the onlookers start too. What is going on here?",
+          "The doctors believe in overheated blood, the priests in a curse. Later a poisonous fungus in the bread comes under suspicion. But with that poisoning nobody could dance for days.",
+          "It was probably belief itself. People were desperate, and everyone knew the dancing curse of Saint Vitus. So the fear spread from one person to the next."
+        ],
+        "terms": [
+          {
+            "term": "Mass psychogenic illness",
+            "text": "Symptoms that spread through a group although there is no germ or poison. It used to be called mass hysteria.",
+            "wort": "psychic contagion"
+          },
+          {
+            "term": "Ergot",
+            "text": "A poisonous fungus that grows on rye. In the Middle Ages it poisoned many people who ate bread spoiled by it."
+          },
+          {
+            "term": "Saint Vitus’ dance",
+            "text": "The old name for the dancing plague, after Saint Vitus.",
+            "wort": "dancing curse"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why can ergot not have been the cause?",
+            "options": [
+              "It does not grow near Strasbourg",
+              "It restricts blood flow, so nobody could dance for days",
+              "Nobody ate rye at the time"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What did the city council do first?",
+            "options": [
+              "It banned all music",
+              "It closed the city gates",
+              "It paid musicians and built a stage"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "How does John Waller explain the dancing plague of 1518?",
+            "a": "By great distress and a firm belief in Saint Vitus’ dancing curse, which spread from person to person."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-was-wir-essen",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Geschichte",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "subtopic": "Essen",
+      "type": "essay",
+      "typeLabel": "Aufsatz eines Kulturforschers",
+      "title": "Wie die Kartoffel deutsch wurde: eine kurze Geschichte des Essens",
+      "source": {
+        "title": "Facetten einer Ernährungs-Globalgeschichte. Esskultur als Resultat historischer Prozesse",
+        "publication": "Aus Politik und Zeitgeschichte",
+        "platform": "Aus Politik und Zeitgeschichte",
+        "url": "https://www.bpb.de/shop/zeitschriften/apuz/262254/facetten-einer-ernaehrungs-globalgeschichte/",
+        "minutes": 19,
+        "language": "de",
+        "paywall": false
+      },
+      "bullets": [
+        "100 Kilo Fleisch im Jahr, mitten im 16. Jahrhundert",
+        "Warum Spätzle eine Antwort auf die Kälte sind",
+        "Was ein Vulkan mit leeren Tellern zu tun hat"
+      ],
+      "blurb": "Kartoffeln sind deutsch, Tomaten italienisch und Spätzle gab es schon immer? Ein Kulturforscher räumt auf. Auf unseren Tellern liegen kleine Eiszeiten, Eroberungen und Revolutionen. Und was heute als uralte Tradition gilt, war oft einmal eine Notlösung oder ein exotisches Mitbringsel.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Mus, Brot und 150 Fastentage"
+          },
+          {
+            "t": "p",
+            "text": "Europa um 1500. Neun von zehn Menschen leben auf dem Land. Gegessen wird zweimal am Tag richtig, morgens in der Frühe und am Abend, dazu gibt es kleine Zwischenmahlzeiten. Auf dem Tisch stehen grobes Brot und Mus, ein Getreidebrei mit Schmalz. Man trinkt Wasser, Bier oder Wein. An bis zu 150 Tagen im Jahr verbietet die Kirche Fleisch. Wer reich ist, isst dann frischen Fisch, wer arm ist, gesalzenen."
+          },
+          {
+            "t": "p",
+            "text": "Trotzdem ging es vielen damals nicht schlecht. Mancherorts kamen im frühen 16. Jahrhundert auf jeden Kopf bis zu 100 Kilo Fleisch im Jahr. So viel sollte es lange nicht mehr geben. Denn dann wurde es kalt."
+          },
+          {
+            "t": "h",
+            "text": "Spätzle gegen die Kälte"
+          },
+          {
+            "t": "p",
+            "text": "Im letzten Drittel des 16. Jahrhunderts häuften sich lange Winter und verregnete Sommer. Die Ernten brachen ein, die Preise stiegen, und auf Weiden baute man nun lieber Getreide an. Bis um 1800 sank der Fleischverbrauch im deutschsprachigen Raum auf etwa 16 Kilo im Jahr. Fleisch wurde zum Zeichen von Wohlstand, für viele gab es das nur noch an Festtagen."
+          },
+          {
+            "t": "p",
+            "text": "Im Süden füllte man die Lücke mit Mehl. Schwäbische Spätzle und Semmelknödel, heute der Stolz der Region, erzählen noch von dieser Zeit."
+          },
+          {
+            "t": "h",
+            "text": "Die Fremden auf dem Teller"
+          },
+          {
+            "t": "p",
+            "text": "Nach 1492 begann ein gewaltiger Tausch zwischen den Kontinenten, den Historiker Columbian Exchange nennen. Weizen und Schweine fuhren nach Amerika, Truthahn, Mais, Kartoffeln, Kakao und Tomaten kamen zurück. Sie galten als kostbar. In Italien heißt die Tomate bis heute „pomodoro“, Goldapfel, in Österreich nannte man sie Paradiesapfel."
+          },
+          {
+            "t": "p",
+            "text": "Die Kartoffel brauchte Geduld. In den meisten deutschen Gegenden setzte sie sich erst im späten 18. Jahrhundert durch. Dann half sie, die alten Hungerkrisen zu überwinden, und bald hielten sie alle für etwas Deutsches. In Südeuropa übernahm der Mais diese Rolle, in Italien hieß er „Türkenkorn“, obwohl er aus Amerika kam."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie mit einem Freund, den jemand vor Jahren einmal mit auf eine Feier brachte. Heute weiß keiner mehr, wer es war, und ohne ihn wäre es keine Feier."
+          },
+          {
+            "t": "h",
+            "text": "Nüchtern ins Zeitalter der Vernunft"
+          },
+          {
+            "t": "p",
+            "text": "Auch Kaffee, Tee und Kakao kamen von weit her. Zuerst gab es sie als Arznei, dann als Getränk für Reiche und im 18. Jahrhundert schließlich für viele. Bis dahin waren die Alternativen zu Wasser meist alkoholisch gewesen. Nun saß man nüchtern zusammen und diskutierte. Der Kulturforscher Gunther Hirschfelder meint, dass diese neuen Lokale zur Aufklärung beigetragen haben."
+          },
+          {
+            "t": "h",
+            "text": "Hunger macht Geschichte"
+          },
+          {
+            "t": "p",
+            "text": "Wie eng Essen und Politik zusammenhängen, zeigte sich in Frankreich. 1787 und 1788 verdarben Dürre, Überschwemmungen und Hagel mindestens ein Fünftel der Ernte. Der Boden für die Revolution war bereitet. 1815 brach in Indonesien der Vulkan Tambora aus. Seine Asche verdunkelte den Himmel, und 1816 ging als „Jahr ohne Sommer“ in die Geschichte ein, mit Hunger bis nach Europa."
+          },
+          {
+            "t": "p",
+            "text": "Erst Dünger, Eisenbahn und Konservendose brachten die Wende. Um 1800 brauchte es vier Bauern, um einen Menschen zu ernähren, der selbst kein Bauer war. Hundert Jahre später versorgte ein Bauer vier."
+          },
+          {
+            "t": "h",
+            "text": "Sag mir, was du isst"
+          },
+          {
+            "t": "p",
+            "text": "Im 20. Jahrhundert wurde Essen zur Waffe, in den Weltkriegen, in der Ukraine unter Stalin, in den Konzentrationslagern. Nach 1945 kam im Westen die „Fresswelle“, 1958 standen die ersten Dosenravioli im Regal, und Gastarbeiter brachten ihre Küchen mit. Pizza und Döner empfindet heute kaum jemand als fremd."
+          },
+          {
+            "t": "p",
+            "text": "Früher bestimmte der Stand, wer was essen durfte. Heute wählen wir selbst und zeigen damit, wer wir sein wollen: vegan, regional oder mit gutem Gewissen genießend. Der Teller ist ein Spiegel geblieben, nur sehen wir jetzt uns selbst darin."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein dichter Überblicksaufsatz eines Professors, der Jahrhunderte in großen Schritten durchmisst. Zahlen zum Verbrauch vor 1800 sind Schätzungen, denn verlässliche Statistiken gab es nicht. Zusammenhänge wie der zwischen Kaffee und Aufklärung oder zwischen Missernte und Revolution sind gut begründet, aber immer nur ein Teil der Erklärung."
+          }
+        ]
+      },
+      "sum": "Was als typisch gilt, ist oft eine alte Notlösung oder ein Import. Spätzle ersetzten das Fleisch, als es im 16. Jahrhundert kälter wurde, und Kartoffel, Mais und Tomate kamen durch den **Columbian Exchange** aus Amerika. Esskultur ist immer ein Ergebnis von **Klima, Handel und Politik**, heute auch ein Zeichen dafür, wer man sein möchte.",
+      "tell": "Spätzle und Semmelknödel sind im Grunde eine Notlösung. Ende des 16. Jahrhunderts wurde es merklich kälter, Fleisch wurde knapp, und im Süden Deutschlands machte man die Leute eben mit Mehl satt. Heute ist es Tradition.",
+      "short": [
+        "Mancherorts aßen die Menschen im frühen 16. Jahrhundert bis zu 100 Kilo Fleisch im Jahr. Um 1800 waren es im deutschsprachigen Raum nur noch etwa 16. Wo ist das Fleisch geblieben?",
+        "Es wurde kalt. Ernten fielen aus, und Getreide verdrängte das Vieh. Dann kamen neue Pflanzen über den Atlantik: Mais, Tomaten und eine Knolle, auf die man hier lange keine Lust hatte.",
+        "Zweihundert Jahre später galt die Kartoffel als deutsch. Was wir Tradition nennen, war oft einmal fremd oder aus der Not geboren. Auf jedem Teller liegt ein Stück Weltgeschichte."
+      ],
+      "terms": [
+        {
+          "term": "Columbian Exchange",
+          "main": true,
+          "text": "Der große Austausch von Pflanzen, Tieren und Krankheiten zwischen Amerika und dem Rest der Welt nach 1492. Ohne ihn keine Pommes und keine Tomatensoße."
+        },
+        {
+          "term": "Jahr ohne Sommer",
+          "text": "1816. Nach dem Ausbruch des Vulkans Tambora war es in weiten Teilen der Nordhalbkugel so kalt, dass die Ernten ausfielen."
+        },
+        {
+          "term": "Subsistenzwirtschaft",
+          "text": "Man baut vor allem für den eigenen Bedarf an, nicht für den Verkauf. So lebten früher die meisten Menschen in Europa.",
+          "wort": "Neun von zehn Menschen leben auf dem Land"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum gab es ab dem späten 16. Jahrhundert weniger Fleisch?",
+          "options": [
+            "Die Kirche verbot es ganz",
+            "Es wurde kälter und Getreide verdrängte die Viehzucht",
+            "Alle aßen lieber Kartoffeln"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Woher stammt die Tomate?",
+          "options": [
+            "Aus Italien",
+            "Aus der Türkei",
+            "Aus Amerika"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was prägt nach Gunther Hirschfelder unsere Esskultur?",
+          "a": "Klima, Handel, Politik und Glaube. Vieles, was als typisch gilt, war einmal fremd oder eine Notlösung."
+        }
+      ],
+      "related": [
+        "2026-12-erfindung-des-supermarkts",
+        "2026-12-maerchen-vom-kartoffelchip"
+      ],
+      "flags": [],
+      "art": "teller"
+    }
+  ]
+}

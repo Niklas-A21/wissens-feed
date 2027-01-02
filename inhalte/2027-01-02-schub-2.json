@@ -1,0 +1,2571 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "cards": [
+    {
+      "id": "2027-01-heimvorteil",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Psychologie",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Sport",
+      "type": "essay",
+      "typeLabel": "Artikel eines Datenforschers",
+      "title": "Heimvorteil: Warum gewinnt man zu Hause öfter?",
+      "source": {
+        "title": "What really causes home field advantage – and why it’s on the decline",
+        "publication": "The Conversation",
+        "platform": "The Conversation",
+        "url": "https://theconversation.com/what-really-causes-home-field-advantage-and-why-its-on-the-decline-126086",
+        "minutes": 4,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Buhrufe lassen Profis ziemlich kalt",
+        "Wen das Publikum wirklich beeinflusst",
+        "Was eine Laufbahn mit Nachspielzeit zu tun hat"
+      ],
+      "blurb": "Zu Hause spielt es sich besser, das weiß jeder Fan. Nur warum? Ein Datenforscher hat nachgerechnet und die naheliegende Antwort verworfen. Die Spieler lässt das Gebrüll von den Rängen erstaunlich kalt. Jemand anderen auf dem Feld offenbar nicht.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Sieben Spiele, sieben Auswärtssiege"
+          },
+          {
+            "t": "p",
+            "text": "Herbst 2019, das Finale der amerikanischen Baseballliga. Washington gewinnt im siebten Spiel bei den Astros in Houston, und damit ist etwas passiert, das es noch nie gab: In allen sieben Spielen hat die Gastmannschaft gewonnen. Wo ist da der berühmte Heimvorteil geblieben? Es gibt ihn wirklich, sagt der Datenforscher Konstantinos Pelechrinis. Nur entsteht er anders, als die meisten glauben."
+          },
+          {
+            "t": "h",
+            "text": "Der Test an der Freiwurflinie"
+          },
+          {
+            "t": "p",
+            "text": "Viele Fans sind überzeugt, dass ihr Lärm den Gegner aus dem Tritt bringt. Im Basketball lässt sich das schön prüfen. Beim Freiwurf steht ein Spieler allein an der Linie. Niemand stört ihn, nur die Zuschauer hinter dem Korb toben. Pelechrinis hat alle Freiwürfe einer Saison der NBA ausgewertet. Ergebnis: Die Spieler treffen auswärts genauso gut wie zu Hause."
+          },
+          {
+            "t": "p",
+            "text": "Beim American Football sollen die Gäste im Lärm ihre Ansagen nicht hören. Dann müssten sie öfter zu früh loslaufen. Auch das tun sie nicht."
+          },
+          {
+            "t": "h",
+            "text": "Der Mann mit der Pfeife"
+          },
+          {
+            "t": "p",
+            "text": "Wenn nicht die Spieler, wer dann? Die Spur führt zum Schiedsrichter. Wo er nach Gefühl entscheiden muss, kommt das Heimteam im Schnitt etwas besser weg. In der NBA bekommt es pro Spiel 0,8 Freiwürfe mehr. Auch andere Pfiffe, etwa wegen Schrittfehlern, treffen öfter die Gäste. Im Eishockey gibt es für die Heimmannschaft sogar 20 Prozent weniger Strafen."
+          },
+          {
+            "t": "p",
+            "text": "Im Fußball zeigt es sich an der Nachspielzeit. Liegt das Heimteam mit einem Tor zurück, wird länger nachgespielt, als wenn es mit einem Tor führt. Und jetzt kommt das schönste Detail: Gibt es zwischen Rasen und Tribüne eine Laufbahn, ist dieser Effekt kleiner. Je weiter weg die Fans, desto gerechter offenbar der Pfiff."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir vor, du sollst einen Streit zwischen zwei Kindern schlichten, und die Großeltern des einen stehen hinter dir. Du willst fair sein. Trotzdem hörst du sie atmen."
+          },
+          {
+            "t": "p",
+            "text": "Mit Betrug hat das nichts zu tun. Die Schiedsrichter merken es vermutlich selbst nicht. Wer in Sekunden eine knappe Szene beurteilt, nimmt unbewusst jeden Hinweis auf, und ein Aufschrei von Zehntausenden ist ein ziemlich lauter."
+          },
+          {
+            "t": "h",
+            "text": "Müde Beine und dünne Luft"
+          },
+          {
+            "t": "p",
+            "text": "Der Rest hat handfeste Gründe. Reisen, enge Spielpläne und Zeitverschiebung kosten Kraft. Und manche Orte sind selbst ein Gegner. Denver liegt auf rund 1.600 Metern Höhe. Wer von unten kommt, kann dort Kopfschmerzen und Schwindel bekommen. Das Basketballteam der Stadt hat den stärksten Heimvorteil im ganzen Profisport."
+          },
+          {
+            "t": "h",
+            "text": "Warum der Vorteil schrumpft"
+          },
+          {
+            "t": "p",
+            "text": "Über die Jahre wird der Heimvorteil kleiner. Teams reisen bequemer und wissen mehr über Schlaf und die innere Uhr. Vor allem aber schauen die Schiedsrichter nicht mehr allein hin. Als im American Football der Videobeweis kam, sank der Anteil der Heimsiege von 58,5 auf 56 Prozent. Das klingt nach wenig. Es passt aber genau zu der Vermutung, dass knappe Entscheidungen vorher öfter an die Gastgeber gingen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Eine gut verständliche Auswertung, überwiegend mit Zahlen aus dem amerikanischen Profisport. Sie zeigt Zusammenhänge, aber keinen endgültigen Beweis, und der Autor nennt die Frage selbst offen. Als während der Corona-Pandemie ohne Publikum gespielt wurde, schrumpfte der Heimvorteil im europäischen Fußball je nach Studie unterschiedlich stark, verschwand aber meist nicht ganz."
+          }
+        ]
+      },
+      "sum": "Der **Heimvorteil** ist echt, kommt aber kaum daher, dass Lärm die Gäste nervös macht. Ein großer Teil entsteht durch Schiedsrichter, die knappe Szenen unbewusst zugunsten des Heimteams sehen. Das ist eine **kognitive Verzerrung**, kein Betrug. Dazu kommen Reisemüdigkeit und örtliche Besonderheiten. Seit es den Videobeweis gibt, schrumpft der Vorteil.",
+      "tell": "Im Fußball geben Schiedsrichter mehr Nachspielzeit, wenn das Heimteam knapp zurückliegt. Dieser Effekt ist aber kleiner, wenn zwischen Spielfeld und Tribüne eine Laufbahn liegt. Die Fans beeinflussen also weniger die Spieler als den Mann mit der Pfeife.",
+      "short": [
+        "Zu Hause gewinnt man öfter, das ist belegt. Liegt es am Gebrüll der Fans? Beim Freiwurf im Basketball kann man es testen: ein Spieler, ein Korb, eine tobende Halle.",
+        "Ergebnis: Auswärts treffen die Profis genauso gut wie zu Hause. Das Buhen prallt an ihnen ab. Irgendjemand auf dem Feld hört den Fans aber offenbar sehr genau zu.",
+        "Es ist der Schiedsrichter. Bei knappen Szenen entscheidet er im Schnitt etwas öfter für das Heimteam, ohne es zu merken. Seit Videobilder mitreden, schrumpft der Heimvorteil."
+      ],
+      "terms": [
+        {
+          "term": "Kognitive Verzerrung",
+          "main": true,
+          "text": "Ein Denkfehler, der uns unbemerkt in eine Richtung schiebt, auch wenn wir fair sein wollen. Auf Englisch „bias“.",
+          "wort": "nimmt unbewusst jeden Hinweis auf"
+        },
+        {
+          "term": "Innere Uhr",
+          "text": "Der Körper hat einen eigenen Rhythmus von ungefähr einem Tag, den zirkadianen Rhythmus. Zeitverschiebung bringt ihn durcheinander.",
+          "wort": "innere Uhr"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was zeigte der Test mit den Freiwürfen?",
+          "options": [
+            "Spieler treffen auswärts genauso gut",
+            "Spieler treffen auswärts viel schlechter",
+            "Spieler werfen auswärts seltener"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Wann ist der Vorteil bei der Nachspielzeit kleiner?",
+          "options": [
+            "Bei Regen",
+            "Wenn eine Laufbahn die Fans auf Abstand hält",
+            "Bei Abendspielen"
+          ],
+          "answer": 1
+        }
+      ],
+      "review": [
+        {
+          "q": "Woher kommt ein großer Teil des Heimvorteils?",
+          "a": "Von Schiedsrichtern, die bei knappen Szenen unbewusst eher für das Heimteam entscheiden."
+        }
+      ],
+      "related": [
+        "2026-12-gehirn-filtert",
+        "2026-12-langweilige-strassen"
+      ],
+      "flags": [],
+      "art": "ball",
+      "en": {
+        "typeLabel": "Article by a data scientist",
+        "bullets": [
+          "Boos leave professionals rather cold",
+          "Whom the crowd really influences",
+          "What a running track has to do with stoppage time"
+        ],
+        "blurb": "You play better at home, every fan knows that. But why? A data scientist has done the sums and thrown out the obvious answer. The roar from the stands leaves the players surprisingly cold. Someone else on the pitch, it seems, is less immune.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Seven games, seven away wins"
+            },
+            {
+              "t": "p",
+              "text": "Autumn 2019, the final of the American baseball league. Washington wins the seventh game at the Astros in Houston, and with that something has happened that never happened before: in all seven games the visiting team has won. So what became of the famous home advantage? It really exists, says the data scientist Konstantinos Pelechrinis. It just arises differently from what most people believe."
+            },
+            {
+              "t": "h",
+              "text": "The test at the free-throw line"
+            },
+            {
+              "t": "p",
+              "text": "Many fans are convinced that their noise throws the opponent off balance. In basketball this can be tested nicely. For a free throw a player stands alone at the line. Nobody gets in the way; only the spectators behind the basket are raging. Pelechrinis analysed all the free throws of one NBA season. The result: players score just as well away as at home."
+            },
+            {
+              "t": "p",
+              "text": "In American football the visitors are supposed to miss their calls in the noise. In that case they ought to start running too early more often. They do not do that either."
+            },
+            {
+              "t": "h",
+              "text": "The one with the whistle"
+            },
+            {
+              "t": "p",
+              "text": "If not the players, then who? The trail leads to the referee. Where decisions are a matter of judgement, the home team comes off slightly better on average. In the NBA it gets 0.8 more free throws per game. Other calls too, such as travelling, go against the visitors more often. In ice hockey the home side is even given 20 per cent fewer penalties."
+            },
+            {
+              "t": "p",
+              "text": "In football it shows in stoppage time. If the home team is a goal behind, more time is added than when it is a goal ahead. And now the loveliest detail: if there is a running track between the pitch and the stands, this effect is smaller. The further away the fans, it seems, the fairer the whistle."
+            },
+            {
+              "t": "easy",
+              "text": "Imagine having to settle a quarrel between two children while the grandparents of one of them stand behind you. You want to be fair. All the same, you can hear them breathing."
+            },
+            {
+              "t": "p",
+              "text": "This has nothing to do with cheating. The referees probably do not notice it themselves. Anyone judging a close call within seconds unconsciously takes in every hint, and the outcry of tens of thousands is a rather loud one."
+            },
+            {
+              "t": "h",
+              "text": "Tired legs and thin air"
+            },
+            {
+              "t": "p",
+              "text": "The rest has more solid causes. Travel, tight schedules and jet lag cost strength. And some places are opponents in themselves. Denver lies some 1,600 metres up. Anyone coming from below may get headaches and dizziness there. The city’s basketball team has the strongest home advantage in all of professional sport."
+            },
+            {
+              "t": "h",
+              "text": "Why the advantage is shrinking"
+            },
+            {
+              "t": "p",
+              "text": "Over the years the home advantage is getting smaller. Teams travel in greater comfort and know more about sleep and the body clock. Above all, referees are no longer the only ones looking. When American football introduced video replay, the share of home wins fell from 58.5 to 56 per cent. That does not sound like much. But it fits the suspicion that close calls used to go to the hosts more often."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A readable analysis, mostly with figures from American professional sport. It shows connections but no final proof, and the author himself calls the question open. When matches were played without spectators during the Covid pandemic, home advantage in European football shrank by different amounts depending on the study, but mostly did not vanish altogether."
+            }
+          ]
+        },
+        "sum": "**Home advantage** is real, but it hardly comes from noise making visitors nervous. A large part arises from referees who unconsciously see close calls in the home team’s favour. That is a **cognitive bias**, not cheating. Tiredness from travel and local peculiarities add to it. Since video replay arrived, the advantage has been shrinking.",
+        "tell": "In football, referees add more stoppage time when the home team is narrowly behind. But the effect is smaller when there is a running track between the pitch and the stands. So the fans influence not so much the players as the one with the whistle.",
+        "short": [
+          "Teams win more often at home, that much is proven. Is it the roar of the fans? A free throw in basketball is a good test: one player, one basket, one raging hall.",
+          "The result: professionals score just as well away as at home. The booing bounces off them. But someone on the court does seem to listen to the fans very closely.",
+          "It is the referee. In close calls the decision goes slightly more often to the home team, without the referee noticing. Since video has had a say, home advantage has been shrinking."
+        ],
+        "terms": [
+          {
+            "term": "Cognitive bias",
+            "text": "An error in thinking that pushes us in one direction unnoticed, even when we want to be fair.",
+            "wort": "unconsciously takes in every hint"
+          },
+          {
+            "term": "Body clock",
+            "text": "The body has its own rhythm of roughly a day, the circadian rhythm. Jet lag throws it into confusion.",
+            "wort": "body clock"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What did the free-throw test show?",
+            "options": [
+              "Players score just as well away",
+              "Players score much worse away",
+              "Players throw less often away"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "When is the stoppage-time advantage smaller?",
+            "options": [
+              "In the rain",
+              "When a running track keeps fans at a distance",
+              "In evening matches"
+            ],
+            "answer": 1
+          }
+        ],
+        "review": [
+          {
+            "q": "Where does a large part of home advantage come from?",
+            "a": "From referees who unconsciously tend to decide close calls in favour of the home team."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-maler-und-feuerwehr",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Geschichte",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Erfindungen",
+      "type": "essay",
+      "typeLabel": "Technikgeschichte",
+      "title": "Der Maler, der die Feuerwehr erfand",
+      "source": {
+        "title": "How Amsterdam invented the fire department",
+        "publication": "Works in Progress",
+        "platform": "Works in Progress",
+        "url": "https://worksinprogress.co/issue/how-amsterdam-invented-the-fire-department/",
+        "minutes": 9,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Kupferplatten, die wie Blei schmelzen",
+        "Eine Schlange aus Leder rettet die Stadt",
+        "Geld für die Ersten, Strafe für die Schläfer"
+      ],
+      "blurb": "Amsterdam war im 17. Jahrhundert reich, eng und brandgefährlich. Ausgerechnet ein Maler, berühmt für seine hübschen Stadtansichten, hatte die Idee, die alles änderte. Sie war aus Leder, sehr lang und konnte um die Ecke. Noch klüger war aber, was er sich dazu ausdachte.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Zucker, Teer und Kerzenlicht"
+          },
+          {
+            "t": "p",
+            "text": "Eine Dezembernacht im Jahr 1669. An einer Amsterdamer Gracht brennt eine nagelneue Zuckerraffinerie. Die Feuerwehrleute sind da, Wasser gibt es im Kanal genug. Trotzdem brennt alles nieder, auch das Haus des Besitzers. Der Schaden beträgt 195.000 Gulden, und ein gelernter Arbeiter verdient im Jahr drei- bis vierhundert. Eine Versicherung gibt es noch nicht. Wenige Tage später ist der Besitzer tot, gebrochen von der Katastrophe."
+          },
+          {
+            "t": "p",
+            "text": "Amsterdam war damals wohl die reichste Stadt der Welt, und gerade das war gefährlich. In den Häusern hingen neuerdings Vorhänge, gleich neben den Kerzen. In den Lagern lagen Teer, Pech und Hanf für die Schiffe."
+          },
+          {
+            "t": "h",
+            "text": "Wasser, das nicht ankommt"
+          },
+          {
+            "t": "p",
+            "text": "Dabei war die Stadt besser gerüstet als Paris oder London. Sie besaß etwa 60 Pumpen aus Nürnberg und über 28.000 Ledereimer. Doch die Pumpen hatten ein starres Rohr. Der Strahl traf nur die Außenwand und die unteren Stockwerke. Drinnen und unter dem Dach brannte es weiter."
+          },
+          {
+            "t": "p",
+            "text": "1672 traf es die Druckerei von Joan Blaeu, dem berühmtesten Kartenmacher seiner Zeit. In jener Februarnacht war es so kalt, dass die Pumpen nichts nützten. Selbst Kupferplatten schmolzen in der Hitze wie Blei."
+          },
+          {
+            "t": "h",
+            "text": "Ein Künstler mit Schraubenschlüssel"
+          },
+          {
+            "t": "p",
+            "text": "Das notierte Jan van der Heyden, ein Maler, der für seine genauen Stadtansichten geschätzt wurde. Nebenbei war er Erfinder. Er hatte der Stadt schon 1.800 Öllaternen verschafft und sie damit zur hellsten in Europa gemacht. Jetzt tüftelte er mit seinem Bruder Nicolaas an einer neuen Feuerspritze."
+          },
+          {
+            "t": "p",
+            "text": "Drei Dinge machten sie besser. Ein Saugschlauch holte das Wasser direkt aus dem Kanal. Ein Luftkessel sorgte dafür, dass der Strahl gleichmäßig floss, statt nur stoßweise. Und statt des starren Rohrs gab es einen langen, biegsamen Schlauch aus Leder. Man nannte ihn „slang“, Schlange. Mit ihm konnte man ins Haus hinein und genau auf die Glut zielen."
+          },
+          {
+            "t": "easy",
+            "text": "Der Unterschied ist wie zwischen einer Gießkanne, die du von draußen gegen das Fenster kippst, und einem Gartenschlauch, den du ins Zimmer ziehst."
+          },
+          {
+            "t": "h",
+            "text": "Zu spät und trotzdem Sieger"
+          },
+          {
+            "t": "p",
+            "text": "Anfang 1673 brannte ein Lager am Hafen, voll mit Schwefel und Holzspänen für Brandschiffe. Die erste umgebaute Spritze kam spät, und niemand wollte mitten im Chaos etwas Neues ausprobieren. Also löschte ihre Mannschaft am Rand, rettete die Schuppen nebenan und arbeitete sich von dort zum Hauptfeuer vor. Danach war der Streit entschieden."
+          },
+          {
+            "t": "h",
+            "text": "Das eigentlich Geniale"
+          },
+          {
+            "t": "p",
+            "text": "Ein gutes Gerät allein löscht kein Feuer. Van der Heyden dachte an alles, was drum herum passieren muss. Jeder der sechzig Bezirke bekam eine leichte Spritze, die man tragen konnte, und 36 Bewohner, die damit umgehen mussten. Trompeter auf den Türmen schlugen Alarm."
+          },
+          {
+            "t": "p",
+            "text": "Dazu kamen kluge Anreize. Die drei schnellsten Mannschaften bekamen Geld. Wer als Nachtwächter nicht Bescheid gab, zahlte Strafe, und wer heimlich selbst löschen wollte, statt Alarm zu schlagen, ebenfalls. So lohnte es sich für jeden, schnell zu sein."
+          },
+          {
+            "t": "p",
+            "text": "Von 1682 bis 1687 brannte es 41-mal. Der Schaden betrug zusammen gut 18.000 Gulden, weniger als ein Prozent der Verluste aus den zwölf Jahren davor."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein lebendiger Text über die Kraft guter Organisation. Die Zahlen stammen aus dem Buch, in dem Van der Heyden für seine eigene Erfindung warb. Die Autorin hält sie trotzdem für glaubwürdig, weil viele Leser damals selbst dabei gewesen waren. Organisierte Brandwachen gab es auch schon früher, etwa im alten Rom."
+          }
+        ]
+      },
+      "sum": "Der Maler **Jan van der Heyden** machte Amsterdam im 17. Jahrhundert mit dem biegsamen **Feuerwehrschlauch** sicherer. Entscheidend war das ganze System: leichte Spritzen in jedem Bezirk, eingeteilte Bewohner, Alarm von den Türmen und **Anreize**, also Geld für schnelle Helfer und Strafen für Nachlässige. Danach fiel der Brandschaden auf einen Bruchteil.",
+      "tell": "Den Feuerwehrschlauch hat ein Maler mit erfunden. Jan van der Heyden malte hübsche Ansichten von Amsterdam und baute nebenbei mit seinem Bruder einen Schlauch aus Leder. Danach sank der Schaden durch Brände auf weniger als ein Prozent.",
+      "short": [
+        "Amsterdam, 1669. Eine Fabrik brennt, der Kanal liegt vor der Tür, die Pumpen laufen, und trotzdem ist nichts zu retten. Warum half all das Wasser nicht?",
+        "Die Pumpen hatten ein starres Rohr und trafen nur die Außenwand. Ausgerechnet ein Maler kam auf die Lösung: ein langer Schlauch aus Leder, den man bis an die Glut ziehen kann.",
+        "Noch wichtiger war, was er drum herum erfand. Geräte in jedem Viertel, feste Mannschaften, Geld für die Schnellsten, Strafen für die Verschlafenen. Die beste Erfindung war die Organisation."
+      ],
+      "terms": [
+        {
+          "term": "Anreiz",
+          "main": true,
+          "text": "Etwas, das ein bestimmtes Verhalten lohnend macht, zum Beispiel Geld für die Schnellsten. Kluge Regeln funktionieren oft über Anreize statt über Ermahnungen.",
+          "wort": "Anreize"
+        },
+        {
+          "term": "Stadtansicht",
+          "text": "Ein Gemälde, das Straßen und Gebäude genau zeigt. Auf Italienisch heißt die Gattung „Veduta“.",
+          "wort": "Stadtansichten"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was war am neuen Schlauch der große Vorteil?",
+          "options": [
+            "Er war billiger als Eimer",
+            "Man kam damit bis an den Brandherd im Haus",
+            "Er brannte nicht"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Wer bekam in Amsterdam Geld?",
+          "options": [
+            "Alle Nachtwächter",
+            "Wer selbst heimlich löschte",
+            "Die drei schnellsten Mannschaften"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was machte das System von Van der Heyden so erfolgreich?",
+          "a": "Der biegsame Schlauch und dazu eine gute Organisation mit Geräten in jedem Bezirk, festen Mannschaften und klugen Anreizen."
+        }
+      ],
+      "related": [
+        "2026-12-erfindung-des-busses",
+        "2027-01-tulpenwahn"
+      ],
+      "flags": [],
+      "art": "schlauch",
+      "en": {
+        "typeLabel": "History of technology",
+        "bullets": [
+          "Copper plates that melt like lead",
+          "A leather snake saves the city",
+          "Money for the first, fines for the sleepy"
+        ],
+        "blurb": "In the 17th century Amsterdam was rich, crowded and a fire waiting to happen. It was a painter, of all people, famous for his pretty city views, who had the idea that changed everything. It was made of leather, very long and could go round corners. Cleverer still was what he devised to go with it.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Sugar, tar and candlelight"
+            },
+            {
+              "t": "p",
+              "text": "A December night in 1669. On a canal in Amsterdam a brand-new sugar refinery is burning. The firefighters are there, and there is plenty of water in the canal. Yet everything burns down, the owner’s house included. The damage comes to 195,000 guilders, when a skilled worker earns three or four hundred a year. There is no insurance yet. A few days later the owner is dead, broken by the disaster."
+            },
+            {
+              "t": "p",
+              "text": "Amsterdam was probably the richest city in the world at the time, and that was exactly the danger. In the houses there were now curtains, right beside the candles. In the stores lay tar, pitch and hemp for the ships."
+            },
+            {
+              "t": "h",
+              "text": "Water that does not get there"
+            },
+            {
+              "t": "p",
+              "text": "Yet the city was better equipped than Paris or London. It owned about 60 pumps from Nuremberg and more than 28,000 leather buckets. But the pumps had a rigid pipe. The jet hit only the outer wall and the lower floors. Inside and under the roof the fire burned on."
+            },
+            {
+              "t": "p",
+              "text": "In 1672 it struck the printing house of Joan Blaeu, the most famous map-maker of his day. That February night was so cold that the pumps were useless. Even copper plates melted like lead in the heat."
+            },
+            {
+              "t": "h",
+              "text": "An artist with a spanner"
+            },
+            {
+              "t": "p",
+              "text": "This was recorded by Jan van der Heyden, a painter valued for his precise city views. On the side he was an inventor. He had already provided the city with 1,800 oil lanterns and made it the brightest in Europe. Now he and his brother Nicolaas were tinkering with a new fire engine."
+            },
+            {
+              "t": "p",
+              "text": "Three things made it better. A suction hose drew water straight from the canal. An air chamber made the jet flow evenly instead of in bursts. And in place of the rigid pipe there was a long, flexible hose of leather. They called it “slang”, snake. With it you could go inside the house and aim precisely at the embers."
+            },
+            {
+              "t": "easy",
+              "text": "The difference is like that between a watering can you tip against the window from outside and a garden hose you pull into the room."
+            },
+            {
+              "t": "h",
+              "text": "Late, and still the winner"
+            },
+            {
+              "t": "p",
+              "text": "Early in 1673 a store by the harbour caught fire, full of sulphur and wood shavings for fire ships. The first converted engine arrived late, and nobody wanted to try something new in the middle of the chaos. So its crew worked at the edge, saved the sheds next door and made its way from there towards the main blaze. After that the argument was settled."
+            },
+            {
+              "t": "h",
+              "text": "The really brilliant part"
+            },
+            {
+              "t": "p",
+              "text": "Good equipment alone puts out no fire. Van der Heyden thought of everything that has to happen around it. Each of the sixty districts was given a light engine that could be carried, and 36 residents who had to operate it. Trumpeters on the towers sounded the alarm."
+            },
+            {
+              "t": "p",
+              "text": "Then there were clever incentives. The three fastest crews received money. Night watchmen who failed to give word paid a fine, and so did anyone who secretly tried to put a fire out instead of raising the alarm. So it paid everyone to be quick."
+            },
+            {
+              "t": "p",
+              "text": "From 1682 to 1687 there were 41 fires. The damage came to just over 18,000 guilders in all, less than one per cent of the losses in the twelve years before."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A lively text about the power of good organisation. The figures come from the book in which Van der Heyden promoted his own invention. The author still thinks them credible, because many readers at the time had been there themselves. Organised fire watches existed earlier too, for instance in ancient Rome."
+            }
+          ]
+        },
+        "sum": "In the 17th century the painter **Jan van der Heyden** made Amsterdam safer with the flexible **fire hose**. What mattered was the whole system: light engines in every district, residents assigned to them, alarms from the towers and **incentives**, meaning money for quick helpers and fines for the careless. After that, fire damage fell to a fraction.",
+        "tell": "The fire hose was invented with the help of a painter. Jan van der Heyden painted pretty views of Amsterdam and, on the side, built a hose out of leather with his brother. After that, damage from fires fell to less than one per cent.",
+        "short": [
+          "Amsterdam, 1669. A factory is burning, the canal is at the door, the pumps are running, and still nothing can be saved. Why did all that water not help?",
+          "The pumps had a rigid pipe and hit only the outer wall. It was a painter who found the answer: a long hose of leather that can be pulled right up to the embers.",
+          "More important still was what he invented around it. Equipment in every quarter, fixed crews, money for the fastest, fines for those who slept. The best invention was the organisation."
+        ],
+        "terms": [
+          {
+            "term": "Incentive",
+            "text": "Something that makes a certain behaviour worthwhile, such as money for the fastest. Clever rules often work through incentives rather than warnings.",
+            "wort": "incentives"
+          },
+          {
+            "term": "City view",
+            "text": "A painting that shows streets and buildings precisely. In Italian the genre is called “veduta”.",
+            "wort": "city views"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What was the great advantage of the new hose?",
+            "options": [
+              "It was cheaper than buckets",
+              "It reached the source of the fire inside the house",
+              "It did not burn"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Who received money in Amsterdam?",
+            "options": [
+              "All night watchmen",
+              "Those who secretly put fires out themselves",
+              "The three fastest crews"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What made Van der Heyden’s system so successful?",
+            "a": "The flexible hose together with good organisation: equipment in every district, fixed crews and clever incentives."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-wandernde-kontinente",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Wissenschaft",
+      "mood": [
+        "staunen"
+      ],
+      "subtopic": "Erde",
+      "type": "essay",
+      "typeLabel": "Wissenschaftsgeschichte",
+      "title": "Die verrückte Idee, dass Kontinente wandern",
+      "source": {
+        "title": "On the origin of continents",
+        "publication": "Works in Progress",
+        "platform": "Works in Progress",
+        "url": "https://worksinprogress.co/issue/on-the-origin-of-continents/",
+        "minutes": 13,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Wetterforscher mischt sich ein",
+        "Zebrastreifen auf dem Meeresgrund",
+        "So schnell, wie deine Fingernägel wachsen"
+      ],
+      "blurb": "Brasilien passt an Afrika wie ein Puzzleteil. Das fiel schon vor über 400 Jahren auf. Trotzdem wurde ein deutscher Wetterforscher belächelt, als er daraus schloss, dass die Kontinente wandern. Die Auflösung kam Jahrzehnte später, und zwar von Leuten, die nach etwas ganz anderem suchten: nach Wegweisern für U-Boote.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Puzzle, das keiner glauben will"
+          },
+          {
+            "t": "p",
+            "text": "Nimm eine Weltkarte und schau auf den Atlantik. Die Ostküste Südamerikas und die Westküste Afrikas passen zusammen wie zwei Puzzleteile. Das bemerkte schon 1596 der Kartenmacher Abraham Ortelius. Er vermutete, eine große Flut habe sie getrennt. Danach passierte lange nichts. Erst um die Zeit der Mondlandung 1969 war sich die Wissenschaft einig, was dahintersteckt."
+          },
+          {
+            "t": "h",
+            "text": "Der Wetterforscher"
+          },
+          {
+            "t": "p",
+            "text": "1912 behauptete Alfred Wegener, die Kontinente seien früher verbunden gewesen und auseinandergetrieben. Wegener war Meteorologe und Polarforscher, kein Geologe. Vielleicht trug er deshalb zusammen, was Fachleute nur getrennt betrachteten."
+          },
+          {
+            "t": "p",
+            "text": "Gebirge in Südafrika finden in Argentinien ihre Fortsetzung. In heute heißen Ländern wie Indien gibt es Spuren alter Gletscher. Überreste derselben Tiere und Pflanzen liegen auf Kontinenten, zwischen denen Tausende Kilometer Ozean sind. Und im kühlen Europa stecken versteinerte Korallen im Boden, obwohl die warmes Wasser brauchen."
+          },
+          {
+            "t": "h",
+            "text": "Warum man ihn belächelte"
+          },
+          {
+            "t": "p",
+            "text": "Die meisten Geologen winkten ab. Ein Wetterforscher sollte ihnen ihr Fach erklären? Außerdem hatte er einen wunden Punkt: Er konnte nicht sagen, welche Kraft ganze Kontinente bewegt. Seine Vorstellung, sie pflügten wie Eisbrecher durch den Meeresboden, war wirklich falsch."
+          },
+          {
+            "t": "p",
+            "text": "Die gleichen Fossilien erklärte man lieber mit Landbrücken, die spurlos versunken sein sollten. In Nordamerika galt die Sache ab 1926 als erledigt. In Europa und Südafrika sammelten ein paar Unbeirrbare weiter. Der Historiker Henry Frankel hat dafür eine hübsche Erklärung: Viele Geologen kannten nur die Steine vor der eigenen Haustür. Überzeugt waren eher die, die auf mehreren Kontinenten unterwegs gewesen waren."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist, als würdest du einen Roman aus einem einzigen Kapitel erklären. Alles darin ergibt Sinn. Nur merkst du nicht, dass etwas fehlt."
+          },
+          {
+            "t": "h",
+            "text": "Zebrastreifen für die U-Boote"
+          },
+          {
+            "t": "p",
+            "text": "Den Durchbruch brachte das Militär. Im Kalten Krieg wollte die amerikanische Marine ihre U-Boote lenken, ohne dass sie auftauchen mussten. Dafür ließ sie das Magnetfeld des Meeresbodens vermessen. Heraus kam etwas Seltsames: Streifen, deren Magnetismus abwechselnd nach Norden und nach Süden zeigt, wie das Fell eines Zebras."
+          },
+          {
+            "t": "p",
+            "text": "Die Erklärung ist wunderschön. Mitten im Ozean steigt heißes Gestein auf, erkaltet und merkt sich dabei, wo gerade der magnetische Norden liegt. Das Erdmagnetfeld kippt aber alle paar hunderttausend Jahre um. Dann zeigt der nächste Streifen in die andere Richtung. So schiebt sich neuer Meeresboden nach beiden Seiten weg, und die Erde führt darüber Buch."
+          },
+          {
+            "t": "h",
+            "text": "Bewegung im Tempo der Fingernägel"
+          },
+          {
+            "t": "p",
+            "text": "Nun passte alles zusammen. Die äußere Schicht der Erde besteht aus Platten, die auf heißem, ganz langsam fließendem Gestein liegen. Sie tragen Kontinente und Meeresboden mit sich. Wo sie zusammenstoßen, wachsen Gebirge und bebt die Erde. Wo sie auseinandergehen, entstehen Vulkane. Vor rund 200 Millionen Jahren hingen alle Kontinente zusammen, in einem Riesenland namens Pangäa."
+          },
+          {
+            "t": "p",
+            "text": "Gemessen wurde die Bewegung erst in den 1980er-Jahren, mithilfe von Licht, das aus Milliarden Lichtjahren Entfernung kommt. Es sind 1,5 bis 5 Zentimeter im Jahr. Ungefähr so schnell wachsen deine Fingernägel."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein ausführlicher Text, der aus der Geschichte auch eine Lehre zieht: Mal hilft eine kühne Idee, mal das stumpfe Sammeln von Daten. Die Plattentektonik selbst ist heute unumstritten. Warum gerade Amerikaner so lange zweifelten, wird dagegen noch diskutiert. Das Gestein unter den Platten ist übrigens größtenteils fest und fließt nur über sehr lange Zeit."
+          }
+        ]
+      },
+      "sum": "Alfred Wegener erkannte 1912 an Küsten, Fossilien und Gesteinen, dass **Kontinente wandern**, wurde aber belächelt, weil er die Ursache nicht kannte. Erst Messungen für die Marine zeigten, dass am Meeresgrund ständig neuer Boden entsteht. Daraus wurde die **Plattentektonik**: Die Erdkruste besteht aus Platten, die sich wenige Zentimeter im Jahr bewegen.",
+      "tell": "Amerika und Europa entfernen sich ungefähr so schnell voneinander, wie deine Fingernägel wachsen. Herausgefunden hat man das Prinzip unter anderem, weil die US-Marine den Meeresboden vermessen ließ, damit ihre U-Boote den Weg finden.",
+      "short": [
+        "Auf jeder Weltkarte sieht man es: Südamerika passt an Afrika wie ein Puzzleteil. 1912 sagt ein Wetterforscher, die beiden hingen einmal zusammen. Die Fachleute winken ab. Warum?",
+        "Alfred Wegener hat viele Hinweise, aber keine Erklärung, was Kontinente bewegt. Die kommt Jahrzehnte später vom Meeresgrund. Dort findet man ein Muster wie auf einem Zebrafell.",
+        "Die Streifen verraten: Mitten im Ozean entsteht ständig neuer Boden und schiebt den alten zur Seite. Die Kontinente pflügen nicht durchs Meer. Sie fahren auf Platten mit."
+      ],
+      "terms": [
+        {
+          "term": "Plattentektonik",
+          "main": true,
+          "text": "Die Erdoberfläche besteht aus Platten, die sich langsam bewegen. Das erklärt Erdbeben, Gebirge und Vulkane auf einmal.",
+          "wort": "Die äußere Schicht der Erde besteht aus Platten"
+        },
+        {
+          "term": "Pangäa",
+          "text": "Der Riesenkontinent, in dem vor rund 200 Millionen Jahren alles Land vereint war."
+        },
+        {
+          "term": "Paradigmenwechsel",
+          "text": "Wenn eine Wissenschaft ihr Grundbild austauscht und danach alles anders sieht.",
+          "wort": "Nun passte alles zusammen"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was fehlte Wegener, um die Fachwelt zu überzeugen?",
+          "options": [
+            "Eine Weltkarte",
+            "Fossilien",
+            "Eine Erklärung für die Kraft hinter der Bewegung"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Wie entstehen die Streifen am Meeresgrund?",
+          "options": [
+            "Erkaltendes Gestein speichert die Richtung des Magnetfelds",
+            "Durch Meeresströmungen",
+            "Durch Spuren von U-Booten"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum wird die Plattentektonik durch die Magnetstreifen gestützt?",
+          "a": "Sie zeigen, dass mitten im Ozean ständig neuer Boden entsteht und nach beiden Seiten wegrückt."
+        }
+      ],
+      "related": [
+        "2026-12-kein-gluecklicher-zufall",
+        "2026-12-warum-ist-eis-rutschig"
+      ],
+      "flags": [],
+      "art": "globus",
+      "en": {
+        "typeLabel": "History of science",
+        "bullets": [
+          "A weatherman interferes",
+          "Zebra stripes on the ocean floor",
+          "As fast as your fingernails grow"
+        ],
+        "blurb": "Brazil fits against Africa like a piece of a jigsaw. People noticed that more than 400 years ago. Yet a German weather researcher was smiled at when he concluded that the continents move. The solution came decades later, from people looking for something quite different: signposts for submarines.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A puzzle nobody wants to believe"
+            },
+            {
+              "t": "p",
+              "text": "Take a map of the world and look at the Atlantic. The east coast of South America and the west coast of Africa fit together like two pieces of a jigsaw. The map-maker Abraham Ortelius noticed this as early as 1596. He supposed a great flood had separated them. After that nothing happened for a long time. Only around the time of the moon landing in 1969 did science agree on what lay behind it."
+            },
+            {
+              "t": "h",
+              "text": "The weather researcher"
+            },
+            {
+              "t": "p",
+              "text": "In 1912 Alfred Wegener claimed that the continents had once been joined and had drifted apart. Wegener was a meteorologist and polar explorer, not a geologist. Perhaps that is why he brought together what experts looked at only separately."
+            },
+            {
+              "t": "p",
+              "text": "Mountains in South Africa continue in Argentina. In countries that are hot today, such as India, there are traces of ancient glaciers. Remains of the same animals and plants lie on continents with thousands of kilometres of ocean between them. And in cool Europe there are fossil corals in the ground, although they need warm water."
+            },
+            {
+              "t": "h",
+              "text": "Why he was smiled at"
+            },
+            {
+              "t": "p",
+              "text": "Most geologists waved it aside. Was a weatherman to explain their own subject to them? Besides, he had a sore point: he could not say what force moves whole continents. His idea that they ploughed through the ocean floor like icebreakers really was wrong."
+            },
+            {
+              "t": "p",
+              "text": "People preferred to explain the matching fossils with land bridges that were supposed to have sunk without a trace. In North America the matter was considered closed from 1926. In Europe and South Africa a few undaunted people went on collecting. The historian Henry Frankel has a charming explanation: many geologists knew only the rocks on their own doorstep. Those who were convinced tended to have travelled on several continents."
+            },
+            {
+              "t": "easy",
+              "text": "It is as if you tried to explain a novel from a single chapter. Everything in it makes sense. You just do not notice that something is missing."
+            },
+            {
+              "t": "h",
+              "text": "Zebra stripes for the submarines"
+            },
+            {
+              "t": "p",
+              "text": "The breakthrough came from the military. In the Cold War the American navy wanted to steer its submarines without their having to surface. So it had the magnetic field of the ocean floor surveyed. The result was strange: stripes whose magnetism points alternately north and south, like the coat of a zebra."
+            },
+            {
+              "t": "p",
+              "text": "The explanation is beautiful. In mid-ocean hot rock rises, cools and as it does so remembers where magnetic north lies at that moment. But the earth’s magnetic field flips every few hundred thousand years. Then the next stripe points the other way. So new ocean floor moves away to both sides, and the earth keeps a record of it."
+            },
+            {
+              "t": "h",
+              "text": "Moving at the pace of fingernails"
+            },
+            {
+              "t": "p",
+              "text": "Now everything fitted together. The outer layer of the earth consists of plates lying on hot rock that flows very slowly. They carry continents and ocean floor along with them. Where they collide, mountains grow and the earth quakes. Where they part, volcanoes arise. Some 200 million years ago all the continents were joined in one giant land called Pangaea."
+            },
+            {
+              "t": "p",
+              "text": "The movement was measured only in the 1980s, with the help of light from billions of light years away. It is 1.5 to 5 centimetres a year. That is roughly how fast your fingernails grow."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A detailed text that also draws a lesson from the story: sometimes a bold idea helps, sometimes the dogged collecting of data. Plate tectonics itself is undisputed today. Why Americans in particular doubted for so long is still debated. The rock beneath the plates, by the way, is mostly solid and flows only over very long periods."
+            }
+          ]
+        },
+        "sum": "In 1912 Alfred Wegener recognised from coasts, fossils and rocks that **continents move**, but he was smiled at because he did not know the cause. Only surveys for the navy showed that new floor is constantly forming in the ocean. This became **plate tectonics**: the earth’s crust consists of plates that move a few centimetres a year.",
+        "tell": "America and Europe are moving apart about as fast as your fingernails grow. One reason the principle was discovered is that the US Navy had the ocean floor surveyed so that its submarines could find their way.",
+        "short": [
+          "You can see it on every map: South America fits against Africa like a piece of a jigsaw. In 1912 a weather researcher says the two were once joined. The experts wave it aside. Why?",
+          "Alfred Wegener has many clues but no explanation of what moves continents. That comes decades later from the ocean floor. There people find a pattern like the coat of a zebra.",
+          "The stripes give it away: in mid-ocean new floor is constantly forming and pushing the old aside. The continents do not plough through the sea. They ride along on plates."
+        ],
+        "terms": [
+          {
+            "term": "Plate tectonics",
+            "text": "The earth’s surface consists of plates that move slowly. This explains earthquakes, mountains and volcanoes all at once.",
+            "wort": "The outer layer of the earth consists of plates"
+          },
+          {
+            "term": "Pangaea",
+            "text": "The giant continent in which all land was united some 200 million years ago."
+          },
+          {
+            "term": "Paradigm shift",
+            "text": "When a science exchanges its basic picture and sees everything differently afterwards.",
+            "wort": "Now everything fitted together"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What did Wegener lack to convince the experts?",
+            "options": [
+              "A map of the world",
+              "Fossils",
+              "An explanation of the force behind the movement"
+            ],
+            "answer": 2
+          },
+          {
+            "q": "How do the stripes on the ocean floor arise?",
+            "options": [
+              "Cooling rock records the direction of the magnetic field",
+              "Through ocean currents",
+              "Through the tracks of submarines"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "Why do the magnetic stripes support plate tectonics?",
+            "a": "They show that new floor is constantly forming in mid-ocean and moving away to both sides."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-maos-mangos",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Geschichte",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "subtopic": "China",
+      "type": "essay",
+      "typeLabel": "Artikel zur Zeitgeschichte",
+      "title": "Als China eine Mango anbetete",
+      "source": {
+        "title": "When Mao’s Mango Mania Took Over China",
+        "publication": "JSTOR Daily",
+        "platform": "JSTOR Daily",
+        "url": "https://daily.jstor.org/when-maos-mango-mania-took-over-china/",
+        "minutes": 7,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Eine Kiste Obst als Staatsgeschenk",
+        "Ein Löffel heiliges Mangowasser für jeden",
+        "Warum ein falscher Vergleich tödlich war"
+      ],
+      "blurb": "1968 bekommt Mao eine Kiste Mangos geschenkt. Er verschenkt sie weiter, und plötzlich verneigen sich Arbeiter vor Obst aus Wachs, das in Glaskästen steht. Die Geschichte klingt nach einer Komödie. Sie erzählt aber auch, wie Macht funktioniert, wenn niemand mehr sagen darf, was er sieht.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Eine Kiste Obst"
+          },
+          {
+            "t": "p",
+            "text": "August 1968. Der pakistanische Außenminister ist zu Besuch in Peking und bringt ein Geschenk mit: eine Kiste Mangos. In seiner Heimat ist das eine schöne Tradition. In China kennt die Frucht fast niemand. Staatschef Mao Zedong isst sie nicht, sondern lässt sie Arbeitern bringen, die gerade eine Universität in der Stadt besetzt halten."
+          },
+          {
+            "t": "p",
+            "text": "Was dann geschieht, hat wohl nicht einmal Mao geahnt. Die Arbeiter bleiben die ganze Nacht wach, betasten die Früchte und staunen. Der große Vorsitzende hat an sie gedacht."
+          },
+          {
+            "t": "h",
+            "text": "Was die Mango sagen sollte"
+          },
+          {
+            "t": "p",
+            "text": "Dahinter steckte blutiger Ernst. Zwei Jahre zuvor hatte Mao die Kulturrevolution ausgerufen. Jugendliche, die Roten Garden, sollten alles Alte zerschlagen. Sie plünderten Tempel, folterten und töteten angebliche Feinde und bekämpften sich bald gegenseitig. Insgesamt starben in den zehn Jahren der Kulturrevolution nach Schätzungen mehr als eine Million Menschen."
+          },
+          {
+            "t": "p",
+            "text": "1968 wurde das Chaos selbst Mao zu viel. Arbeiter sollten die Jugendlichen bändigen. Die Mangos waren das Zeichen: Ab jetzt habt ihr das Sagen. Viele Rote Garden mussten aufs Land, um dort zu arbeiten und umerzogen zu werden. Auch die neue Macht der Arbeiter war allerdings nur Schein, denn in Wahrheit bestimmte die Armee."
+          },
+          {
+            "t": "h",
+            "text": "Obst auf dem Altar"
+          },
+          {
+            "t": "p",
+            "text": "In den Fabriken empfing man die Mangos mit Feiern. Man überzog sie mit Wachs, stellte sie auf Altäre und verneigte sich im Vorbeigehen. In einem Betrieb wurde eine Frucht eingekocht, und jeder durfte einen Löffel vom Mangowasser trinken."
+          },
+          {
+            "t": "p",
+            "text": "Bald gab es Nachbildungen aus Wachs und Plastik im ganzen Land, oft unter Glas. Mangos prangten auf Tellern, Decken und Zigarettenschachteln, und es gab über siebzig verschiedene Abzeichen. Die Zeitung druckte Gedichte: Wer die Frucht anschaue, der sehe gleichsam den Vorsitzenden selbst. Auf der Parade zum Nationalfeiertag rollten Mango-Wagen mit."
+          },
+          {
+            "t": "easy",
+            "text": "Es ist wie mit einem Trikot, das ein Star getragen hat. Es ist nur Stoff. Aber niemand würde es waschen. Nur dass hier niemand sagen durfte, dass es nur Stoff ist."
+          },
+          {
+            "t": "h",
+            "text": "Ein perfektes leeres Zeichen"
+          },
+          {
+            "t": "p",
+            "text": "Warum gerade die Mango? Weil sie in China nichts bedeutete. Pfirsiche und Pfingstrosen erinnerten an alte Legenden und Kaiser, und die sollten ja verschwinden. Die Mango war unbeschrieben. Schnell hieß es, der Baum blühe nur alle hundert oder gar tausend Jahre und die Frucht schenke ein langes Leben. Dass Mao sie nicht selbst aß, galt deshalb als großes Opfer."
+          },
+          {
+            "t": "h",
+            "text": "Der Zahnarzt, der die Wahrheit sagte"
+          },
+          {
+            "t": "p",
+            "text": "Wie viele wirklich daran glaubten, weiß niemand, denn Zweifel waren lebensgefährlich. In der Provinz Sichuan sah ein Zahnarzt zu, wie eine Mango durch seinen Ort getragen wurde. Er meinte, sie sehe aus wie eine Süßkartoffel. Dafür wurde er als Feind der Revolution verurteilt, durch die Straßen geführt und hingerichtet."
+          },
+          {
+            "t": "p",
+            "text": "Schon 1969 ließ die Begeisterung nach. Nach Maos Tod 1976 verlor das Zeichen seinen Sinn, und mancher zündete die Wachsmango zu Hause als Kerze an. Heute ist die Mango in China einfach wieder Obst, am liebsten im Sommer."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Der Artikel stützt sich vor allem auf die Forscherin Alfreda Murck, die Zeitzeugen befragt hat. Der Mangokult ist durch Fotos und viele erhaltene Stücke gut belegt. Wie echt die Verehrung war, lässt sich nicht mehr trennen von der Angst. Die Opferzahlen der Kulturrevolution sind Schätzungen und gehen weit auseinander."
+          }
+        ]
+      },
+      "sum": "1968 schenkte Mao Arbeitern eine Kiste **Mangos**, und daraus wurde ein landesweiter Kult mit Altären und Wachsfrüchten. Er zeigt, wie **Personenkult** funktioniert: Ein beliebiger Gegenstand wird heilig, weil der Herrscher ihn berührt hat. Zweifel waren lebensgefährlich, deshalb weiß niemand, wer wirklich daran glaubte.",
+      "tell": "1968 schenkte Mao ein paar Arbeitern Mangos, und bald verneigten sich in China Menschen vor Mangos aus Wachs. Ein Zahnarzt sagte, die Frucht sehe aus wie eine Süßkartoffel. Dafür wurde er hingerichtet.",
+      "short": [
+        "1968 bekommt Mao eine Kiste Mangos geschenkt und gibt sie an Arbeiter weiter. Die bleiben die ganze Nacht wach und betasten das Obst. Kurz darauf steht es auf Altären. Warum?",
+        "In China kannte kaum jemand die Frucht. Sie bedeutete nichts, also konnte sie alles bedeuten. Bald gab es Mangos aus Wachs, auf Tellern und auf Decken, und Gedichte in der Zeitung.",
+        "Die Mango war ein Stück Mao zum Anfassen. Wer vor ihr den Kopf schüttelte, war in Gefahr. Deshalb weiß bis heute niemand, wie viele sie verehrten und wie viele nur Angst hatten."
+      ],
+      "terms": [
+        {
+          "term": "Personenkult",
+          "main": true,
+          "text": "Die übertriebene Verehrung eines Herrschers, oft gesteuert durch Bilder, Feiern und Parolen. Auch Dinge, die er berührt hat, werden dann heilig.",
+          "wort": "Der große Vorsitzende hat an sie gedacht"
+        },
+        {
+          "term": "Kulturrevolution",
+          "text": "Maos Kampagne von 1966 bis 1976, die alles Alte und angeblich Kapitalistische vernichten sollte. Sie kostete sehr viele Menschen das Leben."
+        },
+        {
+          "term": "Rote Garden",
+          "text": "Jugendgruppen, die in Maos Namen Tempel zerstörten und Menschen verfolgten, bis er sie selbst auflösen ließ.",
+          "wort": "Roten Garden"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum eignete sich gerade die Mango als Zeichen?",
+          "options": [
+            "Sie war in China fast unbekannt und ohne alte Bedeutung",
+            "Sie war Maos Lieblingsobst",
+            "Sie wuchs überall im Land"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was machten manche nach Maos Tod mit ihrer Wachsmango?",
+          "options": [
+            "Sie brachten sie ins Museum",
+            "Sie schickten sie nach Pakistan",
+            "Sie zündeten sie als Kerze an"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was zeigt der Mangokult über den Personenkult?",
+          "a": "Ein beliebiger Gegenstand kann heilig werden, wenn er vom Herrscher kommt und niemand gefahrlos widersprechen darf."
+        }
+      ],
+      "related": [
+        "2027-01-tanzwut",
+        "2026-12-teppich-an-der-wand"
+      ],
+      "flags": [],
+      "art": "mango",
+      "en": {
+        "typeLabel": "Article in contemporary history",
+        "bullets": [
+          "A box of fruit as a state gift",
+          "A spoonful of sacred mango water for everyone",
+          "Why the wrong comparison was deadly"
+        ],
+        "blurb": "In 1968 Mao is given a box of mangoes. He passes them on, and suddenly workers are bowing to fruit made of wax in glass cases. The story sounds like a comedy. But it also tells us how power works when nobody is allowed to say what they see.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A box of fruit"
+            },
+            {
+              "t": "p",
+              "text": "August 1968. Pakistan’s foreign minister is visiting Beijing and brings a present: a box of mangoes. At home that is a pleasant tradition. In China hardly anyone knows the fruit. The leader, Mao Zedong, does not eat them but has them taken to workers who are occupying a university in the city."
+            },
+            {
+              "t": "p",
+              "text": "What happens next not even Mao is likely to have foreseen. The workers stay awake all night, touching the fruit and marvelling. The great Chairman has thought of them."
+            },
+            {
+              "t": "h",
+              "text": "What the mango was meant to say"
+            },
+            {
+              "t": "p",
+              "text": "Behind this lay deadly earnest. Two years earlier Mao had proclaimed the Cultural Revolution. Young people, the Red Guards, were to smash everything old. They looted temples, tortured and killed alleged enemies and were soon fighting one another. In the ten years of the Cultural Revolution more than a million people are estimated to have died."
+            },
+            {
+              "t": "p",
+              "text": "By 1968 the chaos was too much even for Mao. Workers were to bring the young people under control. The mangoes were the sign: from now on you are in charge. Many Red Guards had to go to the countryside to labour and be re-educated. The workers’ new power was only an appearance too, for in truth it was the army that ruled."
+            },
+            {
+              "t": "h",
+              "text": "Fruit on the altar"
+            },
+            {
+              "t": "p",
+              "text": "In the factories the mangoes were welcomed with ceremonies. People coated them in wax, placed them on altars and bowed in passing. In one works a fruit was boiled down, and everyone was allowed to drink a spoonful of the mango water."
+            },
+            {
+              "t": "p",
+              "text": "Soon there were copies in wax and plastic all over the country, often under glass. Mangoes adorned plates, blankets and cigarette packets, and there were more than seventy different badges. The newspaper printed poems: whoever looked at the fruit saw, as it were, the Chairman himself. Mango floats rolled along in the parade on the national day."
+            },
+            {
+              "t": "easy",
+              "text": "It is like a shirt that a star has worn. It is only cloth. But nobody would wash it. Except that here nobody was allowed to say that it was only cloth."
+            },
+            {
+              "t": "h",
+              "text": "A perfect empty symbol"
+            },
+            {
+              "t": "p",
+              "text": "Why the mango? Because it meant nothing in China. Peaches and peonies recalled old legends and emperors, and those were supposed to vanish. The mango was a blank. Word soon spread that the tree blossomed only every hundred or even every thousand years and that the fruit gave long life. So the fact that Mao did not eat them himself was seen as a great sacrifice."
+            },
+            {
+              "t": "h",
+              "text": "The dentist who told the truth"
+            },
+            {
+              "t": "p",
+              "text": "How many really believed in it nobody knows, because doubt could cost your life. In the province of Sichuan a dentist watched a mango being carried through his town. He remarked that it looked like a sweet potato. For that he was convicted as an enemy of the revolution, led through the streets and executed."
+            },
+            {
+              "t": "p",
+              "text": "By 1969 the enthusiasm was already fading. After Mao’s death in 1976 the symbol lost its meaning, and some people lit their wax mango at home as a candle. Today in China the mango is simply fruit again, best enjoyed in summer."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "The article relies mainly on the researcher Alfreda Murck, who interviewed people who were there. The mango cult is well documented by photos and many surviving objects. How genuine the devotion was can no longer be separated from the fear. The death tolls of the Cultural Revolution are estimates and vary widely."
+            }
+          ]
+        },
+        "sum": "In 1968 Mao gave workers a box of **mangoes**, and it grew into a nationwide cult with altars and wax fruit. It shows how a **cult of personality** works: any object becomes sacred because the ruler has touched it. Doubt could cost your life, so nobody knows who really believed.",
+        "tell": "In 1968 Mao gave some workers mangoes, and soon people in China were bowing to mangoes made of wax. A dentist said the fruit looked like a sweet potato. For that he was executed.",
+        "short": [
+          "In 1968 Mao is given a box of mangoes and passes them on to workers. They stay awake all night touching the fruit. Shortly afterwards it stands on altars. Why?",
+          "Hardly anyone in China knew the fruit. It meant nothing, so it could mean anything. Soon there were mangoes made of wax, on plates and blankets, and poems in the newspaper.",
+          "The mango was a piece of Mao you could touch. Anyone who shook their head at it was in danger. So to this day nobody knows how many revered it and how many were only afraid."
+        ],
+        "terms": [
+          {
+            "term": "Cult of personality",
+            "text": "The exaggerated veneration of a ruler, often steered through images, ceremonies and slogans. Even things the ruler has touched become sacred.",
+            "wort": "The great Chairman has thought of them"
+          },
+          {
+            "term": "Cultural Revolution",
+            "text": "Mao’s campaign from 1966 to 1976, meant to destroy everything old and supposedly capitalist. It cost a great many lives."
+          },
+          {
+            "term": "Red Guards",
+            "text": "Youth groups that destroyed temples and persecuted people in Mao’s name until he had them disbanded.",
+            "wort": "Red Guards"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "Why was the mango so suitable as a symbol?",
+            "options": [
+              "It was almost unknown in China and had no old meaning",
+              "It was Mao’s favourite fruit",
+              "It grew all over the country"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "What did some people do with their wax mango after Mao’s death?",
+            "options": [
+              "They took it to a museum",
+              "They sent it to Pakistan",
+              "They lit it as a candle"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What does the mango cult show about a cult of personality?",
+            "a": "Any object can become sacred if it comes from the ruler and nobody can safely object."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-veroneses-hunde",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
+      "subtopic": "Kunst",
+      "type": "essay",
+      "typeLabel": "Essay eines Historikers",
+      "title": "Der Maler, der wegen eines Hundes vor die Inquisition musste",
+      "source": {
+        "title": "Veronese’s Dogs",
+        "publication": "The Public Domain Review",
+        "platform": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/essay/veroneses-dogs/",
+        "minutes": 18,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Hund, wo eine Heilige stehen sollte",
+        "Fünf Hunde und eine Katze auf einer Hochzeit",
+        "Ein Trick, der das Bild rettete"
+      ],
+      "blurb": "Venedig, 1573. Paolo Veronese muss der Inquisition erklären, warum auf seinem letzten Abendmahl ein Hund sitzt. Und Narren. Und Soldaten. Er soll das Bild innerhalb von drei Monaten ändern. Was er dann tut, ist so frech und so einfach, dass man es sich merken möchte.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Verhör in Venedig"
+          },
+          {
+            "t": "p",
+            "text": "18. Juli 1573. Der Maler Paolo Veronese steht vor der Inquisition, dem Gericht der Kirche gegen Irrlehren. Ob er wisse, warum er hier sei? Nicht genau, sagt er. Vielleicht wegen des Hundes. Er hat für ein Kloster ein riesiges letztes Abendmahl gemalt, und vorn in der Mitte sitzt ein Hund. Man hatte verlangt, ihn durch Maria Magdalena zu ersetzen. Veronese hat das nicht getan. Er verstehe nicht, wie sie dort hinpassen solle."
+          },
+          {
+            "t": "h",
+            "text": "Der größte Hundefreund der Renaissance"
+          },
+          {
+            "t": "p",
+            "text": "So nannte ihn der Kunsthistoriker Kenneth Clark. Ob Veronese wirklich Hunde liebte, ist nirgends überliefert. Aber seine Bilder sind voll von ihnen, und der Historiker Thomas Laqueur schaut sie sich genauer an."
+          },
+          {
+            "t": "p",
+            "text": "Da ist zum Beispiel die „Hochzeit zu Kana“, auf der Jesus Wasser in Wein verwandelt. Es ist Veroneses größtes Bild, fast zehn Meter breit, mit 135 Menschen, fünf Hunden und einer Katze. Heute hängt es im Louvre, genau gegenüber der Mona Lisa, die viel kleiner ist und fast alle Blicke auf sich zieht. Napoleons Truppen hatten es 1797 aus Venedig geraubt."
+          },
+          {
+            "t": "h",
+            "text": "Sie schauen für uns"
+          },
+          {
+            "t": "p",
+            "text": "Wozu all die Hunde? Laqueur findet, dass sie das Bild lenken. Während die Menschen feiern, reden und wegsehen, blickt ein Hund von oben durch das Geländer direkt auf Jesus. Ein zweiter kommt gerade von links herein, genau wie wir als Betrachter. Vorn liegen zwei große Windhunde, der eine dösend, der andere gespannt an der Leine. Folgt man ihren Blicken, findet man durch das Gewimmel."
+          },
+          {
+            "t": "p",
+            "text": "Und sie holen das Erhabene auf die Erde. Ein Wunder geschieht, und der Hund wartet geduldig, dass die Menschen fertig werden. Martin Luther soll beim Anblick seines eigenen Hundes geseufzt haben, er wünschte, er könne so beten, wie der das Fleisch anschaue."
+          },
+          {
+            "t": "easy",
+            "text": "Auf jeder Familienfeier gibt es den einen, der nichts sagt und alles mitbekommt. Bei Veronese hat er vier Pfoten."
+          },
+          {
+            "t": "h",
+            "text": "Maler dürfen das"
+          },
+          {
+            "t": "p",
+            "text": "Hunde waren in frommen Bildern eigentlich nichts Besonderes. Zum Kloster, das bestellt hatte, passten sie sogar besonders gut. Es gehörte den Dominikanern, und deren lateinischer Name lässt sich als „Domini canes“ lesen, Hunde des Herrn."
+          },
+          {
+            "t": "p",
+            "text": "Der wahre Grund für das Verhör lag wohl woanders. Rom und Venedig stritten um Einfluss, und der Inquisitor wollte zeigen, dass er streng ist. Dazu kam der Zeitgeist: Nach der Reformation sollte religiöse Kunst würdig sein und sich an die Bibel halten. Veronese aber hatte Narren, Soldaten und jede Menge Trubel gemalt."
+          },
+          {
+            "t": "p",
+            "text": "Seine Verteidigung ist berühmt geworden. Maler nähmen sich dieselbe Freiheit wie Dichter und Narren, sagte er. Die Leinwand sei eben groß gewesen, und er habe sie mit Figuren geschmückt, die er sich ausgedacht habe."
+          },
+          {
+            "t": "h",
+            "text": "Ein neues Schild"
+          },
+          {
+            "t": "p",
+            "text": "Das Gericht ließ das nicht gelten. In drei Monaten sollte das Bild verbessert sein. Veronese änderte keinen Hund, keinen Narren und keinen Soldaten. Er schrieb nur einen Satz aus der Bibel auf das Bild: Levi richtete dem Herrn ein großes Gastmahl aus."
+          },
+          {
+            "t": "p",
+            "text": "Damit war es kein Abendmahl mehr, sondern ein Essen bei einem reichen Zöllner mit allerlei zweifelhaften Gästen. Da durfte es drunter und drüber gehen. Als „Gastmahl im Hause des Levi“ blieb es jahrhundertelang im Speisesaal des Klosters hängen. Heute kann man es in Venedig sehen, mit Hund."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Auszug aus einem Buch des Historikers Thomas Laqueur über Hunde in der Kunst. Das Verhör ist durch ein erhaltenes Protokoll belegt. Was Veronese mit seinen Hunden sagen wollte, ist dagegen Deutung, das räumt der Autor selbst ein. Ob ihm die Inquisition ernsthaft gefährlich werden konnte, beurteilen Fachleute verschieden."
+          }
+        ]
+      },
+      "sum": "**Paolo Veronese** musste 1573 der **Inquisition** erklären, warum auf seinem letzten Abendmahl Hunde, Narren und Soldaten zu sehen sind. Er berief sich auf die **künstlerische Freiheit** und änderte am Ende nur den Titel. Seine Hunde sind mehr als Beiwerk: Sie lenken den Blick und holen heilige Szenen auf die Erde.",
+      "tell": "1573 verlangte die Inquisition von dem Maler Veronese, er solle sein Abendmahl ändern, weil Hunde und Narren darauf waren. Er hat keinen einzigen Hund übermalt. Er hat dem Bild einfach einen anderen Titel gegeben, und die Sache war erledigt.",
+      "short": [
+        "Venedig, 1573. Ein Maler steht vor der Inquisition. Auf seinem letzten Abendmahl sitzt ganz vorn ein Hund. An dessen Stelle sollte eine Heilige stehen. Warum hat er sie nicht gemalt?",
+        "Sie passe dort nicht hin, sagt Paolo Veronese. Und Maler hätten die gleiche Freiheit wie Dichter und Narren. Das Gericht gibt ihm drei Monate, um alles in Ordnung zu bringen.",
+        "Hunde malte er ständig. Sie schauen dorthin, wo wir hinschauen sollen, und machen das Heilige ein bisschen menschlich. Auch auf diesem Bild durfte der Hund am Ende bleiben."
+      ],
+      "terms": [
+        {
+          "term": "Künstlerische Freiheit",
+          "main": true,
+          "text": "Das Recht von Künstlern, von Vorlagen, Regeln oder Tatsachen abzuweichen, weil das Werk es braucht.",
+          "wort": "dieselbe Freiheit wie Dichter und Narren"
+        },
+        {
+          "term": "Inquisition",
+          "text": "Das Gericht der katholischen Kirche, das gegen abweichende Lehren vorging, in Italien, Spanien und anderen Ländern."
+        },
+        {
+          "term": "Domini canes",
+          "text": "Lateinisch für „Hunde des Herrn“, ein Wortspiel mit dem Namen der Dominikaner. Sie werden deshalb gern mit einem Hund dargestellt."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie löste Veronese das Problem mit der Inquisition?",
+          "options": [
+            "Er übermalte den Hund",
+            "Er gab dem Bild einen neuen Titel",
+            "Er floh aus Venedig"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum passten Hunde gut zum Auftraggeber?",
+          "options": [
+            "Der Name der Dominikaner klingt wie „Hunde des Herrn“",
+            "Das Kloster züchtete Hunde",
+            "Der Abt jagte gern"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Wozu dienen die Hunde in Veroneses Bildern nach Thomas Laqueur?",
+          "a": "Sie lenken unseren Blick und verbinden das heilige Geschehen mit dem gewöhnlichen Leben."
+        }
+      ],
+      "related": [
+        "2027-01-mona-lisa",
+        "2027-01-gedichte-an-eine-katze"
+      ],
+      "flags": [],
+      "art": "hund",
+      "en": {
+        "typeLabel": "Essay by a historian",
+        "bullets": [
+          "A dog where a saint should have been",
+          "Five dogs and a cat at a wedding",
+          "A trick that saved the picture"
+        ],
+        "blurb": "Venice, 1573. Paolo Veronese has to explain to the Inquisition why there is a dog in his Last Supper. And jesters. And soldiers. He is told to change the picture within three months. What he does then is so cheeky and so simple that you will want to remember it.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Questioned in Venice"
+            },
+            {
+              "t": "p",
+              "text": "18 July 1573. The painter Paolo Veronese stands before the Inquisition, the Church’s court against heresy. Does he know why he is here? Not exactly, he says. Perhaps because of the dog. He has painted an enormous Last Supper for a monastery, and at the front, in the middle, there is a dog. People had demanded that it be replaced by Mary Magdalene. Veronese has not done so. He does not understand how she would suit that spot."
+            },
+            {
+              "t": "h",
+              "text": "The greatest dog lover of the Renaissance"
+            },
+            {
+              "t": "p",
+              "text": "That is what the art historian Kenneth Clark called him. Whether Veronese really loved dogs is not recorded anywhere. But his pictures are full of them, and the historian Thomas Laqueur takes a closer look."
+            },
+            {
+              "t": "p",
+              "text": "Take The Wedding Feast at Cana, in which Jesus turns water into wine. It is Veronese’s largest picture, almost ten metres wide, with 135 people, five dogs and a cat. Today it hangs in the Louvre directly opposite the Mona Lisa, which is far smaller and draws almost everyone’s gaze. Napoleon’s troops had looted it from Venice in 1797."
+            },
+            {
+              "t": "h",
+              "text": "They look on our behalf"
+            },
+            {
+              "t": "p",
+              "text": "What are all the dogs for? Laqueur thinks they steer the picture. While the people celebrate, talk and look away, one dog gazes from above through the balustrade straight at Jesus. A second is just coming in from the left, exactly as we do as viewers. At the front lie two large greyhounds, one dozing, the other straining at its lead. If you follow their eyes, you find your way through the throng."
+            },
+            {
+              "t": "p",
+              "text": "And they bring the sublime down to earth. A miracle is happening, and the dog waits patiently for the humans to finish. Martin Luther is said to have sighed at the sight of his own dog, wishing he could pray the way it watched the meat."
+            },
+            {
+              "t": "easy",
+              "text": "At every family party there is the one who says nothing and notices everything. In Veronese that one has four paws."
+            },
+            {
+              "t": "h",
+              "text": "Painters are allowed to"
+            },
+            {
+              "t": "p",
+              "text": "Dogs were nothing special in religious pictures. They even suited the monastery that had placed the order especially well. It belonged to the Dominicans, whose Latin name can be read as “Domini canes”, dogs of the Lord."
+            },
+            {
+              "t": "p",
+              "text": "The real reason for the questioning probably lay elsewhere. Rome and Venice were fighting over influence, and the Inquisitor wanted to show that he was strict. The spirit of the age added to it: after the Reformation, religious art was supposed to be dignified and keep to the Bible. Veronese, however, had painted jesters, soldiers and a great deal of bustle."
+            },
+            {
+              "t": "p",
+              "text": "His defence has become famous. Painters took the same liberty as poets and jesters, he said. The canvas had simply been large, and he had adorned it with figures of his own invention."
+            },
+            {
+              "t": "h",
+              "text": "A new label"
+            },
+            {
+              "t": "p",
+              "text": "The court would not accept this. The picture was to be corrected within three months. Veronese changed no dog, no jester and no soldier. He merely wrote a sentence from the Bible on the picture: Levi made the Lord a great feast."
+            },
+            {
+              "t": "p",
+              "text": "With that it was no longer a Last Supper but a meal at the home of a rich tax collector with all sorts of dubious guests. There, things could be as rowdy as they liked. As The Feast in the House of Levi it stayed for centuries in the monastery’s dining hall. Today you can see it in Venice, dog included."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "An excerpt from a book by the historian Thomas Laqueur about dogs in art. The questioning is documented by a surviving transcript. What Veronese meant by his dogs, however, is interpretation, as the author himself admits. Whether the Inquisition could have been a serious danger to him is judged differently by experts."
+            }
+          ]
+        },
+        "sum": "In 1573 **Paolo Veronese** had to explain to the **Inquisition** why his Last Supper showed dogs, jesters and soldiers. He appealed to **artistic freedom** and in the end changed only the title. His dogs are more than decoration: they guide the eye and bring sacred scenes down to earth.",
+        "tell": "In 1573 the Inquisition demanded that the painter Veronese change his Last Supper because there were dogs and jesters in it. He did not paint over a single dog. He simply gave the picture a different title, and the matter was settled.",
+        "short": [
+          "Venice, 1573. A painter stands before the Inquisition. Right at the front of his Last Supper sits a dog. A saint was supposed to be there instead. Why did he not paint her?",
+          "She would not suit that spot, says Paolo Veronese. And painters have the same freedom as poets and jesters. The court gives him three months to put everything right.",
+          "He painted dogs all the time. They look where we are meant to look and make the sacred a little human. In this picture too, the dog was allowed to stay in the end."
+        ],
+        "terms": [
+          {
+            "term": "Artistic freedom",
+            "text": "The right of artists to depart from models, rules or facts because the work needs it.",
+            "wort": "the same liberty as poets and jesters"
+          },
+          {
+            "term": "Inquisition",
+            "text": "The court of the Catholic Church that took action against deviating teachings, in Italy, Spain and other countries."
+          },
+          {
+            "term": "Domini canes",
+            "text": "Latin for “dogs of the Lord”, a play on the name of the Dominicans. That is why they are often shown with a dog."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "How did Veronese solve the problem with the Inquisition?",
+            "options": [
+              "He painted over the dog",
+              "He gave the picture a new title",
+              "He fled Venice"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "Why did dogs suit the client so well?",
+            "options": [
+              "The Dominicans’ name sounds like “dogs of the Lord”",
+              "The monastery bred dogs",
+              "The abbot liked hunting"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "What are the dogs in Veronese’s pictures for, according to Thomas Laqueur?",
+            "a": "They guide our gaze and connect sacred events with ordinary life."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-erste-kreuzfahrt",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Alltag",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
+      "subtopic": "Reisen",
+      "type": "essay",
+      "typeLabel": "Aufsatz eines Historikers",
+      "title": "43.700 Eier auf See: Wie die Kreuzfahrt erfunden wurde",
+      "source": {
+        "title": "Excursion mit Folgen. Die „Orientfahrt“ der „Augusta Victoria“ 1891 und die Geschichte des Kreuzfahrttourismus",
+        "publication": "Aus Politik und Zeitgeschichte",
+        "platform": "Aus Politik und Zeitgeschichte",
+        "url": "https://www.bpb.de/shop/zeitschriften/apuz/344461/excursion-mit-folgen/",
+        "minutes": 15,
+        "language": "de",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Kaiser fragt nach dem Alkohol",
+        "Warum die Herren an Bord nicht mehr den Hut ziehen sollten",
+        "Lästige Touristen sind immer die anderen"
+      ],
+      "blurb": "Im Winter 1891 hat eine Hamburger Reederei ein Problem: Ihre teuren Schiffe liegen nutzlos herum. Also schickt ihr Direktor eines davon mit 240 reichen Gästen in die Sonne. An Bord gibt es Austern, elektrisches Licht, eine eigene Zeitung und bald die ersten Anzeichen von Reisemüdigkeit.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Der Kaiser kommt an Bord"
+          },
+          {
+            "t": "p",
+            "text": "Cuxhaven, 22. Januar 1891. Frischer Schnee, blauer Himmel. Kaiser Wilhelm II. besichtigt einen der größten deutschen Dampfer, die „Augusta Victoria“. Sie soll am selben Tag zu einer Vergnügungsreise ins Mittelmeer aufbrechen. Der Kaiser fragt, ob die Getränke im Preis enthalten sind. Nein, der Alkohol kostet extra. Da muss er lachen: Man rechne wohl auf den Durst seiner guten Deutschen."
+          },
+          {
+            "t": "p",
+            "text": "Was wie Zufall aussah, war gut geplante Werbung. Hinter allem steckte Albert Ballin, der Direktor der Reederei HAPAG."
+          },
+          {
+            "t": "h",
+            "text": "Aus der Not geboren"
+          },
+          {
+            "t": "p",
+            "text": "Ballin hatte vier moderne Schnelldampfer für die Strecke nach New York durchgesetzt. Nur fuhr im Winter kaum jemand über den Atlantik, und auf der Elbe trieb Eis. Die teuren Schiffe lagen herum und kosteten Geld. Warum sie nicht dorthin schicken, wo die Sonne scheint?"
+          },
+          {
+            "t": "p",
+            "text": "Ganz neu war der Gedanke nicht. Schon 1867 war der Schriftsteller Mark Twain mit einer Reisegruppe auf einem gemieteten Dampfer durchs Mittelmeer gefahren, und Briten und Norweger boten seit spätestens 1875 ab und zu solche Fahrten an. Trotzdem gilt die Reise von 1891 als Beginn der Kreuzfahrt. Das lag auch daran, dass Ballin Journalisten, einen Zeichner und einen Fotografen mitnahm. Gleich mehrere schrieben danach ein Buch."
+          },
+          {
+            "t": "h",
+            "text": "Schwimmendes Grandhotel"
+          },
+          {
+            "t": "p",
+            "text": "Etwa 240 Gäste waren an Bord, die meisten Männer, allein reisend und wohlhabend. Die Fahrt kostete 1.600 bis 2.400 Mark, das Drei- bis Vierfache eines durchschnittlichen Jahresverdienstes. Dafür gab es elektrisches Licht und fließend warmes Wasser. Die Kabine teilten sich die meisten trotzdem mit einem Fremden, und für die Badewanne trug man sich in eine Liste ein."
+          },
+          {
+            "t": "p",
+            "text": "Man aß viel. Ein mitreisender Journalist zählte am Ende zusammen: 43.700 Eier, 11.950 Austern, 700 Rehrücken. Es gab eine Bordzeitung und eine Kapelle, in der Stewards mitspielten. Tief unten schaufelten und schwitzten fast 150 Heizer und Maschinisten, von denen die Gäste kaum etwas mitbekamen."
+          },
+          {
+            "t": "p",
+            "text": "Auf engem Raum wurden selbst gute Manieren zur Last. Weil die Herren bei jeder Begegnung den Hut zogen, gründeten die Damen ein Komitee. Es schlug vor, künftig einfach wie beim Militär zu grüßen."
+          },
+          {
+            "t": "easy",
+            "text": "Wer schon einmal auf einem schmalen Flur zum fünften Mal am Tag denselben Kollegen gegrüßt hat, versteht dieses Komitee sofort."
+          },
+          {
+            "t": "h",
+            "text": "Sehenswürdigkeiten am Fließband"
+          },
+          {
+            "t": "p",
+            "text": "Gibraltar, Kairo, Jerusalem, Konstantinopel, Athen, Neapel: In rund fünfzig Tagen ging es einmal rundherum. Mit dem Reiseführer unter dem Arm stieg man auf den Vesuv und besuchte die Pyramiden. Die Tagebücher schwärmen zuerst. Gegen Ende klingen sie zunehmend müde und übersättigt."
+          },
+          {
+            "t": "p",
+            "text": "Der Schriftsteller Hans Magnus Enzensberger hat das später treffend beschrieben. Tourismus funktioniere wie eine Fabrik: Sehenswürdigkeiten sind genormte Einzelteile, die man zu immer neuen Reisen zusammensetzt und in Serie herstellt."
+          },
+          {
+            "t": "h",
+            "text": "Die anderen sind die Touristen"
+          },
+          {
+            "t": "p",
+            "text": "Von da an fuhr die HAPAG jedes Jahr, bald auch nach Norwegen und in die Karibik. Später wollten zwei Diktaturen die Kreuzfahrt für das Volk öffnen, die Nationalsozialisten und die DDR. Mitfahren durften meist nur Ausgewählte. Im Westen machte ab 1981 das „Traumschiff“ im Fernsehen Lust aufs Meer, und 2019 buchten in Deutschland über 2,5 Millionen Menschen eine Kreuzfahrt."
+          },
+          {
+            "t": "p",
+            "text": "Auch der Ärger ist alt. Schon 1911 warnte ein Reiseführer für Norwegen vor den Scharen von den Vergnügungsdampfern, die alle Wagen besetzen und die Gasthäuser füllen. Lästig waren offenbar schon damals immer nur die anderen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein gut lesbarer Aufsatz eines Geschichtsprofessors, gestützt auf Berichte von Mitreisenden. Diese Journalisten waren allerdings von der Reederei eingeladen und lobten entsprechend. Ob die Fahrt wirklich die „erste“ war, hängt davon ab, was man als Kreuzfahrt zählt. Der Autor nennt selbst frühere Beispiele."
+          }
+        ]
+      },
+      "sum": "Die Reise der „Augusta Victoria“ von 1891 gilt als Beginn der **Kreuzfahrt**. **Albert Ballin** wollte im Winter teure Schiffe auslasten und machte daraus mit Kaiser, Presse und Luxus ein Ereignis. Nach diesem Muster wurde Reisen zur Ware: Sehenswürdigkeiten ließen sich zu fertigen Touren zusammensetzen, ein Vorläufer des **Massentourismus**.",
+      "tell": "Auf der ersten deutschen Mittelmeerkreuzfahrt 1891 zogen die Herren bei jeder Begegnung den Hut. Nach ein paar Tagen auf dem engen Schiff gründeten die Damen ein Komitee und baten, sie mögen doch bitte einfach militärisch grüßen.",
+      "short": [
+        "Winter 1891. Auf der Elbe treibt Eis, und Hamburgs modernste Dampfer liegen herum und kosten ein Vermögen. Was macht man mit einem riesigen Schiff, das keiner braucht?",
+        "Direktor Albert Ballin lädt 240 reiche Gäste ein, dazu Journalisten und einen Zeichner. Sogar der Kaiser schaut vorbei. Es geht nach Kairo, Athen und Neapel, mit Austern und elektrischem Licht.",
+        "Das Schiff brachte niemanden mehr bloß von A nach B, es war selbst das Ziel. Aus einer Notlösung wurde eine Industrie, und sogar die Klagen über Touristen gab es bald."
+      ],
+      "terms": [
+        {
+          "term": "Massentourismus",
+          "main": true,
+          "text": "Reisen, das für sehr viele Menschen angeboten wird, mit festen Programmen und Preisen. Heute spricht man von Overtourism, wenn es einem Ort zu viel wird.",
+          "wort": "Tourismus funktioniere wie eine Fabrik"
+        },
+        {
+          "term": "Grand Tour",
+          "text": "Die lange Bildungsreise junger Adliger durch Europa. Von ihr kommt das Wort „Tourist“.",
+          "wort": "wohlhabend"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum schickte die HAPAG das Schiff ins Mittelmeer?",
+          "options": [
+            "Der Kaiser hatte es befohlen",
+            "Es lag im Winter ungenutzt herum",
+            "Es sollte repariert werden"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was wollte das Damenkomitee?",
+          "options": [
+            "Dass die Herren nicht ständig den Hut ziehen",
+            "Mehr Tanzabende",
+            "Getrennte Speisesäle"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum gilt die Fahrt von 1891 als Beginn der Kreuzfahrt?",
+          "a": "Nicht weil sie die allererste war, sondern weil sie groß beworben wurde und danach jährlich und in Serie angeboten wurde."
+        }
+      ],
+      "related": [
+        "2026-12-erfindung-des-busses",
+        "2026-12-datscha"
+      ],
+      "flags": [],
+      "art": "schiff"
+    },
+    {
+      "id": "2027-01-schoenheit-im-gehirn",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Wissenschaft",
+      "mood": [
+        "nachdenken",
+        "staunen"
+      ],
+      "subtopic": "Kunst und Gehirn",
+      "type": "essay",
+      "typeLabel": "Wissenschaftsartikel",
+      "title": "Was im Kopf passiert, wenn wir etwas schön finden",
+      "source": {
+        "title": "Im Kopf des Betrachters",
+        "publication": "dasGehirn.info",
+        "platform": "dasGehirn.info",
+        "url": "https://www.dasgehirn.info/wahrnehmen/schoenheit/im-kopf-des-betrachters",
+        "minutes": 11,
+        "language": "de",
+        "paywall": false
+      },
+      "bullets": [
+        "Cézanne und Kuchen an derselben Stelle",
+        "Warum du Farbe früher siehst als Form",
+        "Schöne Räume, die niemand betreten will"
+      ],
+      "blurb": "Ein Bild, eine Skulptur, ein Stück Musik, und plötzlich läuft dir ein Schauer über den Rücken. Was geschieht da eigentlich? Forscher legen Menschen in den Hirnscanner und zeigen ihnen Gemälde. Sie finden überraschend alte Teile des Gehirns und ein Rätsel, das niemand erwartet hatte.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Schauer vor der Tänzerin"
+          },
+          {
+            "t": "p",
+            "text": "Eine Frau steht im Museum vor einer Skulptur von Georg Kolbe. Eine Tänzerin, die Arme ausgebreitet, ganz in sich ruhend und doch in Bewegung. Der Betrachterin läuft ein Schauer über den Rücken. Philosophen haben über solche Momente ganze Bücher geschrieben. Seit den 1990er-Jahren wollen nun auch Hirnforscher wissen, was da passiert. Ihr junges Fach heißt Neuroästhetik."
+          },
+          {
+            "t": "p",
+            "text": "Begründet hat es Semir Zeki aus London, der selbst leidenschaftlich Kunst sammelt und jede Woche Galerien besucht."
+          },
+          {
+            "t": "h",
+            "text": "Mahler gegen Stockhausen"
+          },
+          {
+            "t": "p",
+            "text": "Zeki legte 21 junge Leute in einen Hirnscanner, spielte ihnen Musik vor und zeigte ihnen Gemälde. Jedes Werk bewerteten sie auf einer Skala von eins bis neun. Ein Berg von Paul Cézanne gefiel, ebenso die Fünfte Sinfonie von Gustav Mahler. Ein moderner Stockhausen kam kaum an."
+          },
+          {
+            "t": "p",
+            "text": "Bilder und Töne werden im Gehirn an ganz verschiedenen Stellen verarbeitet. Eine Gegend hinter der Stirn meldete sich aber in beiden Fällen, und zwar umso stärker, je schöner jemand das Werk fand: der orbitofrontale Cortex. Er ist auch aktiv, wenn wir einen geliebten Menschen ansehen."
+          },
+          {
+            "t": "h",
+            "text": "Kunst ist auch nur Kuchen"
+          },
+          {
+            "t": "p",
+            "text": "Der Psychologe Marcos Nadal drückt es nüchterner aus. Gefällt uns ein Kunstwerk, dann springen dieselben Belohnungszentren an wie beim Anblick von Kuchen, den wir gern essen. Ein eigenes Schönheitszentrum gibt es also wohl nicht."
+          },
+          {
+            "t": "p",
+            "text": "Dazu kommen die Bereiche fürs Sehen oder Hören und solche, die Eindrücke beurteilen und zusammensetzen. Überrascht hat Nadal, dass auch uralte Teile des Gehirns kräftig mitmachen. Man hatte vermutet, dass nur die jüngeren zuständig sind, denn Freude an Kunst kennen wir von Tieren nicht."
+          },
+          {
+            "t": "easy",
+            "text": "Schönheit ist im Kopf kein Solist, sondern ein Orchester. Dieselben Musiker spielen auch bei Kuchen und bei Verliebtheit, nur ein anderes Stück."
+          },
+          {
+            "t": "h",
+            "text": "Erst die Farbe"
+          },
+          {
+            "t": "p",
+            "text": "Nebenbei lernen die Forscher, wie Sehen funktioniert. Farbe, Form und Bewegung verarbeitet das Gehirn getrennt und nicht gleichzeitig. Die Farbe ist laut Zeki 60 bis 100 Millisekunden schneller als der Rest. Du siehst also für einen winzigen Moment etwas Rotes, bevor du einen Apfel siehst. Gemerkt hast du davon nie etwas."
+          },
+          {
+            "t": "h",
+            "text": "Schön, aber nein danke"
+          },
+          {
+            "t": "p",
+            "text": "Das spannendste Ergebnis kam aus einem Versuch über Räume. Nadal zeigte 18 Menschen Bilder von Zimmern: hohe und niedrige, offene und fensterlose, eckige und runde. Nur ein Merkmal gefiel allen durchweg, nämlich runde Formen ohne Ecken und Kanten."
+          },
+          {
+            "t": "p",
+            "text": "Dann fragte er, welche Räume sie betreten würden. Und siehe da: Es waren nicht unbedingt die schönsten. Was wir gern ansehen und wohin wir gern gehen, sind offenbar zwei verschiedene Dinge. Vielleicht, überlegt Nadal, wird Schönheit maßlos überschätzt. Auch bei Menschen hat die Forschung meist gefragt, welche Gesichter anziehend wirken, und nicht, ob man sich mit ihnen überhaupt treffen möchte."
+          },
+          {
+            "t": "h",
+            "text": "Was der Scanner nicht sieht"
+          },
+          {
+            "t": "p",
+            "text": "Manche Geisteswissenschaftler finden das alles Unsinn. Sie fürchten, dass Kunst auf ein paar leuchtende Flecken im Gehirn schrumpft. Zeki versichert, man wolle Kunst nicht erklären, sondern von ihr etwas über das Gehirn lernen."
+          },
+          {
+            "t": "p",
+            "text": "Auch Nadal warnt. Musik im Konzertsaal ist etwas anderes als Musik in einer dröhnenden Röhre. Und ein Lied wie eine Hymne bedeutet je nach Land und Lebensgeschichte etwas völlig anderes. Das lässt sich auf keinem Hirnbild ablesen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein sorgfältiger Artikel mit Stimmen dafür und dagegen, allerdings schon einige Jahre alt. Die Versuche hatten nur wenige Teilnehmer, mal 21, mal 18. Aus einem aktiven Hirngebiet kann man nicht sicher schließen, was jemand fühlt, denn jedes Gebiet hat viele Aufgaben. Das Feld ist seitdem weitergewachsen."
+          }
+        ]
+      },
+      "sum": "Die **Neuroästhetik** untersucht, was im Gehirn geschieht, wenn uns etwas gefällt. Aktiv werden vor allem **Belohnungszentren** wie der orbitofrontale Cortex, die auch auf Kuchen und geliebte Menschen reagieren. Ein eigenes Schönheitszentrum gibt es wohl nicht. Und was wir schön finden, ist nicht immer das, wohin es uns zieht.",
+      "tell": "Wenn dir ein Gemälde richtig gut gefällt, springen im Gehirn dieselben Belohnungszentren an wie bei einem Stück Kuchen. Und in einem Versuch fanden alle runde Räume am schönsten, wollten aber lieber andere betreten.",
+      "short": [
+        "Du stehst vor einem Bild, und dir läuft ein Schauer über den Rücken. Forscher wollten wissen, wo im Gehirn das passiert. Gibt es dort so etwas wie ein Zentrum für Schönheit?",
+        "Sie spielten Musik und zeigten Gemälde im Hirnscanner. Je schöner etwas gefiel, desto aktiver wurde eine Gegend hinter der Stirn. Die kannten sie schon, von ganz anderen Gelegenheiten.",
+        "Sie meldet sich auch beim Anblick geliebter Menschen. Schönheit hat also wohl keinen eigenen Platz. Sie nutzt mit, was uns überhaupt etwas wollen und genießen lässt."
+      ],
+      "terms": [
+        {
+          "term": "Neuroästhetik",
+          "main": true,
+          "text": "Das Forschungsfeld, das untersucht, was im Gehirn passiert, wenn wir Kunst und Schönes erleben."
+        },
+        {
+          "term": "Orbitofrontaler Cortex",
+          "text": "Ein Teil der Hirnrinde direkt über den Augen. Er schätzt ab, wie lohnend etwas ist.",
+          "wort": "orbitofrontale Cortex"
+        },
+        {
+          "term": "Belohnungssystem",
+          "text": "Hirnregionen, die uns bei Essen, Liebe oder Erfolg ein gutes Gefühl geben und uns mehr davon wollen lassen.",
+          "wort": "Belohnungszentren"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was nimmt das Gehirn laut Semir Zeki zuerst wahr?",
+          "options": [
+            "Die Form",
+            "Die Farbe",
+            "Die Bewegung"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was überraschte beim Versuch mit den Räumen?",
+          "options": [
+            "Alle mochten eckige Räume",
+            "Niemand konnte sich entscheiden",
+            "Die schönsten wollten viele gar nicht betreten"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Gibt es im Gehirn ein Zentrum für Schönheit?",
+          "a": "Wohl nicht. Es arbeiten dieselben Belohnungszentren mit, die auch auf Essen oder geliebte Menschen reagieren."
+        }
+      ],
+      "related": [
+        "2026-12-gehirn-filtert",
+        "2026-12-schoen-ist-anders"
+      ],
+      "flags": [],
+      "art": "auge"
+    },
+    {
+      "id": "2027-01-tagtraeume",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Philosophie",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "subtopic": "Träume",
+      "type": "essay",
+      "typeLabel": "Text zweier Philosophinnen",
+      "title": "Deine Tagträume sind seltsamer, als du denkst",
+      "source": {
+        "title": "Your daydreams are stranger than you think",
+        "publication": "Psyche",
+        "platform": "Psyche",
+        "url": "https://psyche.co/ideas/your-daydreams-are-stranger-than-you-think",
+        "minutes": 9,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Traum oder Tagtraum? Ein Ratespiel",
+        "Warum Descartes am Kamin nicht weiterwusste",
+        "Im Kopf springt ein Vogel von Ast zu Ast"
+      ],
+      "blurb": "Träume sind verrückt, der wache Kopf ist vernünftig. So dachte schon Descartes, und so würden es die meisten sagen. Zwei Philosophinnen haben nachgezählt, wie seltsam Träume und Tagträume wirklich sind. Dabei kam heraus, dass unser wacher Verstand wilder herumspringt als der schlafende.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Traum oder Tagtraum?"
+          },
+          {
+            "t": "p",
+            "text": "Ein kleiner Test. Zwei Menschen erzählen. Die eine Szene: Dunkler Himmel, ein riesiges Raumschiff bedroht die Erde, und zusammen mit einem Freund, der eigentlich in einem anderen Land lebt, sucht man ein Versteck. Die andere: Eine weiße Tafel, darauf eine lange Liste in roter Schrift, lauter Themen zum Studieren. Welche davon war geträumt?"
+          },
+          {
+            "t": "p",
+            "text": "Die meisten tippen auf das Raumschiff. Doch das war ein Tagtraum. Die Tafel mit der Liste kam aus dem Schlaf."
+          },
+          {
+            "t": "h",
+            "text": "Descartes am Kamin"
+          },
+          {
+            "t": "p",
+            "text": "Woran erkennen wir überhaupt, dass wir wach sind? Diese Frage quälte 1641 den Philosophen René Descartes. Er sitzt am Feuer und merkt, dass er auch das träumen könnte. Kann er dann seinen Sinnen noch trauen?"
+          },
+          {
+            "t": "p",
+            "text": "Am Ende beruhigt er sich. Träume hingen nicht zusammen, das wache Leben schon. Wer wach ist, weiß, woher die Dinge kommen und was vorher war. Zusammenhang ist also das Zeichen der Wirklichkeit. Das leuchtet ein, und lange hat auch die Traumforschung vor allem gemessen, wie bizarr Träume sind."
+          },
+          {
+            "t": "h",
+            "text": "Nachgezählt"
+          },
+          {
+            "t": "p",
+            "text": "Zwei Philosophinnen aus Melbourne wollten es genauer wissen. Zehn Tage lang sprachen Versuchspersonen zweimal täglich in ein Aufnahmegerät. Einmal gleich nach dem Aufwachen, was sie geträumt hatten, und einmal am Tag, wenn sie merkten, dass ihre Gedanken abgeschweift waren. Zwei Unbeteiligte zerlegten jede Erzählung in Personen, Orte, Dinge und Handlungen und prüften, was daran seltsam war."
+          },
+          {
+            "t": "p",
+            "text": "Auf den ersten Blick hatte Descartes recht. In gut der Hälfte der Träume kam etwas Bizarres vor, bei den Tagträumen waren es knapp 40 Prozent. Aber Träume wurden auch ausführlicher erzählt. Rechnet man das heraus, verschwindet der Unterschied fast ganz: Nur acht Prozent der Bestandteile eines Traums waren seltsam, beim Tagtraum neun. Beide sind überwiegend erstaunlich normal."
+          },
+          {
+            "t": "h",
+            "text": "Wo der wache Kopf wilder ist"
+          },
+          {
+            "t": "p",
+            "text": "In einem Punkt schlugen die Tagträume die Träume sogar deutlich. Brüche, bei denen plötzlich etwas auftaucht, verschwindet oder das Thema wechselt, kamen doppelt so oft vor. Der schweifende Geist gleicht einem Vogel, der von Ast zu Ast hüpft, kurz sitzt und weiterfliegt."
+          },
+          {
+            "t": "easy",
+            "text": "Ein Traum ist wie ein seltsamer Film. Ein Tagtraum ist wie jemand, der mit der Fernbedienung durch die Programme schaltet."
+          },
+          {
+            "t": "h",
+            "text": "Was nur der Traum kann"
+          },
+          {
+            "t": "p",
+            "text": "Ganz gleich sind die beiden trotzdem nicht. Verwandlungen gibt es fast nur im Schlaf. Der Strand ist auf einmal ein Park mit Holzbänken. Der Mensch, neben dem man geht, wird beim Gehen zu einem Fremden. Jemand war im Traum eine Figur aus der Zeichentrickserie „South Park“. Im Tagtraum bleiben wir meist wir selbst, höchstens mit einem anderen Beruf. Passt etwas nicht, springt der wache Kopf einfach weiter. Der Traum erfindet einen Übergang."
+          },
+          {
+            "t": "h",
+            "text": "Kennen wir uns selbst?"
+          },
+          {
+            "t": "p",
+            "text": "Schätzungen zufolge verbringen wir bis zur Hälfte unserer wachen Zeit mit abschweifenden Gedanken. Und wir halten sie für geordneter, als sie sind. Descartes glaubte, den eigenen Geist kenne man besser als alles andere auf der Welt. Der Philosoph Eric Schwitzgebel sieht es umgekehrt: Gerade bei unserem Innenleben täuschen wir uns besonders leicht. Die Studie gibt ihm ein Argument mehr."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Die beiden Autorinnen stellen ihre eigene Studie vor. Sie beruht auf Erzählungen, und die sind nie ganz zuverlässig, denn Träume vergisst man schnell und beim Erzählen ordnet man sie. Was als seltsam gilt, mussten zwei Beurteiler entscheiden. Die Frage von Descartes ist damit nicht gelöst, aber schöner geworden."
+          }
+        ]
+      },
+      "sum": "Träume gelten als bizarr, der wache Kopf als geordnet. Eine Studie zeigt, dass beides fast gleich seltsam ist. Beim **Gedankenschweifen** gibt es sogar doppelt so viele Sprünge wie im Traum. Nur **Verwandlungen** sind typisch für den Schlaf. Unseren eigenen Geist kennen wir also schlechter, als **Descartes** dachte.",
+      "tell": "Tagträume springen wilder als echte Träume. In einer Studie gab es in ihnen doppelt so viele plötzliche Brüche. Einer erzählte von einem riesigen Raumschiff, das die Erde bedroht, und das war gar kein Traum. Er war wach.",
+      "short": [
+        "Zwei Szenen. In der einen bedroht ein Raumschiff die Erde. In der anderen steht eine Liste auf einer weißen Tafel. Eine davon war ein Traum, die andere ein Tagtraum. Welche?",
+        "Das Raumschiff kam am helllichten Tag. Forscherinnen haben Träume und Tagträume in Einzelteile zerlegt und gezählt, was daran seltsam ist. Der Unterschied war winzig: acht zu neun Prozent.",
+        "Und der wache Kopf springt sogar öfter wild umher. Nur verwandeln kann er schlechter. Dass ein Strand plötzlich ein Park ist, schafft fast nur der Traum. Wir kennen uns weniger gut, als wir glauben."
+      ],
+      "terms": [
+        {
+          "term": "Gedankenschweifen",
+          "main": true,
+          "text": "Wenn die Aufmerksamkeit vom Hier und Jetzt wegwandert, oft unbemerkt. Auf Englisch „mind wandering“.",
+          "wort": "abschweifenden Gedanken"
+        },
+        {
+          "term": "Traumargument",
+          "text": "Descartes’ Überlegung: Wenn ich auch das Sitzen am Kamin träumen könnte, wie kann ich dann sicher sein, dass ich wach bin?",
+          "wort": "merkt, dass er auch das träumen könnte"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was kommt in Tagträumen doppelt so oft vor wie in Träumen?",
+          "options": [
+            "Plötzliche Brüche und Sprünge",
+            "Verwandlungen",
+            "Verstorbene Menschen"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Woran wollte Descartes das Wachsein erkennen?",
+          "options": [
+            "An hellen Farben",
+            "An Schmerzen",
+            "Am Zusammenhang der Erlebnisse"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Was unterscheidet Träume wirklich von Tagträumen?",
+          "a": "Nicht, wie seltsam sie insgesamt sind. Typisch für Träume sind Verwandlungen, typisch für Tagträume plötzliche Sprünge."
+        }
+      ],
+      "related": [
+        "2026-12-gehirn-braucht-pausen",
+        "2026-12-leben-keine-geschichte"
+      ],
+      "flags": [],
+      "art": "wolke",
+      "en": {
+        "typeLabel": "Text by two philosophers",
+        "bullets": [
+          "Dream or daydream? A guessing game",
+          "Why Descartes was at a loss by the fireside",
+          "In your head a bird hops from branch to branch"
+        ],
+        "blurb": "Dreams are crazy, the waking mind is sensible. Descartes thought so, and most people would say the same. Two philosophers have counted how strange dreams and daydreams really are. It turned out that our waking mind jumps about more wildly than the sleeping one.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "Dream or daydream?"
+            },
+            {
+              "t": "p",
+              "text": "A little test. Two people are talking. One scene: a dark sky, a huge spaceship threatens the earth, and together with a friend who actually lives in another country you are looking for a place to hide. The other: a whiteboard with a long list in red pen, lots of topics to study. Which of them was dreamt?"
+            },
+            {
+              "t": "p",
+              "text": "Most people guess the spaceship. But that was a daydream. The whiteboard with the list came from sleep."
+            },
+            {
+              "t": "h",
+              "text": "Descartes by the fire"
+            },
+            {
+              "t": "p",
+              "text": "How do we know that we are awake at all? This question tormented the philosopher René Descartes in 1641. He is sitting by the fire and realises that he could be dreaming that too. Can he still trust his senses?"
+            },
+            {
+              "t": "p",
+              "text": "In the end he calms down. Dreams do not hang together, he says; waking life does. Anyone awake knows where things come from and what went before. So coherence is the mark of reality. That makes sense, and for a long time dream research too mainly measured how bizarre dreams are."
+            },
+            {
+              "t": "h",
+              "text": "Counted up"
+            },
+            {
+              "t": "p",
+              "text": "Two philosophers from Melbourne wanted to know more precisely. For ten days participants spoke into a recorder twice a day. Once just after waking, about what they had dreamt, and once during the day, when they noticed that their thoughts had wandered off. Two independent raters took each account apart into persons, places, things and actions and checked what was strange about them."
+            },
+            {
+              "t": "p",
+              "text": "At first glance Descartes was right. Just over half of the dreams contained something bizarre; for the daydreams it was just under 40 per cent. But dreams were also told at greater length. If you allow for that, the difference almost disappears: only eight per cent of the elements of a dream were strange, and nine for a daydream. Both are mostly astonishingly normal."
+            },
+            {
+              "t": "h",
+              "text": "Where the waking mind is wilder"
+            },
+            {
+              "t": "p",
+              "text": "On one point the daydreams even clearly beat the dreams. Breaks, where something suddenly appears or vanishes or the topic changes, were twice as common. The wandering mind is like a bird that hops from branch to branch, perches briefly and flies on."
+            },
+            {
+              "t": "easy",
+              "text": "A dream is like a strange film. A daydream is like someone flicking through the channels with the remote control."
+            },
+            {
+              "t": "h",
+              "text": "What only the dream can do"
+            },
+            {
+              "t": "p",
+              "text": "All the same, the two are not identical. Transformations occur almost only in sleep. All at once the beach is a park with wooden benches. The person you are walking beside turns into a stranger as you walk. One person was a character from the cartoon series South Park in their dream. In a daydream we mostly remain ourselves, at most with a different job. If something does not fit, the waking mind simply jumps on. The dream invents a transition."
+            },
+            {
+              "t": "h",
+              "text": "Do we know ourselves?"
+            },
+            {
+              "t": "p",
+              "text": "By some estimates we spend up to half of our waking time with wandering thoughts. And we think them more orderly than they are. Descartes believed we know our own mind better than anything else in the world. The philosopher Eric Schwitzgebel sees it the other way round: it is about our inner life that we deceive ourselves especially easily. The study gives him one more argument."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "The two authors present their own study. It relies on accounts, and these are never entirely reliable, since dreams are quickly forgotten and put in order as we tell them. What counts as strange was for two raters to decide. Descartes’ question has not been solved by this, but it has become more beautiful."
+            }
+          ]
+        },
+        "sum": "Dreams are seen as bizarre, the waking mind as orderly. A study shows that the two are almost equally strange. In **mind wandering** there are even twice as many jumps as in dreams. Only **transformations** are typical of sleep. So we know our own mind less well than **Descartes** thought.",
+        "tell": "Daydreams jump about more wildly than real dreams. In one study they contained twice as many sudden breaks. One person told of a huge spaceship threatening the earth, and that was no dream at all. They were awake.",
+        "short": [
+          "Two scenes. In one a spaceship threatens the earth. In the other there is a list on a whiteboard. One of them was a dream, the other a daydream. Which is which?",
+          "The spaceship came in broad daylight. Researchers took dreams and daydreams apart and counted what was strange in them. The difference was tiny: eight against nine per cent.",
+          "And the waking mind even jumps about wildly more often. It is just worse at transforming. Turning a beach into a park is something almost only dreams can do. We know ourselves less well than we think."
+        ],
+        "terms": [
+          {
+            "term": "Mind wandering",
+            "text": "When attention drifts away from the here and now, often unnoticed.",
+            "wort": "wandering thoughts"
+          },
+          {
+            "term": "Dream argument",
+            "text": "Descartes’ line of thought: if I could be dreaming that I sit by the fire, how can I be sure that I am awake?",
+            "wort": "realises that he could be dreaming that too"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What is twice as common in daydreams as in dreams?",
+            "options": [
+              "Sudden breaks and jumps",
+              "Transformations",
+              "People who have died"
+            ],
+            "answer": 0
+          },
+          {
+            "q": "How did Descartes want to recognise being awake?",
+            "options": [
+              "By bright colours",
+              "By pain",
+              "By the coherence of experience"
+            ],
+            "answer": 2
+          }
+        ],
+        "review": [
+          {
+            "q": "What really distinguishes dreams from daydreams?",
+            "a": "Not how strange they are overall. Transformations are typical of dreams, sudden jumps of daydreams."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-seevogel",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Philosophie",
+      "mood": [
+        "nachdenken",
+        "nuetzlich"
+      ],
+      "subtopic": "Gut miteinander umgehen",
+      "type": "essay",
+      "typeLabel": "Text eines Historikers",
+      "title": "Der Vogel, der an zu viel Gutem starb",
+      "source": {
+        "title": "What an ancient Chinese parable tells us about caring well",
+        "publication": "Psyche",
+        "platform": "Psyche",
+        "url": "https://psyche.co/ideas/what-an-ancient-chinese-parable-tells-us-about-caring-well",
+        "minutes": 8,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Festmahl für einen Gast, der lieber Fisch hätte",
+        "Wo die Goldene Regel versagt",
+        "Zuhören, ohne schon zu wissen"
+      ],
+      "blurb": "Ein Fürst möchte einem Seevogel etwas Gutes tun. Er serviert ihm Wein und Braten und lässt Musik spielen. Drei Tage später ist der Vogel tot. Eine über zweitausend Jahre alte Geschichte aus China zeigt, warum gute Absichten nicht reichen, und was man stattdessen üben kann.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Festmahl für einen Vogel"
+          },
+          {
+            "t": "p",
+            "text": "Ein Seevogel lässt sich im alten chinesischen Staat Lu nieder. Der Fürst ist entzückt. Er fährt ihn in seinem Wagen spazieren, lässt ein Festmahl auftischen und die schönste Musik spielen. Der Vogel schaut mit trüben, traurigen Augen. Er isst keinen Bissen und trinkt keinen Schluck. Der Fürst bestellt noch mehr Musik. Nach drei Tagen ist der Vogel tot."
+          },
+          {
+            "t": "p",
+            "text": "Die Geschichte steht im Zhuangzi, einem der wichtigsten Bücher des Daoismus. Die ältesten Teile sind mehr als 2.300 Jahre alt. Einem Historiker aus Oxford fiel sie wieder ein, als er vor seinem schreienden, zwei Monate alten Sohn stand und nicht wusste, was das Kind brauchte."
+          },
+          {
+            "t": "h",
+            "text": "Ein einziges Schriftzeichen"
+          },
+          {
+            "t": "p",
+            "text": "Der Fehler des Fürsten ist im Text haarscharf beschrieben. Er versorgte den Vogel mit dem, was ihm selbst gutgetan hätte, und nicht mit dem, was einem Vogel guttut. Im Chinesischen unterscheiden sich die beiden Satzhälften nur in einem Zeichen. Der Vogel hätte lieber im Wald gesessen, sich auf dem Wasser treiben lassen und wäre geflogen, wann er wollte."
+          },
+          {
+            "t": "p",
+            "text": "Faul war der Fürst nicht. Im Gegenteil, er gab sich große Mühe. Gerade das machte ihn blind. Je mehr er auffuhr, desto weniger sah er die traurigen Augen vor sich."
+          },
+          {
+            "t": "easy",
+            "text": "Jemand liegt krank im Bett und möchte schlafen. Du bringst Suppe, Zeitschriften, noch ein Kissen und fragst alle zehn Minuten, ob alles gut ist. Es ist lieb gemeint. Und es ist Konzertmusik für einen Seevogel."
+          },
+          {
+            "t": "h",
+            "text": "Wenn die Goldene Regel danebenliegt"
+          },
+          {
+            "t": "p",
+            "text": "Behandle andere so, wie du selbst behandelt werden willst. Diese Goldene Regel lernen wir schon als Kinder, und oft führt sie zum Richtigen. Aber sie hat eine Lücke. Sie setzt voraus, dass der andere so ist wie man selbst."
+          },
+          {
+            "t": "p",
+            "text": "Besonders heikel wird das bei denen, die nicht widersprechen können: bei Babys, bei Menschen mit Demenz, bei Tieren, bei einer Freundin, die vor Kummer keine Worte findet. Auch liebevoll gemeinte Hilfe kann schaden. Ein Kind, das nie fallen darf, hört vielleicht auf zu klettern. Eine Witwe, in deren Nähe aus Rücksicht niemand mehr den Namen ihres Mannes ausspricht, hört ihn irgendwann gar nicht mehr."
+          },
+          {
+            "t": "h",
+            "text": "Sieben Löcher für einen Freund"
+          },
+          {
+            "t": "p",
+            "text": "Eine zweite Geschichte aus dem Buch ist noch drastischer. Drei Freunde, einer davon hat ein Gesicht ohne Öffnungen. Weil er immer gut zu ihnen war, wollen die anderen sich bedanken und ihm geben, was ihm scheinbar fehlt. Jeden Tag bohren sie ihm ein Loch. Am siebten Tag ist er tot. Niemand hatte bedacht, dass er so, wie er war, vollständig gewesen sein könnte."
+          },
+          {
+            "t": "h",
+            "text": "Nicht wissen können"
+          },
+          {
+            "t": "p",
+            "text": "Was wäre besser? Das Zhuangzi empfiehlt, den eigenen Geist fasten zu lassen. Man soll nicht nur mit den Ohren zuhören, auch nicht gleich mit dem Herzen, das alles einordnet, sondern mit dem Qi. Das Wort bedeutet unter anderem Atem. Gemeint ist ein leerer, wartender Zustand, in dem man noch nicht weiß, was kommt."
+          },
+          {
+            "t": "p",
+            "text": "Der Autor nennt es die Kunst des Nichtwissens. Sie lässt sich üben. Als seine Großmutter nicht mehr sprechen konnte, saß er bei ihr und atmete eine Weile im gleichen Takt. Ob es ihr half, weiß er nicht. Mehr zu tun, wäre ihm aber auch nicht besser vorgekommen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein nachdenklicher Text, in dem ein Historiker alte Geschichten auf sein eigenes Leben als Vater bezieht. Es ist eine Deutung von vielen. Das Zhuangzi ist absichtlich rätselhaft und wird seit Jahrhunderten verschieden gelesen. Gegen die Goldene Regel spricht das nicht grundsätzlich, es zeigt ihre Grenze."
+          }
+        ]
+      },
+      "sum": "Ein Fürst verwöhnt einen Seevogel wie einen Menschen, und der Vogel stirbt daran. Die Parabel aus dem **Zhuangzi** zeigt die Grenze der **Goldenen Regel**: Was mir guttut, muss dem anderen nicht guttun. Besser ist die **Kunst des Nichtwissens**, also erst aufmerksam zu warten, statt die eigenen Wünsche zu übertragen.",
+      "tell": "In einer uralten chinesischen Geschichte will ein Fürst einen Seevogel verwöhnen, mit Festmahl und Musik. Nach drei Tagen ist der Vogel tot. Der Fürst hat ihm gegeben, was er selbst gern gehabt hätte. Seitdem denke ich bei gut gemeinter Hilfe an diesen Vogel.",
+      "short": [
+        "Ein Fürst bekommt Besuch von einem Seevogel und gibt alles: Spazierfahrt, Festmahl, Musik. Der Vogel schaut traurig und rührt nichts an. Der Fürst bestellt mehr Musik. Was läuft da schief?",
+        "Am guten Willen liegt es nicht. Der Fürst behandelt den Vogel so, wie er selbst behandelt werden möchte. Das haben wir alle als Kinder gelernt. Man nennt es die Goldene Regel.",
+        "Nur ist ein Vogel kein Fürst. Wer helfen will, muss die eigenen Wünsche kurz beiseitelegen und hinschauen. Manchmal ist das Beste, was man tun kann, noch nicht zu wissen, was richtig ist."
+      ],
+      "terms": [
+        {
+          "term": "Goldene Regel",
+          "main": true,
+          "text": "„Behandle andere so, wie du behandelt werden willst.“ Diesen Grundsatz gibt es in fast allen Kulturen. Er stößt an Grenzen, wenn der andere anderes braucht als du."
+        },
+        {
+          "term": "Zhuangzi",
+          "text": "Ein Grundbuch des Daoismus aus dem alten China, voller Fabeln, Witz und Rätsel. So heißt auch der Denker, dem es zugeschrieben wird."
+        },
+        {
+          "term": "Projektion",
+          "text": "Man überträgt eigene Gefühle oder Wünsche auf andere, ohne es zu merken.",
+          "wort": "was ihm selbst gutgetan hätte"
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Welchen Fehler macht der Fürst?",
+          "options": [
+            "Er vergisst den Vogel",
+            "Er gibt dem Vogel, was er selbst gern hätte",
+            "Er sperrt den Vogel ein"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was empfiehlt das Zhuangzi beim Zuhören?",
+          "options": [
+            "Leer und wartend sein, ohne gleich einzuordnen",
+            "Möglichst viele Fragen stellen",
+            "Sofort zu helfen"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Wo liegt die Grenze der Goldenen Regel?",
+          "a": "Sie setzt voraus, dass der andere dasselbe braucht wie man selbst. Ist das nicht so, kann auch gut gemeinte Hilfe schaden."
+        }
+      ],
+      "related": [
+        "2026-12-lob-der-nutzlosigkeit",
+        "2027-01-gedichte-an-eine-katze"
+      ],
+      "flags": [],
+      "art": "vogel",
+      "en": {
+        "typeLabel": "Text by a historian",
+        "bullets": [
+          "A banquet for a guest who would prefer fish",
+          "Where the golden rule fails",
+          "Listening without already knowing"
+        ],
+        "blurb": "A marquis wants to be good to a seabird. He serves it wine and roast meat and has music played. Three days later the bird is dead. A story from China more than two thousand years old shows why good intentions are not enough, and what we can practise instead.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A banquet for a bird"
+            },
+            {
+              "t": "p",
+              "text": "A seabird settles in the ancient Chinese state of Lu. The marquis is enchanted. He takes it for a ride in his chariot, has a banquet served and the loveliest music played. The bird looks on with dull, sad eyes. It eats not a bite and drinks not a sip. The marquis calls for more music. After three days the bird is dead."
+            },
+            {
+              "t": "p",
+              "text": "The story is found in the Zhuangzi, one of the most important books of Daoism. Its oldest parts are more than 2,300 years old. A historian from Oxford was reminded of it as he stood before his crying two-month-old son and did not know what the child needed."
+            },
+            {
+              "t": "h",
+              "text": "A single character"
+            },
+            {
+              "t": "p",
+              "text": "The marquis’s mistake is described in the text with great precision. He cared for the bird with what would have done him good, not with what does a bird good. In Chinese the two halves of the sentence differ by only one character. The bird would rather have perched in the forest, drifted on the water and flown whenever it liked."
+            },
+            {
+              "t": "p",
+              "text": "The marquis was not lazy. On the contrary, he went to great trouble. That was just what made him blind. The more he laid on, the less he saw the sad eyes in front of him."
+            },
+            {
+              "t": "easy",
+              "text": "Someone is ill in bed and wants to sleep. You bring soup, magazines, another pillow, and ask every ten minutes whether everything is all right. It is kindly meant. And it is concert music for a seabird."
+            },
+            {
+              "t": "h",
+              "text": "When the golden rule misses"
+            },
+            {
+              "t": "p",
+              "text": "Treat others as you wish to be treated. We learn this golden rule as children, and often it leads to the right thing. But it has a gap. It assumes that the other person is like yourself."
+            },
+            {
+              "t": "p",
+              "text": "This becomes especially tricky with those who cannot object: babies, people with dementia, animals, a friend who can find no words for grief. Even loving help can do harm. A child who is never allowed to fall may stop climbing. A widow around whom nobody speaks her husband’s name any more, out of consideration, at some point does not hear it at all."
+            },
+            {
+              "t": "h",
+              "text": "Seven holes for a friend"
+            },
+            {
+              "t": "p",
+              "text": "A second story from the book is more drastic still. Three friends, one of whom has a face without openings. Because he has always been kind to them, the others want to thank him and give him what he seems to lack. Every day they drill a hole in him. On the seventh day he is dead. Nobody had considered that he might have been complete just as he was."
+            },
+            {
+              "t": "h",
+              "text": "Being able not to know"
+            },
+            {
+              "t": "p",
+              "text": "What would be better? The Zhuangzi recommends letting your own mind fast. You should listen not only with your ears, nor straight away with the heart, which sorts everything, but with qi. Among other things, the word means breath. What is meant is an empty, waiting state in which you do not yet know what is coming."
+            },
+            {
+              "t": "p",
+              "text": "The author calls it the know-how of not-knowing. It can be practised. When his grandmother could no longer speak, he sat with her and breathed for a while in the same rhythm. Whether it helped her he does not know. But doing more would not have seemed any better to him."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "A thoughtful text in which a historian relates old stories to his own life as a father. It is one reading among many. The Zhuangzi is deliberately puzzling and has been read in different ways for centuries. This does not speak against the golden rule as such; it shows where its limit lies."
+            }
+          ]
+        },
+        "sum": "A marquis pampers a seabird as if it were a person, and the bird dies of it. The parable from the **Zhuangzi** shows the limit of the **golden rule**: what does me good need not do you good. Better is the **know-how of not-knowing**: waiting attentively first instead of projecting your own wishes.",
+        "tell": "In an ancient Chinese story a marquis wants to pamper a seabird with a banquet and music. After three days the bird is dead. He gave it what he himself would have liked. Since then I think of that bird whenever help is kindly meant.",
+        "short": [
+          "A marquis is visited by a seabird and gives it everything: a drive, a banquet, music. The bird looks sad and touches nothing. The marquis calls for more music. What is going wrong?",
+          "It is not a lack of good will. The marquis treats the bird as he himself would like to be treated. We all learned that as children. It is called the golden rule.",
+          "But a bird is not a marquis. If you want to help, you have to put your own wishes aside for a moment and look. Sometimes the best thing is not yet to know what is right."
+        ],
+        "terms": [
+          {
+            "term": "Golden rule",
+            "text": "“Treat others as you wish to be treated.” This principle exists in almost all cultures. It reaches its limits when the other needs something different from you."
+          },
+          {
+            "term": "Zhuangzi",
+            "text": "A founding book of Daoism from ancient China, full of fables, wit and riddles. It is also the name of the thinker to whom it is attributed."
+          },
+          {
+            "term": "Projection",
+            "text": "You transfer your own feelings or wishes to others without noticing.",
+            "wort": "what would have done him good"
+          }
+        ],
+        "quiz": [
+          {
+            "q": "What mistake does the marquis make?",
+            "options": [
+              "He forgets the bird",
+              "He gives the bird what he himself would like",
+              "He locks the bird up"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What does the Zhuangzi recommend for listening?",
+            "options": [
+              "Being empty and waiting, without sorting at once",
+              "Asking as many questions as possible",
+              "Helping immediately"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "Where does the golden rule reach its limit?",
+            "a": "It assumes that the other needs the same as you. If that is not so, even well-meant help can do harm."
+          }
+        ]
+      }
+    },
+    {
+      "id": "2027-01-die-klammer",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Sprache",
+      "mood": [
+        "schmunzeln",
+        "staunen"
+      ],
+      "subtopic": "Zeichen",
+      "type": "essay",
+      "typeLabel": "Essay zur Geschichte der Schrift",
+      "title": "Die Klammer (und der Mann, der sie liebte)",
+      "source": {
+        "title": "Philip Sidney and the Extreme (Dis)graces of the Parenthesis",
+        "publication": "The Public Domain Review",
+        "platform": "The Public Domain Review",
+        "url": "https://publicdomainreview.org/essay/philip-sidney-and-the-extreme-disgraces-of-the-parenthesis/",
+        "minutes": 11,
+        "language": "en",
+        "paywall": false
+      },
+      "bullets": [
+        "Ein Roman, der mitten im Satz aufhört",
+        "Kleine Monde auf dem Papier",
+        "Warum man in Klammern leiser spricht"
+      ],
+      "blurb": "Ein Dichter bricht seinen Roman mitten im Kampf ab, gleich hinter einer Klammer, zieht in den Krieg und kehrt nicht zurück. Philip Sidney war der König der Klammern. Seine Geschichte zeigt, warum zwei kleine Bögen so viel können: flüstern, zögern, gestehen und einen ganzen Satz aufhalten.",
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Satz ohne Ende"
+          },
+          {
+            "t": "p",
+            "text": "Oktober 1586, in den Niederlanden. Ein junger Mann schreibt mit zittriger Hand einem befreundeten Arzt, er möge kommen, sein Leben sei in Gefahr. Als der Arzt eintrifft, ist Philip Sidney tot. Eine Kugel hatte ihn am Oberschenkel getroffen. Er wurde 31 Jahre alt, ein Star am Hof von Königin Elisabeth I., Dichter und Soldat."
+          },
+          {
+            "t": "p",
+            "text": "Zu Hause lag sein unfertiger Roman, die „Arcadia“. Die letzte Szene: ein Kampf. Anaxius springt zurück, beschämt, und dann folgt eine Klammer, in der steht, dass ihm das noch nie passiert sei. Die Klammer geht zu. Mehr kommt nicht. Der Satz hängt bis heute in der Luft."
+          },
+          {
+            "t": "h",
+            "text": "2.400 Klammern"
+          },
+          {
+            "t": "p",
+            "text": "Sidney hat nicht irgendwo abgebrochen, sondern an seiner Lieblingsstelle. In der „Arcadia“ stehen rund 2.400 Klammern. Die Geschichte ist ohnehin ein herrliches Durcheinander: zwei Prinzen, zwei Prinzessinnen, Schiffbruch, Entführung, Piraten und Männer, die sich als Amazonen verkleiden. Ein Prinz will seiner Angebeteten gestehen, dass er gar kein Hirte ist. Aber er unterbricht sich in jedem Halbsatz selbst, Klammer um Klammer. Er steckt in seiner Lüge fest, und der Satz steckt mit ihm fest."
+          },
+          {
+            "t": "h",
+            "text": "Gnade oder Schande"
+          },
+          {
+            "t": "p",
+            "text": "Erfunden hatte das Zeichen fast 200 Jahre vorher der italienische Gelehrte Coluccio Salutati. Die Sache selbst war viel älter. Schon die Römer schoben beim Reden gern etwas dazwischen und nannten das Interpositio."
+          },
+          {
+            "t": "p",
+            "text": "Ganz geheuer war es den Stillehrern nie. Der eine schrieb, jede Klammer sei ein Extrem, entweder eine Zierde oder eine Schande für die Rede. Ein anderer, George Puttenham, führte eine besonders lange vor und erklärte dann, so etwas sei zwar schön, aber bitte nicht zu oft und nicht zu lang, sonst verstehe keiner mehr etwas. Wer abschweift, soll vorher wissen, wie er zurückkommt."
+          },
+          {
+            "t": "easy",
+            "text": "Eine Klammer ist wie ein Abstecher auf einer Wanderung. Zum Aussichtspunkt und zurück ist herrlich. Nach dem dritten Abstecher fragt jemand, wo eigentlich das Auto steht."
+          },
+          {
+            "t": "h",
+            "text": "Kleine Monde"
+          },
+          {
+            "t": "p",
+            "text": "Der Gelehrte Erasmus nannte die Bögen „kleine Monde“. Das passt zu ihrer Form und auch dazu, dass sie etwas Heimliches haben. In ihnen steht, was nebenbei gesagt wird, leise, fast ins Ohr."
+          },
+          {
+            "t": "p",
+            "text": "Damals las man noch viel laut vor, und für die Klammer gab es eine Regel: Was darin steht, spricht man tiefer und schneller als den Rest. Wir tun das immer noch, ohne dass es uns jemand beigebracht hat. Probier es aus (ja, auch jetzt gerade)."
+          },
+          {
+            "t": "h",
+            "text": "Ein Zeichen zum Verstecken"
+          },
+          {
+            "t": "p",
+            "text": "Am schönsten sieht man das in der Widmung, die Sidney seiner Schwester Mary schrieb. Er nennt sein Werk eine Spielerei, die man wohl bald wie ein Spinnennetz wegfegen werde. Lauter Unsicherheiten, und jede steckt geborgen in zwei Bögen."
+          },
+          {
+            "t": "p",
+            "text": "Für die Autorin Florence Hazrat ist die Klammer deshalb mehr als ein Satzzeichen. Sie ist eine Pause zum Nachdenken. Hier ist Platz für den Zweifel, den Vergleich und das Aber. Und sie verspricht etwas: Was aufgeht, geht auch wieder zu. Nur Sidneys letzter Satz hat das nicht mehr geschafft."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Ein Auszug aus einem Buch über Satzzeichen, sehr verliebt in seinen Gegenstand. Dass Sidneys Roman genau so abbricht, ist durch den Druck von 1590 belegt. Ein Vorzeichen seines Todes war das natürlich nicht, auch wenn es sich so liest. Mitten im Satz Pause zu machen, war damals unter Schreibern üblich."
+          }
+        ]
+      },
+      "sum": "Die **Klammer** wurde vor rund 600 Jahren erfunden und macht eine alte Gewohnheit der Rede sichtbar: etwas einzuschieben. Der Dichter **Philip Sidney** machte sie mit 2.400 Stück in einem Roman berühmt. Sie kann flüstern, zögern und zweifeln. Zu viele davon aber lassen den Hauptgedanken verschwinden.",
+      "tell": "Der Dichter Philip Sidney hat seinen großen Roman mitten im Satz abgebrochen, direkt nach einer Klammer. Dann zog er in den Krieg und starb mit 31. In dem Buch stehen übrigens rund 2.400 Klammern.",
+      "short": [
+        "Ein Kampf, ein Sprung zurück, eine Klammer geht auf und wieder zu. Dann ist die Seite leer. So endet 1586 der große Roman von Philip Sidney. Was ist passiert?",
+        "Er zog in den Krieg und kam nicht wieder. Klammern hatte er geliebt wie kein Zweiter. Wenn sein Held sich nicht traut, die Wahrheit zu sagen, versteckt er sich in lauter Einschüben.",
+        "Genau das können diese zwei Bögen: leiser werden, zögern, etwas nebenbei gestehen. Lies einmal einen Satz mit Klammer laut vor. Deine Stimme wird von selbst tiefer und schneller."
+      ],
+      "terms": [
+        {
+          "term": "Parenthese",
+          "main": true,
+          "text": "Das Fachwort für einen Einschub im Satz, mit Klammern, Kommas oder Gedankenstrichen. Ohne ihn bleibt der Satz trotzdem vollständig.",
+          "wort": "beim Reden gern etwas dazwischen"
+        },
+        {
+          "term": "Amazonen",
+          "text": "In der griechischen Sage ein Volk von Kriegerinnen."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wie wurde der Text in Klammern früher vorgelesen?",
+          "options": [
+            "Lauter und langsamer",
+            "Tiefer und schneller",
+            "Gar nicht"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was sagten die Stillehrer zu Klammern?",
+          "options": [
+            "Schön, aber bitte nicht zu oft und nicht zu lang",
+            "Sie seien streng verboten",
+            "Jeder Satz brauche eine"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Was kann eine Klammer in einem Text bewirken?",
+          "a": "Sie schiebt etwas leise ein, lässt zögern und zweifeln. Zu viele davon verstellen den Hauptgedanken."
+        }
+      ],
+      "related": [
+        "2026-12-wissen-und-worte",
+        "2026-12-gedaechtnis-in-der-hand"
+      ],
+      "flags": [],
+      "art": "klammer",
+      "en": {
+        "typeLabel": "Essay on the history of writing",
+        "bullets": [
+          "A novel that stops in mid-sentence",
+          "Little moons on paper",
+          "Why we speak more softly in brackets"
+        ],
+        "blurb": "A poet breaks off his novel in the middle of a fight, just after a bracket, goes to war and does not return. Philip Sidney was the king of brackets. His story shows why two little curves can do so much: whisper, hesitate, confess and hold up an entire sentence.",
+        "explanation": {
+          "minutes": 3,
+          "blocks": [
+            {
+              "t": "h",
+              "text": "A sentence without an end"
+            },
+            {
+              "t": "p",
+              "text": "October 1586, in the Netherlands. With a shaking hand a young man writes to a doctor friend, asking him to come, for his life is in danger. When the doctor arrives, Philip Sidney is dead. A bullet had hit him in the thigh. He was 31, a star at the court of Queen Elizabeth I, a poet and a soldier."
+            },
+            {
+              "t": "p",
+              "text": "At home lay his unfinished novel, the Arcadia. The last scene: a fight. Anaxius leaps back, ashamed, and then comes a bracket saying that this has never happened to him before. The bracket closes. Nothing more follows. The sentence hangs in the air to this day."
+            },
+            {
+              "t": "h",
+              "text": "2,400 brackets"
+            },
+            {
+              "t": "p",
+              "text": "Sidney did not break off just anywhere but at his favourite spot. There are some 2,400 brackets in the Arcadia. The story is a glorious muddle anyway: two princes, two princesses, shipwreck, abduction, pirates and men dressed up as Amazons. One prince wants to confess to his beloved that he is no shepherd at all. But he interrupts himself in every clause, bracket upon bracket. He is stuck in his lie, and the sentence is stuck with him."
+            },
+            {
+              "t": "h",
+              "text": "Grace or disgrace"
+            },
+            {
+              "t": "p",
+              "text": "The sign had been invented almost 200 years earlier by the Italian scholar Coluccio Salutati. The thing itself was much older. The Romans already liked to slip something in between when speaking and called it interpositio."
+            },
+            {
+              "t": "p",
+              "text": "Teachers of style were never quite at ease with it. One wrote that every parenthesis was an extreme, either a grace or a disgrace to a speech. Another, George Puttenham, demonstrated a particularly long one and then explained that such a thing was beautiful, but please not too often and not too long, or nobody would understand anything. If you wander off, you should know beforehand how to get back."
+            },
+            {
+              "t": "easy",
+              "text": "A bracket is like a detour on a hike. Up to the viewpoint and back is glorious. After the third detour someone asks where the car actually is."
+            },
+            {
+              "t": "h",
+              "text": "Little moons"
+            },
+            {
+              "t": "p",
+              "text": "The scholar Erasmus called the curves “little moons”. That suits their shape, and also the fact that there is something secret about them. They hold what is said in passing, softly, almost into the ear."
+            },
+            {
+              "t": "p",
+              "text": "At the time people still read aloud a great deal, and there was a rule for brackets: what is inside is spoken lower and faster than the rest. We still do that, without anyone having taught us. Try it out (yes, right now too)."
+            },
+            {
+              "t": "h",
+              "text": "A sign for hiding in"
+            },
+            {
+              "t": "p",
+              "text": "You see this most beautifully in the dedication Sidney wrote to his sister Mary. He calls his work a trifle that will probably soon be swept away like a spider’s web. One insecurity after another, and each of them sheltered between two curves."
+            },
+            {
+              "t": "p",
+              "text": "For the author Florence Hazrat the bracket is therefore more than a punctuation mark. It is a pause for thought. There is room here for doubt, for comparison and for the “but”. And it makes a promise: what opens will close again. Only Sidney’s last sentence never managed it."
+            },
+            {
+              "t": "check",
+              "label": "In context",
+              "text": "An excerpt from a book about punctuation marks, very much in love with its subject. That Sidney’s novel breaks off in just this way is documented by the printed edition of 1590. Of course it was no omen of his death, even if it reads like one. Pausing in mid-sentence was common practice among writers at the time."
+            }
+          ]
+        },
+        "sum": "The **bracket** was invented some 600 years ago and makes an old habit of speech visible: slipping something in. The poet **Philip Sidney** made it famous with 2,400 of them in one novel. It can whisper, hesitate and doubt. But too many of them make the main idea disappear.",
+        "tell": "The poet Philip Sidney broke off his great novel in mid-sentence, right after a bracket. Then he went to war and died at 31. The book, by the way, contains some 2,400 brackets.",
+        "short": [
+          "A fight, a leap backwards, a bracket opens and closes again. Then the page is empty. That is how Philip Sidney’s great novel ends in 1586. What happened?",
+          "He went to war and did not come back. He had loved brackets like no other. When his hero does not dare to tell the truth, he hides in one insertion after another.",
+          "That is just what these two curves can do: grow quieter, hesitate, confess something in passing. Read a sentence with a bracket aloud. Your voice will grow lower and faster by itself."
+        ],
+        "terms": [
+          {
+            "term": "Parenthesis",
+            "text": "The technical term for something inserted into a sentence, with brackets, commas or dashes. Without it the sentence is still complete.",
+            "wort": "every parenthesis"
+          },
+          {
+            "term": "Amazons",
+            "text": "In Greek legend, a people of women warriors."
+          }
+        ],
+        "quiz": [
+          {
+            "q": "How was text in brackets read aloud in the past?",
+            "options": [
+              "Louder and more slowly",
+              "Lower and faster",
+              "Not at all"
+            ],
+            "answer": 1
+          },
+          {
+            "q": "What did teachers of style say about brackets?",
+            "options": [
+              "Beautiful, but please not too often and not too long",
+              "They were strictly forbidden",
+              "Every sentence needs one"
+            ],
+            "answer": 0
+          }
+        ],
+        "review": [
+          {
+            "q": "What can a bracket do in a text?",
+            "a": "It slips something in quietly, allows hesitation and doubt. Too many of them block the main idea."
+          }
+        ]
+      }
+    }
+  ]
+}
