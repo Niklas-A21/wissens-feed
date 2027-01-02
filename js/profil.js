@@ -57,7 +57,7 @@ export function berechneProfil(karten) {
 }
 
 // Damit Claude Karten schreibt, die man direkt in die App einfügen kann.
-export const ANLEITUNG = `Schreib mir daraus Karten für meinen Wissens-Feed und antworte mit einem einzigen JSON-Block:
+export const ANLEITUNG = `Schreib mir daraus Karten für meine App Kurio und antworte mit einem einzigen JSON-Block:
 {"format":"wissensfeed","version":1,"cards":[{
 "id":"JJJJ-MM-kurzer-name","kind":"artikel","created":"JJJJ-MM-TT","topic":"Psychologie","subtopic":"…",
 "type":"essay | ratgeber | meinung | journalismus | wissenschaft","typeLabel":"Persönlicher Essay","title":"Titel auf Deutsch",
@@ -91,7 +91,7 @@ export function profilText(karten) {
   const bewertet = (wert) => karten.filter((karte) => datenZu(karte.id).bewertung === wert).slice(-8);
   const anteile = [...berechneProfil(karten)].filter(([, { anteil }]) => anteil > 0).sort(([, a], [, b]) => b.anteil - a.anteil).map(([thema, { anteil }]) => `${thema} ${anteil} %`);
   return [
-    'Mein Interessenprofil aus dem Wissens-Feed:',
+    'Mein Interessenprofil aus Kurio:',
     `Themen: ${anteile.join(', ') || 'noch keine Tendenz'}`,
     `Mehr davon: ${titel(bewertet('mehr'))}`,
     `Weniger davon: ${titel(bewertet('weniger'))}`,

@@ -10,12 +10,15 @@ export const BACKUP_FORMAT = 'wissensfeed-backup';
 const INHALT = ['karten', 'fakten', 'zeitpunkte', 'raetsel', 'woerter', 'staffeln'];
 const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche', 'wortdaten', 'zeiten', 'staffeldaten'];
 
+// Diese Einstellungen ziehen mit um. Der Schlüssel für die Wünsche bleibt absichtlich draußen, ein Backup liegt oft ungeschützt herum.
+const EINSTELLUNGEN = ['kartenProRunde', 'wiederholungen', 'fakten', 'woerter', 'raetsel', 'vorlesetempo', 'stimmen', 'sortierung', 'leseorte'];
+
 // Gibt false zurück, wenn du das Teilen abbrichst.
 export async function sichereBackup() {
   const daten = {};
   for (const lager of [...INHALT, ...PERSOENLICH]) daten[lager] = await liesAlle(lager);
-  const inhalt = JSON.stringify({ format: BACKUP_FORMAT, version: 1, erstellt: new Date().toISOString(), daten });
-  const datei = new File([inhalt], `wissensfeed-backup-${new Date().toLocaleDateString('sv')}.json`, { type: 'application/json' });
+  const inhalt = JSON.stringify({ format: BACKUP_FORMAT, version: 1, erstellt: new Date().toISOString(), einstellungen: Object.fromEntries(EINSTELLUNGEN.map((name) => [name, einstellungen[name]])), daten });
+  const datei = new File([inhalt], `kurio-backup-${new Date().toLocaleDateString('sv')}.json`, { type: 'application/json' });
 
   if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [datei] })) {
     try {
@@ -54,6 +57,14 @@ export async function spieleBackupEin(backup) {
     const vorhanden = new Set((await liesAlle(lager)).map(({ id }) => id));
     await speichere(lager, geprueft[lager].filter(({ id }) => !vorhanden.has(id) || neuere.has(id)));
   }
+  await uebernimmEinstellungen(backup.einstellungen);
+}
+
+// Nur beim Umzug in eine frische App: Wer hier schon einmal gesichert hat, behält seine Einstellungen.
+function uebernimmEinstellungen(gesicherte) {
+  if (einstellungen.backupAm) return;
+  const passende = EINSTELLUNGEN.filter((name) => gesicherte?.[name] != null && typeof gesicherte[name] === typeof einstellungen[name] && Array.isArray(gesicherte[name]) === Array.isArray(einstellungen[name]));
+  return setze(Object.fromEntries(passende.map((name) => [name, gesicherte[name]])));
 }
 
 const raetselAus = (raetsel = []) => ({ claims: raetsel.filter(({ sorte }) => sorte === 'behauptung'), estimates: raetsel.filter(({ sorte }) => sorte === 'zahl') });

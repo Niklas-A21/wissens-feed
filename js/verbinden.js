@@ -5,7 +5,7 @@ import { WUNSCHABLAGE } from './konfiguration.js';
 import { istVerbunden, problemDerAblage, trenne, verbinde } from './uebertragung.js';
 
 const NEUES_REPOSITORY = `https://github.com/new?name=${WUNSCHABLAGE.name}&visibility=private`;
-const NEUER_SCHLUESSEL = 'https://github.com/settings/personal-access-tokens/new?name=Wissens-Feed&expires_in=365&contents=write';
+const NEUER_SCHLUESSEL = 'https://github.com/settings/personal-access-tokens/new?name=Kurio&expires_in=365&contents=write';
 
 // danach() läuft nach dem Verbinden, nach dem Abschalten und wenn du das Blatt schließt.
 export function oeffneVerbinden(danach = () => {}) {

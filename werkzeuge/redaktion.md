@@ -1,6 +1,6 @@
 # Redaktion: neue Artikel, Fakten, Spielinhalte und Wörter
 
-Regeln für alle, die Inhalte für den Wissens-Feed schreiben. Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut. Was hier steht, soll man abends jemandem erzählen wollen.
+Regeln für alle, die Inhalte für Kurio schreiben (so heißt die App seit Januar 2027, vorher Wissens-Feed). Leitgedanke: ein Magazin, das Spaß macht. Kein Lernprogramm, kein Druck, lieber wenig und gut. Was hier steht, soll man abends jemandem erzählen wollen.
 
 **Das Wichtigste:** Meistens wird nur die Erklärung gelesen, nicht der Originalartikel. Sie muss für sich allein schön und vollständig sein. Wer sie gelesen hat, kennt den Gedankengang, die besten Beispiele und die Einwände.
 

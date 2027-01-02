@@ -35,4 +35,4 @@ createServer(async (anfrage, antwort) => {
     antwort.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     antwort.end('Nicht gefunden');
   }
-}).listen(PORT, '127.0.0.1', () => console.log(`Wissens-Feed läuft auf http://localhost:${PORT}`));
+}).listen(PORT, '127.0.0.1', () => console.log(`Kurio läuft auf http://localhost:${PORT}`));

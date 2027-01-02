@@ -73,7 +73,7 @@ const REGELN = `- Meine Notizen sind der Kern. Alles, was darin steht, soll vork
 - Zwei bis vier Begriffe, die im Text vorkommen, zwei Quizfragen mit je drei Antworten und ein bis zwei Wiederholungsfragen. Genau ein Begriff bekommt "main":true, der wichtigste.`;
 
 // Der Text für „Notizen für Claude kopieren“.
-export const ausbauText = (karte, notizen) => `Bau bitte meine Notizen zu einer Karte für meinen Wissens-Feed aus.
+export const ausbauText = (karte, notizen) => `Bau bitte meine Notizen zu einer Karte für meine App Kurio aus.
 
 Thema: ${karte.title} (${karte.topic})
 ${karte.source ? `Link: ${karte.source.url}\n` : ''}Meine Notizen:
@@ -89,7 +89,7 @@ Dabei gilt:
 ${REGELN}`;
 
 // Der Text für fotografierte Notizen vom Papier. Claude schreibt sie ab und baut sie gleich aus.
-export const papierText = ({ id, created, link }) => `Auf den Fotos sind meine handschriftlichen Notizen. Schreib sie zuerst Wort für Wort ab und bau sie dann zu einer Karte für meinen Wissens-Feed aus.
+export const papierText = ({ id, created, link }) => `Auf den Fotos sind meine handschriftlichen Notizen. Schreib sie zuerst Wort für Wort ab und bau sie dann zu einer Karte für meine App Kurio aus.
 ${link ? `Sie gehören zu: ${link}\n` : ''}
 Antworte mit einem einzigen JSON-Block:
 {"format":"wissensfeed","version":1,"cards":[{

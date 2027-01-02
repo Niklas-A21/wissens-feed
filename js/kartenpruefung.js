@@ -11,7 +11,7 @@ export const leeresErgebnis = (fehler = []) => ({ karten: [], fakten: [], zeitpu
 // Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, raetsel, woerter, staffeln, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
-    return leeresErgebnis(['Das ist keine Wissens-Feed-Datei.']);
+    return leeresErgebnis(['Das ist keine Datei für Kurio.']);
   }
   if (daten.version !== 1) {
     return leeresErgebnis([`Version ${daten.version} des Kartenformats kennt die App noch nicht.`]);

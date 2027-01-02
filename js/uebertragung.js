@@ -75,7 +75,7 @@ async function schicke() {
     if (!alte.ok && alte.status !== 404) throw new Error(`Fehler ${alte.status} beim Lesen`);
     const sha = alte.ok ? (await alte.json()).sha : undefined;
     const inhalt = JSON.stringify({ format: 'wissensfeed-wuensche', version: 1, wuensche: JSON.parse(stand) }, null, 1);
-    const antwort = await frage(pfad, ablage.schluessel, { method: 'PUT', body: JSON.stringify({ message: 'Wünsche aus dem Wissens-Feed', content: alsBase64(inhalt), sha }) });
+    const antwort = await frage(pfad, ablage.schluessel, { method: 'PUT', body: JSON.stringify({ message: 'Wünsche aus Kurio', content: alsBase64(inhalt), sha }) });
     if ([403, 404].includes(antwort.status)) throw new Ablageproblem('Der Schlüssel darf nichts ablegen. Er braucht bei „Contents“ das Recht „Read and write“.');
     if (!antwort.ok) throw new Error(`Fehler ${antwort.status} beim Ablegen`);
   } catch (fehler) {
