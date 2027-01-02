@@ -388,3 +388,15 @@
 .raetsel-hinten h2 { margin: 10px 0 12px; color: #fff; font-size: calc(33px * var(--groesse, 1)); line-height: 1.12; hyphens: auto; }
 .raetsel-hinten .bild { flex: 1 1 0; height: auto; min-height: 120px; }
 .raetsel-hinten .karte-text { flex: 0 1 auto; }
+
+/* Vorschaubild eines Videos. Erst sichtbar, wenn es geladen ist, bis dahin steht dort die Zeichnung. */
+.vorschau { position: relative; display: block; overflow: hidden; aspect-ratio: 16 / 9; border-radius: 16px; opacity: 0; transition: opacity 0.35s; }
+.vorschau.da { opacity: 1; }
+.vorschau img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.vorschau .symbol { position: absolute; inset: 0; width: 60px; height: 60px; margin: auto; padding: 14px 12px 14px 16px; border-radius: 50%; background: var(--akzent); color: var(--tief); fill: currentColor; }
+.klein-vorschau { flex: none; width: 96px; border-radius: 10px; }
+.klein-vorschau:not(.da) { display: none; }
+.vorne .vorschau { position: absolute; inset: calc(var(--ab) + 6px) 22px 18px; width: fit-content; max-width: calc(100% - 44px); max-height: calc(100% - var(--ab) - 24px); margin: auto; box-shadow: 0 10px 30px rgb(0 0 0 / 0.35); }
+.vorne .bild:has(.vorschau.da) .motiv { opacity: 0; }
+.vorschaulink { display: block; }
+.vorschaulink:not(:has(.da)) { display: none; }

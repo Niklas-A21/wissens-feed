@@ -282,4 +282,4 @@
 .schonda .zeile { border: 0; }
 .schonda .zeile .bild { width: 56px; height: 56px; border-radius: 12px; }
 .schonda .zeile strong { font-size: 18px; }
-.wunschliste li > span:first-child { flex: 1; }
+.wunschliste li > span:not(.vorschau) { flex: 1; }

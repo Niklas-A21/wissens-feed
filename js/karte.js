@@ -10,6 +10,7 @@ import { baueSorte } from './sorte.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
 import { dauerText } from './video.js';
+import { baueVorschau } from './vorschau.js';
 
 const HINWEISE = { einseitig: 'Einseitige Perspektive', 'ohne-transkript': 'Aus anderer Quelle erklärt' };
 
@@ -45,7 +46,7 @@ export function baueDrehkarte({ name, vorne, hinten, umgedreht = false, beimDreh
 
 function baueVorderseite(karte, texte, anlass) {
   return baue('div', { class: 'seite vorne' },
-    baue('div', { class: 'bild' }, motivFuer(karte)),
+    baue('div', { class: 'bild' }, motivFuer(karte), istVideo(karte) && baueVorschau(karte.source.url)),
     baue('header', { class: 'kopf' },
       istVideo(karte) ? baueSorte('abspielen', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
       hatEnglisch(karte) && baueSprachknopf(karte)),

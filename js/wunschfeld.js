@@ -11,6 +11,7 @@ import { texteVon } from './sprache.js';
 import { istVerbunden, problemDerAblage } from './uebertragung.js';
 import { oeffneVerbinden } from './verbinden.js';
 import { videoVon } from './video.js';
+import { baueVorschau } from './vorschau.js';
 import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, nameVon, neueWuensche, offeneWuensche, stehtSchonDa, wunschText } from './wuensche.js';
 
 export async function oeffneWunschfeld() {
@@ -19,10 +20,16 @@ export async function oeffneWunschfeld() {
   const feld = baue('input', { class: 'notizfeld', type: 'text', maxlength: '300', autocomplete: 'off', enterkeyhint: 'done', 'aria-label': 'Was willst du wissen?', placeholder: 'Hannah Arendt oder https://youtu.be/…' });
   const listen = baue('div', { class: 'wuensche' });
   const schonda = baueSchonda();
-  const erkannt = baue('p', { class: 'erkannt', hidden: '' }, symbol('abspielen'), baue('span', {}, 'YouTube-Video erkannt. Deine Karte erklärt es dir, sagt, wie lange es dauert, und führt dich auf Wunsch direkt hin.'));
+  const bild = baue('span', { class: 'erkannt-bild' }, symbol('abspielen')); // Zeigt das Vorschaubild, sobald es da ist.
+  const erkannt = baue('div', { class: 'erkannt', hidden: '' }, bild, baue('span', {}, 'YouTube-Video erkannt. Deine Karte erklärt es dir, sagt, wie lange es dauert, und führt dich auf Wunsch direkt hin.'));
   const pruefe = () => {
     const link = linkAus(feld.value);
-    erkannt.hidden = !videoVon(link);
+    const video = videoVon(link);
+    erkannt.hidden = !video;
+    if (video && video !== bild.dataset.video) {
+      bild.dataset.video = video;
+      bild.replaceChildren(symbol('abspielen'), baueVorschau(link, { klein: true }));
+    }
     schonda.zeige({ titel: feld.value, link });
   };
   feld.addEventListener('input', pruefe);
@@ -80,7 +87,7 @@ export async function oeffneWunschfeld() {
     const verbunden = istVerbunden() && !problemDerAblage();
     listen.replaceChildren(...[
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
-      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, link, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, nameVon({ titel, link }), link && baue('small', {}, baue('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, link.replace(/^https?:\/\/(www\.)?/, ''))), genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
+      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, link, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, videoVon(link) && baueVorschau(link, { klein: true }), baue('span', {}, nameVon({ titel, link }), link && baue('small', {}, baue('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, link.replace(/^https?:\/\/(www\.)?/, ''))), genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
         baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${nameVon({ titel, link })}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel, link }))))),
       verbunden && baue('p', { class: 'leise' }, 'Deine Wünsche gehen von selbst an Claude. Samstags kommen die Karten dazu.'),
       problemDerAblage() && baue('p', {}, problemDerAblage()),

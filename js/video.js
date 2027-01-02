@@ -1,4 +1,4 @@
-// Alles, was ein Videolink verrät. Die App fragt dafür nirgends nach, sie liest nur die Adresse.
+// Alles, was die Adresse eines Videos verrät. Hier wird nirgends nachgefragt, das Vorschaubild holt vorschau.js.
 
 const KENNUNG = /^[\w-]{11}$/;
 

@@ -16,6 +16,7 @@ import { baueBewertung } from './sterne.js';
 import { baueErzaehlbox } from './teilen.js';
 import { faerbe } from './themen.js';
 import { baueVorleser } from './vorlesen.js';
+import { baueVorschau } from './vorschau.js';
 import { legeQuizfrageAn, legeWiederholungenAn } from './wiederholungen.js';
 import { istGewuenscht } from './wuensche.js';
 import { baueZeile } from './zeile.js';
@@ -159,6 +160,7 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
       hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, istVideo(karte) ? 'Lohnt sich das Video noch?' : 'Neugierig aufs Original?'),
+        istVideo(karte) && baueOriginalLink(karte, 'vorschaulink', [baueVorschau(karte.source.url, { abspielen: true })]),
         baue('p', { lang: texte.watch ? texte.sprache : 'de' }, texte.watch || 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
         texte.moments.length > 0 && baue('h3', {}, 'Oder nur die besten Stellen'),
         texte.moments.length > 0 && baueVideostellen(karte, texte),
