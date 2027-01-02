@@ -1,0 +1,834 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-hund-liest-gefuehle",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Natur",
+   "mood": [
+    "staunen",
+    "schmunzeln"
+   ],
+   "subtopic": "Hunde",
+   "type": "wissenschaft",
+   "typeLabel": "Forscherin erklärt",
+   "title": "Dein Hund kann Gedanken lesen, jedenfalls fast",
+   "source": {
+    "title": "Your dog can read your mind – sort of",
+    "publication": "The Conversation",
+    "platform": "The Conversation",
+    "url": "https://theconversation.com/your-dog-can-read-your-mind-sort-of-261720",
+    "minutes": 4,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Wie deine Angst für einen Hund riecht",
+    "Ein Blick, der bei Wölfen nicht wirkt",
+    "Was Füchse über Freundlichkeit verraten"
+   ],
+   "blurb": "Du hast einen schlechten Tag, sagst kein Wort, und plötzlich liegt eine Schnauze auf deinem Knie. Zufall ist das wohl nicht. Hunde hören, sehen und riechen, wie es uns geht. Eine Neurowissenschaftlerin erzählt, was dabei in ihrem Kopf passiert und warum Wölfe das nicht können.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die Schnauze auf dem Knie"
+     },
+     {
+      "t": "p",
+      "text": "Du weinst, und der Hund legt den Kopf schief. Du läufst nervös auf und ab, und er läuft mit. An den schlimmsten Tagen sitzt er auf einmal neben dir, obwohl ihn niemand gerufen hat. Hundebesitzer schwören, dass ihr Tier Gedanken lesen kann. Die Neurowissenschaftlerin Laura Elin Pigott aus London sagt: nicht ganz. Aber was Hunde stattdessen können, ist kaum weniger erstaunlich."
+     },
+     {
+      "t": "h",
+      "text": "Ein Ohr für den Tonfall"
+     },
+     {
+      "t": "p",
+      "text": "Im Gehirn von Hunden gibt es Bereiche, die besonders auf Stimmen ansprechen, ähnlich wie bei uns. Dabei zählt nicht nur, was für ein Geräusch kommt, sondern wie es klingt. Lachen, Weinen oder ein wütender Ruf aktivieren neben dem Hörzentrum auch die **Amygdala**, eine Region, die an Gefühlen beteiligt ist. Ein fröhliches „Feiner Hund!“ und ein scharfes „Feiner Hund!“ sind für ihn zwei verschiedene Sätze."
+     },
+     {
+      "t": "p",
+      "text": "Auch Gesichter liest er erstaunlich gut. Hunde können ein lächelndes von einem wütenden Gesicht unterscheiden, sogar auf Fotos. Dabei schauen sie gern auf die von ihnen aus linke Seite, und diese Vorliebe kennt man auch von Menschen und Affen. Sieht ein Hund ein vertrautes Gesicht, springt in seinem Kopf das Belohnungssystem an."
+     },
+     {
+      "t": "h",
+      "text": "Sie riechen, wie es dir geht"
+     },
+     {
+      "t": "p",
+      "text": "Am verblüffendsten ist die Nase. Für einen Versuch sammelte man 2018 Schweiß von Menschen, die sich gerade fürchteten, und von Menschen, die gerade glücklich waren. Hunde, die den Angstschweiß rochen, zeigten selbst mehr Stress. Deine Aufregung vor der Prüfung liegt für ihn also buchstäblich in der Luft."
+     },
+     {
+      "t": "easy",
+      "text": "Stell dir vor, jeder Mensch trüge ein Schild um den Hals, auf dem seine Laune steht. Du siehst es nicht. Dein Hund liest es den ganzen Tag."
+     },
+     {
+      "t": "h",
+      "text": "Wenn zwei Herzen im selben Takt schlagen"
+     },
+     {
+      "t": "p",
+      "text": "Hunde bemerken Gefühle nicht nur, sie lassen sich davon anstecken. Fachleute sagen **Gefühlsansteckung**, eine einfache Vorstufe des Mitgefühls. In einer Untersuchung von 2019 glich sich bei manchen Paaren aus Hund und Mensch in angespannten Momenten sogar der Herzschlag an. Nachdenken muss der Hund dafür nicht. Es passiert von allein, wie bei uns, wenn jemand im Zimmer gähnt."
+     },
+     {
+      "t": "p",
+      "text": "Und dann gibt es diesen Blick. Schauen Hund und Mensch einander lange und freundlich in die Augen, steigt bei beiden das **Oxytocin**, ein Hormon, das mit Bindung zu tun hat. Dasselbe geschieht zwischen Eltern und Baby. Von Hand aufgezogene Wölfe reagierten nicht so. Diese Schleife aus Blick und Nähe scheint also erst entstanden zu sein, als aus Wölfen Hunde wurden."
+     },
+     {
+      "t": "h",
+      "text": "Kleineres Gehirn, größeres Gespür"
+     },
+     {
+      "t": "p",
+      "text": "Hunde haben kleinere Gehirne als Wölfe. Lange hieß es deshalb, Haustiere würden dümmer. Ein berühmtes russisches Zuchtexperiment spricht dagegen. Dort durften sich über Generationen nur die zahmsten Füchse vermehren. Ihr Gehirn wurde nicht einfach schlichter. In Bereichen für Gefühl und Belohnung fand man sogar mehr graue Substanz, also mehr von dem Gewebe, in dem die Nervenzellen sitzen. Wer auf Freundlichkeit züchtet, verändert offenbar den Kopf."
+     },
+     {
+      "t": "p",
+      "text": "Was der Hund wohl nicht tut: sich fragen, warum du traurig bist. Er weiß nichts von deinem Chef und nichts von der Steuer. Er merkt nur, dass etwas nicht stimmt, und kommt näher. Vielleicht ist das sogar das Bessere."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Eine Forscherin fasst Studien anderer leicht verständlich zusammen. Viele davon hatten nur wenige Tiere, weil Hunde für Gehirnbilder lernen müssen, ganz still zu liegen. Der Befund zum Oxytocin ist schön, aber Hormone schwanken stark, und „Kuschelhormon“ ist eine grobe Vereinfachung. Nicht jeder Hund ist gleich feinfühlig. Dass ein Hund dich tröstet, kann auch gelernt sein, denn meistens wird er dafür gestreichelt."
+     }
+    ]
+   },
+   "sum": "Hunde lesen keine Gedanken, aber sie hören den Tonfall, erkennen Gesichter und riechen sogar Angst. Gefühle stecken sie an, das nennt man **Gefühlsansteckung**. Beim langen Blick in die Augen steigt bei Hund und Mensch das **Oxytocin**, bei Wölfen nicht. Diese Nähe ist wohl im Lauf der **Zähmung** entstanden.",
+   "tell": "Hunde können Angst riechen. In einem Versuch gab man ihnen Schweiß von Leuten, die sich gerade gefürchtet hatten, und die Hunde wurden selbst nervös. Beim Schweiß glücklicher Menschen blieben sie entspannter.",
+   "short": [
+    "Du hast nichts gesagt, nicht geweint, nicht einmal geseufzt. Trotzdem steht der Hund auf, kommt herüber und legt den Kopf auf dein Knie. Woher weiß er das?",
+    "Er hat dir zugehört, denn im Tonfall steckt mehr als in den Wörtern. Er hat dein Gesicht gesehen. Und vermutlich hat er es gerochen, denn Angst verändert unseren Schweiß.",
+    "Verstehen muss er deinen Kummer dafür nicht. Gefühle stecken ihn an, so wie uns ein Gähnen. In Tausenden von Jahren neben uns sind Hunde darin zu Meistern geworden."
+   ],
+   "terms": [
+    {
+     "term": "Gefühlsansteckung",
+     "main": true,
+     "text": "Die Stimmung eines anderen übernehmen, ohne darüber nachzudenken. Eine einfache Vorstufe des Mitgefühls."
+    },
+    {
+     "term": "Oxytocin",
+     "text": "Ein Hormon, das bei Nähe und Bindung eine Rolle spielt, etwa zwischen Eltern und Kind."
+    },
+    {
+     "term": "Amygdala",
+     "text": "Zwei kleine Kerne im Gehirn, die an Gefühlen und am Erkennen von Gefahr beteiligt sind."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was geschah, als Hunde Angstschweiß rochen?",
+     "options": [
+      "Sie schliefen ein",
+      "Sie zeigten selbst mehr Stress",
+      "Sie bellten die Menschen an"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Bei wem stieg das Oxytocin beim langen Blickkontakt nicht so an?",
+     "options": [
+      "Bei handaufgezogenen Wölfen",
+      "Bei alten Hunden",
+      "Bei den Besitzern"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was ist Gefühlsansteckung?",
+     "a": "Man übernimmt die Stimmung eines anderen von selbst, ohne sie zu verstehen. So reagieren Hunde auf ihre Menschen."
+    }
+   ],
+   "related": [
+    "2027-01-veroneses-hunde",
+    "2026-12-tiere-als-aerzte"
+   ],
+   "flags": [],
+   "art": "hund",
+   "en": {
+    "typeLabel": "A researcher explains",
+    "bullets": [
+     "How your fear smells to a dog",
+     "A gaze that does not work with wolves",
+     "What foxes reveal about friendliness"
+    ],
+    "blurb": "You are having a bad day, you don’t say a word, and suddenly there is a muzzle on your knee. It is probably no coincidence. Dogs hear, see and smell how we are. A neuroscientist tells us what goes on in their heads and why wolves can’t do it.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The muzzle on your knee"
+      },
+      {
+       "t": "p",
+       "text": "You cry, and the dog tilts its head. You pace nervously, and it paces along. On your worst days it is suddenly sitting next to you although nobody called. Dog owners swear that their animal can read minds. The London neuroscientist Laura Elin Pigott says: not quite. But what dogs can do instead is hardly less astonishing."
+      },
+      {
+       "t": "h",
+       "text": "An ear for tone"
+      },
+      {
+       "t": "p",
+       "text": "Dogs’ brains have areas that respond particularly to voices, much as ours do. What counts is not only which sound it is but how it sounds. Laughing, crying or an angry shout activate the hearing centre and also the **amygdala**, a region involved in emotions. A cheerful “Good boy!” and a sharp “Good boy!” are two different sentences to a dog."
+      },
+      {
+       "t": "p",
+       "text": "It reads faces surprisingly well too. Dogs can tell a smiling face from an angry one, even in photos. In doing so they like to look at the side that is on their left, a preference also known from humans and other primates. When a dog sees a familiar face, the reward system in its head springs into action."
+      },
+      {
+       "t": "h",
+       "text": "They smell how you feel"
+      },
+      {
+       "t": "p",
+       "text": "Most amazing of all is the nose. For an experiment in 2018 sweat was collected from people who were frightened and from people who were happy. Dogs that smelled the fear sweat showed more stress themselves. So your nerves before an exam are, for your dog, literally in the air."
+      },
+      {
+       "t": "easy",
+       "text": "Imagine that everyone wore a sign around their neck showing their mood. You can’t see it. Your dog reads it all day long."
+      },
+      {
+       "t": "h",
+       "text": "When two hearts beat in time"
+      },
+      {
+       "t": "p",
+       "text": "Dogs do not only notice feelings, they catch them. Experts speak of **emotional contagion**, a simple early form of empathy. In a 2019 study the heartbeats of some pairs of dog and human even fell into step in tense moments. The dog does not have to think about it. It happens by itself, as it does with us when somebody in the room yawns."
+      },
+      {
+       "t": "p",
+       "text": "And then there is that gaze. When dog and human look long and kindly into each other’s eyes, **oxytocin** rises in both, a hormone connected with bonding. The same happens between parents and babies. Wolves raised by hand did not respond that way. So this loop of gaze and closeness seems to have arisen only when wolves became dogs."
+      },
+      {
+       "t": "h",
+       "text": "Smaller brain, finer feel"
+      },
+      {
+       "t": "p",
+       "text": "Dogs have smaller brains than wolves. For a long time it was therefore said that pets grow stupider. A famous Russian breeding experiment speaks against it. Over generations only the tamest foxes were allowed to reproduce there. Their brains did not simply become plainer. In regions for emotion and reward, researchers even found more grey matter, the tissue in which nerve cells sit. Breeding for friendliness evidently changes the head."
+      },
+      {
+       "t": "p",
+       "text": "What the dog probably does not do is wonder why you are sad. It knows nothing of your boss and nothing of your taxes. It only notices that something is wrong, and comes closer. Perhaps that is even better."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A researcher sums up other people’s studies in plain language. Many of them had only a few animals, because dogs have to learn to lie perfectly still for brain scans. The oxytocin finding is lovely, but hormones fluctuate a good deal, and “love hormone” is a crude simplification. Not every dog is equally sensitive. That a dog comforts you may also be learnt, since it usually gets stroked for it."
+      }
+     ]
+    },
+    "sum": "Dogs do not read minds, but they hear tone, recognise faces and even smell fear. Feelings rub off on them, which is called **emotional contagion**. During a long gaze into the eyes **oxytocin** rises in dog and human, but not in wolves. This closeness probably arose in the course of **domestication**.",
+    "tell": "Dogs can smell fear. In one experiment they were given sweat from people who had just been frightened, and the dogs became nervous themselves. With sweat from happy people they stayed more relaxed.",
+    "short": [
+     "You haven’t said anything, haven’t cried, haven’t even sighed. Still the dog gets up, comes over and puts its head on your knee. How does it know?",
+     "It has been listening, because tone holds more than words. It has seen your face. And it has probably smelled it, for fear changes our sweat.",
+     "It need not understand your sorrow for that. Feelings rub off on it, as a yawn does on us. In thousands of years at our side, dogs have become masters of this."
+    ],
+    "terms": [
+     {
+      "term": "Emotional contagion",
+      "main": true,
+      "text": "Taking on another’s mood without thinking about it. A simple early form of empathy.",
+      "wort": "emotional contagion"
+     },
+     {
+      "term": "Oxytocin",
+      "text": "A hormone that plays a part in closeness and bonding, for instance between parent and child.",
+      "wort": "oxytocin"
+     },
+     {
+      "term": "Amygdala",
+      "text": "Two small clusters in the brain that are involved in emotions and in spotting danger.",
+      "wort": "amygdala"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What happened when dogs smelled fear sweat?",
+      "options": [
+       "They fell asleep",
+       "They showed more stress themselves",
+       "They barked at the people"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "In whom did oxytocin not rise that way during long eye contact?",
+      "options": [
+       "In wolves raised by hand",
+       "In old dogs",
+       "In the owners"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What is emotional contagion?",
+      "a": "Taking on another’s mood by itself, without understanding it. That is how dogs respond to their humans."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-reisende-gefuehlswoerter",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Sprache",
+   "mood": [
+    "staunen",
+    "nachdenken"
+   ],
+   "subtopic": "Wortgeschichte",
+   "type": "essay",
+   "typeLabel": "Essay eines Psychologen",
+   "title": "Euphorie, Enthusiasmus, Ekstase: Drei Gefühle auf Wanderschaft",
+   "source": {
+    "title": "The journeys taken by emotion words shape our inner lives",
+    "publication": "Psyche",
+    "platform": "Psyche",
+    "url": "https://psyche.co/ideas/the-journeys-taken-by-emotion-words-shape-our-inner-lives",
+    "minutes": 10,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Wort, das einmal „von Gott besessen“ hieß",
+    "Warum Euphorie früher beim Arzt vorkam",
+    "Landkarten für etwas, das man nicht sehen kann"
+   ],
+   "blurb": "Wer heute Enthusiasmus für ein neues Regal zeigt, ahnt nicht, dass darin ein Gott wohnt. Ein Forscher verfolgt drei griechische Gefühlswörter durch die Jahrhunderte. Eins wurde immer schwächer, eins immer stärker, eins immer enger. Und am Ende stellt sich die Frage, ob wir dieselben Gefühle haben wie die Menschen damals.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Gott im Regal"
+     },
+     {
+      "t": "p",
+      "text": "„Mit großem Enthusiasmus haben wir das neue Ablagesystem eingeführt.“ Kein Mensch stutzt bei so einem Satz. Im alten Griechenland hätte er für Unruhe gesorgt. Denn **Enthusiasmus** bedeutete dort, dass ein Gott in einem ist. Wer davon erfasst wurde, war außer sich, besessen, hingerissen. Wie wird aus göttlicher Raserei gute Laune im Büro? Der Psychologe, der das in Psyche erzählt, sammelt seit Jahren Wörter für Glück aus aller Welt. Drei aus dem Griechischen haben es ihm besonders angetan."
+     },
+     {
+      "t": "h",
+      "text": "Worte als Landkarten"
+     },
+     {
+      "t": "p",
+      "text": "Sein Ausgangspunkt ist ein Bild. Sprache zeichnet Karten von der Welt, auch von der in uns. Gefühle haben aber keine Zäune. Sie unterscheiden sich in vielem: wie angenehm sie sind, wie stark, wie lange sie dauern. Irgendwo in diesem weiten Gelände zieht eine Kultur eine ungefähre Grenze und schreibt „Freude“ darüber. Gleich daneben liegt „Zufriedenheit“. Die Grenze ist eine Abmachung, und Abmachungen können sich verschieben. In der Sprachwissenschaft heißt das **Bedeutungswandel**."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist wie mit Stadtvierteln. Die Häuser bleiben stehen, aber wo „die Altstadt“ aufhört, hat sich über die Jahre verändert, und niemand hat das je beschlossen."
+     },
+     {
+      "t": "h",
+      "text": "Der eine sinkt, die andere steigt"
+     },
+     {
+      "t": "p",
+      "text": "Der Enthusiasmus ist gesunken. Ins Englische kam er im 17. Jahrhundert, und streng gläubige Puritaner benutzten ihn als Schimpfwort für Leute, die sich einbildeten, Gott spreche direkt zu ihnen. Dann verschwand Gott aus dem Wort, und die Wucht gleich mit. Übrig blieb eine freundliche Begeisterung."
+     },
+     {
+      "t": "p",
+      "text": "Bei der **Euphorie** lief es umgekehrt. Ursprünglich steckt darin etwas wie „gut tragen“. Gemeint war meist einfach, dass es einem körperlich gut geht. Auch als das Wort viel später ins Englische wanderte, gehörte es zu den Ärzten: Ein Patient war euphorisch, wenn er sich nach einer Behandlung wohlfühlte. Genau das könnte der Wendepunkt gewesen sein. Manche Mittel machen mehr als nur gesund, und so stieg das Wort langsam hinauf, bis es einen Rausch des Glücks bezeichnete."
+     },
+     {
+      "t": "h",
+      "text": "Außer sich sein"
+     },
+     {
+      "t": "p",
+      "text": "Die **Ekstase** hat sich weniger weit bewegt, ist aber kleiner geworden. Wörtlich steht da jemand außerhalb seiner selbst. Das konnte bei den Griechen alles Mögliche heißen: verblüfft, verzückt, wahnsinnig oder von Geistern besessen. Später blieb davon vor allem die religiöse Verzückung, und heute denken die meisten an intensive Lust."
+     },
+     {
+      "t": "h",
+      "text": "Wörter, die man sich ausleiht"
+     },
+     {
+      "t": "p",
+      "text": "Alle drei sind Einwanderer. Ungefähr 40 Prozent der englischen Wörter kommen aus anderen Sprachen, und bei denen fürs Wohlbefinden fand der Forscher sogar mehr als 60 Prozent. Oft holt man sich ein Wort, weil zu Hause eines fehlt. In der Renaissance lasen Gelehrte wieder die alten Griechen und merkten, dass ihnen für manche Gefühle die Begriffe ausgingen. Manchmal ist die Reise weniger freiwillig. Viele französische Wörter landeten im Englischen, weil die Normannen das Land erobert hatten."
+     },
+     {
+      "t": "h",
+      "text": "Fühlen wir, was wir sagen können?"
+     },
+     {
+      "t": "p",
+      "text": "Bleibt die schönste Frage. Wenn sich die Wörter verschieben, verschieben sich dann auch die Gefühle? Der Autor glaubt: ein wenig. Ob du einen Abend als Glück oder als Ekstase verbuchst, beeinflusst, wie du dich daran erinnerst und was du anderen davon erzählst. Dahinter steckt die Idee der **sprachlichen Relativität**: Die Sprache lenkt mit, wie wir die Welt erleben. Freude und Liebe kennt man vermutlich überall. Aber die feinen Abstufungen dazwischen bekommt jede Zeit von ihren Wörtern geschenkt."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Essay, der Sprachgeschichte mit eigenen Überlegungen verbindet. Die Herkunft der drei Wörter ist gut bekannt, warum genau sie gewandert sind, bleibt Deutung, auch beim Übergang der Euphorie vom Arzt zum Rausch. Erzählt wird die englische Geschichte, im Deutschen verlief sie im Einzelnen anders. Wie stark Sprache das Erleben lenkt, ist umstritten. Die meisten Fachleute halten eine schwache Form für plausibel und eine starke für widerlegt."
+     }
+    ]
+   },
+   "sum": "Wörter für Gefühle sind wie Grenzen auf einer Landkarte, und sie verschieben sich, das ist **Bedeutungswandel**. Enthusiasmus hieß einmal „von Gott erfüllt“ und wurde schwächer, Euphorie meinte Wohlbefinden und wurde stärker, Ekstase wurde enger. Nach der Idee der **sprachlichen Relativität** prägen solche Wörter ein wenig mit, was wir erleben.",
+   "tell": "Wer enthusiastisch war, hatte im alten Griechenland einen Gott in sich. Und euphorisch konnte man später beim Arzt sein: Das Wort hieß bloß, dass sich ein Patient nach der Behandlung wohlfühlt.",
+   "short": [
+    "Jemand schreibt, er sei enthusiastisch über die neue Kaffeemaschine. Ein alter Grieche würde besorgt zurückweichen. Was hat er in diesem Wort gehört, das wir nicht mehr hören?",
+    "Einen Gott. Enthusiastisch war, in wen ein Gott gefahren war. Bei der Euphorie ging es andersherum: Früher fühlte man sich damit nur gesund, heute schwebt man über den Dächern.",
+    "Wörter für Gefühle sind Linien, die wir in ein Gelände ohne Zäune ziehen. Sie wandern mit der Zeit. Und vielleicht wandert dabei ein kleines bisschen auch das, was wir fühlen."
+   ],
+   "terms": [
+    {
+     "term": "Bedeutungswandel",
+     "main": true,
+     "text": "Ein Wort bleibt, aber was es meint, verschiebt sich über die Zeit: wird stärker, schwächer, enger oder weiter."
+    },
+    {
+     "term": "Sprachliche Relativität",
+     "text": "Die Idee, dass unsere Sprache mitbestimmt, wie wir die Welt wahrnehmen und erinnern.",
+     "wort": "sprachlichen Relativität"
+    },
+    {
+     "term": "Lehnwort",
+     "text": "Ein Wort, das aus einer anderen Sprache übernommen wurde und heute ganz selbstverständlich klingt.",
+     "wort": "Alle drei sind Einwanderer"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was bedeutete Enthusiasmus ursprünglich?",
+     "options": [
+      "Gute Laune",
+      "Von einem Gott erfüllt sein",
+      "Körperliche Gesundheit"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wie hat sich die Euphorie verändert?",
+     "options": [
+      "Sie wurde stärker",
+      "Sie wurde schwächer",
+      "Gar nicht"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was ist Bedeutungswandel?",
+     "a": "Ein Wort bleibt bestehen, aber das, was es bezeichnet, verschiebt sich mit der Zeit. Enthusiasmus etwa wurde schwächer."
+    }
+   ],
+   "related": [
+    "2026-12-woerter-fuer-farben",
+    "2026-12-warum-fluchen-so-klingt"
+   ],
+   "flags": [],
+   "art": "worte",
+   "en": {
+    "typeLabel": "Essay by a psychologist",
+    "bullets": [
+     "A word that once meant “possessed by god”",
+     "Why euphoria used to turn up at the doctor’s",
+     "Maps for something you cannot see"
+    ],
+    "blurb": "Anyone showing enthusiasm for a new shelf has no idea that a god lives in it. A researcher follows three Greek words for feelings through the centuries. One grew weaker and weaker, one stronger and stronger, one narrower and narrower. And in the end the question is whether we have the same feelings as people did back then.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A god on the shelf"
+      },
+      {
+       "t": "p",
+       "text": "“We have introduced the new filing system with great enthusiasm.” Nobody stumbles over a sentence like that. In ancient Greece it would have caused alarm. Because **enthusiasm** meant that a god was inside you. Whoever was seized by it was beside themselves, possessed, enraptured. How does divine frenzy become a good mood at the office? The psychologist who tells the story in Psyche has been collecting words for happiness from all over the world for years. Three Greek ones have particularly taken his fancy."
+      },
+      {
+       "t": "h",
+       "text": "Words as maps"
+      },
+      {
+       "t": "p",
+       "text": "His starting point is an image. Language draws maps of the world, including the one inside us. But feelings have no fences. They differ in many ways: how pleasant they are, how strong, how long they last. Somewhere in this wide terrain a culture draws a rough border and writes “joy” above it. Right beside it lies “contentment”. The border is an agreement, and agreements can shift. Linguists call this **semantic change**."
+      },
+      {
+       "t": "easy",
+       "text": "It is like city districts. The houses stay put, but where “the old town” ends has changed over the years, and nobody ever decided it."
+      },
+      {
+       "t": "h",
+       "text": "One sinks, the other rises"
+      },
+      {
+       "t": "p",
+       "text": "Enthusiasm has sunk. It came into English in the 17th century, and strict Puritans used it as a term of abuse for people who fancied that God spoke to them directly. Then God vanished from the word, and the force went too. What remained was a friendly keenness."
+      },
+      {
+       "t": "p",
+       "text": "With **euphoria** it went the other way. Originally it contains something like “bearing well”. Usually it simply meant that a person was in good physical health. Even when the word moved into English much later, it belonged to doctors: a patient was euphoric when they felt comfortable after a treatment. That may have been the turning point. Some remedies do more than restore health, and so the word slowly climbed until it described a rush of happiness."
+      },
+      {
+       "t": "h",
+       "text": "Standing outside yourself"
+      },
+      {
+       "t": "p",
+       "text": "**Ecstasy** has moved less far but has become smaller. Literally, someone is standing outside themselves. To the Greeks that could mean all sorts of things: astonished, entranced, insane or possessed by spirits. Later mainly religious rapture remained, and today most people think of intense pleasure."
+      },
+      {
+       "t": "h",
+       "text": "Words you borrow"
+      },
+      {
+       "t": "p",
+       "text": "All three are immigrants. About 40 per cent of English words come from other languages, and among those for well-being the researcher found even more than 60 per cent. Often we fetch a word because we lack one at home. In the Renaissance scholars read the ancient Greeks again and noticed that they were running out of terms for some feelings. Sometimes the journey is less voluntary. Many French words landed in English because the Normans had conquered the country."
+      },
+      {
+       "t": "h",
+       "text": "Do we feel what we can say?"
+      },
+      {
+       "t": "p",
+       "text": "That leaves the loveliest question. If words shift, do feelings shift as well? The author believes: a little. Whether you file an evening under happiness or under ecstasy influences how you remember it and what you tell others about it. Behind this is the idea of **linguistic relativity**: language helps to steer how we experience the world. Joy and love are probably known everywhere. But the fine shades in between are a gift that each age receives from its words."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An essay that combines the history of language with the author’s own reflections. The origin of the three words is well known; why exactly they moved remains interpretation, including euphoria’s passage from the doctor to the high. How strongly language steers experience is disputed. Most experts consider a weak form plausible and a strong one refuted. The filing system and the city districts are our own examples."
+      }
+     ]
+    },
+    "sum": "Words for feelings are like borders on a map, and they shift; that is **semantic change**. Enthusiasm once meant “filled by god” and grew weaker, euphoria meant well-being and grew stronger, ecstasy became narrower. According to the idea of **linguistic relativity**, such words have a small share in shaping what we experience.",
+    "tell": "In ancient Greece an enthusiastic person had a god inside them. And later you could be euphoric at the doctor’s: the word merely meant that a patient felt comfortable after treatment.",
+    "short": [
+     "Someone writes that they are enthusiastic about the new coffee machine. An ancient Greek would back away in alarm. What did he hear in this word that we no longer hear?",
+     "A god. To be enthusiastic was to have a god enter you. With euphoria it went the other way: once it just meant feeling healthy, today you float above the rooftops.",
+     "Words for feelings are lines we draw in a terrain without fences. They wander over time. And perhaps what we feel wanders along with them, just a little."
+    ],
+    "terms": [
+     {
+      "term": "Semantic change",
+      "main": true,
+      "text": "A word stays, but what it means shifts over time: it gets stronger, weaker, narrower or wider.",
+      "wort": "semantic change"
+     },
+     {
+      "term": "Linguistic relativity",
+      "text": "The idea that our language has a say in how we perceive and remember the world.",
+      "wort": "linguistic relativity"
+     },
+     {
+      "term": "Loanword",
+      "text": "A word taken over from another language that now sounds perfectly natural.",
+      "wort": "All three are immigrants"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did enthusiasm originally mean?",
+      "options": [
+       "A good mood",
+       "Being filled by a god",
+       "Physical health"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "How has euphoria changed?",
+      "options": [
+       "It became stronger",
+       "It became weaker",
+       "Not at all"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What is semantic change?",
+      "a": "A word remains, but what it refers to shifts over time. Enthusiasm, for instance, grew weaker."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-schlaf-im-darm",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Wissenschaft",
+   "mood": [
+    "staunen"
+   ],
+   "subtopic": "Schlaf",
+   "type": "interview",
+   "typeLabel": "Gespräch mit zwei Schlafforschern",
+   "title": "Ohne Schlaf rostet der Darm",
+   "source": {
+    "title": "Why Do We Die Without Sleep?",
+    "publication": "Quanta Magazine",
+    "platform": "Quanta Magazine",
+    "url": "https://www.quantamagazine.org/why-do-we-die-without-sleep-20220322/",
+    "minutes": 36,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum müde Fliegen nicht am Gehirn sterben",
+    "Sogar Tiere ohne Gehirn schlafen",
+    "Fische, die in der Höhle das Schlafen verlernten"
+   ],
+   "blurb": "Schlaf ist für den Kopf da, denkt man. Eine Forscherin aus Harvard ließ Fliegen wach bleiben und suchte im ganzen Körper nach der Todesursache. Gefunden hat sie sie an einer Stelle, mit der niemand gerechnet hatte. Und in mexikanischen Höhlen schwimmen Fische, die fast ohne Schlaf auskommen.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Eine Kinderfrage"
+     },
+     {
+      "t": "p",
+      "text": "„Warum muss ich ins Bett?“ „Weil du müde bist.“ Viel weiter sind auch Erwachsene lange nicht gekommen. Ein Drittel unseres Lebens liegen wir da, wehrlos und ohne etwas zu schaffen. Wer es ganz lässt, stirbt irgendwann, das weiß man aus Tierversuchen. Aber woran eigentlich? Der Mathematiker Steven Strogatz hat für den Podcast von Quanta Magazine zwei Leute gefragt, die an ziemlich kleinen Tieren nach der Antwort suchen."
+     },
+     {
+      "t": "h",
+      "text": "Überall nachsehen, nicht nur im Kopf"
+     },
+     {
+      "t": "p",
+      "text": "Die Neurobiologin Dragana Rogulja von der Harvard Medical School hält Fliegen vom Schlafen ab. Fliegen schlafen nämlich, sie sitzen stundenlang still und bekommen kaum mit, was um sie geschieht. Zunächst schien den wachen Tieren nichts zu fehlen. Normal versorgte Fliegen wurden in dem Versuch bis zu vierzig Tage alt. Die fast schlaflosen fingen um den zehnten Tag herum plötzlich an zu sterben, am zwanzigsten lebte keine mehr. So ein fester Zeitpunkt ist ein Hinweis. Kurz davor muss im Körper etwas passieren."
+     },
+     {
+      "t": "p",
+      "text": "Also untersuchte ihr Team jedes einzelne Organ. Der Schaden saß nicht dort, wo alle zuerst gesucht hätten, im Gehirn. Er saß im Darm."
+     },
+     {
+      "t": "h",
+      "text": "Innerer Rost"
+     },
+     {
+      "t": "p",
+      "text": "Dort hatten sich **reaktive Sauerstoffverbindungen** angesammelt, aggressive Moleküle, die anderen Bausteinen der Zelle Elektronen wegnehmen und sie dadurch kaputt machen. Das beschädigte Molekül greift dann das nächste an. Man nennt das **oxidativen Stress**."
+     },
+     {
+      "t": "easy",
+      "text": "Schneide einen Apfel auf und lass ihn liegen. Er wird braun. Ungefähr das geschieht im Darm einer Fliege, die nicht schlafen darf, nur dass es dort lebendige Zellen trifft."
+     },
+     {
+      "t": "p",
+      "text": "Dann kam der entscheidende Test. Die Forscher fütterten die schlaflosen Fliegen mit Stoffen, die solche Moleküle unschädlich machen, sogenannten Antioxidantien. Die Tiere blieben wach und lebten trotzdem weiter. Es genügte sogar, den Darm allein zu schützen. Rogulja hatte selbst kaum daran geglaubt. Jeden Tag, erzählt sie, stand das ganze Labor um die Fliegen herum und staunte."
+     },
+     {
+      "t": "h",
+      "text": "Schlafen ohne Gehirn"
+     },
+     {
+      "t": "p",
+      "text": "Warum ausgerechnet der Darm? Vielleicht, weil wir zu sehr vom Kopf her denken. Auch Quallen und winzige Süßwasserpolypen haben Ruhezeiten, in denen sie auf fast nichts reagieren. Ein Gehirn besitzen sie nicht. Schlaf ist wohl beinahe so alt wie die Tiere selbst, und der Darm gehört zu den ältesten Organen. Er kann sogar mitreden: Nach einer eiweißreichen Mahlzeit schickt er bei Fliegen ein Signal, das sie tiefer schlafen lässt. Wer satt ist, kann es sich eben leisten, nicht aufzupassen."
+     },
+     {
+      "t": "h",
+      "text": "Die Fische, die wach blieben"
+     },
+     {
+      "t": "p",
+      "text": "Im zweiten Teil geht es in die Dunkelheit. Der Genetiker Alex Keene erforscht mexikanische **Höhlenfische**. Vor einigen hunderttausend Jahren gerieten ihre Vorfahren aus den Flüssen in rund dreißig Höhlen. In vielen davon verloren sie unabhängig voneinander Augen und Farbe, und sie schlafen viel weniger als ihre Verwandten draußen. Wahrscheinlich, weil es dort so wenig zu fressen gibt: Wer schläft, sucht nicht."
+     },
+     {
+      "t": "p",
+      "text": "Kreuzt man blinde Fische aus zwei verschiedenen Höhlen, können ihre Jungen wieder Augen haben, denn jede Gruppe hat sie auf einem anderen Weg verloren. Beim Schlaf scheint es ähnlich zu sein. Ein Mittel, das die eine Gruppe schlafen lässt, wirkt bei der anderen gar nicht. Für uns ist das interessant. Auch bei Menschen hat Schlaflosigkeit viele Ursachen, und das könnte erklären, warum dieselbe Tablette dem einen hilft und dem anderen nicht."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Gespräch aus dem Jahr 2022, zum Hören oder zum Lesen. Die Versuche fanden an Fliegen und zum Teil an Mäusen statt. Auf Menschen lassen sie sich nicht einfach übertragen, und Antioxidantien aus der Drogerie ersetzen keinen Schlaf. Das sagt auch niemand in dem Gespräch. Warum wir schlafen, ist weiter offen, und viele Fachleute betonen andere Aufgaben, etwa das Gedächtnis. Vermutlich gibt es nicht den einen Grund."
+     }
+    ]
+   },
+   "sum": "Fliegen ohne Schlaf sterben offenbar nicht am Gehirn, sondern am Darm. Dort sammeln sich aggressive Sauerstoffmoleküle, und dieser **oxidative Stress** zerstört Zellen. Schützte man den Darm, überlebten die Tiere. Weil selbst Quallen schlafen, war Schlaf wohl schon vor dem **Gehirn** da und nützt dem ganzen Körper.",
+   "tell": "Quallen schlafen, obwohl sie gar kein Gehirn haben. Und wenn man Fliegen wach hält, geht nicht zuerst ihr Kopf kaputt, sondern ihr Darm: Er rostet sozusagen von innen.",
+   "short": [
+    "Ohne Schlaf stirbt man irgendwann. Aber woran? Eine Forscherin in Harvard hielt Fliegen wach und untersuchte danach jedes Organ. Der Schaden lag nicht im Gehirn. Wo dann?",
+    "Im Darm. Dort hatten sich Moleküle gesammelt, die Zellen angreifen, ungefähr so, wie ein aufgeschnittener Apfel braun wird. Dann gab sie den Fliegen etwas dagegen. Sie schliefen immer noch nicht.",
+    "Und lebten trotzdem weiter. Schlaf ist also nicht nur Sache des Kopfes. Sogar Quallen ruhen sich aus, ganz ohne Gehirn. Vielleicht war der Schlaf zuerst da."
+   ],
+   "terms": [
+    {
+     "term": "Oxidativer Stress",
+     "main": true,
+     "text": "Aggressive Sauerstoffmoleküle greifen Zellen an, schneller, als der Körper sie unschädlich machen kann. Ein bisschen wie Rost.",
+     "wort": "oxidativen Stress"
+    },
+    {
+     "term": "Antioxidantien",
+     "text": "Stoffe, die solche Moleküle abfangen. Der Körper stellt viele davon selbst her."
+    },
+    {
+     "term": "Modellorganismus",
+     "text": "Ein Tier, an dem man stellvertretend forscht, weil es einfach zu halten und gut bekannt ist, etwa die Fliege.",
+     "wort": "hält Fliegen vom Schlafen ab"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wo fand das Team den Schaden bei schlaflosen Fliegen?",
+     "options": [
+      "Im Gehirn",
+      "In den Flügeln",
+      "Im Darm"
+     ],
+     "answer": 2
+    },
+    {
+     "q": "Warum schlafen Höhlenfische wohl so wenig?",
+     "options": [
+      "Weil sie viel Zeit zum Futtersuchen brauchen",
+      "Weil es dort laut ist",
+      "Weil sie krank sind"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was spricht dafür, dass Schlaf nicht nur dem Gehirn dient?",
+     "a": "Auch Tiere ohne Gehirn schlafen, und bei schlaflosen Fliegen entsteht der tödliche Schaden im Darm."
+    }
+   ],
+   "related": [
+    "2026-12-gehirn-braucht-pausen",
+    "2026-12-gehirn-filtert"
+   ],
+   "flags": [],
+   "art": "mond",
+   "en": {
+    "typeLabel": "Conversation with two sleep researchers",
+    "bullets": [
+     "Why tired flies don’t die of their brains",
+     "Even animals without a brain sleep",
+     "Fish that unlearned sleeping in the cave"
+    ],
+    "blurb": "Sleep is for the head, one would think. A Harvard researcher kept flies awake and searched the whole body for the cause of death. She found it in a place nobody had expected. And in Mexican caves there are fish that get by on almost no sleep.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A child’s question"
+      },
+      {
+       "t": "p",
+       "text": "“Why do I have to go to bed?” “Because you’re tired.” For a long time adults did not get much further either. We spend a third of our lives lying there, defenceless and getting nothing done. Go without it altogether and you die at some point, as we know from animal experiments. But of what, exactly? For Quanta Magazine’s podcast the mathematician Steven Strogatz asked two people who are looking for the answer in rather small animals."
+      },
+      {
+       "t": "h",
+       "text": "Look everywhere, not only in the head"
+      },
+      {
+       "t": "p",
+       "text": "The neurobiologist Dragana Rogulja of Harvard Medical School keeps flies from sleeping. Flies do sleep; they sit still for hours and hardly notice what goes on around them. At first the wakeful animals seemed to lack nothing. Flies left in peace lived up to forty days in the experiment. The almost sleepless ones suddenly began to die around day ten, and by day twenty none was alive. A fixed point like that is a clue. Shortly before it, something must be happening in the body."
+      },
+      {
+       "t": "p",
+       "text": "So her team examined every single organ. The trouble was not where everyone would have looked first, in the brain. The damage was in the gut."
+      },
+      {
+       "t": "h",
+       "text": "Rust on the inside"
+      },
+      {
+       "t": "p",
+       "text": "There, **reactive oxygen species** had built up, aggressive molecules that take electrons from other building blocks of the cell and wreck them. The damaged molecule then attacks the next one. This is called **oxidative stress**."
+      },
+      {
+       "t": "easy",
+       "text": "Cut an apple open and leave it lying. It turns brown. Something like that happens in the gut of a fly that is not allowed to sleep, except that there it hits living cells."
+      },
+      {
+       "t": "p",
+       "text": "Then came the decisive test. The researchers fed the sleepless flies substances that neutralise such molecules, known as antioxidants. The animals stayed awake and went on living all the same. It was even enough to protect the gut alone. Rogulja herself had hardly believed in it. Every day, she says, the whole lab stood around the flies and marvelled."
+      },
+      {
+       "t": "h",
+       "text": "Sleeping without a brain"
+      },
+      {
+       "t": "p",
+       "text": "Why the gut, of all places? Perhaps because we think too much from the head. Jellyfish and tiny freshwater polyps also have periods of rest in which they respond to almost nothing. They have no brain. Sleep is probably nearly as old as animals themselves, and the gut is one of the oldest organs. It can even have its say: after a meal rich in protein, a fly’s gut sends a signal that makes it sleep more deeply. If you are full, you can afford not to be on guard."
+      },
+      {
+       "t": "h",
+       "text": "The fish that stayed awake"
+      },
+      {
+       "t": "p",
+       "text": "The second part goes into the dark. The geneticist Alex Keene studies Mexican **cave fish**. A few hundred thousand years ago their ancestors ended up in about thirty caves, cut off from the rivers. In cave after cave they lost eyes and colour independently, and they sleep far less than their relatives outside. Probably because there is so little to eat: whoever sleeps is not searching."
+      },
+      {
+       "t": "p",
+       "text": "If you cross blind fish from two different caves, their young can have eyes again, because each group lost them in a different way. With sleep it seems to be similar. A drug that makes one group sleep has no effect on another. That is interesting for us. In people, too, sleeplessness has many causes, and this could explain why the same pill helps one person and not the next."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A conversation from 2022, to listen to or to read. The experiments were done on flies and partly on mice. They cannot simply be transferred to humans, and antioxidants from the chemist’s are no substitute for sleep. Nobody in the conversation says so either. Why we sleep remains an open question, and many experts stress other tasks, such as memory. There is probably no single reason."
+      }
+     ]
+    },
+    "sum": "Sleepless flies apparently die not of their brains but of their guts. Aggressive oxygen molecules build up there, and this **oxidative stress** destroys cells. When the gut was protected, the animals survived. As even jellyfish sleep, sleep was probably there before the **brain** and benefits the whole body.",
+    "tell": "Jellyfish sleep although they have no brain at all. And if you keep flies awake, it is not their heads that break down first but their guts: they rust from the inside, so to speak.",
+    "short": [
+     "Without sleep you die at some point. But of what? A Harvard researcher kept flies awake and then examined every organ. She did not find the damage in the brain. So where was it?",
+     "In the gut. Molecules that attack cells had gathered there, rather as a cut apple turns brown. Then she gave the flies something against it. They still did not sleep.",
+     "And lived on regardless. So sleep is not just a matter for the head. Even jellyfish rest, without any brain. Perhaps sleep came first."
+    ],
+    "terms": [
+     {
+      "term": "Oxidative stress",
+      "main": true,
+      "text": "Aggressive oxygen molecules attack cells faster than the body can neutralise them. A bit like rust.",
+      "wort": "oxidative stress"
+     },
+     {
+      "term": "Antioxidants",
+      "text": "Substances that intercept such molecules. The body makes many of them itself.",
+      "wort": "antioxidants"
+     },
+     {
+      "term": "Model organism",
+      "text": "An animal studied on behalf of others because it is easy to keep and well known, such as the fly.",
+      "wort": "keeps flies from sleeping"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where did the team find the damage in sleepless flies?",
+      "options": [
+       "In the brain",
+       "In the wings",
+       "In the gut"
+      ],
+      "answer": 2
+     },
+     {
+      "q": "Why do cave fish probably sleep so little?",
+      "options": [
+       "Because they need a lot of time to look for food",
+       "Because it is noisy there",
+       "Because they are ill"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What suggests that sleep does not serve only the brain?",
+      "a": "Animals without a brain sleep too, and in sleepless flies the fatal damage occurs in the gut."
+     }
+    ]
+   }
+  }
+ ]
+}

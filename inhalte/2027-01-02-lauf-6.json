@@ -1,0 +1,954 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-schmollen",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Philosophie",
+   "mood": [
+    "schmunzeln",
+    "nachdenken"
+   ],
+   "subtopic": "Schweigen",
+   "type": "essay",
+   "typeLabel": "Essay einer Philosophin",
+   "title": "Die hohe Kunst des Schmollens",
+   "source": {
+    "title": "Sulking is a fascinating form of indirect communication",
+    "publication": "Aeon",
+    "platform": "Aeon",
+    "url": "https://aeon.co/essays/sulking-is-a-fascinating-form-of-indirect-communication",
+    "minutes": 12,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum man Schmollen niemals ankündigen darf",
+    "Was „Nichts“ alles heißen kann",
+    "Und wann aus Schweigen etwas Gefährliches wird"
+   ],
+   "blurb": "Achilles tut es vor Troja, und du hast es vermutlich auch schon getan: beleidigt abziehen und kein Wort sagen. Die Philosophin Rebecca Roache nimmt das Schmollen ernst und entdeckt darin ein kleines Wunderwerk der Verständigung. Mit eigenen Regeln, einer Portion Macht und einem Haken.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Der beleidigte Held"
+     },
+     {
+      "t": "p",
+      "text": "Eines der ältesten Werke der europäischen Literatur beginnt mit einer gekränkten Leberwurst. In der „Ilias“ nimmt der Heerführer Agamemnon dem Krieger Achilles dessen Beute weg, eine gefangene Frau. Achilles findet das unfair, erklärt, dass er nicht mehr mitkämpft, und verschwindet in seinem Zelt. Das griechische Heer bekommt ohne ihn große Schwierigkeiten, und genau das soll es auch. Die britische Philosophin Rebecca Roache nimmt ihn als Musterbeispiel und fragt: Was tut man eigentlich, wenn man schmollt?"
+     },
+     {
+      "t": "h",
+      "text": "Drei Zutaten"
+     },
+     {
+      "t": "p",
+      "text": "Zuerst fühlt sich jemand ungerecht behandelt, ob zu Recht oder nicht. Dann zieht er sich zurück. Das allein reicht aber nicht, denn wer einfach Ruhe braucht, schmollt nicht. Es gehört ein bisschen Strafe dazu: Der andere soll merken, dass etwas fehlt. Und das Wichtigste ist die Botschaft. Wer schmollt, sagt ohne Worte: Ich bin verletzt, du bist schuld, und du musst es wieder in Ordnung bringen. Darum schmollt niemand eine Person an, der das egal wäre. Es trifft fast immer die, die uns gut kennen."
+     },
+     {
+      "t": "h",
+      "text": "Warum wir „Nichts“ verstehen"
+     },
+     {
+      "t": "p",
+      "text": "Aber wie kann man etwas mitteilen, indem man nichts sagt? Roache holt sich Hilfe beim Sprachphilosophen Paul Grice. Er ging davon aus, dass Gespräche Zusammenarbeit sind. Fragst du jemanden nach einem Kaffee und hörst: „Meine Tochter hat morgen einen Termin im Krankenhaus“, dann passt die Antwort wörtlich gar nicht. Trotzdem verstehst du sofort: Es geht nicht, es gibt einen guten Grund, und es tut ihr leid. Wir suchen den Sinn, weil wir annehmen, dass der andere uns etwas sagen will. Das heißt **indirekte Kommunikation**. Beim gemurmelten „Nichts“ der beleidigten Person funktioniert es genauso."
+     },
+     {
+      "t": "easy",
+      "text": "Schmollen ist wie ein Päckchen vor der Tür, auf dem kein Absender steht. Man weiß ganz genau, von wem es ist, und soll es gefälligst aufmachen."
+     },
+     {
+      "t": "h",
+      "text": "Ein Zauber, der beim Aussprechen zerbricht"
+     },
+     {
+      "t": "p",
+      "text": "Es gibt eine eiserne Regel: Niemand darf das Wort in den Mund nehmen. „Ich werde jetzt bis heute Abend schmollen“ funktioniert nicht, das wäre ja vernünftig geredet. Und „Ach, du schmollst“ liefert gleich den nächsten Grund. Warum reden wir nicht einfach? Der Autor Alain de Botton vermutet eine Sehnsucht dahinter. Als Kinder wurden wir ohne Worte verstanden. Wer schmollt, will, dass es noch einmal so ist, denn nur wer uns ohne Erklärung errät, hat uns wirklich verstanden."
+     },
+     {
+      "t": "h",
+      "text": "Es tut wirklich weh"
+     },
+     {
+      "t": "p",
+      "text": "Für die andere Seite ist das unangenehm, sogar messbar. Eine Forschungsgruppe um Naomi Eisenberger fand, dass Ausgeschlossenwerden ähnliche Hirnbereiche aktiviert wie körperlicher Schmerz. Dazu ist der andere machtlos: Er soll ein Problem lösen, über das niemand mit ihm spricht. Gerade bei Eifersucht oder Enttäuschung in engen Beziehungen müsste man reden, und gerade dort wird geschmollt."
+     },
+     {
+      "t": "h",
+      "text": "Waffe der Schwachen, Werkzeug der Starken"
+     },
+     {
+      "t": "p",
+      "text": "Ist Schmollen also kindisch? Roache verteidigt es ein Stück weit. Manchmal hat jemand keine andere Möglichkeit. Ein Therapeut befragte in den Neunzigern Frauen, viele davon Hausfrauen ohne eigenes Geld. Eine sagte, beim Schmollen habe sie wenigstens etwas Macht. Doch dasselbe Mittel lässt sich auch grausam benutzen. Wer schweigt, um einen anderen klein und ängstlich zu halten, will kein Problem lösen, sondern herrschen. Von außen sehen beide Fälle fast gleich aus. Das ist der Haken: Wer angeschwiegen wird, muss vertrauen und bekommt keine Auskunft."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein kluger, witziger Essay, keine Studie. Roache forscht über Sprache und hat auch ein Buch übers Fluchen geschrieben. Die Deutung als Form der Verständigung ist ihre eigene. Der Vergleich von Ausgrenzung und körperlichem Schmerz stammt aus der Hirnforschung, wird dort aber diskutiert, denn dieselben Hirnbereiche sind an vielem beteiligt. Wer in einer Beziehung regelmäßig mit Schweigen bestraft wird, hat kein Kommunikationsrätsel vor sich und darf sich Hilfe holen."
+     }
+    ]
+   },
+   "sum": "Schmollen ist **indirekte Kommunikation**: Man zieht sich zurück und teilt gerade dadurch mit, dass man verletzt ist und der andere es richten soll. Es funktioniert nur, solange niemand es ausspricht. Schwächeren kann es ein wenig Macht geben. Wird Schweigen benutzt, um jemanden zu **beherrschen**, wird daraus Missbrauch.",
+   "tell": "Die berühmteste Heldengeschichte der Griechen beginnt damit, dass ein Krieger beleidigt in sein Zelt geht und nicht mehr mitmacht. Genau genommen ist die „Ilias“ also die Geschichte eines Mannes, der schmollt.",
+   "short": [
+    "„Was ist denn?“ „Nichts.“ Jeder weiß, dass das gelogen ist, und es soll auch jeder wissen. Aber warum sagt man dann nicht einfach, was los ist?",
+    "Weil die Botschaft lautet: Du sollst es selbst merken. Als Kinder wurden wir ohne Worte verstanden. Wer schmollt, wünscht sich das noch einmal und macht den anderen dafür zum Gedankenleser.",
+    "Spricht einer es aus, ist der Zauber weg. Darum dauert es oft so lange. Und je näher sich zwei stehen, desto besser klappt das Schweigen, obwohl gerade sie reden müssten."
+   ],
+   "terms": [
+    {
+     "term": "Indirekte Kommunikation",
+     "main": true,
+     "text": "Etwas mitteilen, ohne es zu sagen, durch Andeutungen, Tonfall oder Schweigen.",
+     "wort": "indirekte Kommunikation"
+    },
+    {
+     "term": "Kooperationsprinzip",
+     "text": "Der Gedanke von Paul Grice, dass wir beim Reden zusammenarbeiten und deshalb auch in seltsamen Antworten nach Sinn suchen.",
+     "wort": "Gespräche Zusammenarbeit sind"
+    },
+    {
+     "term": "Soziale Ausgrenzung",
+     "text": "Nicht mehr dazugehören dürfen. Das kann sich ähnlich anfühlen wie körperlicher Schmerz.",
+     "wort": "Ausgeschlossenwerden"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was unterscheidet Schmollen vom bloßen Rückzug?",
+     "options": [
+      "Es dauert länger",
+      "Es soll beim anderen ankommen",
+      "Man tut es nur allein"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was beendet das Schmollen als Spiel?",
+     "options": [
+      "Wenn es ausgesprochen wird",
+      "Wenn es draußen hell wird",
+      "Wenn man weiter schweigt"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum kann Schweigen etwas mitteilen?",
+     "a": "Weil wir beim anderen eine Absicht vermuten und nach dem Sinn suchen. So verstehen wir auch, was nicht gesagt wird."
+    }
+   ],
+   "related": [
+    "2026-12-peinliche-stille",
+    "2026-12-wissen-und-worte"
+   ],
+   "flags": [],
+   "art": "zelt",
+   "en": {
+    "typeLabel": "Essay by a philosopher",
+    "bullets": [
+     "Why you must never announce a sulk",
+     "Everything that “nothing” can mean",
+     "And when silence turns into something dangerous"
+    ],
+    "blurb": "Achilles does it outside Troy, and you have probably done it too: storming off in a huff without a word. The philosopher Rebecca Roache takes sulking seriously and finds a small marvel of communication in it. With rules of its own, a dose of power and a catch.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The offended hero"
+      },
+      {
+       "t": "p",
+       "text": "One of the oldest works of European literature opens with a man in a huff. In the “Iliad” the commander Agamemnon takes away the warrior Achilles’ prize, a captured woman. Achilles thinks this is unfair, declares that he will fight no more and disappears into his tent. Without him the Greek army gets into serious trouble, and that is the whole point. The British philosopher Rebecca Roache takes him as her model case and asks: what are we actually doing when we sulk?"
+      },
+      {
+       "t": "h",
+       "text": "Three ingredients"
+      },
+      {
+       "t": "p",
+       "text": "First, someone feels wronged, rightly or not. Then they withdraw. But that alone is not enough, because a person who simply needs some peace is not sulking. A little punishment is part of it: the other person should notice that something is missing. And most important is the message. Sulkers say without words: I am hurt, it is your fault, and you have to put it right. That is why nobody sulks at a person who would not care. It nearly always hits those who know us well."
+      },
+      {
+       "t": "h",
+       "text": "Why we understand “nothing”"
+      },
+      {
+       "t": "p",
+       "text": "But how can you tell someone something by saying nothing? Roache gets help from the philosopher of language Paul Grice. He assumed that conversations are cooperation. If you ask someone for a coffee and hear “My daughter has a hospital appointment tomorrow”, the reply does not fit, literally speaking. Yet you understand at once: it won’t work, there is a good reason, and she is sorry. We look for the sense because we assume the other person wants to tell us something. This is called **indirect communication**. It works the same way with the muttered “nothing” of someone who is offended."
+      },
+      {
+       "t": "easy",
+       "text": "Sulking is like a parcel at the door with no sender on it. You know exactly whom it is from, and you are jolly well expected to open it."
+      },
+      {
+       "t": "h",
+       "text": "A spell that breaks when spoken"
+      },
+      {
+       "t": "p",
+       "text": "There is one iron rule: nobody may say the word. “I am now going to sulk until this evening” does not work, because that would be sensible talk. And “Oh, you’re sulking” supplies the next reason straight away. Why don’t we just talk? The writer Alain de Botton suspects a longing behind it. As children we were understood without words. Sulkers want it to be like that once more, because only someone who guesses us without explanation has truly understood us."
+      },
+      {
+       "t": "h",
+       "text": "It really does hurt"
+      },
+      {
+       "t": "p",
+       "text": "For the other side this is unpleasant, even measurably so. A research team around Naomi Eisenberger found that being left out activates similar areas of the brain to physical pain. On top of that the other person is powerless: they are supposed to solve a problem that nobody will discuss with them. Jealousy or disappointment in close relationships is exactly where we would need to talk, and exactly where we sulk."
+      },
+      {
+       "t": "h",
+       "text": "Weapon of the weak, tool of the strong"
+      },
+      {
+       "t": "p",
+       "text": "So is sulking childish? Roache defends it up to a point. Sometimes a person has no other option. In the nineties a therapist questioned women, many of them housewives without money of their own. One said that in sulking she at least had some power. But the same means can also be used cruelly. Whoever stays silent to keep another person small and frightened does not want to solve a problem but to rule. From outside the two cases look almost alike. That is the catch: the person facing the silence has to trust and gets no information."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A clever, funny essay, not a study. Roache does research on language and has also written a book about swearing. Reading sulking as a form of communication is her own interpretation. The comparison of exclusion and physical pain comes from brain research but is debated there, since the same brain areas are involved in many things. Anyone who is regularly punished with silence in a relationship is not facing a communication puzzle and is allowed to get help."
+      }
+     ]
+    },
+    "sum": "Sulking is **indirect communication**: you withdraw, and that is precisely how you say that you are hurt and that the other person should fix it. It only works as long as nobody says it aloud. It can give weaker people a little power. When silence is used to **dominate** someone, it turns into abuse.",
+    "tell": "The most famous Greek tale of heroes starts with a warrior going off to his tent in a huff and refusing to take part. Strictly speaking, then, the “Iliad” is the story of a man who sulks.",
+    "short": [
+     "“What’s wrong?” “Nothing.” Everybody knows that is a lie, and everybody is supposed to know. But then why not simply say what the matter is?",
+     "Because the message is: you should notice by yourself. As children we were understood without words. Sulkers wish for that once more and turn the other person into a mind reader.",
+     "Once somebody says it aloud, the spell is gone. That is why it often takes so long. And the closer two people are, the better the silence works, although they of all people ought to talk."
+    ],
+    "terms": [
+     {
+      "term": "Indirect communication",
+      "main": true,
+      "text": "Telling someone something without saying it, through hints, tone of voice or silence.",
+      "wort": "indirect communication"
+     },
+     {
+      "term": "Cooperative principle",
+      "text": "Paul Grice’s idea that we work together when we talk and therefore look for sense even in odd replies.",
+      "wort": "conversations are cooperation"
+     },
+     {
+      "term": "Social exclusion",
+      "text": "No longer being allowed to belong. It can feel similar to physical pain.",
+      "wort": "being left out"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What sets sulking apart from simply withdrawing?",
+      "options": [
+       "It lasts longer",
+       "It is meant to reach the other person",
+       "You only do it alone"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What ends the game of sulking?",
+      "options": [
+       "When someone says it aloud",
+       "When it gets light outside",
+       "When you go on being silent"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "Why can silence tell us something?",
+      "a": "Because we assume the other person has an intention and look for the sense. So we also understand what is not being said."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-fuenfzehnerpuzzle",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Alltag",
+   "mood": [
+    "schmunzeln",
+    "staunen"
+   ],
+   "subtopic": "Rätselfieber",
+   "type": "essay",
+   "typeLabel": "Essay zur Kulturgeschichte",
+   "title": "Das Puzzle, das 1880 ein ganzes Land verrückt machte",
+   "source": {
+    "title": "Square Space",
+    "publication": "JSTOR Daily",
+    "platform": "JSTOR Daily",
+    "url": "https://daily.jstor.org/square-space-fifteen-puzzle/",
+    "minutes": 10,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Zahnarzt setzt ein Gebiss als Preis aus",
+    "Warum die Hälfte aller Startstellungen verloren ist",
+    "Der Mann, der sich als Erfinder feiern ließ"
+   ],
+   "blurb": "Fünfzehn Klötzchen in einem Kasten, ein Feld frei. Im Winter 1880 schoben halb Amerika und seine Büros daran herum, Gedichte entstanden, Ehen sollen gelitten haben. Was kaum jemand wusste: Die beliebteste Fassung war unlösbar. Mathematiker hatten das schon bewiesen, und der berühmte Erfinder war gar keiner.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Dreizehn, fünfzehn, vierzehn"
+     },
+     {
+      "t": "p",
+      "text": "In Massachusetts setzte im Januar 1880 ein Zahnarzt namens Charles Pevey einen ungewöhnlichen Preis aus: ein Gebiss im Wert von 25 Dollar. Später legte er noch 100 Dollar in bar dazu. Gewinnen konnte es, wer ein kleines Schiebespiel löste. In einem flachen Kasten lagen fünfzehn nummerierte Klötzchen, vier mal vier Felder, eines blieb leer. Man schob die Zahlen hin und her, bis sie in der richtigen Reihenfolge standen. Am beliebtesten war eine besondere Ausgangslage: Alles stimmte schon, nur die letzten beiden waren vertauscht. 13, 15, 14. Zwei Klötzchen! Wie schwer konnte das sein?"
+     },
+     {
+      "t": "h",
+      "text": "Eine Seuche, schrieb die Zeitung"
+     },
+     {
+      "t": "p",
+      "text": "Das **Fünfzehnerpuzzle** tauchte Ende 1879 in Boston auf. Wenige Monate später war es überall. Angestellte arbeiteten nicht, Studenten schwänzten und wuschen sich nicht mehr. Eine New Yorker Zeitung spottete in Versen über einen jungen Mann, der beim Werben um seine Liebste nur noch Zahlen murmelt. Die „New York Times“ verglich das Spiel im März mit einer Seuche, die weder Alter noch Geschlecht verschone und die Freiheit des Landes bedrohe. Das war ein Scherz, aber einer mit wahrem Kern. Der Rätselfachmann Will Shortz sieht darin die erste Rätselmode der Neuzeit. Kreuzworträtsel, Zauberwürfel und Wordle kamen alle danach."
+     },
+     {
+      "t": "h",
+      "text": "Der unmögliche Tausch"
+     },
+     {
+      "t": "p",
+      "text": "Den Zahnarzt kostete sein Preis nichts. Die Stellung 13, 15, 14 lässt sich nämlich nicht lösen. Zwei Mathematiker zeigten 1879 in einer Fachzeitschrift, warum. Alle Anordnungen der Klötzchen zerfallen in zwei gleich große Gruppen, und mit erlaubten Zügen kommt man nie von der einen in die andere. Steht das leere Feld am Ende wieder in der Ecke, lässt sich immer nur eine gerade Zahl von Vertauschungen erreichen. Zwei Steine zu tauschen ist aber genau eine, also ungerade. Mathematiker nennen das **Parität**, die Frage nach gerade oder ungerade."
+     },
+     {
+      "t": "easy",
+      "text": "Stell dir einen Lichtschalter vor, den du genau zehnmal drücken musst. Egal wie schnell oder langsam du drückst, am Ende ist das Licht wieder so wie vorher. An oder aus hat nichts mit Geschick zu tun."
+     },
+     {
+      "t": "p",
+      "text": "Wer die Klötzchen zufällig in den Kasten legt, hat also eine faire Chance: In der Hälfte der Fälle geht es, in der anderen nie. Und gerade das machte süchtig. Mal klappte es nach ein paar Minuten, mal überhaupt nicht, und niemand sah dem Spiel an, welcher Fall vorlag."
+     },
+     {
+      "t": "h",
+      "text": "Wer hat’s erfunden?"
+     },
+     {
+      "t": "p",
+      "text": "Über hundert Jahre lang stand in Büchern und Lexika ein Name: Sam Loyd, Amerikas Rätselkönig. Er widersprach nie, und ab 1891 schmückte er sich selbst damit. Dabei war der große Rummel da schon elf Jahre her, und Loyd hatte damals über Schach geschrieben und kein Wort über das Puzzle verloren."
+     },
+     {
+      "t": "p",
+      "text": "Die Forscher Jerry Slocum und Dic Sonneveld verfolgten die Spur zurück. Sie endet bei Noyes Chapman, einem Postmeister im Norden des Staates New York, der das Spiel für Freunde und Verwandte bastelte. Über seinen Sohn und Bekannte gelangte ein Exemplar nach Hartford an eine Schule für gehörlose Kinder. Die Schüler bauten es nach, um ihr Taschengeld aufzubessern, und verkauften es in Boston. Dort sah es ein Tischler und begann, es in großer Zahl herzustellen. Chapman versuchte noch, ein Patent zu bekommen. Er ging leer aus."
+     },
+     {
+      "t": "h",
+      "text": "Hoffnung in einem Kasten"
+     },
+     {
+      "t": "p",
+      "text": "Die Autorin findet, das Spiel lebe von ewiger Hoffnung. Zwei Zahlen vertauschen, das muss doch gehen. Man schiebt, man ist ganz nah dran. Nur die Mathematik ist anderer Meinung, und sie lässt nicht mit sich reden."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein unterhaltsamer Essay aus dem Magazin der Bibliothek JSTOR, gestützt auf ein Fachbuch zum Thema. Die Berichte über zerrüttete Ehen und ungewaschene Studenten stammen aus Zeitungen, die gern übertrieben. Die Zahl der Vertauschungen haben wir mit dem englischen Wikipedia-Artikel genauer erklärt. Dort steht auch, dass Loyd später selbst 1000 Dollar für die unlösbare Stellung bot. Das Beispiel mit dem Lichtschalter ist von uns."
+     }
+    ]
+   },
+   "sum": "1880 versetzte das **Fünfzehnerpuzzle** die USA in einen Rausch. Seine beliebteste Ausgangslage war unlösbar: Wegen der **Parität** lassen sich nur gerade Zahlen von Vertauschungen erreichen, und so ist genau die Hälfte aller Stellungen verloren. Erfunden hat es wohl ein Postmeister, berühmt dafür wurde der Rätselmacher **Sam Loyd**.",
+   "tell": "1880 bot ein Zahnarzt in Amerika ein Gebiss und 100 Dollar für die Lösung eines Schiebepuzzles. Er musste nie zahlen. Mathematiker hatten schon bewiesen, dass genau diese Stellung unlösbar ist.",
+   "short": [
+    "Fünfzehn Klötzchen im Kasten, ein Feld ist frei. Alles liegt richtig, nur die 14 und die 15 sind vertauscht. Du schiebst eine Stunde. Dann zwei. Was machst du falsch?",
+    "Gar nichts. 1880 saßen unzählige Menschen genauso davor, in Büros, in Hörsälen, beim Rendezvous. Eine Zeitung schrieb von einer Seuche. Manche Kästen ließen sich lösen, andere nie, und niemand sah den Unterschied.",
+    "Mathematiker schon. Jede Stellung gehört zu einer von zwei Gruppen, und kein Zug führt von der einen in die andere. Wer in der falschen anfängt, kann bis ans Lebensende schieben."
+   ],
+   "terms": [
+    {
+     "term": "Parität",
+     "main": true,
+     "text": "Die Frage, ob etwas gerade oder ungerade ist. Oft lässt sich damit beweisen, dass etwas unmöglich ist, ohne alles auszuprobieren."
+    },
+    {
+     "term": "Fünfzehnerpuzzle",
+     "text": "Ein Schiebespiel mit fünfzehn Steinen auf sechzehn Feldern. Sein leeres Feld macht alle Züge möglich."
+    },
+    {
+     "term": "Rätselmode",
+     "text": "Wenn plötzlich alle dasselbe lösen: erst Schiebepuzzle, dann Kreuzworträtsel, Zauberwürfel, Wordle."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie viele Ausgangsstellungen sind lösbar?",
+     "options": [
+      "Alle",
+      "Die Hälfte",
+      "Eine einzige"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wer hat das Puzzle nach heutigem Stand erfunden?",
+     "options": [
+      "Der Postmeister Noyes Chapman",
+      "Der Rätselkönig Sam Loyd",
+      "Der Zahnarzt Charles Pevey"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum lässt sich die Stellung 13, 15, 14 nicht lösen?",
+     "a": "Mit erlaubten Zügen erreicht man nur gerade Zahlen von Vertauschungen. Zwei Steine zu tauschen ist eine ungerade."
+    }
+   ],
+   "related": [
+    "2027-01-tulpenwahn",
+    "2026-12-maerchen-vom-kartoffelchip"
+   ],
+   "flags": [],
+   "art": "wuerfel",
+   "en": {
+    "typeLabel": "Essay in cultural history",
+    "bullets": [
+     "A dentist offers a set of teeth as a prize",
+     "Why half of all starting positions are lost",
+     "The man who let himself be celebrated as the inventor"
+    ],
+    "blurb": "Fifteen little blocks in a box, one space free. In the winter of 1880 half of America and its offices were sliding them about, poems were written, marriages are said to have suffered. What hardly anyone knew: the most popular version could not be solved. Mathematicians had already proved it, and the famous inventor was no such thing.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Thirteen, fifteen, fourteen"
+      },
+      {
+       "t": "p",
+       "text": "In Massachusetts in January 1880 a dentist named Charles Pevey offered an unusual prize: a set of teeth worth 25 dollars. Later he added 100 dollars in cash. It would go to whoever solved a small sliding game. Fifteen numbered blocks lay in a shallow box, four by four squares, with one left empty. You slid the numbers about until they stood in the right order. The favourite was one particular starting position: everything was already correct, only the last two were swapped. 13, 15, 14. Two little blocks! How hard could it be?"
+      },
+      {
+       "t": "h",
+       "text": "A plague, wrote the newspaper"
+      },
+      {
+       "t": "p",
+       "text": "The **Fifteen Puzzle** appeared in Boston at the end of 1879. A few months later it was everywhere. Office workers stopped working, students skipped classes and stopped washing. A New York paper mocked in verse a young man who, while courting his sweetheart, only mutters numbers. In March the “New York Times” compared the game to a plague that spared neither age nor sex and threatened the country’s freedom. It was a joke, but one with a grain of truth. The puzzle expert Will Shortz sees it as the first puzzle craze of modern times. Crosswords, the Rubik’s Cube and Wordle all came later."
+      },
+      {
+       "t": "h",
+       "text": "The impossible swap"
+      },
+      {
+       "t": "p",
+       "text": "The dentist’s prize cost him nothing. The position 13, 15, 14 cannot be solved. Two mathematicians showed why in a journal in 1879. All arrangements of the blocks fall into two equally large groups, and permitted moves never take you from one to the other. If the empty square ends up in the corner again, only an even number of swaps can ever be reached. But swapping two blocks is exactly one, and so odd. Mathematicians call this **parity**, the question of even or odd."
+      },
+      {
+       "t": "easy",
+       "text": "Imagine a light switch that you must press exactly ten times. However fast or slowly you press, in the end the light is as it was before. On or off has nothing to do with skill."
+      },
+      {
+       "t": "p",
+       "text": "So anyone who puts the blocks into the box at random has a fair chance: in half the cases it works, in the other half never. And that was what made it addictive. Sometimes it came out after a few minutes, sometimes not at all, and nobody could tell by looking which case they had."
+      },
+      {
+       "t": "h",
+       "text": "Who invented it?"
+      },
+      {
+       "t": "p",
+       "text": "For over a hundred years books and encyclopaedias gave one name: Sam Loyd, America’s puzzle king. He never denied it, and from 1891 he adorned himself with it. Yet by then the great craze was eleven years in the past, and at the time Loyd had been writing about chess without a word about the puzzle."
+      },
+      {
+       "t": "p",
+       "text": "The researchers Jerry Slocum and Dic Sonneveld followed the trail back. It ends with Noyes Chapman, a postmaster in upstate New York who made the game for friends and family. Through his son and acquaintances a copy reached a school for deaf children in Hartford. The pupils made their own to earn pocket money and sold them in Boston. There a woodworker saw it and started to produce it in large numbers. Chapman did try to get a patent. He came away with nothing."
+      },
+      {
+       "t": "h",
+       "text": "Hope in a box"
+      },
+      {
+       "t": "p",
+       "text": "The author feels the game lives on eternal hope. Swapping two numbers, surely that must be possible. You slide, you are so close. Only mathematics disagrees, and it will not be argued with."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An entertaining essay from the magazine of the library JSTOR, drawing on a specialist book. The reports of ruined marriages and unwashed students come from newspapers that liked to exaggerate. We explained the number of swaps in more detail with the English Wikipedia article. It also says that Loyd himself later offered 1,000 dollars for the unsolvable position. The light switch example is ours."
+      }
+     ]
+    },
+    "sum": "In 1880 the **Fifteen Puzzle** sent the United States into a frenzy. Its favourite starting position was unsolvable: because of **parity** only even numbers of swaps can be reached, so exactly half of all positions are lost. It was probably invented by a postmaster; the puzzle maker **Sam Loyd** became famous for it.",
+    "tell": "In 1880 an American dentist offered a set of teeth and 100 dollars for solving a sliding puzzle. He never had to pay. Mathematicians had already proved that this very position cannot be solved.",
+    "short": [
+     "Fifteen blocks in a box, one space free. Everything is in place, only 14 and 15 are swapped. You slide for an hour. Then two. What are you doing wrong?",
+     "Nothing at all. In 1880 countless people sat over it just like you, in offices, in lecture halls, on dates. One paper wrote of a plague. Some boxes could be solved, others never, and nobody saw the difference.",
+     "Mathematicians could. Every position belongs to one of two groups, and no move leads from one to the other. If you start in the wrong one, you can slide until the end of your days."
+    ],
+    "terms": [
+     {
+      "term": "Parity",
+      "main": true,
+      "text": "The question of whether something is even or odd. It often lets you prove that something is impossible without trying everything.",
+      "wort": "parity"
+     },
+     {
+      "term": "Fifteen Puzzle",
+      "text": "A sliding game with fifteen blocks on sixteen squares. The empty square makes all the moves possible."
+     },
+     {
+      "term": "Puzzle craze",
+      "text": "When suddenly everybody is solving the same thing: first sliding puzzles, then crosswords, the Rubik’s Cube, Wordle."
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How many starting positions can be solved?",
+      "options": [
+       "All of them",
+       "Half of them",
+       "A single one"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Who invented the puzzle, as far as we know today?",
+      "options": [
+       "The postmaster Noyes Chapman",
+       "The puzzle king Sam Loyd",
+       "The dentist Charles Pevey"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "Why can’t the position 13, 15, 14 be solved?",
+      "a": "Permitted moves only ever reach even numbers of swaps. Swapping two blocks is an odd one."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-mikrofotos",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Geschichte",
+   "mood": [
+    "staunen",
+    "schmunzeln"
+   ],
+   "subtopic": "Fotografie",
+   "type": "essay",
+   "typeLabel": "Essay zur Geschichte der Fotografie",
+   "title": "Das Foto auf der Bleistiftspitze",
+   "source": {
+    "title": "Dancing Naked on the Head of a Pin: The Early History of Microphotography",
+    "publication": "The Public Domain Review",
+    "platform": "The Public Domain Review",
+    "url": "https://publicdomainreview.org/essay/dancing-naked-on-the-head-of-a-pin/",
+    "minutes": 16,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "680 Buchstaben auf anderthalb Millimetern",
+    "Warum Männer in ihre Taschenmesser spähten",
+    "Brieftauben mit Zehntausenden Nachrichten am Federkiel"
+   ],
+   "blurb": "Ein Optiker schrumpft 1853 eine Gedenktafel auf die Größe einer Bleistiftspitze, und jeder Buchstabe bleibt lesbar. Ein Kritiker nennt das kindisch. Dann verstecken sich die winzigen Bilder in Ringen, Pfeifen und Taschenmessern, und schließlich retten sie die Post einer belagerten Stadt. Eine Geschichte über das Kleinste, was man damals sehen konnte.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Punkt, der sprechen kann"
+     },
+     {
+      "t": "p",
+      "text": "Auf dem Glasplättchen ist nur ein Fleck zu sehen, kaum größer als die Spitze eines Bleistifts. Unter dem Mikroskop wird daraus eine Gedenktafel: neunzehn Zeilen, 680 Buchstaben, jeder gestochen scharf. Gemacht hat das 1853 in Manchester John Benjamin Dancer. Er verkaufte Brillen und Mikroskope und war 1839 extra nach London gereist, um die neueste Sensation zu sehen, die Fotografie. Während andere immer größere Bilder wollten, ging er in die andere Richtung. Man nennt das **Mikrofotografie**: Große Dinge werden winzig abgebildet."
+     },
+     {
+      "t": "h",
+      "text": "Kindisch, sagte der Kritiker"
+     },
+     {
+      "t": "p",
+      "text": "Dancer verkaufte Berühmtheiten, Gemälde, Bauwerke und Bibeltexte als Pünktchen auf Glas. Mikroskope standen damals in vielen bürgerlichen Wohnzimmern, und es muss herrlich gewesen sein, wenn aus dem Staubkorn plötzlich eine Abtei wurde. Selbst Königin Victoria besaß einen Ring mit Bildern ihrer Familie und einem geschliffenen Stein als Lupe. Der Herausgeber einer Fotozeitschrift schimpfte 1858 trotzdem, das sei nutzlos und kindisch. Zwei Dinge hat er dabei übersehen."
+     },
+     {
+      "t": "h",
+      "text": "Der Blick durchs Schlüsselloch"
+     },
+     {
+      "t": "p",
+      "text": "Das erste war das Vergnügen. Der Pariser René Dagron tüftelte ein Jahr lang daran, die Bildchen ohne Mikroskop sichtbar zu machen. Er klebte sie auf ein Glasstäbchen, kürzer als ein Zentimeter, dessen anderes Ende als Lupe geschliffen war. So etwas heißt **Stanhope**. Das Stäbchen verschwand in einem Ring, einer Pfeife, einem Kreuz oder einem Brieföffner. Nur wer davon wusste, hielt das Ding ans Auge und sah ein Bild. Bald hatte Dagron 150 Angestellte."
+     },
+     {
+      "t": "easy",
+      "text": "Es war das Handy-Hintergrundbild des 19. Jahrhunderts: ganz nah am Körper und für niemanden sonst zu sehen."
+     },
+     {
+      "t": "p",
+      "text": "Ein Geheimnis, das nur der Besitzer kennt, lädt natürlich zu einem bestimmten Motiv ein. Der australische Zoll beschlagnahmte 1869 Uhrschlüssel mit unanständigen Ansichten. Die amerikanische Post fing 1924 rund zweitausend solcher Linsen ab, sie lagern heute in einem Forschungsinstitut. Und als man das Wrack eines 1865 gesunkenen Dampfers untersuchte, fiel erst Jahrzehnte nach der Bergung jemandem auf, dass in den Griffen einiger Taschenmesser nackte Paare steckten."
+     },
+     {
+      "t": "h",
+      "text": "Post für eine eingeschlossene Stadt"
+     },
+     {
+      "t": "p",
+      "text": "Der zweite Nutzen war ernst. 1870 belagerte das preußische Heer Paris, kein Brief kam mehr hinein. Dagron verließ die Stadt in einem Ballon und baute in Tours eine Werkstatt auf. Dort fotografierte er Nachrichten so klein ab, dass etwa 3000 auf ein Häutchen passten, das nicht einmal halb so groß war wie ein Klebezettel. Bis zu fünfzehn davon wurden zusammengerollt, in einen Federkiel gesteckt und mit Seidenfaden an eine **Brieftaube** gebunden. In Paris warf man die Bilder mit einer Art Diaprojektor an die Wand und schrieb sie ab."
+     },
+     {
+      "t": "p",
+      "text": "Viele Tauben kamen nie an. Manche wurden erschossen, andere verirrten sich im Winter, und die Preußen schickten abgerichtete Greifvögel hinterher. Also flog dieselbe Nachricht so oft los, bis per Ballon eine Bestätigung kam. Rund zweieinhalb Millionen Sendungen sollen es am Ende gewesen sein."
+     },
+     {
+      "t": "h",
+      "text": "Der Mann, der es kommen sah"
+     },
+     {
+      "t": "p",
+      "text": "Dagron verkleinerte auch ganze Zeitungen. Daraus wurde später der **Mikrofilm**, auf dem Bibliotheken im 20. Jahrhundert ihre Archive aufbewahrten. Geahnt hatte das der Physiker David Brewster schon 1857. Geheimnisse, schrieb er, ließen sich einmal in Flecken unterbringen, die nicht größer sind als ein Punkt am Satzende. Er hätte an einem Speicherchip seine Freude gehabt."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein Auszug aus einem Buch der Bildredakteurin Anika Burgess, sorgfältig mit Quellen belegt. Die Zahl von zweieinhalb Millionen Sendungen geht auf Dagron selbst zurück, und weil vieles mehrfach geschickt wurde, waren es deutlich weniger verschiedene Nachrichten. Im Originalartikel sind einige der freizügigen Bilder zu sehen, sehr klein und sehr alt. Die Vergleiche mit Handy und Speicherchip sind von uns."
+     }
+    ]
+   },
+   "sum": "Um 1853 lernte man, Fotos auf die Größe eines **Punktes** zu schrumpfen. In **Stanhopes**, winzigen Linsen in Schmuck und Taschenmessern, wurden sie zum heimlichen Vergnügen. Im belagerten Paris trugen Brieftauben 1870 Tausende verkleinerte Nachrichten ein. Aus der angeblichen Spielerei entstand der **Mikrofilm**.",
+   "tell": "Im 19. Jahrhundert gab es Taschenmesser mit einer winzigen Linse im Griff. Hielt man sie ans Auge, sah man ein Foto, oft ein unanständiges. Bei einem Schiffswrack merkte man das erst Jahrzehnte nach der Bergung.",
+   "short": [
+    "Ein Ring, ein Brieföffner, ein Taschenmesser. Nichts Besonderes, bis man das Ding gegen das Licht hält und ein Auge zukneift. Was ist darin versteckt?",
+    "Ein Foto, nicht größer als ein Punkt, mit einer winzigen Lupe davor. Mal war es die Familie, mal etwas, das der Zoll lieber beschlagnahmte. Ein Kritiker fand das Ganze kindisch.",
+    "Dann wurde Paris belagert, und kein Brief kam mehr durch. Plötzlich flogen Tauben mit Tausenden Nachrichten am Bein, alle als winzige Fotos. Die Spielerei war zur Lebensader geworden."
+   ],
+   "terms": [
+    {
+     "term": "Mikrofotografie",
+     "main": true,
+     "text": "Große Dinge winzig klein fotografieren. Umgekehrt ist es beim Foto durchs Mikroskop, das Kleines groß zeigt."
+    },
+    {
+     "term": "Stanhope",
+     "text": "Ein Glasstäbchen mit eingebauter Lupe und einem winzigen Foto am Ende, versteckt in Alltagsdingen."
+    },
+    {
+     "term": "Mikrofilm",
+     "text": "Stark verkleinerte Aufnahmen von Zeitungen und Akten, lange der Platzsparer der Archive."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie kamen die winzigen Nachrichten 1870 nach Paris?",
+     "options": [
+      "Mit Brieftauben",
+      "Durch einen Tunnel",
+      "Per Telegraf"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was nannte ein Kritiker die Mikrofotografie?",
+     "options": [
+      "Gefährlich",
+      "Zu teuer",
+      "Nutzlos und kindisch"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Wozu wurde die Mikrofotografie nach der Spielerei gebraucht?",
+     "a": "Um im belagerten Paris Nachrichten mit Tauben zu verschicken und später, um Archive als Mikrofilm zu speichern."
+    }
+   ],
+   "related": [
+    "2026-12-gedaechtnis-in-der-hand",
+    "2026-12-falscher-formosaner"
+   ],
+   "flags": [],
+   "art": "blick",
+   "en": {
+    "typeLabel": "Essay on the history of photography",
+    "bullets": [
+     "680 letters on a millimetre and a half",
+     "Why men peered into their pocketknives",
+     "Carrier pigeons with tens of thousands of messages in a quill"
+    ],
+    "blurb": "In 1853 an optician shrinks a memorial plaque to the size of a pencil tip, and every letter stays legible. A critic calls it childish. Then the tiny pictures hide in rings, pipes and pocketknives, and finally they save the mail of a besieged city. A story about the smallest thing one could see in those days.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A dot that can speak"
+      },
+      {
+       "t": "p",
+       "text": "On the glass slide there is only a speck, hardly bigger than the tip of a pencil. Under the microscope it becomes a memorial plaque: nineteen lines, 680 letters, each one razor-sharp. John Benjamin Dancer made it in Manchester in 1853. He sold spectacles and microscopes and had travelled to London in 1839 especially to see the latest sensation, photography. While others wanted ever bigger pictures, he went the other way. This is called **microphotography**: large things are shown in miniature."
+      },
+      {
+       "t": "h",
+       "text": "Childish, said the critic"
+      },
+      {
+       "t": "p",
+       "text": "Dancer sold celebrities, paintings, buildings and Bible texts as little dots on glass. Microscopes stood in many middle-class living rooms at the time, and it must have been glorious when a speck of dust suddenly became an abbey. Even Queen Victoria owned a ring with pictures of her family and a cut stone as a magnifier. In 1858 the editor of a photography magazine grumbled all the same that this was useless and childish. He had overlooked two things."
+      },
+      {
+       "t": "h",
+       "text": "A peep through the keyhole"
+      },
+      {
+       "t": "p",
+       "text": "The first was pleasure. René Dagron of Paris spent a year working out how to make the little pictures visible without a microscope. He glued them to a small glass rod, shorter than a centimetre, whose other end was ground into a lens. Such a thing is called a **Stanhope**. The rod vanished inside a ring, a pipe, a cross or a letter opener. Only those in the know held it to their eye and saw a picture. Soon Dagron had 150 employees."
+      },
+      {
+       "t": "easy",
+       "text": "It was the phone wallpaper of the 19th century: close to the body and visible to nobody else."
+      },
+      {
+       "t": "p",
+       "text": "A secret known only to its owner naturally invites a certain kind of subject. In 1869 Australian customs seized watch keys with indecent views. In 1924 the American postal service intercepted some two thousand such lenses, which are now kept at a research institute. And when the wreck of a steamer that had sunk in 1865 was examined, it took until decades after the salvage for someone to notice that the handles of several pocketknives contained naked couples."
+      },
+      {
+       "t": "h",
+       "text": "Mail for a city under siege"
+      },
+      {
+       "t": "p",
+       "text": "The second use was a serious one. In 1870 the Prussian army besieged Paris, and no letters got in. Dagron left the city in a balloon and set up a workshop in Tours. There he photographed messages so small that about 3,000 fitted on a little film less than half the size of a sticky note. Up to fifteen of these were rolled up, put into a quill and tied to a **carrier pigeon** with silk thread. In Paris the pictures were thrown onto a wall with a kind of slide projector and copied out."
+      },
+      {
+       "t": "p",
+       "text": "Many pigeons never arrived. Some were shot, others got lost in the winter, and the Prussians sent trained birds of prey after them. So the same message was sent again and again until confirmation came by balloon. In the end there are said to have been some two and a half million dispatches."
+      },
+      {
+       "t": "h",
+       "text": "The man who saw it coming"
+      },
+      {
+       "t": "p",
+       "text": "Dagron also shrank entire newspapers. This later turned into **microfilm**, on which libraries kept their archives in the 20th century. The physicist David Brewster had foreseen it as early as 1857. Secrets, he wrote, could one day be placed in spots no bigger than a full stop. He would have enjoyed a memory chip."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An excerpt from a book by the picture editor Anika Burgess, carefully referenced. The figure of two and a half million dispatches goes back to Dagron himself, and as much was sent several times, there were considerably fewer different messages. The original article shows some of the revealing pictures, very small and very old. The comparisons with phone and memory chip are ours."
+      }
+     ]
+    },
+    "sum": "Around 1853 people learnt to shrink photos to the size of a **dot**. In **Stanhopes**, tiny lenses in jewellery and pocketknives, they became a secret pleasure. In besieged Paris in 1870 carrier pigeons brought in thousands of miniaturised messages. What had been called a toy turned into **microfilm**.",
+    "tell": "In the 19th century there were pocketknives with a tiny lens in the handle. Held to the eye it showed a photo, often an indecent one. With one shipwreck nobody noticed until decades after the salvage.",
+    "short": [
+     "A ring, a letter opener, a pocketknife. Nothing special, until you hold the thing up to the light and close one eye. What is hidden inside?",
+     "A photo no bigger than a dot, with a tiny magnifier in front. Sometimes it was the family, sometimes something customs preferred to seize. One critic found it all childish.",
+     "Then Paris was besieged, and no letter got through. Suddenly pigeons were flying with thousands of messages on them, all as tiny photos. The toy had become a lifeline."
+    ],
+    "terms": [
+     {
+      "term": "Microphotography",
+      "main": true,
+      "text": "Photographing large things in miniature. A photo through a microscope does the opposite and shows small things large.",
+      "wort": "microphotography"
+     },
+     {
+      "term": "Stanhope",
+      "text": "A small glass rod with a built-in lens and a tiny photo at the end, hidden in everyday objects.",
+      "wort": "Stanhope"
+     },
+     {
+      "term": "Microfilm",
+      "text": "Greatly reduced images of newspapers and files, for a long time the space-saver of archives.",
+      "wort": "microfilm"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "How did the tiny messages get into Paris in 1870?",
+      "options": [
+       "By carrier pigeon",
+       "Through a tunnel",
+       "By telegraph"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What did a critic call microphotography?",
+      "options": [
+       "Dangerous",
+       "Too expensive",
+       "Useless and childish"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "What was microphotography used for after its days as a toy?",
+      "a": "For sending messages into besieged Paris by pigeon and later for storing archives on microfilm."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-kolbassa",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Gesellschaft",
+   "mood": [
+    "schmunzeln",
+    "staunen"
+   ],
+   "subtopic": "Essen und Politik",
+   "type": "essay",
+   "typeLabel": "Kleine Kulturgeschichte",
+   "title": "Die Wurst, die den Kommunismus bringen sollte",
+   "source": {
+    "title": "Kolbassa (Wurst)",
+    "publication": "dekoder",
+    "platform": "dekoder",
+    "url": "https://www.dekoder.org/de/gnose/kolbassa-sowjetische-wurst/",
+    "minutes": 8,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum eine Kochwurst nach dem Arzt heißt",
+    "Züge, die nach Wurst benannt waren",
+    "Wie aus einem Abendbrot Heimweh wird"
+   ],
+   "blurb": "In einem Roman von 1927 erschafft ein Funktionär voller Stolz eine Wurst für 35 Kopeken. Das war Satire und trotzdem ernst gemeint, denn die Sowjetunion setzte wirklich auf Kolbassa. Sie sollte satt machen, Frauen befreien und den Fortschritt beweisen. Was davon blieb, ist ein Geruch, den viele bis heute vermissen.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Der Vater der Wurst"
+     },
+     {
+      "t": "p",
+      "text": "Andrej Babitschew ist ein mächtiger Mann. Er will allen privaten Küchen den Krieg erklären und eine riesige Kantine für alle bauen. Sein ganzer Stolz ist eine Wurst. Sie kostet 35 Kopeken, jeder kann sie sich leisten, und er liebt sie wie ein eigenes Kind. Babitschew ist erfunden, er stammt aus dem Roman „Neid“ von Juri Olescha, erschienen 1927. Dass ausgerechnet eine Wurst dort für die neue Welt steht, war aber kein Zufall. In der Sowjetunion war die **Kolbassa** viel mehr als Aufschnitt."
+     },
+     {
+      "t": "h",
+      "text": "Krieg den Kochtöpfen"
+     },
+     {
+      "t": "p",
+      "text": "Vor der Revolution hatte sie kaum Freunde. Dem Adel war sie zu gewöhnlich, den Arbeitern zu teuer. Dann sollte nicht nur die Politik, sondern der ganze Alltag neu werden. Gegessen wurde nun in der Fabrikkantine, damit Frauen nicht mehr stundenlang am Herd stehen mussten. Große Fleischbetriebe lieferten fertige Buletten, Würstchen und Wurst: billig, nahrhaft, sofort essbar. Sogar der berühmte Dichter Wladimir Majakowski schrieb Werbeverse dafür. In alle Ecken des Landes kam die Wurst allerdings erst in den Dreißigern, als Anastas Mikojan, zuständig für die Lebensmittelindustrie, von einer Reise durch die USA zurückkehrte und in Moskau Kochwurst in großem Stil herstellen ließ."
+     },
+     {
+      "t": "h",
+      "text": "Vom Doktor empfohlen"
+     },
+     {
+      "t": "p",
+      "text": "Ein Bilderbuch von 1938 zeigte über sechzig Rezepte. An der Theke lag davon fast nichts. Die geräucherte Moskowskaja landete vor allem auf den Tischen der **Nomenklatura**, also der Leute mit den wichtigen Posten. Das Volk liebte die Doktorskaja, eine milde Kochwurst. Ihren Namen trägt sie, weil sie anfangs Veteranen des Bürgerkriegs in Erholungsheimen verschrieben wurde, viel Eiweiß, wenig Fett. Sogar bei Magenleiden wurde sie empfohlen."
+     },
+     {
+      "t": "easy",
+      "text": "Man kann sie sich wie eine Fleischwurst auf Rezept vorstellen. Und irgendwann wollten alle krank sein."
+     },
+     {
+      "t": "h",
+      "text": "Mit dem Wurstzug nach Hause"
+     },
+     {
+      "t": "p",
+      "text": "Die **Planwirtschaft**, in der der Staat festlegte, was hergestellt wird, lieferte oft zu wenig. Meist gab es zwei oder drei Sorten, und die erst nach langem Anstehen. Moskau und Leningrad wurden besser versorgt als der Rest. Also fuhren die Menschen aus der Umgebung mit der Bahn in die Hauptstadt und kamen mit Taschen voller Wurst, Brot und Eiern zurück. Diese überfüllten Züge hießen im Volksmund Wurstzüge."
+     },
+     {
+      "t": "p",
+      "text": "Zu Hause ersetzte die Kochwurst das Fleisch, das es nicht gab. Sie kam in den Borschtsch und mit Spiegelei in die Pfanne. Vor allem kam sie in den Salat Olivier, mit Kartoffeln, Eiern, Erbsen, Gurken und viel Mayonnaise. Ihn gab es am 31. Dezember auf fast jedem Tisch. Bis heute schmeckt für viele so das neue Jahr."
+     },
+     {
+      "t": "h",
+      "text": "Freiheit in hundert Sorten"
+     },
+     {
+      "t": "p",
+      "text": "Als die Sowjetunion zerfiel, füllten sich die Regale, und die Wurst wechselte die Seiten. In Swetlana Alexijewitschs Buch „Secondhand-Zeit“ klagen Menschen, man habe seine Seele für Wurst verkauft. Andere sagen dort das Gegenteil: Wer unter hundert Sorten wählen kann, ist freier als jemand mit zehn. Und dann gibt es noch die, die den alten Geruch vermissen. Heute rieche sie nach nichts mehr, heißt es."
+     },
+     {
+      "t": "p",
+      "text": "Diese Sehnsucht lässt sich verkaufen. In einem Werbespot von 2012 schlägt ein Professor einem Minister der Stalinzeit vor, die Wurst mit Zusatzstoffen zu strecken. Der drückt angewidert auf einen Knopf, und Geheimpolizisten führen den Mann ab. Beworben wird Wurst nach einem Rezept von 1938, dem Jahr, in dem der Terror besonders schlimm war. Gesagt werden soll nur: Wenigstens die Wurst war damals ehrlich."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein gut belegter Text von dekoder, einer Plattform, die Russland und Belarus für deutsche Leser erklärt. Dass die Wurst früher besser war, behauptet die Erinnerung, geprüft wird es hier nicht. Der Text zeigt gerade, wie Nostalgie die Warteschlangen und den Terror ausblendet. Der Vergleich mit der Fleischwurst auf Rezept ist von uns."
+     }
+    ]
+   },
+   "sum": "In der Sowjetunion wurde die **Kolbassa** zum Symbol: Sie sollte alle satt machen und Frauen vom Herd befreien. In der **Planwirtschaft** war sie aber oft knapp, sodass Menschen mit „Wurstzügen“ nach Moskau fuhren. Heute steht sie für beides, für den Wohlstand danach und für **Nostalgie** nach einer Zeit, die auch grausam war.",
+   "tell": "In der Sowjetunion gab es eine Wurst namens Doktorskaja, weil Ärzte sie Kriegsveteranen verschrieben. Und weil es in Moskau mehr davon gab als anderswo, nannte man die vollen Vorortzüge einfach Wurstzüge.",
+   "short": [
+    "Ein hoher Funktionär will die Welt verändern. Küchen sollen verschwinden, alle essen gemeinsam, und im Mittelpunkt seines Traums steht eine Wurst für 35 Kopeken. Meint der das ernst?",
+    "Im Roman ist es Spott. In Wirklichkeit setzte die Sowjetunion tatsächlich auf Wurst: billig, nahrhaft, ohne Kochen. Nur gab es sie dann oft nicht, und man fuhr dafür stundenlang mit der Bahn.",
+    "Gerade weil sie knapp war, wurde sie kostbar. Heute sagen manche, damals habe sie noch nach etwas gerochen. Sie vermissen wohl weniger die Wurst als die Zeit, in der sie jung waren."
+   ],
+   "terms": [
+    {
+     "term": "Nostalgie",
+     "main": true,
+     "text": "Sehnsucht nach früher, bei der das Schöne leuchtet und das Schwere verblasst.",
+     "wort": "Sehnsucht lässt sich verkaufen"
+    },
+    {
+     "term": "Planwirtschaft",
+     "text": "Der Staat bestimmt, was und wie viel hergestellt wird, statt dass Angebot und Nachfrage es regeln."
+    },
+    {
+     "term": "Nomenklatura",
+     "text": "Die Oberschicht der Sowjetunion: Menschen in wichtigen Ämtern, mit eigenen Läden und besserem Essen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum hieß die Kochwurst Doktorskaja?",
+     "options": [
+      "Ein Arzt hatte sie erfunden",
+      "Sie wurde Veteranen ärztlich verschrieben",
+      "Sie wurde in Apotheken verkauft"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was waren Wurstzüge?",
+     "options": [
+      "Vorortzüge voller Leute mit Einkäufen aus Moskau",
+      "Güterzüge der Fleischbetriebe",
+      "Speisewagen"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum wurde Wurst in der Sowjetunion zum Symbol?",
+     "a": "Sie stand für das Versprechen, dass alle satt werden, und war zugleich oft knapp. Nach dem Ende wurde sie zum Bild für Nostalgie."
+    }
+   ],
+   "related": [
+    "2026-12-datscha",
+    "2027-01-was-wir-essen"
+   ],
+   "flags": [],
+   "art": "teller"
+  }
+ ]
+}
