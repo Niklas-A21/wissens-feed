@@ -167,3 +167,10 @@ mark { border-radius: 3px; background: color-mix(in oklab, var(--akzent), transp
 .begriffe .merkchip { gap: 8px; min-height: 46px; padding: 6px 17px 6px 13px; border-width: 2px; border-radius: 23px; font-size: 16px; font-weight: 600; text-align: left; }
 .merkchip .symbol { flex: none; width: 19px; height: 19px; }
 .merkchip[aria-pressed='true'] { border-color: var(--thema); background: var(--thema); color: #fff; }
+
+/* Die besten Stellen eines Videos */
+.original-kasten h3 { margin-top: 6px; font: 600 16px/1.4 var(--schrift-text); }
+.videostellen { margin: 0; padding: 0; list-style: none; }
+.videostellen li + li { border-top: 1px solid var(--linie); }
+.videostellen a { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 14px; min-height: 48px; padding: 12px 0; color: inherit; font-size: 17px; line-height: 1.4; text-decoration: none; }
+.videostellen b { min-width: 58px; padding: 3px 9px; border-radius: 12px; background: var(--akzent); color: var(--tief); font-size: 15px; font-variant-numeric: tabular-nums; text-align: center; }

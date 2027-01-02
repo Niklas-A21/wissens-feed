@@ -10,7 +10,7 @@ import { aendereMarkierung, entferneMarkierung, fuelleText, markiere, markierung
 import { motivFuer, varianteVon } from './motive.js';
 import { baueNotizfeld } from './notiz.js';
 import { datenZu, istEigen, istGelesen, merkeLesung } from './nutzerdaten.js';
-import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, baueVideostellen, hatArtikel, istVideo } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
 import { baueErzaehlbox } from './teilen.js';
@@ -158,10 +158,12 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
         baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
       hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
-        baue('h2', {}, 'Neugierig aufs Original?'),
-        baue('p', {}, 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
+        baue('h2', {}, istVideo(karte) ? 'Lohnt sich das Video noch?' : 'Neugierig aufs Original?'),
+        baue('p', { lang: texte.watch ? texte.sprache : 'de' }, texte.watch || 'Gerade keine Zeit? Heb es dir auf, dann findest du es wieder, wenn du Ruhe hast.'),
+        texte.moments.length > 0 && baue('h3', {}, 'Oder nur die besten Stellen'),
+        texte.moments.length > 0 && baueVideostellen(karte, texte),
         baueOriginalLink(karte),
-        baueSpaeterKnopf(karte, 'gross', { aus: 'Original später lesen', an: 'Für später aufgehoben' })),
+        baueSpaeterKnopf(karte, 'gross', { aus: istVideo(karte) ? 'Video später ansehen' : 'Original später lesen', an: 'Für später aufgehoben' })),
       stellen,
       !eigen && baue('section', { class: 'lese-teil' }, baue('h2', {}, 'Notiz'), baueNotizfeld(karte.id), einstellungen.wiederholungen && baue('p', { class: 'leise' }, 'Was du hier notierst, kommt in den nächsten Tagen wieder in deinem Feed vorbei.')),
       texte.quiz.length > 0 && baueCheck(karte, texte),

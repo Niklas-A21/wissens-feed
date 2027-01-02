@@ -15,7 +15,7 @@ export function baueSchonda() {
   let zuletzt = 0;
   async function zeige(wunsch) {
     const nummer = ++zuletzt;
-    const passende = wunsch?.titel ? passendeKarten(wunsch, await alleKarten()) : [];
+    const passende = wunsch?.titel || wunsch?.link ? passendeKarten(wunsch, await alleKarten()) : [];
     if (nummer !== zuletzt) return passende; // Inzwischen wurde weitergetippt.
     kasten.replaceChildren(...(passende.length > 0 ? [baue('p', {}, 'Dazu gibt es schon:')] : []),
       ...passende.map((karte) => baueZeile(karte, [standVon(datenZu(karte.id))], () => oeffneKartenblatt(karte))));

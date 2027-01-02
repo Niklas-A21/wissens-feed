@@ -1,5 +1,6 @@
 // Macht aus deinen Notizen eine Karte. Reine Textarbeit ohne Anzeige.
 import { THEMEN } from './konfiguration.js';
+import { glatterVideolink } from './video.js';
 
 // Findet die Webadresse, auch wenn beim Teilen noch der Titel davorsteht.
 export function linkAus(text) {
@@ -8,7 +9,7 @@ export function linkAus(text) {
   if (!URL.canParse(fund)) return '';
   const adresse = new URL(fund);
   adresse.searchParams.delete('si'); // Das hängt YouTube nur an, um zu sehen, wer geteilt hat.
-  return adresse.href;
+  return glatterVideolink(adresse.href);
 }
 
 const ANBIETER = { 'youtube.com': 'YouTube', 'youtu.be': 'YouTube', 'open.spotify.com': 'Spotify', 'podcasts.apple.com': 'Apple Podcasts' };

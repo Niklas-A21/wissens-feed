@@ -1,6 +1,6 @@
 // „Will ich wissen“: ein Feld für alles, was dich neugierig macht. Daraus schreibt Claude Karten.
 import { oeffneBlatt } from './blatt.js';
-import { baue, melde } from './dom.js';
+import { baue, melde, symbol } from './dom.js';
 import { oeffneImport, schickeAnClaude } from './einlesen.js';
 import { linkAus } from './eintrag.js';
 import { alleKarten } from './karten.js';
@@ -10,16 +10,32 @@ import { baueSchonda } from './schonda.js';
 import { texteVon } from './sprache.js';
 import { istVerbunden, problemDerAblage } from './uebertragung.js';
 import { oeffneVerbinden } from './verbinden.js';
-import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, neueWuensche, offeneWuensche, wunschText } from './wuensche.js';
+import { videoVon } from './video.js';
+import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, nameVon, neueWuensche, offeneWuensche, stehtSchonDa, wunschText } from './wuensche.js';
 
 export async function oeffneWunschfeld() {
   const karten = await alleKarten();
   const zu = new AbortController();
-  const feld = baue('input', { class: 'notizfeld', type: 'text', maxlength: '300', autocomplete: 'off', enterkeyhint: 'done', 'aria-label': 'Was willst du wissen?', placeholder: 'Zum Beispiel: Hannah Arendt' });
+  const feld = baue('input', { class: 'notizfeld', type: 'text', maxlength: '300', autocomplete: 'off', enterkeyhint: 'done', 'aria-label': 'Was willst du wissen?', placeholder: 'Hannah Arendt oder https://youtu.be/…' });
   const listen = baue('div', { class: 'wuensche' });
   const schonda = baueSchonda();
-  feld.addEventListener('input', () => schonda.zeige({ titel: feld.value }));
-  const formular = baue('form', { class: 'wunschformular' }, feld, schonda.kasten, baue('button', { type: 'submit', class: 'gross voll' }, 'Merken'));
+  const erkannt = baue('p', { class: 'erkannt', hidden: '' }, symbol('abspielen'), baue('span', {}, 'YouTube-Video erkannt. Deine Karte erklärt es dir, sagt, wie lange es dauert, und führt dich auf Wunsch direkt hin.'));
+  const pruefe = () => {
+    const link = linkAus(feld.value);
+    erkannt.hidden = !videoVon(link);
+    schonda.zeige({ titel: feld.value, link });
+  };
+  feld.addEventListener('input', pruefe);
+  // Die Zwischenablage wird nur auf diesen Tipp gelesen. Das iPhone fragt vorher noch mit „Einsetzen“ nach.
+  const setzeEin = async () => {
+    const text = (await navigator.clipboard.readText().catch(() => '')).trim();
+    if (!linkAus(text)) return melde('Kopier zuerst einen Link, zum Beispiel in YouTube über „Teilen“.');
+    feld.value = text.slice(0, 300);
+    pruefe();
+  };
+  const formular = baue('form', { class: 'wunschformular' }, feld,
+    navigator.clipboard?.readText && baue('button', { type: 'button', class: 'textknopf', klick: setzeEin }, 'Kopierten Link einsetzen'),
+    erkannt, schonda.kasten, baue('button', { type: 'submit', class: 'gross voll' }, 'Merken'));
   formular.addEventListener('submit', async (ereignis) => {
     ereignis.preventDefault();
     const eingabe = feld.value.trim();
@@ -27,10 +43,13 @@ export async function oeffneWunschfeld() {
     try {
       const link = linkAus(eingabe);
       const ohneLink = eingabe.replace(/https?:\/\/\S+/i, '').trim();
-      await merkeWunsch((link && ohneLink !== eingabe ? ohneLink : eingabe) || link, link);
+      const nurLink = Boolean(link) && (!ohneLink || (ohneLink === eingabe && !/\s/.test(eingabe)));
+      const doppelt = stehtSchonDa(link, karten);
+      if (!doppelt) await merkeWunsch(nurLink ? link : ohneLink, link);
       feld.value = '';
+      erkannt.hidden = true;
       schonda.zeige(null);
-      melde('Gemerkt');
+      melde(doppelt ? 'Das Video steht schon auf deiner Liste.' : 'Gemerkt');
       zeichne();
     } catch (fehler) {
       console.error(fehler);
@@ -61,8 +80,8 @@ export async function oeffneWunschfeld() {
     const verbunden = istVerbunden() && !problemDerAblage();
     listen.replaceChildren(...[
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
-      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, titel, genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
-        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${titel}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel }))))),
+      offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, link, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, baue('span', {}, nameVon({ titel, link }), link && baue('small', {}, baue('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, link.replace(/^https?:\/\/(www\.)?/, ''))), genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
+        baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${nameVon({ titel, link })}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel, link }))))),
       verbunden && baue('p', { class: 'leise' }, 'Deine Wünsche gehen von selbst an Claude. Samstags kommen die Karten dazu.'),
       problemDerAblage() && baue('p', {}, problemDerAblage()),
       problemDerAblage() && baue('button', { type: 'button', class: 'gross voll', klick: richteEin }, 'Neu verbinden'),
@@ -78,7 +97,7 @@ export async function oeffneWunschfeld() {
 
   const schliesse = oeffneBlatt({
     titel: 'Will ich wissen',
-    text: 'Ein Thema, ein Wort, eine Person, eine Frage oder ein Link zu einem Video.',
+    text: 'Ein Thema, ein Wort, eine Person, eine Frage oder der Link zu einem YouTube-Video.',
     inhalt: [formular, listen],
     beimSchliessen: () => zu.abort(),
   });
@@ -99,6 +118,6 @@ ${liste}
 Such mir zu jedem Punkt einen guten Artikel oder eine andere verlässliche Quelle und schreib daraus eine Karte. Trag bei jeder Karte das angegebene Feld "wish" ein.
 Steht hinter „Genauer“ etwas, richte dich danach: Darum geht es mir vor allem. Brauchst du für einen Punkt mehrere Karten, bekommen alle dasselbe "wish", aber jede eine eigene "id".
 Steht dort „Habe ich schon“, kenne ich diese Karten. Such dann einen Artikel, der etwas Neues dazu erzählt.
-Steht dort ein Link zu einem Video: Nimm Titel, Beschreibung und Transkript, wenn du sie öffnen kannst, und gib das Video als "source" an, bei YouTube mit "platform":"YouTube". Kommst du nicht an den Inhalt, nimm einen freien Artikel zum selben Thema und schreib das in die Einordnung. Tu nie so, als hättest du das Video gesehen.
+Steht dort ein Link zu einem Video: Nimm Titel, Beschreibung und Transkript, wenn du sie öffnen kannst, und gib das Video als "source" an: "publication" ist der Kanal, "minutes" die Länge des Videos, bei YouTube dazu "platform":"YouTube". Ergänze "watch" (ein bis zwei Sätze: Was hat man davon, es nach der Erklärung noch zu sehen?) und "moments" (die zwei bis vier besten Stellen, "at" in Sekunden: [{"at":247,"text":"…"}]). Kommst du nicht ans Transkript, bleibt das Video trotzdem "source": Schreib die Erklärung aus einem freien Artikel zum selben Thema, lass "moments" weg, setz "flags":["ohne-transkript"] und nenn den Artikel in der Einordnung. Tu nie so, als hättest du das Video gesehen.
 
 ${ANLEITUNG}`;

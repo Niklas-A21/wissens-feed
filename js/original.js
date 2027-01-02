@@ -6,6 +6,7 @@ import { baueNotizfeld } from './notiz.js';
 import { datenZu, merkeLesung, merkeZurKarte } from './nutzerdaten.js';
 import { texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
+import { dauerText, linkAb, zeitmarke } from './video.js';
 import { legeWiederholungenAn } from './wiederholungen.js';
 
 // Alle Stellen, die „Später lesen“ zeigen, hören auf dieses Ereignis.
@@ -21,12 +22,16 @@ export function baueQuellenlink({ source }, klasse = 'gross') {
 }
 
 export function baueOriginalLink(karte, klasse = 'gross', inhalt = null) {
-  const dauer = karte.source.minutes ? ` · ${karte.source.minutes} Min` : '';
+  const dauer = karte.source.minutes ? ` · ${dauerText(karte.source.minutes)}` : '';
   return baue('a', {
     class: klasse, href: karte.source.url, target: '_blank', rel: 'noopener noreferrer',
     klick: () => originalGeoeffnet(karte),
-  }, ...(inhalt ?? [`${istVideo(karte) ? 'Video ansehen' : 'Originalartikel lesen'}${dauer}`, symbol('extern')]));
+  }, ...(inhalt ?? [`${istVideo(karte) ? 'Video ansehen' : 'Originalartikel lesen'}${dauer}`, symbol(istVideo(karte) ? 'abspielen' : 'extern')]));
 }
+
+// Die besten Stellen eines Videos. Ein Tipp öffnet es genau dort, so reichen auch mal zwei Minuten.
+export const baueVideostellen = ({ source }, { moments, sprache }) => baue('ul', { class: 'videostellen', lang: sprache }, ...moments.map(({ at, text }) => baue('li', {},
+  baue('a', { href: linkAb(source.url, at), target: '_blank', rel: 'noopener noreferrer' }, baue('b', {}, zeitmarke(at)), baue('span', {}, text)))));
 
 function originalGeoeffnet(karte) {
   merkeZurKarte(karte.id, { originalGeoeffnet: Date.now() });
@@ -67,7 +72,7 @@ export function frageNachOffenemOriginal(karten) {
 }
 
 // Knopf „Später lesen“. Er hält sich selbst aktuell, wo immer er eingebaut ist.
-export function baueSpaeterKnopf(karte, klasse, texte = { aus: 'Später lesen', an: 'Aufgehoben' }) {
+export function baueSpaeterKnopf(karte, klasse, texte = { aus: istVideo(karte) ? 'Später ansehen' : 'Später lesen', an: 'Aufgehoben' }) {
   const wort = baue('span', {});
   const knopf = baue('button', { type: 'button', class: klasse, 'data-spaeter': karte.id }, symbol('spaeter'), wort);
   const zeige = () => {

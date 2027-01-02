@@ -6,6 +6,7 @@ import { findeBegriff } from '../js/begriffsuche.js';
 import { pruefeDatei } from '../js/kartenpruefung.js';
 import { STIMMUNGEN, THEMEN } from '../js/konfiguration.js';
 import { MOTIVNAMEN } from '../js/motive.js';
+import { videoVon } from '../js/video.js';
 
 const ordner = new URL('../inhalte/', import.meta.url);
 const lies = async (name) => JSON.parse(await readFile(new URL(name, ordner), 'utf8'));
@@ -38,14 +39,17 @@ function doppelte(liste, was, wert) {
   }
 }
 doppelte([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke], 'Die id', ({ id }) => id);
-doppelte(karten.filter(({ source }) => source), 'Den Artikel', ({ source }) => source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
+// Ein langes Video darf für denselben Wunsch mehrere Karten tragen, sonst kommt jede Quelle nur einmal vor.
+const quelleVon = ({ id, wish, source }) => (videoVon(source.url) ? `${videoVon(source.url)}${wish && ` ${id}`}` : source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
+doppelte(karten.filter(({ source }) => source), 'Den Artikel', quelleVon);
 doppelte(fakten, 'Den Titel', ({ title }) => title.toLowerCase());
 doppelte(zeitpunkte, 'Den Titel', ({ title }) => title.toLowerCase());
 doppelte(raetsel, 'Die Frage', ({ claim, question }) => (claim ?? question).toLowerCase());
 doppelte(ausdruecke, 'Das Wort', ({ word }) => word.toLowerCase());
 
 // Beide Sprachen müssen gleich aufgebaut sein, sonst passen Markierungen und Fragen nicht zusammen.
-const bauplan = ({ bullets, explanation, sum, tell, short, terms, quiz, review }) => JSON.stringify([
+const bauplan = ({ bullets, explanation, sum, tell, short, watch, moments, terms, quiz, review }) => JSON.stringify([
+  Boolean(watch), moments.map(({ at }) => at),
   bullets.length, explanation.minutes, explanation.blocks.map(({ t, items }) => [t, items?.length]), Boolean(sum), Boolean(tell), short.length, terms.length,
   quiz.map(({ answer, options }) => [answer, options.length]), review.length]);
 const woerter = (text) => text.split(/\s+/).length;
@@ -60,6 +64,15 @@ for (const karte of karten) {
   if (karte.terms.filter(({ main }) => main).length !== 1) sage('genau ein Begriff braucht „main“, der wichtigste');
   if (karte.source?.paywall) sage('der Artikel ist nicht frei lesbar');
   if (karte.source && !karte.source.minutes) sage('die Lesezeit fehlt');
+  const video = videoVon(karte.source?.url);
+  const ohneTranskript = karte.flags.includes('ohne-transkript');
+  if (video && karte.source.platform !== 'YouTube') sage('bei einem Video muss „source.platform“ YouTube sein');
+  if (video && karte.source.url !== `https://www.youtube.com/watch?v=${video}`) sage(`die Adresse des Videos soll https://www.youtube.com/watch?v=${video} sein`);
+  if (video && !karte.watch) sage('„watch“ fehlt: Was hat man davon, das Video noch zu sehen?');
+  if (video && ohneTranskript === karte.moments.length > 0) sage('ein Video braucht zwei bis vier „moments“, ohne Transkript keine');
+  if (karte.moments.length === 1 || karte.moments.length > 4) sage('es sollen zwei bis vier „moments“ sein');
+  if (karte.moments.some(({ at, text }, i) => at >= karte.source.minutes * 60 + 30 || at <= (karte.moments[i - 1]?.at ?? -1) || text.length > 60)) sage('„moments“ müssen im Video liegen, der Reihe nach stehen und kurz sein');
+  if (!video && (karte.watch || karte.moments.length > 0)) sage('„watch“ und „moments“ gibt es nur bei YouTube-Videos');
   if (karte.source?.language === 'en' && !karte.en) sage('die englische Fassung fehlt');
   if (karte.en && bauplan(karte) !== bauplan(karte.en)) sage('Deutsch und Englisch sind verschieden aufgebaut');
   for (const id of karte.related) if (!ids.has(id) || id === karte.id) sage(`verwandte Karte „${id}“ gibt es nicht`);
@@ -123,7 +136,9 @@ if (process.argv.includes('--links')) {
   const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
   if (adressen.length === 0) melde(datei, 'enthält keine Links');
   const pruefeLink = async (adresse) => {
-    const antwort = await fetch(adresse, { signal: AbortSignal.timeout(20_000), headers: { 'user-agent': 'Mozilla/5.0' } }).catch(() => null);
+    // Ein gelöschtes Video antwortet trotzdem mit 200, nur diese Abfrage verrät es.
+    const ziel = videoVon(adresse) ? `https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(adresse)}` : adresse;
+    const antwort = await fetch(ziel, { signal: AbortSignal.timeout(20_000), headers: { 'user-agent': 'Mozilla/5.0' } }).catch(() => null);
     if (!antwort?.ok) melde(adresse, `nicht erreichbar (${antwort?.status ?? 'keine Antwort'})`);
   };
   // Höchstens drei gleichzeitig, um keine Seite zu belästigen.

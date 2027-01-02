@@ -1,6 +1,6 @@
 // Service Worker: hält alle Dateien der App auf dem Gerät bereit.
 // VERSION und DATEIEN schreibt "node werkzeuge/version.mjs". Bitte nicht von Hand ändern.
-const VERSION = '0879a834be';
+const VERSION = '8083974c62';
 const DATEIEN = [
   './',
   'manifest.webmanifest',
@@ -80,6 +80,7 @@ const DATEIEN = [
   'js/themen.js',
   'js/uebertragung.js',
   'js/verbinden.js',
+  'js/video.js',
   'js/vorlesen.js',
   'js/wiederholungen.js',
   'js/wissen.js',

@@ -1,0 +1,338 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-aufschieber",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "topic": "Psychologie",
+   "mood": [
+    "schmunzeln",
+    "nachdenken"
+   ],
+   "subtopic": "Aufschieben",
+   "type": "vortrag",
+   "typeLabel": "TED-Vortrag",
+   "title": "Im Kopf eines meisterhaften Aufschiebers",
+   "source": {
+    "title": "Inside the Mind of a Master Procrastinator",
+    "publication": "TED",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=arj7oStGLkU",
+    "minutes": 14,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "90 Seiten in 72 Stunden",
+    "Warum bei manchen ein Affe am Steuer sitzt",
+    "Das Aufschieben, das niemand bemerkt"
+   ],
+   "blurb": "Tim Urban hatte ein Jahr für seine Abschlussarbeit und schrieb sie in drei Tagen. Jahre später erklärt er auf der TED-Bühne, was dabei in seinem Kopf los war. Es kommen vor: ein vernünftiger Steuermann, ein verspielter Affe und ein Monster. Erst ist es sehr lustig. Dann wird es still im Saal.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Ein Jahr Zeit, drei Tage Arbeit"
+     },
+     {
+      "t": "p",
+      "text": "Die Abschlussarbeit sollte 90 Seiten haben, und Tim Urban hatte dafür ein ganzes Jahr. Er machte einen schönen Plan: langsam anfangen, in der Mitte zulegen, am Ende noch eine Schippe drauf. Wie eine kleine Treppe. Dann vergingen die ersten Monate, dann die mittleren. Drei Tage vor der Abgabe stand noch kein Wort da. Also schrieb er 90 Seiten in 72 Stunden, zwei Nächte ohne Schlaf."
+     },
+     {
+      "t": "p",
+      "text": "Eine Woche später, erzählt er, rief die Uni an: Es sei die beste Arbeit, die man dort je gesehen habe. Das Publikum lacht und klatscht. Dann gibt er zu, dass das nicht passiert ist. Die Arbeit war sehr, sehr schlecht."
+     },
+     {
+      "t": "h",
+      "text": "Der Affe am Steuer"
+     },
+     {
+      "t": "p",
+      "text": "Urban schreibt den Blog „Wait But Why“ und wollte den Leuten, die nie etwas aufschieben, erklären, was in den anderen vorgeht. In jedem Kopf, sagt er, sitzt ein vernünftiger Entscheider am Steuer. Er kann sich die Zukunft vorstellen und sieht das große Ganze. Beim Aufschieber steht daneben noch jemand: der **Affe der sofortigen Belohnung**. Der lebt nur im Jetzt und will zwei Dinge, es soll leicht sein und Spaß machen."
+     },
+     {
+      "t": "p",
+      "text": "Beschließt der Entscheider zu arbeiten, greift der Affe ins Steuer. Erst muss ein langer Wikipedia-Artikel gelesen werden. Dann der Kühlschrank, ob dort seit zehn Minuten etwas Neues liegt. Dann YouTube, das mit einem Physiker und Magneten anfängt und bei Interviews mit der Mutter von Justin Bieber endet."
+     },
+     {
+      "t": "h",
+      "text": "Der dunkle Spielplatz"
+     },
+     {
+      "t": "p",
+      "text": "Für ein Tier ist der Affe ein guter Ratgeber: schlafen, essen, Nachwuchs. Nur leben wir nicht mehr in der Wildnis, und manchmal ist das Mühsame das Richtige. Wer dann trotzdem spielt, landet auf dem **dunklen Spielplatz**. So nennt Urban den Ort, an dem man Freizeit hat, obwohl gerade keine ist. Der Spaß dort ist keiner, denn er ist nicht verdient. In der Luft liegen Schuld, Angst und Selbsthass."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist wie ein Abend auf dem Sofa, während nebenan der Wäscheberg wartet. Du ruhst dich nicht aus und du räumst nicht auf. Du schaust eine Serie und bist dabei in Gedanken bei der Wäsche."
+     },
+     {
+      "t": "h",
+      "text": "Was den Affen vertreibt"
+     },
+     {
+      "t": "p",
+      "text": "Wie wird dann überhaupt etwas fertig? Durch das **Panikmonster**. Meistens schläft es. Rückt aber eine Frist näher oder droht eine Blamage, wacht es auf, und vor nichts anderem hat der Affe Angst. Er flieht auf den nächsten Baum, und der Entscheider darf endlich ans Steuer. So entstand auch dieser Vortrag: Ein halbes Jahr hatte Urban Zeit. Richtig los ging es, als TED sein Gesicht auf die Webseite stellte."
+     },
+     {
+      "t": "h",
+      "text": "Das Aufschieben, das keiner sieht"
+     },
+     {
+      "t": "p",
+      "text": "Hier könnte die Geschichte lustig enden. Doch auf seinen Blogartikel bekam Urban Tausende Mails, von Krankenschwestern, Bankern, Malern und sehr vielen Doktoranden. Sie klangen nicht belustigt, sondern traurig. Warum, wenn das System am Ende doch funktioniert?"
+     },
+     {
+      "t": "p",
+      "text": "Seine Antwort: Es gibt zwei Arten aufzuschieben. Bei der einen gibt es eine **Frist**, und das Monster setzt ihr irgendwann ein Ende. Bei der anderen gibt es keine. Die eigene Idee verwirklichen, die Familie besuchen, sich um die Gesundheit kümmern, eine Beziehung pflegen oder beenden: Dafür gibt es keinen Abgabetermin. Das Monster schläft weiter, und das Aufschieben hört nie auf. Man leidet leise und allein daran. Manche fühlen sich dann wie Zuschauer im eigenen Leben."
+     },
+     {
+      "t": "h",
+      "text": "Ein Kästchen für jede Woche"
+     },
+     {
+      "t": "p",
+      "text": "Zum Schluss zeigt Urban ein Blatt mit lauter Kästchen, eins für jede Woche eines neunzigjährigen Lebens. Es sind nicht besonders viele, und einige sind schon verbraucht. Er glaubt inzwischen, dass jeder etwas aufschiebt. Man solle sich also fragen, was es bei einem selbst ist, und damit bald anfangen. Vielleicht nicht gleich heute. Aber ziemlich bald."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein unterhaltsamer Vortrag aus dem Jahr 2016, keine Forschung. Die Gehirnscans darin sind ein Witz, Affe und Monster sind Bilder. Sie passen aber zu manchem, was untersucht wurde: Aufschieben hängt eng mit Impulsivität zusammen, und oft geht es darum, unangenehmen Gefühlen auszuweichen. Dass wirklich jeder ein Aufschieber ist, bleibt Urbans Meinung. Forscher zählen nur das Verschieben dazu, von dem man selbst Nachteile erwartet. Diese Erklärung beruht auf dem Transkript des Videos und dem Wikipedia-Artikel zum Thema."
+     }
+    ]
+   },
+   "sum": "Aufschieben heißt für Tim Urban: Der Wunsch nach **sofortiger Belohnung** siegt über den Plan. Fristen beenden das durch Panik. Gefährlicher ist das Aufschieben **ohne Frist**, etwa bei Gesundheit, Beziehungen oder eigenen Träumen, denn dort schlägt nichts Alarm. Deshalb lohnt sich die Frage, was man gerade unbemerkt verschiebt.",
+   "tell": "Ein Leben von 90 Jahren hat nur rund 4.700 Wochen. Malt man für jede ein Kästchen, passt alles auf ein einziges Blatt. Und ausgerechnet das Wichtigste, die Familie besuchen oder einen Traum angehen, hat keinen Abgabetermin.",
+   "short": [
+    "Ein Jahr Zeit für 90 Seiten. Drei Tage vor der Abgabe steht kein einziges Wort da. Was ist in diesem Kopf bloß das ganze Jahr über passiert?",
+    "Tim Urban erklärt es so: Neben dem vernünftigen Steuermann sitzt ein Affe, der nur Spaß will. Vertreiben kann ihn bloß das Panikmonster. Das wacht auf, sobald eine Frist näher rückt.",
+    "Und wenn es keine Frist gibt? Für Gesundheit, Freundschaften und Träume setzt niemand einen Termin. Dort schläft das Monster weiter, und man schiebt auf, ohne es zu merken."
+   ],
+   "watch": "Ja, wenn du lachen willst. Der Vortrag lebt von seinem trockenen Ton und den gekritzelten Zeichnungen, und das Blatt mit den Kästchen wirkt erst, wenn man es vor sich sieht. Den Gedankengang kennst du jetzt schon.",
+   "moments": [
+    {
+     "at": 230,
+     "text": "Der Affe hat seinen ersten Auftritt"
+    },
+    {
+     "at": 437,
+     "text": "Auftritt des Panikmonsters"
+    },
+    {
+     "at": 655,
+     "text": "Der ernste Teil: Aufschieben ohne Frist"
+    },
+    {
+     "at": 785,
+     "text": "Ein ganzes Leben in Kästchen"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Prokrastination",
+     "main": true,
+     "text": "Etwas aufschieben, obwohl man ahnt, dass man es bereuen wird. Genau das unterscheidet es vom vernünftigen Verschieben.",
+     "wort": "zwei Arten aufzuschieben"
+    },
+    {
+     "term": "Sofortige Belohnung",
+     "text": "Was jetzt guttut, zieht uns stärker an als ein größerer Gewinn in der Zukunft. Das Gegenteil ist der Belohnungsaufschub.",
+     "wort": "sofortigen Belohnung"
+    },
+    {
+     "term": "Dunkler Spielplatz",
+     "text": "Tim Urbans Name für Freizeit mit schlechtem Gewissen: Man tut nichts Nützliches und erholt sich auch nicht.",
+     "wort": "dunklen Spielplatz"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wovor hat der Affe Angst?",
+     "options": [
+      "Vor langen Texten",
+      "Vor dem Panikmonster",
+      "Vor dem Entscheider"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Warum ist Aufschieben ohne Frist schlimmer?",
+     "options": [
+      "Weil andere es sofort merken",
+      "Weil es mehr Arbeit macht",
+      "Weil nichts es beendet"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Welche zwei Arten des Aufschiebens unterscheidet Tim Urban?",
+     "a": "Mit Frist, da beendet es irgendwann die Panik. Und ohne Frist, da kann es ein Leben lang so weitergehen."
+    }
+   ],
+   "related": [
+    "2026-12-alte-freunde-anschreiben",
+    "2026-12-zerstreut-seit-1710"
+   ],
+   "flags": [],
+   "art": "sanduhr",
+   "en": {
+    "typeLabel": "TED talk",
+    "bullets": [
+     "90 pages in 72 hours",
+     "Why some of us have a monkey at the wheel",
+     "The kind of delay nobody notices"
+    ],
+    "blurb": "Tim Urban had a year for his thesis and wrote it in three days. Years later he explains on the TED stage what was going on in his head. Starring: a sensible helmsman, a playful monkey and a monster. At first it is very funny. Then the room goes quiet.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "A year to spare, three days of work"
+      },
+      {
+       "t": "p",
+       "text": "The thesis was to be 90 pages long, and Tim Urban had a whole year for it. He made a lovely plan: start gently, pick up speed in the middle, push a little harder at the end. Like a small staircase. Then the first months went by, then the middle ones. Three days before the deadline there was not a single word. So he wrote 90 pages in 72 hours, with two nights of no sleep."
+      },
+      {
+       "t": "p",
+       "text": "A week later, he says, the university rang: it was the best thesis they had ever seen. The audience laughs and claps. Then he admits that this did not happen. The thesis was very, very bad."
+      },
+      {
+       "t": "h",
+       "text": "The monkey at the wheel"
+      },
+      {
+       "t": "p",
+       "text": "Urban writes the blog “Wait But Why” and wanted to explain to people who never put anything off what goes on inside the others. In every head, he says, a sensible decision-maker sits at the wheel. It can imagine the future and sees the big picture. In the procrastinator, someone else is standing next to it: the **instant gratification monkey**. It lives only in the present and wants two things, easy and fun."
+      },
+      {
+       "t": "p",
+       "text": "When the decision-maker resolves to work, the monkey grabs the wheel. First a long Wikipedia article has to be read. Then the fridge, in case something new has turned up in the last ten minutes. Then YouTube, which starts with a physicist and magnets and ends with interviews with Justin Bieber’s mother."
+      },
+      {
+       "t": "h",
+       "text": "The dark playground"
+      },
+      {
+       "t": "p",
+       "text": "For an animal the monkey is a fine adviser: sleep, eat, have offspring. But we no longer live in the wild, and sometimes the hard thing is the right one. Anyone who plays regardless ends up in the **dark playground**. That is Urban’s name for the place where you have leisure at a time when there should be none. The fun there is not really fun, because it has not been earned. The air is full of guilt, dread and self-hatred."
+      },
+      {
+       "t": "easy",
+       "text": "It is like an evening on the sofa while a mountain of laundry waits next door. You are not resting and you are not tidying up. You are watching a series with your mind on the washing."
+      },
+      {
+       "t": "h",
+       "text": "What scares the monkey away"
+      },
+      {
+       "t": "p",
+       "text": "So how does anything ever get finished? Thanks to the **panic monster**. Most of the time it sleeps. But when a deadline draws near or embarrassment looms, it wakes up, and it is the only thing the monkey fears. The monkey flees up the nearest tree, and the decision-maker finally gets the wheel. That is how this talk came about too: Urban had six months. Things really got going when TED put his face on its website."
+      },
+      {
+       "t": "h",
+       "text": "The delay nobody sees"
+      },
+      {
+       "t": "p",
+       "text": "The story could end here, on a laugh. But after his blog post Urban received thousands of emails, from nurses, bankers, painters and a great many PhD students. They did not sound amused, they sounded sad. Why, if the system works in the end?"
+      },
+      {
+       "t": "p",
+       "text": "His answer: there are two kinds of procrastination. In one there is a **deadline**, and sooner or later the monster puts a stop to it. In the other there is none. Making your own idea happen, visiting family, looking after your health, tending a relationship or ending it: nobody sets a due date for these. The monster sleeps on, and the putting off never stops. People suffer from it quietly and alone. Some then feel like spectators in their own lives."
+      },
+      {
+       "t": "h",
+       "text": "A box for every week"
+      },
+      {
+       "t": "p",
+       "text": "At the end Urban shows a sheet full of little boxes, one for every week of a ninety-year life. There are not all that many, and some have already been used. By now he believes that everyone is putting something off. So we should ask ourselves what it is in our own case, and start on it soon. Perhaps not today. But pretty soon."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "An entertaining talk from 2016, not research. The brain scans in it are a joke, and monkey and monster are images. Still, they fit some of what has been studied: procrastination is closely tied to impulsiveness, and often it is about dodging unpleasant feelings. That really everyone is a procrastinator remains Urban’s opinion. Researchers only count delays that people themselves expect to be worse off for. This explanation is based on the transcript of the video and the Wikipedia article on the subject."
+      }
+     ]
+    },
+    "sum": "For Tim Urban, procrastination means that the wish for **instant gratification** beats the plan. Deadlines end it through panic. More dangerous is putting things off **without a deadline**, such as health, relationships or your own dreams, because nothing there sounds the alarm. So it is worth asking what you are quietly postponing right now.",
+    "tell": "A life of 90 years has only about 4,700 weeks. Draw a box for each of them and everything fits on a single sheet. And the most important things of all, visiting family or going after a dream, come without a deadline.",
+    "short": [
+     "A whole year for 90 pages. Three days before the deadline there is not a single word. What on earth had been going on in that head all year long?",
+     "Tim Urban explains it like this: next to the sensible helmsman sits a monkey that only wants fun. Only the panic monster can drive it off, and it wakes when a deadline draws near.",
+     "And if there is no deadline? Nobody sets a date for health, friendships and dreams. There the monster sleeps on, and you keep putting things off without even noticing."
+    ],
+    "watch": "Yes, if you feel like laughing. The talk lives off its dry tone and the scribbled drawings, and the sheet of boxes only hits home when you have it in front of you. The line of thought you know already.",
+    "moments": [
+     {
+      "at": 230,
+      "text": "The monkey makes its first appearance"
+     },
+     {
+      "at": 437,
+      "text": "Enter the panic monster"
+     },
+     {
+      "at": 655,
+      "text": "The serious part: no deadline at all"
+     },
+     {
+      "at": 785,
+      "text": "A whole life in little boxes"
+     }
+    ],
+    "terms": [
+     {
+      "term": "Procrastination",
+      "main": true,
+      "text": "Putting something off although you suspect you will regret it. That is what sets it apart from sensible postponing.",
+      "wort": "two kinds of procrastination"
+     },
+     {
+      "term": "Instant gratification",
+      "text": "What feels good now attracts us more than a bigger gain in the future. The opposite is delayed gratification.",
+      "wort": "instant gratification monkey"
+     },
+     {
+      "term": "Dark playground",
+      "text": "Tim Urban’s name for leisure with a guilty conscience: you get nothing useful done and do not recover either.",
+      "wort": "dark playground"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What is the monkey afraid of?",
+      "options": [
+       "Long texts",
+       "The panic monster",
+       "The decision-maker"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Why is putting things off without a deadline worse?",
+      "options": [
+       "Because others notice at once",
+       "Because it makes more work",
+       "Because nothing ends it"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "Which two kinds of procrastination does Tim Urban describe?",
+      "a": "With a deadline, where panic ends it at some point. And without one, where it can go on for a lifetime."
+     }
+    ]
+   }
+  }
+ ]
+}

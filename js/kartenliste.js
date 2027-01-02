@@ -5,7 +5,7 @@ import { baue, melde, mitFett } from './dom.js';
 import { baueEintragsknoepfe, herkunftVon } from './eigenes.js';
 import { oeffneLeseansicht } from './leseansicht.js';
 import { datenZu, istEigen, istGelesen, vergissLesungen } from './nutzerdaten.js';
-import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel } from './original.js';
+import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
 import { texteVon } from './sprache.js';
 import { baueBewertung } from './sterne.js';
 import { baueErzaehlbox } from './teilen.js';
@@ -29,7 +29,7 @@ export function oeffneKartenblatt(karte) {
       gelesen && baueBewertung(karte.id),
       hatArtikel(karte) ? baueOriginalLink(karte, 'gross voll') : karte.source && baueQuellenlink(karte),
       baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneLeseansicht(karte); } }, 'Ausführlich erklärt'),
-      hatArtikel(karte) && baueSpaeterKnopf(karte, 'textknopf', { aus: 'Original später lesen', an: 'Von der Liste nehmen' }),
+      hatArtikel(karte) && baueSpaeterKnopf(karte, 'textknopf', { aus: istVideo(karte) ? 'Video später ansehen' : 'Original später lesen', an: 'Von der Liste nehmen' }),
       gelesen && baue('button', { type: 'button', class: 'textknopf', klick: () => {
         vergissLesungen(karte.id);
         entferneWiederholungen(karte.id);

@@ -160,6 +160,11 @@ function pruefeKarte(roh) {
   // Ein Begriff ist nur ein Wort oder hat dazu eine Erklärung. "main" trägt der wichtigste.
   const begriff = (wert, feld) => (istObjekt(wert) ? { term: text(wert.term, feld), text: text(wert.text, feld), ...(wert.wort ? { wort: text(wert.wort, feld) } : {}), ...(wert.main === true ? { main: true } : {}) } : text(wert, feld));
 
+  const stelle = (wert, feld) => {
+    if (!Number.isInteger(wert?.at) || wert.at < 0) probleme.push(`„${feld}“ hat keine gültige Zeit`);
+    return { at: wert?.at, text: text(wert?.text, feld) };
+  };
+
   const quizfrage = (wert, feld) => {
     const options = liste(wert?.options, `${feld} options`, text, 2);
     if (!Number.isInteger(wert?.answer) || !options?.[wert.answer]) {
@@ -184,6 +189,8 @@ function pruefeKarte(roh) {
     sum: wert.sum ? text(wert.sum, `${vor}sum`) : '', // In Kürze, freiwillig
     tell: wert.tell ? text(wert.tell, `${vor}tell`) : '', // Zum Weitererzählen, freiwillig
     short: liste(wert.short, `${vor}short`, text), // Kurz erzählt, freiwillig: die Blätter vor „tell“
+    watch: wert.watch ? text(wert.watch, `${vor}watch`) : '', // Nur bei Videos: Was hat man davon, es zu sehen?
+    moments: liste(wert.moments, `${vor}moments`, stelle), // Nur bei Videos: die besten Stellen mit Zeit in Sekunden
     terms: liste(wert.terms, `${vor}terms`, begriff),
     quiz: liste(wert.quiz, `${vor}quiz`, quizfrage),
     review: liste(wert.review, `${vor}review`, (eintrag, feld) => ({ q: text(eintrag?.q, feld), a: text(eintrag?.a, feld) })),

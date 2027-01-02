@@ -21,8 +21,8 @@ function wechsle(karte) {
 // Gibt alle Texte einer Karte in der gewählten Sprache zurück.
 export function texteVon(karte) {
   const sprache = spracheVon(karte);
-  const { typeLabel, bullets, blurb, explanation, sum = '', tell = '', short = [], terms, quiz, review } = sprache === 'en' ? karte.en : karte;
-  return { ...titelVon(karte, sprache === 'en'), sprache, typeLabel, bullets, blurb, explanation, sum, tell, short, terms: terms.map(alsBegriff), quiz, review };
+  const { typeLabel, bullets, blurb, explanation, sum = '', tell = '', short = [], watch = '', moments = [], terms, quiz, review } = sprache === 'en' ? karte.en : karte;
+  return { ...titelVon(karte, sprache === 'en'), sprache, typeLabel, bullets, blurb, explanation, sum, tell, short, watch, moments, terms: terms.map(alsBegriff), quiz, review };
 }
 
 // Groß steht immer der Originaltitel, damit nichts durch Übersetzung verfälscht wird.

@@ -137,3 +137,7 @@
 .verbinden a.gross { text-decoration: none; }
 .verbinden-hinweis { margin: 0; }
 .verbinden-hinweis:empty { display: none; }
+.erkannt { display: flex; align-items: flex-start; gap: 10px; margin: 0; font-size: 15px; line-height: 1.4; }
+.erkannt[hidden] { display: none; }
+.erkannt .symbol { flex: none; width: 22px; height: 22px; }
+.wunschformular .textknopf { justify-self: start; }

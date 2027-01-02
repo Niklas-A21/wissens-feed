@@ -9,8 +9,9 @@ import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVid
 import { baueSorte } from './sorte.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
 import { faerbe } from './themen.js';
+import { dauerText } from './video.js';
 
-const HINWEISE = { einseitig: 'Einseitige Perspektive' };
+const HINWEISE = { einseitig: 'Einseitige Perspektive', 'ohne-transkript': 'Aus anderer Quelle erklärt' };
 
 // anlass: kleiner Hinweis, warum die Karte da ist, z. B. „Überraschung“ (oder leer).
 // beimDrehen(istUmgedreht) wird nach jedem Umdrehen aufgerufen.
@@ -46,7 +47,7 @@ function baueVorderseite(karte, texte, anlass) {
   return baue('div', { class: 'seite vorne' },
     baue('div', { class: 'bild' }, motivFuer(karte)),
     baue('header', { class: 'kopf' },
-      istVideo(karte) ? baueSorte('artikel', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
+      istVideo(karte) ? baueSorte('abspielen', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
       hatEnglisch(karte) && baueSprachknopf(karte)),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       anlass && baue('p', { class: 'anlass', lang: 'de' }, anlass),
@@ -63,7 +64,8 @@ function baueVorderseite(karte, texte, anlass) {
 
 function baueRueckseite(karte, texte) {
   const { minutes } = texte.explanation;
-  const erklaerung = baue('button', { type: 'button', class: 'gross', klick: () => oeffneLeseansicht(karte) }, `Ausführlich erklärt${minutes ? ` · ${minutes} Min` : ''}`);
+  // Bei einem Video steht hier die Wahl: lesen oder ansehen.
+  const erklaerung = baue('button', { type: 'button', class: 'gross', klick: () => oeffneLeseansicht(karte) }, `${istVideo(karte) && hatArtikel(karte) ? 'Erklärung lesen' : 'Ausführlich erklärt'}${minutes ? ` · ${minutes} Min` : ''}`);
   const original = hatArtikel(karte) ? baueOriginalLink(karte) : karte.source && baueQuellenlink(karte);
   // Hast du die Erklärung schon gelesen und das Original aufgehoben, ist jetzt das Original dran.
   const { spaeter, erklaerungGelesen } = datenZu(karte.id);
@@ -91,7 +93,7 @@ function baueRueckseite(karte, texte) {
 
 function chips(karte) {
   return [
-    karte.source?.minutes && `${karte.source.minutes} Min Original`,
+    karte.source?.minutes && `${dauerText(karte.source.minutes)} ${istVideo(karte) ? 'Video' : 'Original'}`,
     karte.explanation.minutes && `${karte.explanation.minutes} Min Erklärung`,
     karte.source?.paywall && 'Paywall',
     ...karte.flags.map((hinweis) => (Object.hasOwn(HINWEISE, hinweis) ? HINWEISE[hinweis] : hinweis)),

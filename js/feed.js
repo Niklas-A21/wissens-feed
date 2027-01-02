@@ -31,7 +31,7 @@ import { faerbe } from './themen.js';
 import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, mitgenommene, uebergangen } from './wiederholungen.js';
 import { holeWort, merkeGezeigt, waehleWoerter } from './woerter.js';
 import { baueWortseite } from './wortseite.js';
-import { erinnerungFaellig, kartenZuWuenschen, neueWuensche } from './wuensche.js';
+import { erinnerungFaellig, kartenZuWuenschen, nameVon, neueWuensche } from './wuensche.js';
 import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeitwahl } from './zeit.js';
 
@@ -405,7 +405,7 @@ function baueErinnerung() {
   const weitere = wuensche.length - 3;
   const seite = baue('section', { class: 'platz ruhe' }, baue('div', { class: 'bild' }, zeichneMotiv('lampe')), baue('div', { class: 'ruhe-text' },
     baue('h2', {}, 'Noch neugierig?'),
-    baue('ul', { class: 'erinnerung' }, ...wuensche.slice(0, 3).map(({ titel }) => baue('li', {}, titel)), weitere > 0 && baue('li', { class: 'leise' }, weitere === 1 ? 'und 1 weiterer Wunsch' : `und ${weitere} weitere`)),
+    baue('ul', { class: 'erinnerung' }, ...wuensche.slice(0, 3).map((wunsch) => baue('li', {}, nameVon(wunsch))), weitere > 0 && baue('li', { class: 'leise' }, weitere === 1 ? 'und 1 weiterer Wunsch' : `und ${weitere} weitere`)),
     baue('p', {}, 'Das wolltest du wissen. Schick die Liste an Claude, dann werden Karten daraus. Oder wisch einfach weiter.'),
     baue('button', { type: 'button', class: 'gross voll', klick: oeffneWunschfeld }, 'Ansehen und schicken')));
   faerbe(seite, 'Wissenschaft');

@@ -26,6 +26,7 @@ const SYMBOLE = {
   hoeren: 'M4 9.5v5h3.5l4.5 4v-13l-4.5 4zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11',
   pause: 'M8.5 6v12M15.5 6v12',
   lupe: 'M10.5 17a6.5 6.5 0 1 1 0-13 6.5 6.5 0 0 1 0 13zM15.4 15.4 20 20',
+  abspielen: 'M8 5v14l11-7z',
   extern: 'M8 16 18 6M10 6h8v8',
   griff: 'M6 9.5h12M6 14.5h12',
   artikel: 'M6 3.5h12v17H6zM9 8h6M9 12h6M9 16h3.5',
