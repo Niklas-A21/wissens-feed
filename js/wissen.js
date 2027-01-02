@@ -1,13 +1,14 @@
-// Bereich „Mein Wissen“: alles Gelesene, alles Gemerkte, dein Lexikon und der Rückblick mit Grafiken.
+// Bereich „Mein Wissen“: alles Gelesene, alles Gemerkte, dein Lexikon und deine Statistik.
 import { baueBibliothek } from './bibliothek.js';
 import { baue } from './dom.js';
 import { baueGemerktes } from './gemerkt.js';
 import { alleKarten } from './karten.js';
 import { baueLexikon } from './lexikon.js';
-import { baueRueckblick } from './rueckblick.js';
+import { zeigeBereich } from './navigation.js';
+import { baueStatistik } from './statistik.js';
 
 const bereich = document.querySelector('#bereich-wissen');
-const ANSICHTEN = { gelesen: 'Gelesen', gemerkt: 'Gemerkt', lexikon: 'Lexikon', rueckblick: 'Rückblick' };
+const ANSICHTEN = { gelesen: 'Gelesen', gemerkt: 'Gemerkt', lexikon: 'Lexikon', statistik: 'Statistik' };
 let ansicht = 'gelesen';
 
 const reiter = baue('div', { class: 'reiter', role: 'group', 'aria-label': 'Was möchtest du sehen?' });
@@ -24,13 +25,20 @@ async function zeichne(thema) {
   const karten = await alleKarten();
   reiter.replaceChildren(...Object.entries(ANSICHTEN).map(([name, text]) =>
     baue('button', { type: 'button', 'aria-pressed': name === ansicht, klick: () => wechsle(name) }, text)));
-  if (ansicht === 'rueckblick') {
-    inhalt.replaceChildren(...baueRueckblick(karten, (name) => wechsle('gelesen', name)));
+  if (ansicht === 'statistik') {
+    inhalt.replaceChildren(...baueStatistik(karten, (name) => wechsle('gelesen', name)));
     return;
   }
   const seite = seiten[ansicht];
   if (!seite.element.isConnected) inhalt.replaceChildren(seite.element);
   seite.zeige(karten, thema);
+}
+
+// Von überall direkt zu einer Ansicht, zum Beispiel aus „Mehr“ zur Statistik.
+export function oeffneWissen(name) {
+  ansicht = name;
+  bereich.scrollTop = 0;
+  zeigeBereich('wissen');
 }
 
 function wechsle(name, thema) {

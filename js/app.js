@@ -21,6 +21,7 @@ import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
 import { ladeWoerter } from './woerter.js';
 import { ladeWuensche } from './wuensche.js';
+import { ladeZeiten, starteZeitmessung } from './zeitmessung.js';
 import { ladeZeitpunkte } from './zeitpunkte.js';
 
 starteOfflineBetrieb();
@@ -32,7 +33,8 @@ zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeWoerter(), ladeZeitpunkte(), ladeRaetsel(), ladeSpiele()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeWoerter(), ladeZeitpunkte(), ladeRaetsel(), ladeSpiele(), ladeZeiten()]);
+  starteZeitmessung();
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.
   if ((await alleKarten()).length === 0) await neueKarten;

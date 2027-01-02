@@ -4,7 +4,7 @@
 // damit ein Karten-Update niemals Notizen oder Markierungen überschreibt.
 
 const NAME = 'wissens-feed';
-const VERSION = 5; // Erhöhen, wenn neue Lager dazukommen.
+const VERSION = 6; // Erhöhen, wenn neue Lager dazukommen.
 
 const LAGER = {
   karten: 'id', // Inhalt der Karten, kommt aus den JSON-Dateien
@@ -19,6 +19,9 @@ const LAGER = {
   wuensche: 'id', // wozu du dir eine eigene Karte wünschst
   markierungen: 'id', // Lieblingsstellen
   wiederholungen: 'id', // „Weißt du noch?“-Karten
+  zeiten: 'id', // pro Tag: wie lange du gelesen, entdeckt und gespielt hast
+  staffeln: 'id', // Titel und Abschluss der Staffeln, die Folgen sind normale Karten
+  staffeldaten: 'id', // pro Staffel: angefangen, gerade nicht, gesehen
   einstellungen: 'name',
 };
 

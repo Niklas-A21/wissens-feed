@@ -8,7 +8,7 @@ import { liesAlle, speichere } from './speicher.js';
 
 export const BACKUP_FORMAT = 'wissensfeed-backup';
 const INHALT = ['karten', 'fakten', 'zeitpunkte', 'raetsel', 'woerter'];
-const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche', 'wortdaten'];
+const PERSOENLICH = ['nutzerdaten', 'faktendaten', 'markierungen', 'wiederholungen', 'zeitdaten', 'wuensche', 'wortdaten', 'zeiten', 'staffeldaten'];
 
 // Gibt false zurück, wenn du das Teilen abbrichst.
 export async function sichereBackup() {

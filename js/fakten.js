@@ -17,6 +17,7 @@ export async function speichereFakten(neue) {
   for (const fakt of neue) fakten.set(fakt.id, fakt);
 }
 
+export const alleFakten = () => [...fakten.values()];
 export const holeFakt = (id) => fakten.get(id);
 export const urteilZu = (id) => urteile.hole(id)?.urteil ?? null;
 export const beurteile = (id, urteil) => urteile.aendere(id, { urteil });
@@ -44,12 +45,6 @@ export const beurteilteFakten = () => urteile.alle()
   .filter(({ id }) => fakten.has(id))
   .map(({ id, urteil, geaendert }) => ({ fakt: fakten.get(id), urteil, geaendert }))
   .sort((a, b) => b.geaendert - a.geaendert);
-
-export function faktenStand() {
-  const alle = beurteilteFakten();
-  const anzahl = (wert) => alle.filter(({ urteil }) => urteil === wert).length;
-  return { gesamt: alle.length, interessant: anzahl('interessant'), gewusst: anzahl('gewusst') };
-}
 
 const neueFakten = () => [...fakten.values()].filter(({ id }) => !urteilZu(id));
 export const gibtEsFakten = () => [...fakten.keys()].some(istOffen);

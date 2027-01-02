@@ -1,6 +1,6 @@
 // Service Worker: hält alle Dateien der App auf dem Gerät bereit.
 // VERSION und DATEIEN schreibt "node werkzeuge/version.mjs". Bitte nicht von Hand ändern.
-const VERSION = '12b4efcb03';
+const VERSION = '4209ff354c';
 const DATEIEN = [
   './',
   'manifest.webmanifest',
@@ -10,6 +10,7 @@ const DATEIEN = [
   'css/karte.css',
   'css/lesen.css',
   'css/spiel.css',
+  'css/statistik.css',
   'css/zwischendurch.css',
   'icons/icon-180.png',
   'icons/icon-192.png',
@@ -20,6 +21,7 @@ const DATEIEN = [
   'js/backup.js',
   'js/begriffe.js',
   'js/begriffsuche.js',
+  'js/bewegung.js',
   'js/bibliothek.js',
   'js/blatt.js',
   'js/dom.js',
@@ -55,7 +57,6 @@ const DATEIEN = [
   'js/profil.js',
   'js/raetsel.js',
   'js/raetselkarte.js',
-  'js/rueckblick.js',
   'js/rueckkehr.js',
   'js/runde.js',
   'js/sammlung.js',
@@ -74,6 +75,13 @@ const DATEIEN = [
   'js/spielplan.js',
   'js/spielteile.js',
   'js/sprache.js',
+  'js/stat-blasen.js',
+  'js/stat-form.js',
+  'js/stat-himmel.js',
+  'js/stat-leseuhr.js',
+  'js/stat-ringe.js',
+  'js/stat-sanduhr.js',
+  'js/statistik.js',
   'js/statusleiste.js',
   'js/sterne.js',
   'js/teilen.js',
@@ -92,6 +100,7 @@ const DATEIEN = [
   'js/zahlenskala.js',
   'js/zeile.js',
   'js/zeit.js',
+  'js/zeitmessung.js',
   'js/zeitpunkte.js',
 ];
 

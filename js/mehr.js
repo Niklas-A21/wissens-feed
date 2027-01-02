@@ -4,11 +4,14 @@ import { baue, melde, symbol } from './dom.js';
 import { kopiere, oeffneImport } from './einlesen.js';
 import { einstellungen, setze } from './einstellungen.js';
 import { alleKarten } from './karten.js';
+import { THEMEN } from './konfiguration.js';
 import { berechneProfil, profilText } from './profil.js';
-import { faerbe } from './themen.js';
+import { baueForm } from './stat-form.js';
+import { baueUebersicht } from './statistik.js';
 import { istVerbunden, problemDerAblage } from './uebertragung.js';
 import { oeffneVerbinden } from './verbinden.js';
 import { spieleProbe, stimmenFuer } from './vorlesen.js';
+import { oeffneWissen } from './wissen.js';
 
 const bereich = document.querySelector('#bereich-mehr');
 let ladeprobleme = [];
@@ -29,8 +32,11 @@ async function zeichne() {
 
   bereich.replaceChildren(
     baue('h1', { id: 'titel-mehr' }, 'Mehr'),
+    abschnitt('Deine Statistik',
+      baueUebersicht(karten),
+      baue('button', { type: 'button', class: 'gross voll', klick: () => oeffneWissen('statistik') }, 'Alles ansehen')),
     abschnitt('Deine Interessen',
-      baueThemen(karten),
+      baueInteressen(karten),
       baue('button', { type: 'button', class: 'gross', klick: () => kopiere(profilText(karten)) }, 'Profil für Claude kopieren'),
       baue('p', { class: 'leise' }, 'Füge den Text in einen Chat mit Claude ein. Die Antwort kopierst du und fügst sie unten bei „Karten oder Backup einlesen“ ein.')),
     abschnitt('Karten',
@@ -55,15 +61,12 @@ async function zeichne() {
       baue('button', { type: 'button', class: 'gross', klick: startBackup }, 'Backup sichern')));
 }
 
-function baueThemen(karten) {
-  const profil = [...berechneProfil(karten)].sort(([, a], [, b]) => b.anteil - a.anteil);
-  return baue('ul', { class: 'themenliste' }, ...profil.map(([thema, { anteil }]) => {
-    const balken = baue('span', { class: 'balken' }, baue('span'));
-    balken.firstChild.style.width = `${anteil}%`;
-    const zeile = baue('li', {}, baue('span', {}, thema), baue('span', { class: 'leise' }, anteil > 0 ? `${anteil} %` : ''), balken);
-    faerbe(zeile, thema);
-    return zeile;
-  }));
+// Wohin dich der Feed gerade zieht. Die Reihenfolge der Themen bleibt immer gleich, damit du die Form wiedererkennst.
+function baueInteressen(karten) {
+  const profil = berechneProfil(karten);
+  const themen = [...new Set([...Object.keys(THEMEN), ...profil.keys()])].map((thema) => [thema, profil.get(thema)?.anteil ?? 0]);
+  return baue('div', {}, baueForm(themen),
+    baue('p', { class: 'leise' }, themen.some(([, anteil]) => anteil > 0) ? 'Je weiter die Form reicht, desto mehr zieht dich das Thema an. Sterne, Umdrehen und „Mehr davon“ verändern sie.' : 'Noch ist die Form rund. Sterne, Umdrehen und „Mehr davon“ verändern sie.'));
 }
 
 // Nur wenn das Gerät mehrere Stimmen anbietet. Nach dem Auswählen hörst du gleich eine Probe.
