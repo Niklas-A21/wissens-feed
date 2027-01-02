@@ -1,0 +1,698 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-radevormwald",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852192974",
+   "topic": "Geschichte",
+   "mood": [
+    "nachdenken"
+   ],
+   "subtopic": "Radevormwald 1971",
+   "type": "video",
+   "typeLabel": "Videoreportage",
+   "title": "Das Zugunglück von Radevormwald und das lange Schweigen danach",
+   "source": {
+    "title": "Das katastrophale Zugunglück von Radevormwald",
+    "publication": "tatsache",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=EmVkj1zDjsQ",
+    "minutes": 21,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Anruf, der wusste, was gleich geschieht",
+    "Zwei Züge, ein Gleis und kein Funk",
+    "Warum Überlebende die Straßenseite wechseln mussten"
+   ],
+   "blurb": "Ein Abend im Mai 1971. Zwei Schulklassen fahren nach einer Abschlussfahrt nach Hause, die Musik ist laut. Wenige Minuten später weiß ein Bahnbeamter, dass zwei Züge zusammenstoßen werden, und kann nichts mehr tun. Die Reportage erzählt das Unglück und den Teil, über den danach jahrzehntelang niemand sprach.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die letzte Bank im zweiten Wagen"
+     },
+     {
+      "t": "p",
+      "text": "Monika Zierden wollte in den ersten Wagen. Aber die anderen waren schneller, also setzte sie sich in den zweiten, ganz nach hinten. Es war Donnerstag, der 27. Mai 1971, ein verregneter Abend. Zwei neunte Klassen der Hauptschule in Radevormwald kamen von ihrer Abschlussfahrt nach Bremen zurück. In Wuppertal waren sie in einen Sonderzug gestiegen, einen leichten roten Schienenbus mit Beiwagen. Er hatte eine halbe Stunde Verspätung, doch die Stimmung war bestens. Kurz nach 21 Uhr sah ein Mädchen in Beyenburg aus dem Fenster und schaute den beiden roten Schlusslichtern nach, bis sie verschwanden."
+     },
+     {
+      "t": "h",
+      "text": "Ein Anruf zu spät"
+     },
+     {
+      "t": "p",
+      "text": "Kurz darauf klingelte bei der Feuerwehr das Telefon. Gleich würden bei Dahlerau zwei Züge zusammenstoßen. Man wusste es also vorher und konnte es trotzdem nicht verhindern. Die Strecke hatte nur ein Gleis, und auf ihm kam dem Schienenbus ein Güterzug entgegen. Funk gab es in beiden Zügen nicht. Zwischen ihnen stand auch kein Signal mehr, das man auf Rot hätte stellen können."
+     },
+     {
+      "t": "h",
+      "text": "Ein Zeichen, zwei Deutungen"
+     },
+     {
+      "t": "p",
+      "text": "Wegen der Verspätung sollte der Güterzug ausnahmsweise im Bahnhof Dahlerau warten. Der Lokführer wusste davon nichts. Der **Fahrdienstleiter**, also der Beamte, der dort die Züge regelte, gab ihm ein Zeichen mit dem Leuchtstab. Nach seiner Aussage war es ein rotes Haltesignal. Das Personal im Güterzug sah darin das übliche Zeichen für freie Fahrt und fuhr weiter. Der Beamte rannte noch hinterher und wollte auf die Lok springen, aber sie war schon zu schnell."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist, als würde dir jemand an der Kreuzung die erhobene Hand zeigen. Er meint „Stopp!“, du verstehst „Hallo, fahr ruhig“. Im Alltag ist das komisch. Hier hing daran alles."
+     },
+     {
+      "t": "p",
+      "text": "Hinter einer Kurve prallten die Züge aufeinander. Die Lok war fünfmal so schwer wie der Schienenbus und drückte den vorderen Wagen auf ein Drittel seiner Länge zusammen. 46 Menschen starben, 41 davon Schulkinder. Ganz geklärt wurde die Schuldfrage nie. Der Fahrdienstleiter kam bald darauf bei einem Autounfall ums Leben, bevor es zu einem Prozess kam."
+     },
+     {
+      "t": "h",
+      "text": "„Ach nee, nicht schon wieder“"
+     },
+     {
+      "t": "p",
+      "text": "Der stärkste Teil der Reportage beginnt danach. In dem kleinen Ort kannte fast jeder jemanden, der betroffen war. Trotzdem wurde geschwiegen. Monika Zierden lag bei der Trauerfeier im Krankenhaus, und niemand sagte ihr etwas davon. Zimmernachbarinnen schalteten heimlich das Radio ein. Als sie ihre Mutter fragte, wie es gewesen sei, kam die Antwort, das sei egal."
+     },
+     {
+      "t": "p",
+      "text": "Später begegneten die überlebenden Jugendlichen in der Stadt Eltern, deren Kinder tot waren. Die machten ihnen auf dem Gehweg keinen Platz und grüßten nicht. Die Überlebenden wechselten die Straßenseite, als hätten sie etwas falsch gemacht."
+     },
+     {
+      "t": "h",
+      "text": "Warum Schweigen nicht heilt"
+     },
+     {
+      "t": "p",
+      "text": "Der Traumatherapeut Georg Pieper erklärt das so: Menschen wollen großem Schmerz ausweichen und fürchten, dass sie ihn beim Erzählen nicht aushalten. In Deutschland habe das nach dem Krieg Tradition gehabt, jeder blieb mit dem Erlebten allein. Als 1988 in Borken ein Bergwerk explodierte, nahmen Pieper und seine Kollegen Radevormwald als abschreckendes Beispiel. Diesmal sollten die Menschen miteinander reden. So wurde der Ort zu einem wichtigen Fall für die **Notfallbetreuung**."
+     },
+     {
+      "t": "h",
+      "text": "Was sich geändert hat"
+     },
+     {
+      "t": "p",
+      "text": "Auch die Bahn lernte daraus. Die roten Blenden an den Leuchtstäben wurden verboten, damit niemand sie mehr verwechselt, und der Zugfunk wurde schneller eingeführt. Heute können Magnete am Gleis einen Zug stoppen, der ein Haltesignal überfährt. Und die stellvertretende Bürgermeisterin, das Mädchen vom Fenster in Beyenburg, hat ein Buch geschrieben. Seitdem reden immer mehr Betroffene."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Eine Reportage von tatsache, einem Kanal von funk, dem jungen Angebot von ARD und ZDF. Sie lebt von den Erinnerungen zweier Frauen, und Erinnerungen nach über fünfzig Jahren sind persönlich. Abgeglichen wurde sie mit dem Wikipedia-Artikel. Dort stehen die Einzelheiten zu Leuchtstab, Lokgewicht und Vorschriften, und auch, dass Streit um Spendengelder den Ort zusätzlich entzweite. Welches Zeichen wirklich gegeben wurde, lässt sich nicht mehr klären."
+     }
+    ]
+   },
+   "sum": "1971 stießen bei Radevormwald zwei Züge auf einem **einzigen Gleis** zusammen, weil ein Handzeichen falsch verstanden wurde und es **keinen Funk** gab. 46 Menschen starben, 41 davon Schulkinder. Danach wurde jahrzehntelang **geschwiegen**, was die Trauer schwerer machte. Fachleute nahmen den Ort später als Beispiel, wie man es nicht machen soll.",
+   "tell": "Bei einem der schwersten Zugunglücke der Bundesrepublik wusste die Feuerwehr Minuten vorher Bescheid. Zwei Züge fuhren auf einem Gleis aufeinander zu, und niemand konnte die Lokführer erreichen, denn keiner hatte Funk.",
+   "short": [
+    "Mai 1971, kurz nach neun am Abend. Bei der Feuerwehr klingelt das Telefon: Gleich stoßen zwei Züge zusammen. Warum kann das niemand mehr verhindern?",
+    "Ein Gleis, zwei Züge, kein Funk. Ein Bahnbeamter hatte mit dem Leuchtstab „Halt“ gemeint, im Güterzug verstand man „Weiterfahren“. In dem anderen Zug sitzen zwei Schulklassen.",
+    "46 Menschen sterben, und danach redet in dem kleinen Ort kaum jemand darüber. Überlebende wechseln die Straßenseite, wenn sie trauernden Eltern begegnen. Erst Jahrzehnte später beginnt das Erzählen."
+   ],
+   "watch": "Ja, wegen der beiden Frauen, die vor der Kamera erzählen. Wie schwer ihnen das nach über fünfzig Jahren noch fällt, kann kein Text wiedergeben. Zum Verstehen des Hergangs reicht die Erklärung. Das Video ist ernst und stellenweise bedrückend.",
+   "moments": [
+    {
+     "at": 192,
+     "text": "Das Mädchen am Fenster sieht den Zug abfahren"
+    },
+    {
+     "at": 790,
+     "text": "Das falsch verstandene Signal"
+    },
+    {
+     "at": 915,
+     "text": "„Man sprach einfach nicht darüber“"
+    },
+    {
+     "at": 1088,
+     "text": "Warum Überlebende die Straßenseite wechselten"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Fahrdienstleiter",
+     "text": "Wer im Bahnhof oder Stellwerk bestimmt, welcher Zug wann fahren darf. An dieser Person hängt die Sicherheit auf der Strecke."
+    },
+    {
+     "term": "Eingleisige Strecke",
+     "text": "Züge beider Richtungen teilen sich ein Gleis und können nur an bestimmten Stellen aneinander vorbei.",
+     "wort": "Strecke hatte nur ein Gleis"
+    },
+    {
+     "term": "Trauma",
+     "main": true,
+     "text": "Eine seelische Verletzung durch ein Erlebnis, das die eigenen Kräfte übersteigt. Darüber reden zu können, hilft vielen.",
+     "wort": "Traumatherapeut"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum konnte der Zusammenstoß nicht mehr verhindert werden?",
+     "options": [
+      "Die Bremsen waren defekt",
+      "Die Züge hatten keinen Funk",
+      "Niemand bemerkte den Fehler"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Wofür nahmen Helfer Radevormwald später als Beispiel?",
+     "options": [
+      "Dafür, wie man es nicht machen soll",
+      "Für besonders schnelle Hilfe",
+      "Für gute Fahrpläne"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was machte das Unglück von Radevormwald für die Überlebenden noch schwerer?",
+     "a": "Das Schweigen. Im Ort sprach man nicht darüber, und jeder blieb mit dem Erlebten allein."
+    }
+   ],
+   "related": [
+    "2026-12-peinliche-stille",
+    "2027-01-anden-571"
+   ],
+   "flags": [],
+   "art": "zug"
+  },
+  {
+   "id": "2027-01-petrow-fehlalarm",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852216476",
+   "topic": "Geschichte",
+   "mood": [
+    "staunen",
+    "nachdenken"
+   ],
+   "subtopic": "Kalter Krieg",
+   "type": "video",
+   "typeLabel": "Dokumentarvideo",
+   "title": "Der Mann, der an Teelöffel dachte und einen Atomkrieg verhinderte",
+   "source": {
+    "title": "Wie ein Soldat den 3. Weltkrieg verhindert hat",
+    "publication": "Simplicissimus",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=4MMCY1ry8WI",
+    "minutes": 21,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Alarm um 0:15 Uhr: fünf Raketen im Anflug",
+    "Ein Gedanke über Wassereimer",
+    "Was die Satelliten wirklich gesehen hatten"
+   ],
+   "blurb": "In einer Septembernacht 1983 meldet ein sowjetischer Computer, dass amerikanische Atomraketen unterwegs sind. Die Wahrscheinlichkeit: höchste Stufe. Der Offizier am Telefon hat wenige Minuten und keinen Beweis. Warum Stanislaw Petrow dem Computer nicht glaubte und was danach aus ihm wurde.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Viertel nach Mitternacht"
+     },
+     {
+      "t": "p",
+      "text": "In einem Bunker südlich von Moskau heulen die Sirenen. Es ist der 26. September 1983. Ein Satellit meldet den Start einer Atomrakete im amerikanischen Bundesstaat Montana, und der Computer ist sich so sicher wie nur möglich. Oberstleutnant Stanislaw Petrow hat in dieser Nacht den Dienst eines Kollegen übernommen. Nun schauen ihn rund achtzig Leute an. Die Vorschrift ist klar: den Alarm sofort weitergeben. Danach müsste die Führung entscheiden, ob sie zurückschlägt, und ihr blieben nur Minuten."
+     },
+     {
+      "t": "h",
+      "text": "Ein sehr schlechter Zeitpunkt"
+     },
+     {
+      "t": "p",
+      "text": "Die Lage war ohnehin zum Zerreißen gespannt. Beide Seiten stellten neue Raketen auf. Der amerikanische Präsident Reagan hatte die Sowjetunion gerade das Reich des Bösen genannt, und in Moskau rechnete man ernsthaft mit einem Überraschungsangriff. Gut drei Wochen zuvor hatten sowjetische Kampfflieger ein koreanisches Passagierflugzeug abgeschossen, das vom Kurs abgekommen war. Alle 269 Menschen an Bord starben. Jahrzehntelang hatte die Logik der **gegenseitigen Abschreckung** gehalten: Wer zuerst schießt, stirbt als Zweiter. Sie funktioniert aber nur, solange niemand sich irrt."
+     },
+     {
+      "t": "h",
+      "text": "Niemand leert einen Eimer mit dem Teelöffel"
+     },
+     {
+      "t": "p",
+      "text": "Petrow war kein typischer Soldat, er war Ingenieur und hatte an dem Warnsystem selbst mitgearbeitet. Ihn störte etwas. Wer einen Atomkrieg beginnt, schickt Hunderte Raketen auf einmal, damit der Gegner nicht mehr antworten kann. Warum sollten die Amerikaner nur eine einzige abfeuern? Einen Wassereimer leere schließlich auch niemand mit dem Teelöffel, soll er gesagt haben."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist, als schlüge dein Rauchmelder Alarm, aber du riechst nichts, siehst nichts und weißt, dass das Gerät neu ist und gern spinnt. Trotzdem gehört viel Mut dazu, im Bett zu bleiben."
+     },
+     {
+      "t": "p",
+      "text": "Er meldete einen Fehlalarm. Dann kam die zweite Rakete, die dritte, die vierte, die fünfte. Auch das waren für einen Angriff viel zu wenige. Petrow blieb dabei, obwohl er keinen Beweis hatte. Die Chancen schätzte er selbst auf fünfzig zu fünfzig. 17 Minuten dauerte es, bis klar war, dass nichts einschlug."
+     },
+     {
+      "t": "h",
+      "text": "Sonne auf Wolken"
+     },
+     {
+      "t": "p",
+      "text": "Was hatte der Satellit gesehen? Keine Rakete, sondern Licht. Die Sonne stand so, dass sie sich an hohen Wolken über einem Raketenstützpunkt spiegelte, genau im falschen Winkel und genau an der Grenze zwischen Tag und Nacht. Das Warnsystem hieß **Oko**, ein altes russisches Wort für Auge. Dieses Auge war in großer Eile gebaut worden und noch kaum erprobt. Danach besserte man nach."
+     },
+     {
+      "t": "h",
+      "text": "Der Held, den keiner feiern wollte"
+     },
+     {
+      "t": "p",
+      "text": "Einen Orden gab es für jene Nacht nicht. Man fragte Petrow vielmehr, warum er nicht alles vorschriftsmäßig mitgeschrieben habe. Er habe in einer Hand das Telefon gehabt und in der anderen die Sprechanlage, antwortete er, eine dritte Hand besitze er nicht. Hätte man ihn geehrt, hätte man zugeben müssen, dass das teure System versagt hatte. Die Geschichte blieb geheim. Erst in den Neunzigern wurde sie bekannt. Petrow lebte inzwischen von einer winzigen Rente, seine Frau war schwer krank."
+     },
+     {
+      "t": "p",
+      "text": "Ein Unternehmer aus Oberhausen las davon, flog nach Russland und lud ihn nach Deutschland ein. Später folgten Preise und Journalisten aus aller Welt. Petrow selbst wollte kein Held sein, er habe nur seine Arbeit getan. Als er 2017 starb, erfuhr die Öffentlichkeit monatelang nichts davon. Der Oberhausener rief an, um zum Geburtstag zu gratulieren, und erfuhr es vom Sohn."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein aufwendig erzähltes Video mit Werbung für eine Firmensoftware in der Mitte. Der Kern ist gut belegt, der Titel spitzt zu: Den Befehl zum Gegenschlag hätte die Staatsführung geben müssen, und niemand weiß, ob sie es getan hätte. Auch Einzelnes ist unsicher. Das Video sagt, Petrow sei nicht befördert worden, laut deutscher Wikipedia wurde er es später doch. Und die Quellen sind uneins, was genau er seinen Vorgesetzten wann gemeldet hat."
+     }
+    ]
+   },
+   "sum": "1983 meldete das sowjetische Warnsystem **Oko** fünf anfliegende Atomraketen. Stanislaw Petrow stufte das als **Fehlalarm** ein, weil ein echter Angriff mit Hunderten Raketen beginnen würde und das System neu war. Tatsächlich hatte sich Sonnenlicht an Wolken gespiegelt. Sein Zweifel am Computer hat vermutlich eine Katastrophe verhindert.",
+   "tell": "1983 meldete ein Computer der Sowjetunion fünf amerikanische Atomraketen. In Wahrheit war es Sonnenlicht auf Wolken. Dass nichts passierte, verdanken wir wohl einem Offizier, der fand: Niemand leert einen Eimer mit dem Teelöffel.",
+   "short": [
+    "Kurz nach Mitternacht meldet ein Computer: Eine Atomrakete ist unterwegs, höchste Wahrscheinlichkeit. Ein einzelner Offizier soll sofort Alarm schlagen. Er zögert. Was macht ihn stutzig?",
+    "Es ist nur eine Rakete. Wer einen Atomkrieg beginnt, schickt Hunderte. Dann meldet der Computer vier weitere. Beweisen kann der Offizier nichts, und er bleibt trotzdem dabei: Fehlalarm.",
+    "17 Minuten später ist klar, dass er recht hatte. Die Sonne hatte sich an Wolken gespiegelt, der Satellit hielt das für Raketen. Gefeiert wurde der Mann nicht, denn der Fehler war peinlich."
+   ],
+   "watch": "Ja, wenn du Spannung magst: Die Nacht im Bunker ist animiert und stark erzählt, und eine Journalistin, die Petrow in seiner Küche besucht hat, spricht über ihn. Die Werbung zwischen 7:00 und 8:00 kannst du überspringen.",
+   "moments": [
+    {
+     "at": 148,
+     "text": "Der Alarm geht los"
+    },
+    {
+     "at": 567,
+     "text": "Der Gedanke mit den Teelöffeln"
+    },
+    {
+     "at": 810,
+     "text": "Was der Satellit wirklich gesehen hat"
+    },
+    {
+     "at": 996,
+     "text": "Besuch bei Petrow in der Küche"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Gegenseitige Abschreckung",
+     "text": "Keiner greift an, weil der andere auch nach einem Angriff noch zurückschlagen könnte. Im Kalten Krieg hieß das Gleichgewicht des Schreckens.",
+     "wort": "gegenseitigen Abschreckung"
+    },
+    {
+     "term": "Fehlalarm",
+     "main": true,
+     "text": "Ein Warnsystem schlägt an, obwohl nichts da ist. Je empfindlicher es ist, desto öfter passiert das."
+    },
+    {
+     "term": "Oko",
+     "text": "Das sowjetische System aus Satelliten, das Raketenstarts erkennen sollte. Der Name bedeutet Auge."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum glaubte Petrow nicht an einen Angriff?",
+     "options": [
+      "Er hatte mit Amerika telefoniert",
+      "Fünf Raketen waren viel zu wenige",
+      "Der Computer war ausgefallen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was hatte der Satellit tatsächlich gesehen?",
+     "options": [
+      "Sonnenlicht, das sich an Wolken spiegelte",
+      "Ein Passagierflugzeug",
+      "Einen Vulkanausbruch"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Mit welcher Überlegung erkannte Petrow den Fehlalarm?",
+     "a": "Ein echter Erstschlag käme mit Hunderten Raketen gleichzeitig, nicht mit einer oder fünf. Außerdem war das System neu und unzuverlässig."
+    }
+   ],
+   "related": [
+    "2026-12-gehirn-filtert",
+    "2026-12-zerstreut-seit-1710"
+   ],
+   "flags": [],
+   "art": "auge"
+  },
+  {
+   "id": "2027-01-mh370",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852239035",
+   "topic": "Wissenschaft",
+   "mood": [
+    "staunen",
+    "nachdenken"
+   ],
+   "subtopic": "Flug MH370",
+   "type": "video",
+   "typeLabel": "Animierte Dokumentation",
+   "title": "MH370: Was wir wissen und was nur geraten ist",
+   "source": {
+    "title": "Warum MH370 unmöglich zu finden ist",
+    "publication": "If You Wonder Deutsch",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=I2j2J_YzjYs",
+    "minutes": 26,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Flugzeug, das noch stundenlang leise „Hallo“ sagte",
+    "Pilot, Hacker oder Wurmloch: vier Theorien im Test",
+    "Das Wrackteil am Strand von Réunion"
+   ],
+   "blurb": "Im März 2014 verschwindet ein Flugzeug mit 239 Menschen, und bis heute weiß niemand genau, wo es liegt. Zwischen ernsthaften Spuren wuchern wilde Geschichten, bis hin zum Wurmloch. Diese Karte sortiert: Was ist gemessen, was ist vermutet, und woran erkennt man eine Theorie, die nicht trägt?",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "„Gute Nacht, Malaysian 370“"
+     },
+     {
+      "t": "p",
+      "text": "In der Nacht zum 8. März 2014 startet in Kuala Lumpur eine Boeing 777 nach Peking. An Bord sind 239 Menschen. Um 1:19 Uhr verabschiedet sich das Cockpit von der malaysischen Flugsicherung, die vietnamesische soll übernehmen. Zwei Minuten später ist das Flugzeug vom Bildschirm verschwunden. Genau in der Lücke zwischen zwei Zuständigkeiten, in der es am längsten dauert, bis jemand etwas merkt. Das Video prüft vier Erklärungen und beginnt zum Glück mit dem, was feststeht."
+     },
+     {
+      "t": "h",
+      "text": "Was sicher ist"
+     },
+     {
+      "t": "p",
+      "text": "Der **Transponder**, das Gerät, das Name und Höhe eines Flugzeugs sendet, war plötzlich stumm. Das Militärradar sah die Maschine aber noch etwa eine Stunde lang. Sie drehte scharf um und flog quer über Malaysia zurück. Diese Kurve war so eng, dass der Autopilot sie nicht geflogen sein kann. Jemand saß am Steuer."
+     },
+     {
+      "t": "p",
+      "text": "Danach gab es nur noch ein einziges Lebenszeichen. In regelmäßigen Abständen meldete sich ein Satellitengerät an Bord automatisch, ohne Text und ohne Ort. Fachleute nennen das einen **Handshake**, einen Händedruck. Aus der Zeit, die das Signal brauchte, ließ sich errechnen, wie weit das Flugzeug vom Satelliten entfernt war."
+     },
+     {
+      "t": "easy",
+      "text": "Stell dir einen Freund vor, der im Nebel nur „Hallo“ ruft. Du hörst, wie weit er weg ist, aber nicht, in welcher Richtung. Er kann überall auf einem Kreis um dich stehen."
+     },
+     {
+      "t": "p",
+      "text": "Der letzte dieser Kreise heißt der siebte Bogen. Weitere Messwerte, Treibstoff und Flugleistung sprechen für sein südliches Ende, weit draußen im Indischen Ozean."
+     },
+     {
+      "t": "h",
+      "text": "Theorie eins: der Kapitän"
+     },
+     {
+      "t": "p",
+      "text": "Am häufigsten fällt der Verdacht auf den Kapitän. Auf seinem Flugsimulator zu Hause fanden sich Punkte einer Route, die ebenfalls im südlichen Indischen Ozean endete. Das passt zur handgeflogenen Kurve. Doch Geldsorgen oder seelische Probleme fand man nicht, und ob alle Punkte zu einem einzigen Flug gehörten, ist unklar. Ein Verdacht mit Gewicht also, aber kein Beweis gegen einen Toten, der sich nicht wehren kann."
+     },
+     {
+      "t": "h",
+      "text": "Theorie zwei und drei: Hacker und Wurmloch"
+     },
+     {
+      "t": "p",
+      "text": "Ein amerikanischer Journalist vermutet, russische Agenten hätten durch eine Luke die Elektronik erreicht, die Satellitendaten gefälscht und das Flugzeug nach Norden entführt. Nur lässt sich eine Boeing 777 von dort unten nicht lenken. Sie hätte außerdem unbemerkt an Ländern wie Indien und China vorbeifliegen müssen, und ein Grund fehlt."
+     },
+     {
+      "t": "p",
+      "text": "Noch weiter geht die Geschichte mit drei leuchtenden Kugeln, die das Flugzeug in einem angeblichen Geheimvideo umkreisen und wegzaubern. Beide Theorien scheitern am selben Gegenstand. 2015 wurde auf der Insel Réunion ein Stück Flügel angespült, ein **Flaperon**, und Nummern im Inneren bewiesen, dass es zu MH370 gehört. Was im Wurmloch verschwindet, liegt später nicht am Strand."
+     },
+     {
+      "t": "h",
+      "text": "Theorie vier: der Geisterflug"
+     },
+     {
+      "t": "p",
+      "text": "2005 verlor ein Flugzeug der Gesellschaft Helios den Kabinendruck. Alle wurden bewusstlos, und die Maschine flog geradeaus, bis der Tank leer war. War es hier auch so? Die vielen Kurven am Anfang sprechen dagegen, sagt das Video. Das gilt allerdings nur für den Anfang. Für die letzten Stunden über dem Meer, ohne Kurven und ohne Funk, hielten australische Ermittler gerade das für die passendste Erklärung."
+     },
+     {
+      "t": "h",
+      "text": "Die Suche geht weiter"
+     },
+     {
+      "t": "p",
+      "text": "Mehr als 120.000 Quadratkilometer Meeresboden wurden abgesucht, eine Fläche größer als Bulgarien, in kilometertiefem Wasser. Gefunden wurde das Wrack nicht. Im Dezember 2026 hat eine Spezialfirma die Suche noch einmal aufgenommen. Bezahlt wird sie nur, wenn sie Erfolg hat."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein unterhaltsam gemachtes Video, das auch abwegigen Behauptungen viel Zeit gibt, sie aber einordnet. Manches ist ungenau: Der Satellit steht viel höher, als dort gesagt wird. Verglichen wurde es mit dem englischen Wikipedia-Artikel, aus dem auch der Stand der Suche kommt. Der malaysische Abschlussbericht von 2018 lässt ausdrücklich offen, ob ein Pilot oder jemand anderes das Flugzeug umgelenkt hat. Solange das Wrack fehlt, bleibt jede Erklärung vorläufig."
+     }
+    ]
+   },
+   "sum": "Sicher ist: MH370 wurde **von Hand** umgelenkt und flog noch stundenlang weiter. Das verraten automatische **Handshakes** mit einem Satelliten, die nach Süden in den Indischen Ozean weisen. Angeschwemmte **Wrackteile** widerlegen Geschichten von Entführung nach Norden oder Wurmlöchern. Wer das Flugzeug lenkte und warum, ist bis heute offen.",
+   "tell": "Wohin MH370 geflogen ist, weiß man nur, weil sich ein Gerät an Bord noch stundenlang automatisch bei einem Satelliten meldete. Es sagte nicht, wo es war. Aber die Laufzeit verriet, wie weit weg.",
+   "short": [
+    "Ein Flugzeug mit 239 Menschen sagt Gute Nacht und verschwindet vom Radar. Es gibt keinen Notruf und keine Absturzstelle. Wie findet man etwas, das sich nicht meldet?",
+    "Ganz stumm war es nicht. Ein Gerät an Bord grüßte weiter einen Satelliten, stundenlang und von allein. Daraus ließ sich ein riesiger Kreis berechnen, auf dem das Flugzeug gewesen sein muss.",
+    "Dann spülte das Meer ein Flügelteil an. Damit waren Wurmlöcher und geheime Landeplätze vom Tisch. Offen blieb die wichtigste Frage: Wer saß am Steuer, als die Maschine umkehrte?"
+   ],
+   "watch": "Die Animationen zeigen die Flugroute sehr anschaulich, dafür lohnt sich das erste Drittel. Der Mittelteil über Hacker und Wurmlöcher ist eher Unterhaltung. Wer nur wissen will, was feststeht, hat es hier schon gelesen.",
+   "moments": [
+    {
+     "at": 252,
+     "text": "Die Kehrtwende, von Hand geflogen"
+    },
+    {
+     "at": 412,
+     "text": "Die stillen Signale an den Satelliten"
+    },
+    {
+     "at": 878,
+     "text": "Was der siebte Bogen verrät"
+    },
+    {
+     "at": 1329,
+     "text": "Helios 522, der echte Geisterflug"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Transponder",
+     "text": "Ein Gerät im Flugzeug, das auf Anfrage Kennung und Höhe sendet. Ohne ihn ist man auf dem normalen Radar der Flugsicherung kaum zu sehen."
+    },
+    {
+     "term": "Handshake",
+     "text": "Der kurze automatische Gruß, mit dem zwei Geräte prüfen, ob die Verbindung noch steht."
+    },
+    {
+     "term": "Flaperon",
+     "text": "Eine bewegliche Klappe am Flügel, die beim Lenken und beim Langsamfliegen hilft."
+    },
+    {
+     "term": "Theorie und Beleg",
+     "main": true,
+     "text": "Eine Theorie erklärt etwas. Tragfähig ist sie erst, wenn sie auch zu den Funden passt, die ihr unbequem sind.",
+     "wort": "Beide Theorien"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Woher weiß man, dass MH370 noch stundenlang flog?",
+     "options": [
+      "Von Funksprüchen der Crew",
+      "Von automatischen Signalen an einen Satelliten",
+      "Von Fischern, die es sahen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was widerlegt die Geschichte vom Wurmloch?",
+     "options": [
+      "Angespülte Teile des Flugzeugs",
+      "Der Wetterbericht",
+      "Ein Geständnis"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was steht bei MH370 fest, und was nicht?",
+     "a": "Fest steht, dass es von Hand umgelenkt wurde und wohl im südlichen Indischen Ozean endete. Offen ist, wer es lenkte, warum und wo das Wrack liegt."
+    }
+   ],
+   "related": [
+    "2026-12-kein-gluecklicher-zufall",
+    "2027-01-petrow-fehlalarm"
+   ],
+   "flags": [],
+   "art": "satellit"
+  },
+  {
+   "id": "2027-01-anden-571",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852272733",
+   "topic": "Geschichte",
+   "mood": [
+    "staunen",
+    "nachdenken"
+   ],
+   "subtopic": "Flug 571",
+   "type": "video",
+   "typeLabel": "Videoreportage",
+   "title": "72 Tage im Eis: Das Wunder in den Anden",
+   "source": {
+    "title": "Der unglaubliche Absturz von Flug 571: Überlebenskampf in den Bergen",
+    "publication": "tatsache",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=28a-XbfPL7U",
+    "minutes": 18,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Radio, das sagt: Wir suchen nicht mehr",
+    "Eine Entscheidung, die niemand treffen möchte",
+    "Zehn Tage zu Fuß über die Berge"
+   ],
+   "blurb": "Ein Flugzeug mit einer jungen Rugbymannschaft stürzt 1972 in die Anden. Nach acht Tagen hören die Überlebenden im Radio, dass die Suche nach ihnen beendet ist. Warten hilft jetzt nicht mehr. Die Geschichte von 16 Menschen, die nach 72 Tagen trotzdem nach Hause kamen.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Auf dem Weg zu einem Freundschaftsspiel"
+     },
+     {
+      "t": "p",
+      "text": "Sie waren jung, gut gelaunt und wollten in Chile Rugby spielen. Am 12. Oktober 1972 startete in Montevideo ein Flugzeug der uruguayischen Luftwaffe mit der Mannschaft der Old Christians, dazu Betreuer, Verwandte und Freunde. 45 Menschen waren an Bord. Wegen eines Unwetters mussten sie in Argentinien übernachten. Am nächsten Tag ging es weiter, und vor ihnen lagen die Anden. Die Maschine konnte nicht hoch genug steigen, um einfach darüber hinwegzufliegen, sie musste einen Pass nehmen."
+     },
+     {
+      "t": "h",
+      "text": "Der Irrtum in den Wolken"
+     },
+     {
+      "t": "p",
+      "text": "Ohne Sicht auf den Boden glaubten die Piloten, sie hätten das Gebirge schon hinter sich. Ein schwerer **Navigationsfehler**. Laut Wikipedia bremste Gegenwind das Flugzeug, sodass es viel weniger weit gekommen war als berechnet. Sie meldeten die falsche Position, drehten nach Norden und gingen in den Sinkflug, mitten hinein in die höchsten Gipfel. Beide Flügel und das Heck brachen ab. Der Rumpf schoss wie ein Schlitten einen Schneehang hinunter und blieb in knapp 4000 Metern Höhe liegen. Zwölf Menschen starben beim Absturz, fünf weitere in der ersten Nacht."
+     },
+     {
+      "t": "h",
+      "text": "Die Nächte"
+     },
+     {
+      "t": "p",
+      "text": "Die Überlebenden verbarrikadierten das offene Ende des Rumpfs mit Koffern und Sitzen. Draußen fiel die Temperatur auf minus 30 bis minus 40 Grad. Sie lagen eng beieinander und wechselten nachts reihum die Plätze, damit niemand zu lange am Rand fror. Ein Suchflugzeug flog über sie hinweg. Sie jubelten, doch ein weißer Rumpf im Schnee ist von oben kaum zu erkennen. Am achten Tag hörten sie in einem kleinen Radio, dass die Suche eingestellt war."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist, als würdest du im tiefen Wald auf Hilfe warten und dann im Autoradio hören, dass man deinen Namen von der Liste gestrichen hat. Ab jetzt bist du selbst die Rettung."
+     },
+     {
+      "t": "h",
+      "text": "Das Undenkbare"
+     },
+     {
+      "t": "p",
+      "text": "Zu essen hatten sie ein paar Tafeln Schokolade, Kekse und etwas Wein. Das war schnell aufgebraucht, und in Eis und Fels wächst nichts. In dieser Extremsituation sprachen sie irgendwann aus, was alle dachten: Überleben konnten sie nur, wenn sie das Fleisch der Toten aßen. Es waren ihre Freunde und Angehörigen. Einige weigerten sich zunächst. Dann taten es alle. Nach 16 Tagen kam nachts eine Lawine, füllte den Rumpf und tötete acht von ihnen. Tagelang saßen die übrigen unter dem Schnee fest, nass und fast ohne Platz."
+     },
+     {
+      "t": "h",
+      "text": "Zu Fuß ins Unbekannte"
+     },
+     {
+      "t": "p",
+      "text": "Am 12. Dezember brachen die drei Kräftigsten auf: Nando Parrado, Roberto Canessa und Antonio Vizintín. Ihren Schlafsack hatten sie sich aus Dämmstoff des Flugzeugs gebaut. Als sie nach drei Tagen auf einem Gipfel standen, hofften sie auf grüne Täler. Sie sahen nur weitere Berge. Vizintín kehrte um, damit das Essen für zwei länger reichte. Die anderen gingen weiter, insgesamt zehn Tage lang, bis der Schnee aufhörte und ein Fluss begann."
+     },
+     {
+      "t": "p",
+      "text": "Am anderen Ufer saß ein Mann auf einem Pferd. Das Wasser war zu laut zum Rufen, also banden sie eine Nachricht an einen Stein und warfen ihn hinüber. Der Hirte Sergio Catalán holte Hilfe. Hubschrauber flogen die übrigen 14 in zwei Runden aus, die letzten am 23. Dezember. Nach 72 Tagen lebten noch 16 von 45."
+     },
+     {
+      "t": "h",
+      "text": "Was davon bleibt"
+     },
+     {
+      "t": "p",
+      "text": "Viele der Geretteten wohnten später im selben Viertel von Montevideo, einige schrieben Bücher, es gibt ein Museum. Im Video spricht Vizintín selbst. Dass diese Geschichte so oft erzählt wird, liegt wohl nicht am Schrecken. Sie handelt davon, wie eine Gruppe zusammenhält, wenn niemand mehr kommt."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Eine gut gemachte Reportage von tatsache, einem Kanal von funk. Ein Überlebender und ein Luftfahrtexperte kommen zu Wort. Verglichen wurde sie mit dem deutschen Wikipedia-Artikel, aus dem auch Gegenwind, Vorräte und Gipfelblick stammen. In Einzelheiten weichen die Angaben ab, etwa bei der Höhe der Absturzstelle. Dass die Überreste nie geborgen wurden, stimmt insofern, als sie nahe der Unglücksstelle begraben sind. Warum sich die Piloten so stark verschätzten, ist nicht völlig geklärt."
+     }
+    ]
+   },
+   "sum": "1972 stürzte ein Flugzeug mit 45 Menschen wegen eines **Navigationsfehlers** in die Anden. Die Suche endete nach acht Tagen. Die Überlebenden hielten in Kälte und Hunger zusammen und aßen schließlich das Fleisch der Toten. Nach gut zwei Monaten holten zwei von ihnen zu Fuß Hilfe. **16 Menschen** wurden gerettet.",
+   "tell": "Nach dem Absturz in den Anden gingen zwei junge Männer zehn Tage lang durchs Gebirge. Am Ende trafen sie einen Hirten, aber der Fluss dazwischen war zu laut. Also warfen sie ihm einen Brief hinüber, um einen Stein gewickelt.",
+   "short": [
+    "Ein Flugzeugrumpf im Schnee, fast 4000 Meter hoch, darin junge Rugbyspieler. Nach acht Tagen läuft in einem kleinen Radio die Nachricht: Die Suche ist beendet. Und jetzt?",
+    "Es gibt nichts zu essen, nachts werden es minus 30 Grad und weniger. Sie treffen eine Entscheidung, die niemand treffen möchte, um am Leben zu bleiben. Dann begräbt sie eine Lawine.",
+    "Als klar ist, dass niemand kommt, brechen die Kräftigsten zu Fuß auf. Zwei von ihnen erreichen nach zehn Tagen ein Tal und finden Hilfe. 16 von 45 Menschen überleben."
+   ],
+   "watch": "Ja, vor allem wegen Antonio Vizintín, der selbst dabei war und ruhig davon erzählt. Die nachgestellten Bilder machen die Kälte spürbar. Wer bei Absturz und Hunger empfindlich ist, bleibt besser bei der Erklärung.",
+   "moments": [
+    {
+     "at": 205,
+     "text": "Der verhängnisvolle Navigationsfehler"
+    },
+    {
+     "at": 495,
+     "text": "Ein Flugzeug fliegt über sie hinweg"
+    },
+    {
+     "at": 732,
+     "text": "Die Lawine in der Nacht"
+    },
+    {
+     "at": 860,
+     "text": "Der Reiter am anderen Ufer"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Navigationsfehler",
+     "main": true,
+     "text": "Man glaubt, woanders zu sein, als man ist. Ohne Sicht und mit Gegenwind kann das schnell passieren."
+    },
+    {
+     "term": "Extremsituation",
+     "text": "Eine Lage, in der die üblichen Regeln des Alltags nicht mehr ausreichen und jede Entscheidung schwer wiegt."
+    },
+    {
+     "term": "Andenpass",
+     "text": "Ein niedrigerer Übergang zwischen hohen Gipfeln, hier der Planchón-Pass. Flugzeuge mit wenig Leistung mussten solche Lücken nutzen.",
+     "wort": "einen Pass nehmen"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wie erfuhren die Überlebenden, dass niemand mehr suchte?",
+     "options": [
+      "Durch einen abgeworfenen Brief",
+      "Aus einem kleinen Radio",
+      "Von einem Hirten"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Warum kehrte einer der drei Männer um?",
+     "options": [
+      "Damit das Essen für zwei länger reichte",
+      "Weil er Heimweh hatte",
+      "Weil er einen Hubschrauber hörte"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Wie kam die Rettung für die Überlebenden von Flug 571 zustande?",
+     "a": "Zwei von ihnen gingen zehn Tage zu Fuß durch die Berge, bis sie einen Hirten trafen, der Hilfe holte."
+    }
+   ],
+   "related": [
+    "2027-01-radevormwald",
+    "2026-12-langeweile-auf-dem-mars"
+   ],
+   "flags": [],
+   "art": "flugzeug"
+  }
+ ]
+}
