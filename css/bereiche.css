@@ -144,3 +144,4 @@
 .erkannt-bild { flex: none; }
 .erkannt-bild:has(.da) > .symbol { display: none; }
 .wunschliste a { color: inherit; }
+.wunschkarten .zeile:last-child { border-bottom: 0; }

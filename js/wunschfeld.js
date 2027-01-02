@@ -5,13 +5,15 @@ import { oeffneImport, schickeAnClaude } from './einlesen.js';
 import { linkAus } from './eintrag.js';
 import { alleKarten } from './karten.js';
 import { oeffneKartenblatt } from './kartenliste.js';
+import { istVideo } from './original.js';
 import { ANLEITUNG } from './profil.js';
+import { datenZu, istGelesen } from './nutzerdaten.js';
 import { baueSchonda } from './schonda.js';
-import { texteVon } from './sprache.js';
 import { istVerbunden, problemDerAblage } from './uebertragung.js';
 import { oeffneVerbinden } from './verbinden.js';
 import { videoVon } from './video.js';
 import { baueVorschau } from './vorschau.js';
+import { baueZeile } from './zeile.js';
 import { baueWunschfelder, erfuellteWuensche, merkeGeschickt, merkeWunsch, nameVon, neueWuensche, offeneWuensche, stehtSchonDa, wunschText } from './wuensche.js';
 
 export async function oeffneWunschfeld() {
@@ -83,9 +85,14 @@ export async function oeffneWunschfeld() {
   function zeichne() {
     const offene = offeneWuensche(karten);
     const neue = neueWuensche(karten);
-    const fertige = erfuellteWuensche(karten);
+    const fertige = [...new Set(erfuellteWuensche(karten).map(({ karte }) => karte))];
+    const neuDa = fertige.filter((karte) => !istGelesen(datenZu(karte.id)));
+    const gelesene = fertige.filter((karte) => !neuDa.includes(karte));
+    const zeile = (karte) => baueZeile(karte, [karte.topic, istVideo(karte) && 'Video', karte.explanation.minutes && `Erklärung, ${karte.explanation.minutes} Min`], () => { schliesse(); oeffneKartenblatt(karte); });
     const verbunden = istVerbunden() && !problemDerAblage();
     listen.replaceChildren(...[
+      neuDa.length > 0 && baue('h3', {}, neuDa.length === 1 ? 'Deine Karte ist da' : 'Deine Karten sind da'),
+      neuDa.length > 0 && baue('div', { class: 'wunschkarten' }, ...neuDa.map(zeile)),
       offene.length > 0 && baue('h3', {}, 'Noch offen'),
       offene.length > 0 && baue('ul', { class: 'wunschliste' }, ...offene.map(({ id, titel, link, genauer, geschicktAm }) => (id === inArbeit ? baue('li', {}, baueWunschfelder(id, () => bearbeite(null))) : baue('li', {}, videoVon(link) && baueVorschau(link, { klein: true }), baue('span', {}, nameVon({ titel, link }), link && baue('small', {}, baue('a', { href: link, target: '_blank', rel: 'noopener noreferrer' }, link.replace(/^https?:\/\/(www\.)?/, ''))), genauer && baue('small', {}, genauer), geschicktAm && baue('small', {}, `Bei Claude seit ${new Date(geschicktAm).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' })}`)),
         baue('button', { type: 'button', class: 'textknopf', 'aria-label': `„${nameVon({ titel, link })}“ bearbeiten`, klick: () => bearbeite(id) }, 'Bearbeiten'), baueVorhandene({ id, titel, link }))))),
@@ -96,9 +103,7 @@ export async function oeffneWunschfeld() {
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => schicke(verbunden || neue.length === 0 ? offene : neue) }, verbunden ? 'Nicht warten, selbst schicken' : neue.length > 0 ? 'An Claude schicken' : 'Nochmal schicken'),
       offene.length > 0 && baue('button', { type: 'button', class: 'gross', klick: () => { schliesse(); oeffneImport({ antwort: true }); } }, 'Antwort einfügen'),
       !verbunden && !problemDerAblage() && baue('button', { type: 'button', class: 'textknopf', klick: richteEin }, 'Automatisch schicken lassen'),
-      fertige.length > 0 && baue('h3', {}, 'Deine Karte ist da'),
-      fertige.length > 0 && baue('ul', { class: 'wunschliste' }, ...fertige.map(({ karte }) => baue('li', {}, baue('span', {}, texteVon(karte).titel),
-        baue('button', { type: 'button', class: 'textknopf', klick: () => { schliesse(); oeffneKartenblatt(karte); } }, 'Ansehen')))),
+      gelesene.length > 0 && baue('details', { class: 'check' }, baue('summary', {}, 'Wünsche, die du schon gelesen hast'), ...gelesene.map(zeile)),
     ].filter(Boolean));
   }
 

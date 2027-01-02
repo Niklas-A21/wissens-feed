@@ -6,6 +6,7 @@ export const WUNSCHHINWEIS = 'Das wolltest du wissen';
 
 const TAG = 24 * 60 * 60 * 1000;
 const NEU_BONUS = 5; // Neue Karten haben Vorrang vor bekannten.
+const WUNSCHANTEIL = 0.4; // Höchstens so viel einer Runde sind erfüllte Wünsche, der Rest bleibt bunt.
 const WENIGE_THEMEN = 4; // Darunter wäre jede Karte eine „Überraschung“.
 
 // Ab wann darf die Karte wieder erscheinen? 0 = sofort, Infinity = nicht mehr von selbst.
@@ -61,7 +62,9 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
   if (aufgehoben && groesse > 1) besondere.set(aufgehoben, 'Für später aufgehoben');
 
   // Karten zu deinen Wünschen kommen sofort dran.
-  for (const karte of normale.filter((eine) => gewuenscht(eine) && !datenZu(eine.id).zuletztGezeigt).slice(0, 2)) besondere.set(karte, WUNSCHHINWEIS);
+  const wuensche = mische(normale.filter((eine) => gewuenscht(eine) && !datenZu(eine.id).zuletztGezeigt));
+  const spaetere = wuensche.splice(wunschplaetze(groesse)); // Die übrigen warten auf die nächste Runde.
+  for (const karte of wuensche) besondere.set(karte, WUNSCHHINWEIS);
 
   const themen = [...new Set(normale.map((karte) => karte.topic))].sort((a, b) => gewichtVon(a) - gewichtVon(b));
   if (ueberraschung && themen.length >= WENIGE_THEMEN) {
@@ -69,7 +72,9 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
     if (!besondere.has(karte)) besondere.set(karte, 'Überraschung');
   }
 
-  const rest = lose(normale.filter((karte) => !besondere.has(karte)), datenZu, gewichtVon).slice(0, groesse - besondere.size);
+  const frei = Math.max(0, groesse - besondere.size);
+  const rest = lose(normale.filter((karte) => !besondere.has(karte) && !spaetere.includes(karte)), datenZu, gewichtVon).slice(0, frei);
+  for (const karte of spaetere.filter((eine) => !besondere.has(eine)).slice(0, frei - rest.length)) besondere.set(karte, WUNSCHHINWEIS);
 
   // Wer die App oft öffnet, ist schnell durch. Dann füllen die Karten auf, die am längsten nicht zu sehen waren.
   const fehlen = groesse - rest.length - besondere.size;
@@ -80,6 +85,16 @@ export function waehleRunde({ karten, datenZu, gewichtVon, groesse, gewuenscht =
 
   const auswahl = wechsleThemenAb(mische([...rest, ...auffueller, ...besondere.keys()]));
   return { auswahl: auswahl.map((karte) => ({ karte, anlass: besondere.get(karte) ?? '' })), nochmal: false };
+}
+
+const wunschplaetze = (groesse) => Math.max(2, Math.round(groesse * WUNSCHANTEIL));
+
+// Frisch eingetroffene Karten für eine laufende Runde mit so vielen freien Plätzen: Wünsche zuerst, aber
+// nicht alle auf einmal, und die Themen wechseln sich ab.
+export function ordneNeue(neue, gewuenscht, plaetze) {
+  const wuensche = mische(neue.filter(gewuenscht));
+  const spaetere = wuensche.splice(wunschplaetze(plaetze));
+  return wechsleThemenAb([...wuensche, ...mische(neue.filter((karte) => !gewuenscht(karte))), ...spaetere].slice(0, plaetze));
 }
 
 function mische(liste) {

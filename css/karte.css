@@ -400,3 +400,8 @@
 .vorne .bild:has(.vorschau.da) .motiv { opacity: 0; }
 .vorschaulink { display: block; }
 .vorschaulink:not(:has(.da)) { display: none; }
+/* Der Knopf „Worauf hast du Lust?“ soll das Vorschaubild nicht verdecken. Auf kleinen Handys fehlt dafür der Platz. */
+@media (min-height: 760px) {
+  .vorne .bild:has(.vorschau) { min-height: 37%; }
+  .bild:has(.lustknopf) .vorschau { bottom: 64px; max-height: calc(100% - var(--ab) - 70px); }
+}

@@ -6,17 +6,20 @@ import { gibtEsFakten } from './fakten.js';
 import { LANG_AB, KURZ_BIS, STIMMUNGEN, THEMEN } from './konfiguration.js';
 import { zeichneMotiv } from './motive.js';
 import { datenZu } from './nutzerdaten.js';
-import { nachLust } from './runde.js';
+import { hatArtikel, istVideo } from './original.js';
+import { nachLust, WUNSCHHINWEIS } from './runde.js';
 import { faerbe } from './themen.js';
 import { offeneWoerter } from './woerter.js';
 
 // Eine Lust hat: name, passt(karte), anlass (steht auf den Karten), thema (nur bei Themen), haeppchen (nur Fakten und Wörter)
 const kurz = { name: 'Kurze Artikel', anlass: 'Kurzer Artikel', passt: ({ source }) => source?.minutes <= KURZ_BIS };
 const lang = { name: 'Lange Artikel', anlass: 'Zum Vertiefen', passt: ({ source }) => source?.minutes >= LANG_AB };
+const videos = { name: 'Videos', passt: (karte) => istVideo(karte) && hatArtikel(karte) };
 const haeppchen = { name: 'Häppchen', haeppchen: true, passt: () => false };
 
-// karten: alle, die zur Wahl stehen. waehle(lust) startet die Runde.
-export function oeffneLustwahl(karten, waehle) {
+// karten: alle, die zur Wahl stehen. gewuenschte: die zu deinen Wünschen passen (ein Set). waehle(lust) startet die Runde.
+export function oeffneLustwahl(karten, gewuenschte, waehle) {
+  const meine = { name: 'Meine Wünsche', anlass: WUNSCHHINWEIS, passt: (karte) => gewuenschte.has(karte) };
   const gibtEs = ({ passt }) => nachLust({ karten, datenZu, passt, groesse: 1 }).length > 0;
   const nimm = (lust) => () => { schliesse(); waehle(lust); };
 
@@ -29,7 +32,7 @@ export function oeffneLustwahl(karten, waehle) {
       return kachel;
     });
 
-  const mengen = [(gibtEsFakten() || offeneWoerter().length > 0) && haeppchen, gibtEs(kurz) && kurz, gibtEs(lang) && lang].filter(Boolean)
+  const mengen = [(gibtEsFakten() || offeneWoerter().length > 0) && haeppchen, gibtEs(meine) && meine, gibtEs(videos) && videos, gibtEs(kurz) && kurz, gibtEs(lang) && lang].filter(Boolean)
     .map((lust) => baue('button', { type: 'button', klick: nimm(lust) }, lust.name));
 
   const themen = Object.keys(THEMEN)
@@ -44,6 +47,6 @@ export function oeffneLustwahl(karten, waehle) {
   const gruppe = (titel, klasse, knoepfe) => knoepfe.length > 0 && baue('div', { class: klasse, role: 'group', 'aria-label': titel }, ...knoepfe);
   const schliesse = oeffneBlatt({
     titel: 'Worauf hast du Lust?',
-    inhalt: [gruppe('Stimmung', 'lustkacheln', stimmungen), gruppe('Länge', 'lustreihe', mengen), gruppe('Thema', 'lustreihe', themen)].filter(Boolean),
+    inhalt: [gruppe('Stimmung', 'lustkacheln', stimmungen), gruppe('Art und Länge', 'lustreihe', mengen), gruppe('Thema', 'lustreihe', themen)].filter(Boolean),
   });
 }

@@ -1,7 +1,7 @@
 // „Gemerkt“ in „Mein Wissen“: Aufgehobenes, Lieblingsstellen, Notizen, Fakten und Weitergewischtes.
 import { baue } from './dom.js';
 import { beurteile, beurteilteFakten } from './fakten.js';
-import { oeffneKartenblatt, suchtext } from './kartenliste.js';
+import { enthaelt, oeffneKartenblatt, suchtext } from './kartenliste.js';
 import { baueStelle, bearbeiteStelle } from './leseansicht.js';
 import { alleMarkierungen } from './markierungen.js';
 import { oeffneNotiz } from './notiz.js';
@@ -49,7 +49,7 @@ export function baueGemerktes() {
     suche.hidden = eintraege.length === 0;
 
     const wort = suche.value.trim().toLowerCase();
-    const sichtbar = eintraege.filter(({ karte, text }) => (!thema || karte.topic === thema) && (!wort || text.toLowerCase().includes(wort)));
+    const sichtbar = eintraege.filter(({ karte, text }) => (!thema || karte.topic === thema) && (!wort || enthaelt(text.toLowerCase(), wort)));
     liste.replaceChildren(...sichtbar.map(({ baue: bauen }) => bauen()));
     if (sichtbar.length === 0) liste.append(baue('p', { class: 'leer' }, eintraege.length === 0 ? LEER[fach] : 'Dazu habe ich nichts gefunden.'));
   }

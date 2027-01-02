@@ -21,7 +21,7 @@ import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink } from './original.js';
 import { berechneProfil } from './profil.js';
 import { beiRueckkehr } from './rueckkehr.js';
-import { mitFrischemAnfang, nachLust, waehleRunde, WUNSCHHINWEIS } from './runde.js';
+import { mitFrischemAnfang, nachLust, ordneNeue, waehleRunde, WUNSCHHINWEIS } from './runde.js';
 import { lies, speichere } from './speicher.js';
 import { istTagesspielOffen } from './spiel.js';
 import { baueSpielseite } from './spielen.js';
@@ -87,8 +87,8 @@ export async function uebernimmNeueKarten() {
 function tauscheNeueEin(neue) {
   if (neue.length === 0 || !runde.gemischt) return false; // Wer sich etwas Bestimmtes gewünscht hat, bekommt auch das.
   const gewuenschte = kartenZuWuenschen(neue);
-  const reihenfolge = [...neue].sort((a, b) => gewuenschte.has(b) - gewuenschte.has(a));
   const frei = runde.plaetze.filter(({ typ, id, anlass }, i) => typ === 'karte' && i > runde.position + 1 && !anlass && !runde.gezeigt.includes(id) && !istUmgedreht(id));
+  const reihenfolge = ordneNeue(neue, (karte) => gewuenschte.has(karte), frei.length);
   frei.slice(0, reihenfolge.length).forEach((platz, i) => {
     platz.id = reihenfolge[i].id;
     platz.anlass = gewuenschte.has(reihenfolge[i]) ? WUNSCHHINWEIS : 'Ganz neu';
@@ -153,7 +153,7 @@ function baueHaeppchen(rundenNr) {
   return verteile(plaetze, gleichmaessig(waehleAuffrischungen(plaetze.length), plaetze.length));
 }
 
-const waehleLust = () => oeffneLustwahl(wahlkarten(), (lust) => sichere(neueRunde(lust)));
+const waehleLust = () => oeffneLustwahl(wahlkarten(), kartenZuWuenschen(wahlkarten()), (lust) => sichere(neueRunde(lust)));
 
 // lust: was du unter „Worauf hast du Lust?“ angetippt hast, sonst leer. Siehe lust.js.
 async function neueRunde(lust = null) {

@@ -16,6 +16,12 @@ const kurztexte = (fassung) => (fassung ? [fassung.blurb, ...(fassung.bullets ??
 export const suchtext = (karte) =>
   [karte.title, karte.source?.title, karte.source?.publication, karte.topic, karte.subtopic, ...karte.terms.map((eintrag) => alsBegriff(eintrag).term), ...kurztexte(karte), ...kurztexte(karte.en), datenZu(karte.id).notiz].join(' ').replaceAll('**', '').toLowerCase();
 
+// Kurze Wörter zählen nur am Wortanfang, sonst findet „TED“ auch „started“.
+export const enthaelt = (text, wort) => (wort.length > 3 ? text.includes(wort) : text.split(/[^\p{L}\d]+/u).some((teil) => teil.startsWith(wort)));
+
+// Steht das Wort schon im Titel oder ist es die Quelle, war wahrscheinlich diese Karte gemeint.
+export const trifftGenau = (karte, wort) => enthaelt([karte.title, karte.source?.title, karte.source?.publication].join(' ').toLowerCase(), wort);
+
 export function oeffneKartenblatt(karte) {
   if (istEigen(datenZu(karte.id))) return oeffneEigenesBlatt(karte);
   const texte = texteVon(karte);
