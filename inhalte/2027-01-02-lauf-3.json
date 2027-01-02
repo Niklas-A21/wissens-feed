@@ -1,0 +1,954 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-apollo-13",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852283415",
+   "topic": "Wissenschaft",
+   "mood": [
+    "staunen"
+   ],
+   "subtopic": "Raumfahrt",
+   "type": "video",
+   "typeLabel": "Dokumentarvideo",
+   "title": "Apollo 13: Wie man mit Klebeband vom Mond nach Hause kommt",
+   "source": {
+    "title": "Das Apollo 13 Desaster",
+    "publication": "vince",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=c2tlgRikIjs",
+    "minutes": 22,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Mondflug, den kein Sender zeigen wollte",
+    "Warum man zum Umkehren erst um den Mond herum muss",
+    "Das Loch, das man erst am Ende sah"
+   ],
+   "blurb": "1970 ist der dritte Flug zur Mondlandung so gewöhnlich geworden, dass kaum jemand zusieht. Dann knallt es. Strom, Wärme und Atemluft gehen zur Neige, und die Erde ist über 300.000 Kilometer weit weg. Wie drei Männer und ein Raum voller Ingenieure aus Resten eine Rettung bauten.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die langweilige Mission"
+     },
+     {
+      "t": "p",
+      "text": "Am 11. April 1970 startet Apollo 13. Erst im Sommer zuvor hatte die halbe Welt zugesehen, wie Neil Armstrong den Mond betrat. Nun ist das Ganze schon Routine. Am Tag davor wurde die Trennung der Beatles bekannt, das bewegt die Leute mehr. Zwei Tage später filmen Jim Lovell, Jack Swigert und Fred Haise fröhlich, wie sie durch ihre Kapsel schweben. Sie glauben, die Nation schaue zu. Doch kein Fernsehsender überträgt es. Nur das Kontrollzentrum in Houston sieht die Bilder."
+     },
+     {
+      "t": "h",
+      "text": "Ein Handgriff vor dem Schlafen"
+     },
+     {
+      "t": "p",
+      "text": "Kurz danach bittet Houston um eine Kleinigkeit: einmal die Sauerstofftanks umrühren. Ein Schalter, ein Knall. Die Anzeige von Tank 2 steht auf null, die von Tank 1 fällt. Erst halten alle das für einen Messfehler. Dann schaut Lovell aus dem Fenster und sieht Gas ins All strömen. Es ist ihr Sauerstoff, und aus ihm wird an Bord auch der Strom gemacht."
+     },
+     {
+      "t": "h",
+      "text": "Das Rettungsboot"
+     },
+     {
+      "t": "p",
+      "text": "Das Raumschiff bestand aus drei Teilen: der Kapsel Odyssey, in der die Männer flogen, dem Versorgungsteil mit Tanks und Triebwerk und der **Mondfähre** Aquarius. Die Fähre hatte eigenen Strom und eigene Luft. Also zogen die drei dorthin um. Gedacht war sie für zwei Menschen und zwei Tage. Nun sollte sie drei Menschen rund vier Tage am Leben halten."
+     },
+     {
+      "t": "p",
+      "text": "Einfach umdrehen ging nicht. Das große Triebwerk saß im beschädigten Teil und hätte explodieren können. Stattdessen flogen sie weiter, hinter dem Mond herum. Seine Schwerkraft bog die Bahn in Richtung Erde. Mit dem kleinen Motor der Fähre, der eigentlich nur zum Landen gedacht war, korrigierten sie den Kurs."
+     },
+     {
+      "t": "easy",
+      "text": "Denk an ein Auto mit kaputtem Motor, das bergab auf einen Kreisverkehr zurollt. Du bremst nicht. Du lässt dich einmal herumtragen und kommst auf derselben Straße zurück."
+     },
+     {
+      "t": "h",
+      "text": "Kalt, durstig, müde"
+     },
+     {
+      "t": "p",
+      "text": "Damit der Strom reichte, schalteten sie fast alles aus, auch die Heizung. Es wurde wenige Grad über null. Jeder bekam 200 Milliliter Wasser am Tag, ein kleines Glas. Haise wurde krank und bekam hohes Fieber. Und dann ging die Luft zur Neige, aber anders als gedacht. Sauerstoff war genug da. Gefährlich wurde das **Kohlendioxid**, das die drei selbst ausatmeten. Ersatzfilter gab es in der Kapsel, nur passten sie nicht in die Öffnungen der Fähre."
+     },
+     {
+      "t": "p",
+      "text": "In Houston legten Ingenieure alles auf den Tisch, was es an Bord gab, und bastelten eine Lösung: Schläuche der Raumanzüge, Plastikhüllen, Klebeband. Die Anleitung wurde Schritt für Schritt vorgelesen. Oben bauten sie das Ding nach, und die Werte sanken sofort."
+     },
+     {
+      "t": "h",
+      "text": "Die Erde schaut wieder hin"
+     },
+     {
+      "t": "p",
+      "text": "Jetzt interessierte sich plötzlich jeder für Apollo 13. Menschen standen auf Plätzen und Bahnhöfen vor Bildschirmen. Mitten im Kalten Krieg schickte die Sowjetunion Schiffe, um notfalls zu helfen. Kurz vor der Landung warfen die Männer den beschädigten Teil ab und sahen zum ersten Mal das Ausmaß: Eine ganze Seitenwand fehlte. War auch der **Hitzeschild** getroffen, der die Kapsel beim Eintauchen in die Atmosphäre schützt? Niemand wusste es."
+     },
+     {
+      "t": "p",
+      "text": "Beim Wiedereintritt reißt der Funk immer ab. Nach wenigen Minuten hätte er zurück sein müssen. Es blieb still. Eine Minute länger, dann noch eine. Dann kam die Stimme, und drei Fallschirme standen am Himmel."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Das Video besteht großteils aus echten Aufnahmen der NASA, erzählt von einem deutschen YouTuber im Stil des Spielfilms. Verglichen wurde es mit dem englischen Wikipedia-Artikel. Die Ursache fehlt im Video: Schon Wochen vorher hatte ein überhitzter Tank am Boden Schaden genommen, der Funke beim Umrühren entzündete dann die beschädigte Kabelisolierung. Die berühmte Funkzeile hieß übrigens „Houston, we’ve had a problem“. Die bekannte Fassung in der Gegenwart stammt aus dem Film. Das Bild mit dem Kreisverkehr ist von uns."
+     }
+    ]
+   },
+   "sum": "Eine Explosion nahm Apollo 13 auf dem Weg zum Mond Strom und Sauerstoff. Die Crew überlebte in der **Mondfähre** als Rettungsboot, ließ sich von der **Schwerkraft** des Mondes zurück Richtung Erde lenken und baute aus Plastik, Schläuchen und Klebeband einen Luftfilter. Gelandet wurde nicht, aber alle kamen heim.",
+   "tell": "Die Astronauten von Apollo 13 dachten, ganz Amerika sehe ihnen beim Schweben zu. In Wahrheit übertrug kein einziger Sender. Erst als etwas explodierte, wollten plötzlich Millionen Menschen wissen, wie es ihnen geht.",
+   "short": [
+    "Drei Männer sind auf dem Weg zum Mond. Vor dem Schlafen sollen sie noch kurz einen Schalter umlegen. Es knallt. Aus dem Fenster sehen sie, wie etwas ins All strömt. Was ist das?",
+    "Ihr Sauerstoff, und mit ihm verschwindet der Strom. Umdrehen können sie nicht. Also ziehen sie in die Mondfähre um, die nur für zwei gebaut ist, und fliegen erst einmal weiter.",
+    "Der Mond lenkt sie mit seiner Schwerkraft zurück. Am Ende fehlt ein passender Luftfilter, und Ingenieure am Boden erfinden einen aus dem, was an Bord herumliegt. Alle drei überleben."
+   ],
+   "watch": "Ja, es besteht fast ganz aus alten Aufnahmen und baut die Funkstille am Ende so auf, dass man mitzittert. Manche Funksprüche bleiben auf Englisch. Die Erklärung sagt dir dafür, warum der Tank überhaupt explodierte.",
+   "moments": [
+    {
+     "at": 398,
+     "text": "Der Routinegriff, der alles verändert"
+    },
+    {
+     "at": 618,
+     "text": "Der Umweg um den Mond"
+    },
+    {
+     "at": 866,
+     "text": "Ein Filter aus Schläuchen und Klebeband"
+    },
+    {
+     "at": 1153,
+     "text": "Die Funkstille beim Wiedereintritt"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Schwerkraftmanöver",
+     "text": "Ein Raumschiff lässt sich von der Anziehung eines Himmelskörpers umlenken und spart so Treibstoff.",
+     "wort": "Schwerkraft bog die Bahn"
+    },
+    {
+     "term": "Hitzeschild",
+     "text": "Die Schutzschicht einer Raumkapsel. Beim Eintauchen in die Luft wird sie glühend heiß und hält die Hitze vom Inneren fern."
+    },
+    {
+     "term": "Improvisation",
+     "main": true,
+     "text": "Aus dem, was gerade da ist, eine Lösung bauen, die nie geplant war.",
+     "wort": "bastelten eine Lösung"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum zogen die Astronauten in die Mondfähre um?",
+     "options": [
+      "Sie hatte eigenen Strom und eigene Luft",
+      "Dort war es wärmer",
+      "Sie wollten doch noch landen"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Welches Gas wurde in der Fähre zur Gefahr?",
+     "options": [
+      "Wasserstoff",
+      "Helium",
+      "Das ausgeatmete Kohlendioxid"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Warum flog Apollo 13 erst um den Mond, statt umzudrehen?",
+     "a": "Das große Triebwerk war womöglich beschädigt. Die Schwerkraft des Mondes konnte die Bahn zur Erde zurücklenken."
+    }
+   ],
+   "related": [
+    "2027-01-anden-571",
+    "2026-12-langeweile-auf-dem-mars"
+   ],
+   "flags": [],
+   "art": "rakete"
+  },
+  {
+   "id": "2027-01-lernmethode-321",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852301033",
+   "topic": "Psychologie",
+   "mood": [
+    "nuetzlich"
+   ],
+   "subtopic": "Gedächtnis",
+   "type": "video",
+   "typeLabel": "Kurzes Lernvideo",
+   "title": "Erklär es der Wand: Warum Erinnern mehr bringt als Lesen",
+   "source": {
+    "title": "Memorize Anything So Fast It’s Almost Unfair",
+    "publication": "BetterU",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=nbxi7_I09fI",
+    "minutes": 4,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Wiedererkennen ist noch kein Wissen",
+    "Was dir eine Wand über dich verrät",
+    "Ein Ratschlag, der 400 Jahre alt ist"
+   ],
+   "blurb": "Drei Stunden gelesen und am nächsten Tag ist alles weg. Ein kurzes Video schlägt etwas Einfaches vor: dreimal lesen, zweimal einer Wand erklären, einmal aufschreiben. Der Name ist neu, das Prinzip dahinter uralt und gut erforscht. Und es funktioniert auch bei Dingen, die man einfach gern weitererzählen möchte.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Zwei Freunde, ein Kapitel"
+     },
+     {
+      "t": "p",
+      "text": "Der eine lernt drei Stunden, der andere vierzig Minuten. Am nächsten Tag weiß der Zweite noch fast alles und der Erste fast nichts. Ist der eine einfach klüger? Nein, sagt das Video des Kanals BetterU, er macht etwas anderes. Denk daran, wie du Liedtexte lernst. Niemand liest sie immer wieder durch. Man singt mit, verhaspelt sich, versucht es noch einmal, und nach ein paar Runden sitzt der Text."
+     },
+     {
+      "t": "h",
+      "text": "Drei Runden lesen, aber jede anders"
+     },
+     {
+      "t": "p",
+      "text": "Die Methode heißt 3-2-1. Zuerst wird dreimal gelesen, und zwar so, als käme in zehn Minuten jemand mit einem Quiz. Die erste Runde ist nur für den Überblick: Worum geht es, wie ist es aufgebaut? Nichts anstreichen, nicht hängen bleiben. In der zweiten und dritten Runde schaust du genauer hin, auf Namen, Zahlen und Zusammenhänge."
+     },
+     {
+      "t": "p",
+      "text": "Das allein genügt aber nicht. Beim Lesen erkennt das Gehirn die Dinge nur wieder, und **Wiedererkennen** fühlt sich wie Wissen an, ist aber keins."
+     },
+     {
+      "t": "easy",
+      "text": "Die Melodie aus dem Supermarkt erkennst du sofort. Wenn dich jemand bittet, sie vorzusingen, kommt plötzlich nichts. Genau dieser Unterschied ist gemeint."
+     },
+     {
+      "t": "h",
+      "text": "Der Vortrag vor der Wand"
+     },
+     {
+      "t": "p",
+      "text": "Jetzt kommt der wichtigste Schritt. Buch zu, vor eine Wand stellen und laut erklären, was du gerade gelesen hast. Stottern ist erlaubt. Etwa: Also, die weißen Blutkörperchen bemerken das Virus, und dann machen sie … ja, was eigentlich? An dieser Stelle merkst du, wo dein Wissen aufhört. Das Video nennt diese Lücke das Wertvollste am ganzen Lernen, denn sie zeigt dir genau, was du noch einmal nachlesen musst. Dann erklärst du es der Wand ein zweites Mal."
+     },
+     {
+      "t": "p",
+      "text": "In der Psychologie heißt das **aktives Abrufen**: Man holt etwas aus dem Gedächtnis heraus, statt es noch einmal hineinzustopfen. Jedes Herausholen macht den Weg dorthin ein wenig leichter."
+     },
+     {
+      "t": "h",
+      "text": "Papier lässt sich nicht beschwatzen"
+     },
+     {
+      "t": "p",
+      "text": "Reden hat eine Schwäche. Man kann schnell über Lücken hinweghuschen, mit „irgendwie“ und „und so weiter“. Deshalb kommt zum Schluss ein leeres Blatt. Alles aufschreiben, was noch da ist, ohne zu spicken. Schreiben ist langsam, und auf dem Papier bleibt weiß, was fehlt. Danach vergleichst du mit dem Original und füllst die Löcher."
+     },
+     {
+      "t": "h",
+      "text": "Ein alter Hut, und das ist gut so"
+     },
+     {
+      "t": "p",
+      "text": "Dass Abrufen mehr bringt als Wiederholen, hat nicht dieses Video entdeckt. Schon 1620 schrieb der Philosoph Francis Bacon, zwanzigmal Lesen helfe weniger als zehnmal Lesen mit Versuchen, den Text dazwischen aus dem Kopf aufzusagen. 1890 beobachtete der Psychologe William James dasselbe. Seit mehr als hundert Jahren wird es in Experimenten geprüft, und die Forschung nennt es den **Testeffekt**. Interessant ist eine Feinheit: Direkt nach dem Lernen schneiden die Leser oft besser ab. Erst mit der Zeit drehen die Abfrager das Ergebnis um. Das erklärt, warum sich bloßes Lesen so trügerisch gut anfühlt."
+     },
+     {
+      "t": "p",
+      "text": "Man braucht dafür keine Prüfung. Wer abends beim Essen erzählt, was er tagsüber Spannendes gelesen hat, ruft es ebenfalls ab, nur mit netterem Publikum als einer Wand."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein sehr kurzes Video eines Motivationskanals, der am Ende für seine bezahlten Unterlagen wirbt. Belege nennt es keine, und der Titel verspricht zu viel. Der Kern wird aber vom Testeffekt gestützt, den der englische Wikipedia-Artikel beschreibt. Von dort kommen Bacon, James und die Feinheit mit der Zeit. Ob ausgerechnet drei, zwei und eins die besten Zahlen sind, hat unseres Wissens niemand geprüft. Bekannt ist auch, dass Pausen zwischen den Runden helfen, und die fehlen im Video."
+     }
+    ]
+   },
+   "sum": "Lesen sorgt nur für **Wiedererkennen**. Behalten wird, was man selbst aus dem Gedächtnis holt, das ist **aktives Abrufen**. Das Video schlägt vor: dreimal lesen, zweimal laut erklären, einmal aufschreiben. Die Zahlen sind beliebig, aber der **Testeffekt** dahinter ist seit über hundert Jahren gut untersucht.",
+   "tell": "Schon vor 400 Jahren gab Francis Bacon den Tipp: Zehnmal lesen und dazwischen aus dem Kopf aufsagen bringt mehr als zwanzigmal lesen. Heute nennt man das Testeffekt, und es ist einer der am besten geprüften Lerntricks.",
+   "short": [
+    "Du hast etwas dreimal gelesen und bist sicher: Das sitzt. Am nächsten Tag ist es weg. Warum fühlt sich etwas wie Wissen an, das gar keines ist?",
+    "Beim Lesen erkennt dein Kopf die Sätze nur wieder. Mach das Buch zu und erkläre alles laut einer Wand. Nach wenigen Sätzen stockst du, und genau dort wird es interessant.",
+    "Die Stelle, an der du stockst, zeigt dir, was fehlt. Und der Versuch, sich zu erinnern, macht das Gedächtnis stärker als jedes weitere Lesen."
+   ],
+   "watch": "Nicht nötig. Das Video dauert keine vier Minuten und ist flott gemacht, aber alles Wichtige steht hier, samt der Forschung, die dort fehlt. Der Schluss ist Werbung für weitere Inhalte des Kanals.",
+   "moments": [
+    {
+     "at": 36,
+     "text": "Warum Liedtexte von allein hängen bleiben"
+    },
+    {
+     "at": 85,
+     "text": "Die Wand als Publikum"
+    },
+    {
+     "at": 154,
+     "text": "Das leere Blatt verrät alles"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Testeffekt",
+     "main": true,
+     "text": "Was man sich selbst abfragt, behält man länger als das, was man nur noch einmal liest."
+    },
+    {
+     "term": "Aktives Abrufen",
+     "text": "Etwas aus dem Gedächtnis holen, ohne nachzusehen. Anstrengend, aber wirksam.",
+     "wort": "aktives Abrufen"
+    },
+    {
+     "term": "Wiedererkennen",
+     "text": "Man merkt, dass man etwas schon kennt, könnte es aber nicht selbst erzählen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum reicht mehrmaliges Lesen nicht?",
+     "options": [
+      "Man liest meistens zu langsam",
+      "Man erkennt nur wieder, statt sich zu erinnern",
+      "Die Augen werden müde"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was ist nach dem Video das Wertvollste beim Erklären?",
+     "options": [
+      "Die Stelle, an der man ins Stocken kommt",
+      "Der Applaus",
+      "Dass man besonders schnell spricht"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Was ist der Testeffekt?",
+     "a": "Wer sich selbst abfragt, behält mehr als jemand, der denselben Stoff nur noch einmal liest."
+    }
+   ],
+   "related": [
+    "2026-12-gedaechtnis-in-der-hand",
+    "2026-12-wissen-und-worte"
+   ],
+   "flags": [],
+   "art": "mauer",
+   "en": {
+    "typeLabel": "Short learning video",
+    "bullets": [
+     "Recognising is not yet knowing",
+     "What a wall can tell you about yourself",
+     "A piece of advice that is 400 years old"
+    ],
+    "blurb": "Three hours of reading, and the next day it is all gone. A short video suggests something simple: read three times, explain it to a wall twice, write it down once. The name is new, the principle behind it is ancient and well researched. And it also works for things you would simply love to tell others.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Two friends, one chapter"
+      },
+      {
+       "t": "p",
+       "text": "One studies for three hours, the other for forty minutes. The next day the second still knows almost everything and the first almost nothing. Is one of them simply cleverer? No, says the video from the channel BetterU, he does something different. Think of how you learn song lyrics. Nobody reads them over and over. You sing along, stumble, try again, and after a few rounds the words are there."
+      },
+      {
+       "t": "h",
+       "text": "Three rounds of reading, each one different"
+      },
+      {
+       "t": "p",
+       "text": "The method is called 3-2-1. First you read three times, as if someone were coming with a quiz in ten minutes. The first round is only for the big picture: what is it about, how is it built? Don’t highlight, don’t get stuck. In the second and third rounds you look more closely, at names, numbers and connections."
+      },
+      {
+       "t": "p",
+       "text": "But that alone is not enough. While reading, the brain only recognises things, and **recognition** feels like knowledge without being it."
+      },
+      {
+       "t": "easy",
+       "text": "You know the tune from the supermarket at once. If somebody asks you to sing it, suddenly nothing comes. That is exactly the difference we mean."
+      },
+      {
+       "t": "h",
+       "text": "The lecture in front of the wall"
+      },
+      {
+       "t": "p",
+       "text": "Now comes the most important step. Close the book, stand in front of a wall and explain aloud what you have just read. Stumbling is allowed. Something like: so the white blood cells notice the virus, and then they … well, what do they do? At this point you notice where your knowledge ends. The video calls this gap the most valuable thing in the whole session, because it shows you exactly what to read again. Then you explain it to the wall a second time."
+      },
+      {
+       "t": "p",
+       "text": "Psychology calls this **active recall**: you fetch something out of memory instead of stuffing it in once more. Each time you fetch it, the path there becomes a little easier."
+      },
+      {
+       "t": "h",
+       "text": "Paper cannot be sweet-talked"
+      },
+      {
+       "t": "p",
+       "text": "Talking has a weakness. You can slip past gaps quickly with “somehow” and “and so on”. That is why a blank sheet comes at the end. Write down everything that is still there, no peeking. Writing is slow, and on paper whatever is missing stays white. Afterwards you compare with the original and fill in the holes."
+      },
+      {
+       "t": "h",
+       "text": "An old hat, and a good thing too"
+      },
+      {
+       "t": "p",
+       "text": "This video did not discover that recalling works better than repeating. As early as 1620 the philosopher Francis Bacon wrote that reading twenty times helps less than reading ten times with attempts to recite the text from memory in between. In 1890 the psychologist William James observed the same. It has been tested in experiments for more than a hundred years, and research calls it the **testing effect**. One detail is interesting: right after learning, the readers often do better. Only with time do those who tested themselves turn the result around. That explains why mere reading feels so deceptively good."
+      },
+      {
+       "t": "p",
+       "text": "You do not need an exam for this. Anyone who tells others over dinner about something exciting they read that day is recalling it too, just with a nicer audience than a wall."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A very short video from a motivational channel that advertises its paid material at the end. It gives no evidence, and the title promises too much. But the core is supported by the testing effect described in the English Wikipedia article. Bacon, James and the detail about time come from there. Whether three, two and one are the best numbers is something nobody has tested, as far as we know. It is also known that breaks between rounds help, and the video leaves those out."
+      }
+     ]
+    },
+    "sum": "Reading only produces **recognition**. What we keep is what we fetch from memory ourselves; that is **active recall**. The video suggests reading three times, explaining aloud twice and writing down once. The numbers are arbitrary, but the **testing effect** behind them has been well studied for over a hundred years.",
+    "tell": "Francis Bacon gave this tip 400 years ago: reading ten times and reciting from memory in between beats reading twenty times. Today it is called the testing effect, and it is one of the best-tested learning tricks there is.",
+    "short": [
+     "You have read something three times and feel sure: I’ve got it. The next day it is gone. Why does something feel like knowledge when it isn’t?",
+     "When you read, your head only recognises the sentences. Close the book and explain it all aloud to a wall. After a few sentences you falter, and that is where it gets interesting.",
+     "The spot where you falter shows you what is missing. And the attempt to remember strengthens memory more than any further reading does."
+    ],
+    "watch": "Not necessary. The video takes less than four minutes and is briskly made, but everything important is here, including the research that is missing there. The ending advertises more of the channel’s content.",
+    "moments": [
+     {
+      "at": 36,
+      "text": "Why song lyrics stick by themselves"
+     },
+     {
+      "at": 85,
+      "text": "The wall as an audience"
+     },
+     {
+      "at": 154,
+      "text": "The blank page gives everything away"
+     }
+    ],
+    "terms": [
+     {
+      "term": "Testing effect",
+      "main": true,
+      "text": "What you quiz yourself on stays longer than what you merely read again.",
+      "wort": "testing effect"
+     },
+     {
+      "term": "Active recall",
+      "text": "Fetching something from memory without looking it up. Tiring, but effective.",
+      "wort": "active recall"
+     },
+     {
+      "term": "Recognition",
+      "text": "You notice that you have met something before but could not tell it yourself.",
+      "wort": "recognition"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Why is reading several times not enough?",
+      "options": [
+       "Most of us read too slowly",
+       "You only recognise instead of remembering",
+       "Your eyes get tired"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What does the video call the most valuable part of explaining?",
+      "options": [
+       "The point where you falter",
+       "The applause",
+       "Speaking especially fast"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "What is the testing effect?",
+      "a": "People who quiz themselves remember more than people who just read the same material again."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-schwarm-im-gehirn",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852317554",
+   "topic": "Psychologie",
+   "mood": [
+    "schmunzeln",
+    "staunen"
+   ],
+   "subtopic": "Verliebtsein",
+   "type": "video",
+   "typeLabel": "Kurzes Erklärvideo",
+   "title": "Verknallt: Was im Kopf passiert und was man nur gern behauptet",
+   "source": {
+    "title": "How Your Brain Chooses Your Crush",
+    "publication": "School Of Love",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=9Gr8fXc9HBE",
+    "minutes": 5,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Lust, Verliebtheit, Bindung: drei verschiedene Dinge",
+    "Warum der Mensch vom Nebentisch immer netter wird",
+    "Die Sache mit dem Serotonin stimmt so wohl nicht"
+   ],
+   "blurb": "Ständig an eine Person denken, feuchte Hände, Herzklopfen. Ein kleines Video erklärt das mit drei Systemen und einer Handvoll Botenstoffe. Vieles davon stimmt, eine der beliebtesten Behauptungen wackelt allerdings. Hier steht beides: was man weiß und was sich nur gut anhört.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Diese eine Person"
+     },
+     {
+      "t": "p",
+      "text": "Du sitzt in der Bahn und denkst an sie. Du putzt Zähne und denkst an sie. In einer Befragung gaben Verliebte an, im Schnitt rund zwei Drittel ihrer wachen Zeit mit solchen Gedanken zu verbringen. Es fühlt sich an wie Zauberei. Das Video sagt: Es ist ein Programm, und es hat drei Teile."
+     },
+     {
+      "t": "h",
+      "text": "Drei Dinge, die wir Liebe nennen"
+     },
+     {
+      "t": "p",
+      "text": "Die Einteilung geht auf die amerikanische Anthropologin Helen Fisher zurück. Das erste ist **Lust**, ein Trieb, der uns überhaupt erst nach anderen Ausschau halten lässt. Das zweite ist **Verliebtheit**, mit Tagträumen, Hochgefühl und dem Blick, der nur noch einen Menschen kennt. Das dritte ist **Bindung**, die ruhige Nähe, die Paare durch schlechte Zeiten trägt. Meistens arbeiten die drei zusammen, aber sie müssen nicht. Man kann an jemanden gebunden sein und für jemand anderen schwärmen. Das erklärt einen großen Teil der Weltliteratur."
+     },
+     {
+      "t": "h",
+      "text": "Was der Körper dazu tut"
+     },
+     {
+      "t": "p",
+      "text": "Beim Verliebtsein ist das Belohnungssystem aktiv. Der Botenstoff **Dopamin** sorgt weniger für Genuss als für Verlangen: Er macht etwas wichtig und treibt uns hin. In Gehirnscans leuchteten genau solche Bereiche auf, wenn Verliebte ein Foto ihres Schwarms sahen. Dazu kommt Noradrenalin, verwandt mit Adrenalin. Ihm schreibt man das Herzklopfen und die feuchten Hände zu."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist ein bisschen wie Warten auf ein Paket. Nicht das Auspacken hält dich wach, sondern die Frage, ob es heute kommt. Und jedes Auto vor dem Haus könnte das richtige sein."
+     },
+     {
+      "t": "h",
+      "text": "Vertraut ist fast schon verliebt"
+     },
+     {
+      "t": "p",
+      "text": "Der schönste Teil handelt davon, wie man überhaupt auf jemanden kommt. Was wir oft sehen, mögen wir mit der Zeit lieber. Das nennt man den **Mere-Exposure-Effekt**, die Wirkung des bloßen Begegnens. Er gilt für Lieder, Wörter und Gesichter, und er erklärt, warum die Kollegin oder der Mitschüler nach Monaten plötzlich interessant wird. Liebe auf den ersten Blick gibt es vielleicht. Häufig ist aber die auf den fünfzigsten."
+     },
+     {
+      "t": "p",
+      "text": "Außerdem finden sich oft Menschen zusammen, die als ungefähr gleich anziehend gelten. Die Psychologin Elaine Hatfield prüfte das 1966 mit einem Ball, bei dem angeblich ein Computer die Paare zusammengestellt hatte. In Wahrheit war alles ausgelost. An diesem Abend wollten trotzdem fast alle die Schönsten wiedersehen. Erst wenn sich die Leute vorher kennenlernen und selbst wählen konnten, zeigte sich das Muster."
+     },
+     {
+      "t": "h",
+      "text": "Wo das Video danebenliegt"
+     },
+     {
+      "t": "p",
+      "text": "Angeblich sinkt beim Verlieben das Serotonin, und deshalb kreisen die Gedanken. Das steht auf unzähligen Seiten. Es beruht vor allem auf einer kleinen Studie von 1999, und die maß im Blut gar nicht das Serotonin selbst, sondern etwas, das es transportiert. Eine spätere Untersuchung fand bei verliebten Männern niedrigere, bei verliebten Frauen aber höhere Werte. Im Gehirn hat es dabei niemand gemessen. Die Geschichte klingt also besser, als sie belegt ist."
+     },
+     {
+      "t": "h",
+      "text": "Der Rest"
+     },
+     {
+      "t": "p",
+      "text": "Am Ende spricht das Video vom gewissen Etwas und nennt Marilyn Monroe und den stillen Dramatiker Arthur Miller, die niemand füreinander erwartet hätte. Ein hübsches Beispiel, nur verschweigt es den Schluss: Die Ehe wurde geschieden. Anziehung beginnt schnell, und ob etwas daraus wird, entscheidet sich langsam."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein kleiner Kanal ohne Quellenangaben, freundlich erzählt und stark vereinfacht. Verglichen wurde er mit mehreren englischen Wikipedia-Artikeln, von dort stammen die Studien zu Serotonin, der Computerball und die Zwei-Drittel-Zahl. Auch Fishers Dreiteilung gilt heute als zu sauber getrennt: Bindung scheint schon am Anfang mitzuspielen, und einzelne Hormone lassen sich nicht so ordentlich zuordnen. Dass wir uns gern in Ebenbilder unserer Eltern verlieben, wie das Video behauptet, haben wir nicht geprüft und weggelassen."
+     }
+    ]
+   },
+   "sum": "Was wir Liebe nennen, lässt sich grob in **Lust, Verliebtheit und Bindung** teilen. Beim Verlieben macht Dopamin einen Menschen ungeheuer wichtig, und der **Mere-Exposure-Effekt** sorgt dafür, dass uns Vertrautes gefällt. Die beliebte Erklärung, ein Mangel an Serotonin lasse die Gedanken kreisen, ist dagegen kaum belegt.",
+   "tell": "1966 lud eine Forscherin zu einem Tanzabend, bei dem ein Computer angeblich die perfekten Paare berechnet hatte. In Wirklichkeit war alles gelost. Und wer den anderen wiedersehen wollte, hing vor allem am Aussehen.",
+   "short": [
+    "Monatelang war die Person am Nebentisch einfach da. Dann wird sie auf einmal interessant, und du kannst an nichts anderes denken. Was hat sich verändert, sie oder du?",
+    "Vermutlich du. Was wir oft sehen, gefällt uns mit der Zeit besser, das gilt für Lieder und für Gesichter. Irgendwann springt das Belohnungssystem an, und aus vertraut wird aufregend.",
+    "Dann ist Dopamin im Spiel, und das sorgt weniger für Glück als für Verlangen. Deshalb fühlt sich Verliebtsein nach Warten, Hoffen und Herzklopfen an und selten nach Ruhe."
+   ],
+   "watch": "Kaum. Es sind fünf bunte Minuten zum Nebenbeischauen, und das meiste steht hier schon. Das Video wiederholt außerdem die wacklige Behauptung zum Serotonin, ohne darauf hinzuweisen.",
+   "moments": [
+    {
+     "at": 18,
+     "text": "Die drei Systeme der Liebe"
+    },
+    {
+     "at": 82,
+     "text": "Warum uns Vertrautes gefällt"
+    },
+    {
+     "at": 246,
+     "text": "Liebe, die sich Zeit lässt"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Mere-Exposure-Effekt",
+     "main": true,
+     "text": "Wir mögen Dinge und Menschen lieber, je öfter wir ihnen begegnen, solange sie uns nicht von Anfang an stören."
+    },
+    {
+     "term": "Dopamin",
+     "text": "Ein Botenstoff, der etwas wichtig und begehrenswert macht. Mit Wollen hat er mehr zu tun als mit Genießen."
+    },
+    {
+     "term": "Bindung",
+     "text": "Das Gefühl von Nähe und Sicherheit bei einem vertrauten Menschen."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was besagt der Mere-Exposure-Effekt?",
+     "options": [
+      "Gegensätze ziehen sich an",
+      "Was wir oft sehen, mögen wir lieber",
+      "Der erste Eindruck zählt immer"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Was ist an der Sache mit dem Serotonin unsicher?",
+     "options": [
+      "Ob es beim Verlieben wirklich sinkt",
+      "Ob es Serotonin gibt",
+      "Ob Tiere es haben"
+     ],
+     "answer": 0
+    }
+   ],
+   "review": [
+    {
+     "q": "Welche drei Systeme unterscheidet Helen Fisher bei der Liebe?",
+     "a": "Lust, Verliebtheit und Bindung. Sie können zusammenwirken, aber auch verschiedenen Menschen gelten."
+    }
+   ],
+   "related": [
+    "2027-01-schoenheit-im-gehirn",
+    "2026-12-alte-freunde-anschreiben"
+   ],
+   "flags": [],
+   "art": "kurve",
+   "en": {
+    "typeLabel": "Short explainer video",
+    "bullets": [
+     "Lust, infatuation, attachment: three different things",
+     "Why the person at the next table keeps getting nicer",
+     "The serotonin story probably isn’t true as told"
+    ],
+    "blurb": "Thinking about one person all the time, sweaty palms, a racing heart. A little video explains it with three systems and a handful of chemical messengers. Much of that is right, but one of the most popular claims is shaky. Here you get both: what is known and what merely sounds good.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "That one person"
+      },
+      {
+       "t": "p",
+       "text": "You sit on the train and think of them. You brush your teeth and think of them. In one survey, people in love said they spent on average about two thirds of their waking hours on such thoughts. It feels like magic. The video says: it is a programme, and it has three parts."
+      },
+      {
+       "t": "h",
+       "text": "Three things we call love"
+      },
+      {
+       "t": "p",
+       "text": "The division goes back to the American anthropologist Helen Fisher. The first is **lust**, a drive that makes us look out for others in the first place. The second is **infatuation**, with daydreams, elation and eyes for one person only. The third is **attachment**, the calm closeness that carries couples through bad times. Mostly the three work together, but they don’t have to. You can be attached to one person and have a crush on another. That explains a large part of world literature."
+      },
+      {
+       "t": "h",
+       "text": "What the body contributes"
+      },
+      {
+       "t": "p",
+       "text": "When we are in love the reward system is active. The chemical messenger **dopamine** brings less enjoyment than desire: it makes something important and drives us towards it. In brain scans, just such areas lit up when people in love saw a photo of their crush. Then there is noradrenaline, a relative of adrenaline. It gets the credit for the pounding heart and the sweaty palms."
+      },
+      {
+       "t": "easy",
+       "text": "It is a little like waiting for a parcel. It isn’t the unwrapping that keeps you awake but the question of whether it will come today. And every car outside might be the right one."
+      },
+      {
+       "t": "h",
+       "text": "Familiar is almost in love"
+      },
+      {
+       "t": "p",
+       "text": "The loveliest part is about how we come to notice somebody at all. What we see often we like better over time. This is called the **mere-exposure effect**. It holds for songs, words and faces, and it explains why a colleague or a classmate suddenly becomes interesting after months. Love at first sight may exist. Love at fiftieth sight is common."
+      },
+      {
+       "t": "p",
+       "text": "Besides, people who are considered about equally attractive often end up together. The psychologist Elaine Hatfield tested this in 1966 with a dance at which a computer had supposedly matched the couples. In truth they had been paired at random. That evening nearly everyone still wanted to see the best-looking ones again. Only when people could meet beforehand and choose for themselves did the pattern appear."
+      },
+      {
+       "t": "h",
+       "text": "Where the video goes wrong"
+      },
+      {
+       "t": "p",
+       "text": "Supposedly serotonin drops when we fall in love, and that is why our thoughts go round in circles. You can read this on countless pages. It rests mainly on a small study from 1999, and that did not measure serotonin itself in the blood but something that transports it. A later study found lower values in men who were in love but higher ones in women. Nobody measured it in the brain. So the story sounds better than its evidence."
+      },
+      {
+       "t": "h",
+       "text": "The rest"
+      },
+      {
+       "t": "p",
+       "text": "At the end the video speaks of a certain something and mentions Marilyn Monroe and the quiet playwright Arthur Miller, whom nobody would have expected to fall for each other. A pretty example, only it leaves out the ending: the marriage ended in divorce. Attraction starts quickly, and whether it turns into something is decided slowly."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A small channel without sources, told in a friendly way and heavily simplified. It was compared with several English Wikipedia articles, which provided the serotonin studies, the computer dance and the two-thirds figure. Fisher’s three-way division is now seen as too neat as well: attachment seems to play a part from the very start, and single hormones cannot be assigned so tidily. The video’s claim that we like to fall for people resembling our parents is something we did not check and left out."
+      }
+     ]
+    },
+    "sum": "What we call love can roughly be divided into **lust, infatuation and attachment**. When we fall in love, dopamine makes one person enormously important, and the **mere-exposure effect** makes us like what is familiar. The popular explanation that a lack of serotonin keeps our thoughts circling, however, has little evidence behind it.",
+    "tell": "In 1966 a researcher hosted a dance at which a computer had supposedly calculated the perfect couples. In fact it was all random. And whether people wanted to meet again depended above all on looks.",
+    "short": [
+     "For months the person at the next table was simply there. Then suddenly they are interesting, and you can think of nothing else. What has changed, them or you?",
+     "Probably you. What we see often we like better over time, which goes for songs and for faces. At some point the reward system starts up, and familiar turns into exciting.",
+     "Now dopamine is involved, and it brings less happiness than desire. That is why being in love feels like waiting, hoping and a pounding heart, and seldom like peace."
+    ],
+    "watch": "Hardly. It is five colourful minutes to watch on the side, and most of it is already here. The video also repeats the shaky serotonin claim without saying so.",
+    "moments": [
+     {
+      "at": 18,
+      "text": "The three systems of love"
+     },
+     {
+      "at": 82,
+      "text": "Why we like what is familiar"
+     },
+     {
+      "at": 246,
+      "text": "Love that takes its time"
+     }
+    ],
+    "terms": [
+     {
+      "term": "Mere-exposure effect",
+      "main": true,
+      "text": "We like things and people better the more often we meet them, as long as they did not annoy us from the start.",
+      "wort": "mere-exposure effect"
+     },
+     {
+      "term": "Dopamine",
+      "text": "A chemical messenger that makes something important and desirable. It has more to do with wanting than with enjoying.",
+      "wort": "dopamine"
+     },
+     {
+      "term": "Attachment",
+      "text": "The feeling of closeness and safety with a familiar person.",
+      "wort": "attachment"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What does the mere-exposure effect say?",
+      "options": [
+       "Opposites attract",
+       "We like what we see often",
+       "First impressions always count"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "What is uncertain about the serotonin story?",
+      "options": [
+       "Whether it really drops when we fall in love",
+       "Whether serotonin exists",
+       "Whether animals have it"
+      ],
+      "answer": 0
+     }
+    ],
+    "review": [
+     {
+      "q": "Which three systems does Helen Fisher distinguish in love?",
+      "a": "Lust, infatuation and attachment. They can work together but can also be aimed at different people."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-kurzvideos",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852337032",
+   "topic": "Gesellschaft",
+   "mood": [
+    "nuetzlich",
+    "nachdenken"
+   ],
+   "subtopic": "Kurzvideos",
+   "type": "video",
+   "typeLabel": "Meinungsvideo eines YouTubers",
+   "title": "Fünf Videos, fünf Gefühle: Was Kurzvideos mit uns machen",
+   "source": {
+    "title": "Nach diesem Video wirst du nie mehr Kurzvideos schauen",
+    "publication": "Dominik Lebersorger",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bT47qBKflJc",
+    "minutes": 16,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum dir die App absichtlich nicht nur Volltreffer zeigt",
+    "Der Code, den nur die Ehefrau kennt",
+    "Was die Forschung dazu sagt und was nicht"
+   ],
+   "blurb": "Ein YouTuber verdient sein Geld mit Videos und rät trotzdem, Kurzvideos zu meiden. Er erzählt von fünf Stunden am Tag, vom grauen Gefühl danach und davon, warum Willenskraft bei ihm nie gereicht hat. Ein ehrliches Video, bei dem nicht alles stimmt. Hier ist beides sortiert.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Fünf Stunden am Tag"
+     },
+     {
+      "t": "p",
+      "text": "Dominik Lebersorger wollte sich selbstständig machen. Er hatte Zeit, er hatte einen Plan, und er verbrachte jeden Tag fünf Stunden mit Kurzvideos. Irgendwann langweilten ihn Gespräche, dann langweilte ihn so ziemlich alles. Heute lebt er von Videos im Internet und sagt über die kurzen: Gegen diese Apps habe ich keine Chance. Gerade dieser Satz macht das Video sehenswert, denn hier spricht niemand von oben herab."
+     },
+     {
+      "t": "h",
+      "text": "Eine Minute Achterbahn"
+     },
+     {
+      "t": "p",
+      "text": "Seine stärkste Beobachtung ist ganz einfach. Ein lustiges Meme. Ein Land bombardiert ein anderes. Ein Sechzehnjähriger mit Ferrari. Wie die Pyramiden gebaut wurden. Jemand, der absichtlich Unsinn sagt, damit du dich ärgerst, also **Ragebait**, Wutköder. Fünf Videos, und du bist einmal durch alle Gefühle gefahren."
+     },
+     {
+      "t": "p",
+      "text": "Das hat einen Grund. Plattformen verdienen an deiner Zeit, und am besten hält dich fest, was etwas in dir auslöst. Lebersorger vermutet zwei Folgen: Man stumpft ab, weil die echte Welt leiser ist, und man wird gleichzeitig dünnhäutiger."
+     },
+     {
+      "t": "easy",
+      "text": "Wer jeden Tag sehr scharf isst, dem schmeckt die Kartoffelsuppe irgendwann nach nichts. An der Suppe liegt das nicht."
+     },
+     {
+      "t": "h",
+      "text": "Warum nicht jedes Video ein Treffer ist"
+     },
+     {
+      "t": "p",
+      "text": "Die klügste Frage des Videos lautet: Wenn der Algorithmus dich so gut kennt, warum zeigt er dir dann nicht nur großartige Videos? Lebersorgers Antwort: weil der nächste Treffer überraschend kommen soll, wie beim Spielautomaten. Fachleute nennen das **unregelmäßige Belohnung**. Sie hält uns stärker bei der Stange als eine, die zuverlässig kommt. Dazu passt, was er über Dopamin sagt: Es wird oft Glückshormon genannt, hat aber mehr mit der Erwartung einer Belohnung zu tun. Das deckt sich mit dem, was die Forschung heute annimmt."
+     },
+     {
+      "t": "h",
+      "text": "Gleiche Meinung, immer lauter"
+     },
+     {
+      "t": "p",
+      "text": "Dann geht es um die **Echokammer**. Wer nur sieht, was die eigene Meinung bestätigt, hält bald alle anderen für verrückt. Schlimm findet er daran vor allem, dass Gespräche verloren gehen, in denen zwei Leute mit verschiedenen Ansichten beide etwas klüger nach Hause gehen. Und er fragt, woraus dein Kopf eigentlich Entscheidungen baut. Aus dem, womit du ihn fütterst. Ein gutes Buch sei ein Drei-Gänge-Menü, Kurzvideos seien Fast Food: ab und zu in Ordnung, als Hauptmahlzeit schlecht."
+     },
+     {
+      "t": "h",
+      "text": "Nicht stärker werden, sondern eine Tür einbauen"
+     },
+     {
+      "t": "p",
+      "text": "Auf Willenskraft setzt er nicht. Er baut Hindernisse. Instagram und TikTok sind bei ihm auf fünf Minuten am Tag begrenzt, und den Code zum Verlängern kennt nur seine Frau. Dazu kommt ein kleines Gerät, das die Apps sperrt und zu dem man erst hinlaufen muss. Neunmal von zehn ist ihm der Weg zu weit. Das Zweite: Etwas anderes muss die Lücke füllen, ein Projekt oder ein Plan für den nächsten Tag. Nach einer Woche, sagt er, habe er draußen in der Natur wieder Lust gehabt, einfach da zu sein."
+     },
+     {
+      "t": "p",
+      "text": "Verbieten will er es niemandem. Zehn Minuten mit Absicht seien kein Problem. Zwei Stunden, obwohl man gar nicht wollte, schon."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Die Erfahrung eines Einzelnen, und er wirbt mittendrin ausführlich für eigene Planer und Journale. Manches stimmt nicht: Dopamin kommt nicht aus Drüsen, die nach zu viel Scrollen leer sind. Sein „Abstumpfungssyndrom“ hat er, wie er selbst sagt, erfunden. Eine Auswertung von 71 Studien fand einen mittleren Zusammenhang zwischen vielen Kurzvideos und schwächerer Konzentration und Selbstkontrolle, berichtet die Psychologin Katherine Easton in The Conversation. Was Ursache ist und was Folge, bleibt dabei offen. Auch wie verbreitet Echokammern wirklich sind, ist umstritten."
+     }
+    ]
+   },
+   "sum": "Kurzvideos fesseln durch schnelle Gefühlswechsel und **unregelmäßige Belohnung**: Nie weiß man, wann der nächste Treffer kommt. Lebersorger hält Willenskraft dagegen für machtlos und baut lieber **Hindernisse** ein. Studien finden einen Zusammenhang mit schwächerer Konzentration, aber noch keinen sicheren Beweis, was Ursache und was Folge ist.",
+   "tell": "Ein YouTuber, der von Videos lebt, hat sein Handy so eingestellt, dass nach fünf Minuten Instagram Schluss ist. Den Code zum Verlängern kennt nur seine Frau. Anders, sagt er, hätte er gegen die App keine Chance.",
+   "short": [
+    "Die App weiß genau, was dir gefällt. Trotzdem sind die meisten Videos nur mittelmäßig. Kann sie es nicht besser, oder steckt etwas dahinter?",
+    "Denk an einen Spielautomaten. Käme der Gewinn jedes Mal, würde es schnell langweilig. Gerade weil du nie weißt, wann der nächste Treffer kommt, wischst du noch einmal und noch einmal.",
+    "Gegen so etwas hilft Willenskraft nur schlecht, sagt ein YouTuber, der selbst daran gescheitert ist. Er hat lieber eine Hürde eingebaut, für die er jedes Mal aufstehen müsste."
+   ],
+   "watch": "Ja, als ehrliche Selbstauskunft von jemandem, der auf der anderen Seite der Kamera steht. Die Werbung für eigene Produkte ab Minute 13 kannst du überspringen, und die Aussagen zum Gehirn nimm nicht zu wörtlich.",
+   "moments": [
+    {
+     "at": 155,
+     "text": "Fünf Videos, fünf Gefühle"
+    },
+    {
+     "at": 376,
+     "text": "Warum nicht jedes Video ein Treffer ist"
+    },
+    {
+     "at": 740,
+     "text": "Der Code, den nur seine Frau kennt"
+    },
+    {
+     "at": 852,
+     "text": "Was aus seiner Sicht in Ordnung ist"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Unregelmäßige Belohnung",
+     "main": true,
+     "text": "Ein Gewinn, der unvorhersehbar kommt, hält uns stärker fest als einer, der immer kommt. Davon leben Spielautomaten.",
+     "wort": "unregelmäßige Belohnung"
+    },
+    {
+     "term": "Ragebait",
+     "text": "Absichtlich ärgerliche Beiträge, die Kommentare und Klicks einbringen sollen. Wörtlich: Wutköder."
+    },
+    {
+     "term": "Echokammer",
+     "text": "Ein Umfeld, in dem man fast nur die eigene Meinung zurückbekommt."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Warum hält eine App uns gerade mit mittelmäßigen Videos fest?",
+     "options": [
+      "Weil sie billiger sind",
+      "Weil der nächste Treffer überraschend kommen soll",
+      "Weil gute Videos zu lang sind"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Worauf verlässt sich Lebersorger, um weniger zu schauen?",
+     "options": [
+      "Auf eiserne Disziplin",
+      "Auf ein schlechtes Gewissen",
+      "Auf Hindernisse, die er eingebaut hat"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Was haben Kurzvideos und Spielautomaten gemeinsam?",
+     "a": "Die Belohnung kommt unregelmäßig. Weil man nie weiß, wann der nächste Treffer kommt, macht man weiter."
+    }
+   ],
+   "related": [
+    "2026-12-social-media-sucht",
+    "2027-01-doomscrolling-aufmerksamkeit"
+   ],
+   "flags": [],
+   "art": "video"
+  }
+ ]
+}
