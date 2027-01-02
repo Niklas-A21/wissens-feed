@@ -1,0 +1,808 @@
+{
+ "format": "wissensfeed",
+ "version": 1,
+ "cards": [
+  {
+   "id": "2027-01-gehirndschungel",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852349501",
+   "topic": "Psychologie",
+   "mood": [
+    "nuetzlich"
+   ],
+   "subtopic": "Gewohnheiten",
+   "type": "video",
+   "typeLabel": "Animiertes Erklärvideo",
+   "title": "Der Dschungel im Kopf: Wie aus einem Trampelpfad eine Gewohnheit wird",
+   "source": {
+    "title": "So krempelst du dein Leben um!",
+    "publication": "Dinge Erklärt – Kurzgesagt",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=OSk0AUT4_8o",
+    "minutes": 11,
+    "language": "de",
+    "paywall": false
+   },
+   "bullets": [
+    "Der Planer und das Kleinkind in deinem Kopf",
+    "Warum zum Kaffee plötzlich ein Keks gehört",
+    "Wie lange es wirklich dauert"
+   ],
+   "blurb": "Warum fällt uns das Alte so leicht und das Neue so schwer? Kurzgesagt malt das Gehirn als Dschungel, in dem jede Handlung einen Pfad hinterlässt. Mittendrin wohnen ein weiser Planer und ein ungeduldiges Kleinkind. Und wer die beiden zusammenarbeiten lässt, braucht erstaunlich wenig Willenskraft.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die Machete im Kopf"
+     },
+     {
+      "t": "p",
+      "text": "Stell dir einen dichten Dschungel vor, in dem du dir mühsam einen Weg bahnst. So sieht es laut Kurzgesagt im Gehirn aus, wenn du etwas zum ersten Mal tust. Ein paar geknickte Pflanzen, mehr nicht. Machst du es wieder, wird ein Pfad daraus, dann ein Weg, dann eine Straße. Nach Jahren ist es eine Autobahn. Das Gehirn mag keine Verschwendung, also fährt es am liebsten dort, wo schon Asphalt liegt. Darum tun wir meistens, was wir immer getan haben, und darum fühlt sich Veränderung als Erwachsener so zäh an. Mit Charakterschwäche hat das wenig zu tun."
+     },
+     {
+      "t": "h",
+      "text": "Zwei Bewohner"
+     },
+     {
+      "t": "p",
+      "text": "Das Video trennt zwei Dinge, die oft verwechselt werden. Eine **Routine** machst du bewusst immer gleich, weil sie dir nützt, etwa das erprobte Lieblingsrezept. Dahinter steckt ein vernünftiger Planer, der an die Zukunft denkt und langsam abwägt. Eine **Gewohnheit** läuft dagegen von allein. Um sie kümmert sich ein Kleinkind, das nur das Jetzt kennt, Anstrengung hasst und haben will, was sich gut anfühlt."
+     },
+     {
+      "t": "p",
+      "text": "Das klingt nach einem Saboteur, doch ohne das Kind ginge nichts. Würde der Planer jeden Handgriff überwachen, wäre er mittags erschöpft. Erst weil das Kleinkind Anziehen, Anschnallen und Zähneputzen übernimmt, bleibt Kraft für die Steuererklärung."
+     },
+     {
+      "t": "h",
+      "text": "Der Keks zum Kaffee"
+     },
+     {
+      "t": "p",
+      "text": "Wie weiß das Kind, wann es dran ist? Es wartet auf einen **Auslöser**, auch Trigger genannt: einen Ort, eine Uhrzeit, einen Gegenstand. Du siehst dein Handy und entsperrst es. Du holst Kaffee und kaufst den Keks dazu, ganz ohne Hunger, weil du es gestern auch getan hast. So entstehen die meisten schlechten Gewohnheiten. Etwas fühlte sich einmal gut an, und ein Auslöser hat es sich gemerkt."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist wie ein Hund, der beim Klirren der Leine zur Tür rennt. Niemand hat ihm den Spaziergang angekündigt. Das Geräusch genügt."
+     },
+     {
+      "t": "h",
+      "text": "Den Trick umdrehen"
+     },
+     {
+      "t": "p",
+      "text": "Wenn Auslöser schlechte Gewohnheiten starten, können sie auch gute starten. Das Video schlägt vor, lächerlich klein zu beginnen. Nicht „mehr Sport“, sondern zehn Kniebeugen am Morgen. So leicht, dass das Kind nicht protestiert, und so klar, dass der Planer nichts überlegen muss. Dann immer zur selben Zeit, am selben Ort, in denselben Sachen. Diese Umstände werden zum Startknopf."
+     },
+     {
+      "t": "p",
+      "text": "Die Kniebeugen bleiben anstrengend, das sagt das Video ehrlich dazu. Was verschwindet, ist die Diskussion mit dir selbst, ob du heute überhaupt anfängst. Dazu hilft, die Sache selbst angenehmer zu machen. Der Lieblingspodcast läuft dann eben nur noch beim Sport."
+     },
+     {
+      "t": "h",
+      "text": "Wie lange dauert das?"
+     },
+     {
+      "t": "p",
+      "text": "Hier wird es spannend, denn überall liest man von 21 Tagen. Kurzgesagt nennt eine andere Spanne, nämlich zwischen 15 und 250 Tagen. Dahinter steckt offenbar eine bekannte Londoner Untersuchung. Sie kam auf 18 bis 254 Tage, im Mittel auf 66, bis etwas fast von selbst ging. Die Spanne ist riesig, weil ein Glas Wasser nach dem Frühstück schneller sitzt als ein Training und weil Menschen verschieden sind. Wer nach drei Wochen noch kämpft, macht also nichts falsch."
+     },
+     {
+      "t": "h",
+      "text": "Eine Richtung, kein Ziel"
+     },
+     {
+      "t": "p",
+      "text": "Am Ende bleibt ein freundlicher Gedanke. Etwas ein wenig besser zu machen ist schon ein Erfolg, und über Jahre wird daraus viel. Nebenbei ist auch der umgekehrte Schluss erlaubt: Wenn eine alte Gewohnheit dich nicht stört, darf die Autobahn bleiben."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Ein sorgfältig gemachtes Video eines bekannten Wissenschaftskanals mit verlinkten Quellen. Dschungel, Planer und Kleinkind sind Bilder, im Gehirn gibt es keine zwei Figuren, und die Arbeitsteilung ist in Wirklichkeit weniger sauber. Dass feste Auslöser und Wiederholung helfen, ist gut belegt. Die genauen Zahlen von 18, 66 und 254 Tagen stammen aus dem englischen Wikipedia-Artikel über Gewohnheiten und beruhen auf einer einzelnen Studie. Nicht im Video steht der Hund mit der Leine."
+     }
+    ]
+   },
+   "sum": "Jede Handlung hinterlässt im Gehirn einen Pfad, und Wiederholung macht ihn zur Autobahn. Eine **Gewohnheit** startet von selbst, sobald ein **Auslöser** wie Ort oder Uhrzeit auftaucht. Wer sich ändern will, fängt winzig an und koppelt das Neue an immer dieselben Umstände. Das dauert unterschiedlich lange, im Mittel gut **zwei Monate**.",
+   "tell": "Dass eine neue Gewohnheit 21 Tage braucht, liest man überall. In einer bekannten Studie waren es im Mittel 66 Tage, und die Spanne reichte von 18 bis 254. Wer nach drei Wochen noch kämpft, ist also völlig normal.",
+   "short": [
+    "Jeden Morgen holst du Kaffee und kaufst einen Keks dazu, auch ohne Hunger. Du hast dich nie dafür entschieden. Wer in deinem Kopf bestellt eigentlich diesen Keks?",
+    "Kurzgesagt sagt: ein Kleinkind. Es kennt keine Zukunft und mag keine Mühe. Sobald es den Kaffee sieht, läuft es den Weg, den ihr schon hundertmal gegangen seid.",
+    "Du kannst dem Kind aber einen neuen Weg zeigen. Klein muss er sein und immer am selben Ort beginnen. Irgendwann läuft es von allein los, und du musst nichts mehr entscheiden."
+   ],
+   "watch": "Ja, schon wegen der Bilder: Dschungel, Planer und Kleinkind sind liebevoll gezeichnet und bleiben im Kopf. Es sind nur elf Minuten ohne Werbung. Neues erfährst du nach dieser Erklärung kaum.",
+   "moments": [
+    {
+     "at": 84,
+     "text": "Dein Gehirn als Dschungel"
+    },
+    {
+     "at": 275,
+     "text": "Auftritt des Kleinkinds"
+    },
+    {
+     "at": 387,
+     "text": "Eine Gewohnheit basteln"
+    },
+    {
+     "at": 574,
+     "text": "Wie lange es wirklich dauert"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Auslöser",
+     "main": true,
+     "text": "Ein Ort, eine Uhrzeit oder ein Gegenstand, der eine Gewohnheit startet, ohne dass du es entscheidest. Englisch: Trigger."
+    },
+    {
+     "term": "Routine",
+     "text": "Ein Ablauf, den man bewusst immer gleich macht, weil er sich bewährt hat."
+    },
+    {
+     "term": "Gewohnheit",
+     "text": "Etwas, das man ohne Nachdenken tut, sobald die passende Situation da ist."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was unterscheidet eine Gewohnheit von einer Routine?",
+     "options": [
+      "Sie läuft ohne Nachdenken ab",
+      "Sie ist immer schlecht",
+      "Sie braucht einen Plan"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Wie fängt man nach dem Video am besten an?",
+     "options": [
+      "Mit einem großen Ziel",
+      "Mit einer Belohnung am Jahresende",
+      "Mit etwas sehr Kleinem, immer in derselben Situation"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Welche Rolle spielt ein Auslöser für eine Gewohnheit?",
+     "a": "Er startet sie automatisch. Ort, Uhrzeit oder ein Gegenstand genügen, ohne dass man sich entscheiden muss."
+    }
+   ],
+   "related": [
+    "2027-01-aufschieber",
+    "2027-01-lernmethode-321"
+   ],
+   "flags": [],
+   "art": "blaetter"
+  },
+  {
+   "id": "2027-01-analoge-rebellion",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852426638",
+   "topic": "Alltag",
+   "mood": [
+    "nuetzlich",
+    "schmunzeln"
+   ],
+   "subtopic": "Weniger Handy",
+   "type": "video",
+   "typeLabel": "Selbstversuch eines YouTubers",
+   "title": "Nackte Abenteuer: Ein Mann holt sich sein Leben vom Handy zurück",
+   "source": {
+    "title": "My phone stole my life. This is how I got it back.",
+    "publication": "Sean McRae",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=iS-KdVtEkKY",
+    "minutes": 6,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Ein Wecker als wichtigstes Gerät im Haus",
+    "Was ein graues Display bewirkt, in Minuten gemessen",
+    "Warum überall Comics herumliegen sollten"
+   ],
+   "blurb": "Sean McRae fühlte sich müde, zerstreut und einfallslos. Statt das Handy wegzuwerfen, änderte er einen Monat lang sieben Kleinigkeiten in seiner Umgebung. Manche davon sind erprobt, andere bloß sympathisch. Und die Idee dahinter ist klüger, als sie aussieht: Mach das Schöne leichter erreichbar als das Handy.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Die Rebellion mit dem Wecker"
+     },
+     {
+      "t": "p",
+      "text": "Kreativität flach, Nebel im Kopf, Aufmerksamkeit peinlich. So beschreibt Sean McRae, was sein Handy aus ihm gemacht hatte. Er zog nicht in eine Hütte im Wald. Er kaufte einen Wecker. Denn wer keinen hat, nimmt das Handy mit ans Bett, und dann ist es das Letzte am Abend und das Erste am Morgen. Also blieb es draußen. McRae wurde früher müde, schlief besser und merkte, dass er ausgeschlafen viel weniger Lust auf schnelle Ablenkung hatte. Deshalb steht dieser Schritt bei ihm ganz vorn."
+     },
+     {
+      "t": "h",
+      "text": "Ein Handy ohne Farbe"
+     },
+     {
+      "t": "p",
+      "text": "Schritt zwei: **Graustufen**. Mit drei Klicks wird der Bildschirm schwarz-weiß, und plötzlich wirkt alles darauf ungefähr so aufregend wie ein Kassenbon. Dazu löschte er alle Apps mit Kurzvideos. Soziale Medien gibt es nur noch am Laptop, und der steckt eben nicht in der Hosentasche."
+     },
+     {
+      "t": "p",
+      "text": "Ob das mehr als ein Gefühl ist, wurde tatsächlich gemessen. In einer Studie mit 161 Studierenden sank die Bildschirmzeit durch das graue Display um fast 38 Minuten am Tag, in anderen Versuchen etwa um eine halbe Stunde. Gespart wird vor allem beim Scrollen und Surfen. Wer Serien schaut, schaut sie auch in Grau."
+     },
+     {
+      "t": "h",
+      "text": "Comics auf dem Sofa"
+     },
+     {
+      "t": "p",
+      "text": "Nun der charmanteste Gedanke. Wer vom Handy kommt, greift nicht gleich zum dicken Roman, diese Brücke ist zu lang. Also legte McRae überall leichte, schöne Dinge hin: Comics, eine Gitarre, ein Skizzenbuch. Wenn die Hand nach Ablenkung sucht, findet sie etwas, das auch sofort Spaß macht."
+     },
+     {
+      "t": "easy",
+      "text": "Es ist wie mit der Obstschale. Steht sie auf dem Tisch und liegen die Chips im Keller, isst du mehr Äpfel, ohne je etwas beschlossen zu haben."
+     },
+     {
+      "t": "h",
+      "text": "Ohne Handy vor die Tür"
+     },
+     {
+      "t": "p",
+      "text": "Dann gibt es die **nackten Abenteuer**. Angezogen bleibt er dabei, nur das Handy lässt er zu Hause. Die Uhrzeit verrät eine alte gelbe Digitaluhr, Fotos macht eine kleine Filmkamera. Braucht er das Telefon für einen langen Tag doch, wandert es in den Rucksack statt in die Tasche. McRae hat gelesen, dass schon ein Handy in der Hosentasche weniger aufmerksam macht. Sicher ist er sich nicht, und damit liegt er richtig, denn die Forschung ist sich darüber uneins. Gut anfühlen kann es sich trotzdem."
+     },
+     {
+      "t": "h",
+      "text": "Zwei Minuten, bis das Wasser kocht"
+     },
+     {
+      "t": "p",
+      "text": "Meditieren wollte er immer, zwanzig Minuten wären ihm aber zu viel. Also hängte er es an etwas, das ohnehin jeden Morgen geschieht. Solange der Wasserkocher läuft, sitzt er mit geschlossenen Augen auf dem Sofa. Dieses Anhängen an Bestehendes stammt aus dem Ratgeber „Atomic Habits“ und heißt **Gewohnheiten stapeln**. Seitdem, sagt er, ertappt er sich schneller, wenn die Hand zum Handy wandert."
+     },
+     {
+      "t": "h",
+      "text": "Zeichnen und Zucker"
+     },
+     {
+      "t": "p",
+      "text": "Nummer sechs ist ein Projekt zum Anfassen. McRae zeichnet wieder, nicht besonders gut, aber er sieht von Woche zu Woche, wie es besser wird. Genau das fehlt beim Scrollen: Am Ende ist nichts da. Nummer sieben war die schwerste, weniger Zucker am Morgen, weil ihn das Auf und Ab nach süßen Frühstücksflocken den ganzen Tag nach dem nächsten Kick suchen ließ. So empfindet er es zumindest."
+     },
+     {
+      "t": "p",
+      "text": "Nach dreißig Tagen wollte er nicht zurück. Nicht weil er härter geworden war, sondern weil seine Wohnung jetzt anders aussah."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Der Erfahrungsbericht eines Einzelnen, der alles gleichzeitig änderte. Was davon gewirkt hat, lässt sich also nicht sagen. Er selbst verspricht auch nicht mehr. Die Zahlen zu den Graustufen stehen nicht im Video, sie kommen aus einem Bericht des Magazins GCN über mehrere Studien. Beim Handy in der Tasche widersprechen sich die Auswertungen: Eine genaue Wiederholung des bekanntesten Versuchs fand keinen Effekt. Der Zusammenhang von Zucker und Handylust ist seine persönliche Vermutung."
+     }
+    ]
+   },
+   "sum": "Sean McRae hat nicht an seiner Disziplin gearbeitet, sondern an seiner **Umgebung**: Wecker statt Handy am Bett, ein Display in **Graustufen**, Comics und Skizzenbuch in Reichweite, Spaziergänge ohne Telefon. Das graue Display spart in Studien rund eine halbe Stunde am Tag. Der Rest ist ein sympathischer Selbstversuch.",
+   "tell": "Schaltet man das Handy auf Schwarz-Weiß, schaut man in Studien rund eine halbe Stunde weniger am Tag darauf. Nur bei Serien und Videos ändert sich nichts, die schaut man offenbar auch in Grau.",
+   "short": [
+    "Ein Mann will weniger am Handy hängen. Er löscht nicht alles und zieht auch nicht in den Wald. Das Erste, was er kauft, ist ein Wecker. Warum ausgerechnet das?",
+    "Ohne Wecker liegt das Handy am Bett und bekommt den ersten und den letzten Blick des Tages. Danach macht er das Display grau und verteilt Comics, Gitarre und Skizzenbuch in der Wohnung.",
+    "Die Idee dahinter: nicht stärker werden, sondern das Gute näher legen als das Handy. Wenn die Hand nach Ablenkung greift, erwischt sie dann etwas, von dem am Abend etwas übrig bleibt."
+   ],
+   "watch": "Ja, wenn du Lust auf etwas Gemütliches hast. Das Video ist schön gefilmt, kurz und selbstironisch, und die gelbe Uhr muss man gesehen haben. Inhaltlich steht hier alles, sogar mit Zahlen.",
+   "moments": [
+    {
+     "at": 54,
+     "text": "Der Wecker zieht ein"
+    },
+    {
+     "at": 85,
+     "text": "Alles wird grau"
+    },
+    {
+     "at": 161,
+     "text": "Nackte Abenteuer, angezogen"
+    },
+    {
+     "at": 220,
+     "text": "Meditieren, bis das Wasser kocht"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Gewohnheiten stapeln",
+     "main": true,
+     "text": "Etwas Neues direkt an etwas hängen, das man sowieso jeden Tag tut. Der alte Ablauf erinnert an den neuen."
+    },
+    {
+     "term": "Graustufen",
+     "text": "Eine Einstellung, die das Display schwarz-weiß macht. Meist zu finden unter Bedienungshilfen."
+    },
+    {
+     "term": "Nacktes Abenteuer",
+     "text": "McRaes Name für einen Ausflug ohne Handy. Kleidung bleibt an.",
+     "wort": "nackten Abenteuer"
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Wobei spart ein graues Display kaum Zeit?",
+     "options": [
+      "Beim Scrollen",
+      "Bei Videos und Serien",
+      "Beim Surfen"
+     ],
+     "answer": 1
+    },
+    {
+     "q": "Warum legt McRae Comics und Gitarre überall hin?",
+     "options": [
+      "Damit Besuch etwas zu tun hat",
+      "Weil er sie verkaufen will",
+      "Damit Ablenkung ohne Handy leicht erreichbar ist"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Worauf setzt McRae, um weniger am Handy zu sein?",
+     "a": "Auf eine veränderte Umgebung statt auf Willenskraft. Das Handy wird unbequemer und langweiliger, Schönes liegt griffbereit."
+    }
+   ],
+   "related": [
+    "2027-01-kurzvideos",
+    "2026-12-gehirn-braucht-pausen"
+   ],
+   "flags": [],
+   "art": "handy",
+   "en": {
+    "typeLabel": "A YouTuber’s self-experiment",
+    "bullets": [
+     "An alarm clock as the most important device at home",
+     "What a grey screen does, measured in minutes",
+     "Why comics should be lying about everywhere"
+    ],
+    "blurb": "Sean McRae felt tired, scattered and out of ideas. Instead of throwing his phone away, he changed seven small things around him for a month. Some of them have been tested, others are merely likeable. And the idea behind it is cleverer than it looks: make the good things easier to reach than the phone.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "The rebellion with the alarm clock"
+      },
+      {
+       "t": "p",
+       "text": "Creativity flat, fog in the head, attention span embarrassing. That is how Sean McRae describes what his phone had made of him. He did not move to a cabin in the woods. He bought an alarm clock. Because without one you take the phone to bed, and then it is the last thing at night and the first in the morning. So it stayed outside. McRae got sleepy earlier, slept better and noticed that when rested he felt much less desire for quick distraction. That is why this step comes first for him."
+      },
+      {
+       "t": "h",
+       "text": "A phone without colour"
+      },
+      {
+       "t": "p",
+       "text": "Step two: **grayscale**. Three clicks turn the screen black and white, and suddenly everything on it looks about as thrilling as a till receipt. He also deleted every app with short videos. Social media now happens only on the laptop, and that does not sit in his pocket."
+      },
+      {
+       "t": "p",
+       "text": "Whether this is more than a feeling has actually been measured. In a study with 161 students, screen time fell by almost 38 minutes a day with the grey display, in other trials by about half an hour. The saving comes mainly from scrolling and browsing. People who watch series watch them in grey as well."
+      },
+      {
+       "t": "h",
+       "text": "Comics on the sofa"
+      },
+      {
+       "t": "p",
+       "text": "Now the most charming thought. Someone coming from the phone does not reach straight for the thick novel; that bridge is too long. So McRae laid out light, lovely things everywhere: graphic novels, a guitar, a sketchbook. When the hand looks for distraction, it finds something that is instantly fun too."
+      },
+      {
+       "t": "easy",
+       "text": "It is like the fruit bowl. If it stands on the table and the crisps are in the cellar, you eat more apples without ever having decided anything."
+      },
+      {
+       "t": "h",
+       "text": "Out of the door without the phone"
+      },
+      {
+       "t": "p",
+       "text": "Then there are the **naked adventures**. He keeps his clothes on; only the phone stays at home. An old yellow digital watch tells the time, a small film camera takes the pictures. If he does need the phone for a long day, it goes into the backpack instead of his pocket. McRae once read that even a phone in the pocket makes us less present. He is not sure about it, and rightly so, because research disagrees on this. It can feel good all the same."
+      },
+      {
+       "t": "h",
+       "text": "Two minutes until the water boils"
+      },
+      {
+       "t": "p",
+       "text": "He had always wanted to meditate, but twenty minutes would be too much. So he hung it on something that happens every morning anyway. While the kettle is on, he sits on the sofa with his eyes closed. This attaching to something existing comes from the self-help book “Atomic Habits” and is called **habit stacking**. Since then, he says, he catches himself faster when his hand drifts towards the phone."
+      },
+      {
+       "t": "h",
+       "text": "Drawing and sugar"
+      },
+      {
+       "t": "p",
+       "text": "Number six is a project you can touch. McRae is drawing again, not especially well, but he can see it getting better. That is just what scrolling lacks: in the end there is nothing there. Number seven was the hardest, less sugar in the morning, because the ups and downs after sweet cereal had him looking for the next kick all day. At least that is how he feels it."
+      },
+      {
+       "t": "p",
+       "text": "After thirty days he did not want to go back. Not because he had become tougher, but because his home now looked different."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "One person’s account, and he changed everything at once. So there is no telling which part worked. He does not promise more than that himself. The figures on grayscale are not in the video; they come from a report in the magazine GCN about several studies. On the phone in the pocket, analyses contradict each other: an exact repeat of the best-known experiment found no effect. The link between sugar and craving the phone is his personal hunch."
+      }
+     ]
+    },
+    "sum": "Sean McRae worked not on his discipline but on his **surroundings**: an alarm clock instead of a phone by the bed, a screen in **grayscale**, comics and sketchbook within reach, walks without the phone. In studies the grey screen saves about half an hour a day. The rest is a likeable self-experiment.",
+    "tell": "If you switch your phone to black and white, studies say you look at it about half an hour less a day. Only series and videos make no difference; apparently people watch those in grey as well.",
+    "short": [
+     "A man wants to spend less time on his phone. He does not delete everything or move to the woods. The first thing he buys is an alarm clock. Why that, of all things?",
+     "Without one the phone lies by the bed and gets the first and last look of the day. Next he turns the screen grey and spreads comics, a guitar and a sketchbook around the flat.",
+     "The idea behind it: don’t get stronger, put the good things closer than the phone. When the hand reaches for distraction, it then catches something that leaves you with something by evening."
+    ],
+    "watch": "Yes, if you feel like something cosy. The video is nicely filmed, short and self-mocking, and you have to see the yellow watch. As for content, everything is here, even with numbers.",
+    "moments": [
+     {
+      "at": 54,
+      "text": "The alarm clock moves in"
+     },
+     {
+      "at": 85,
+      "text": "Everything goes grey"
+     },
+     {
+      "at": 161,
+      "text": "Naked adventures, fully dressed"
+     },
+     {
+      "at": 220,
+      "text": "Meditating until the water boils"
+     }
+    ],
+    "terms": [
+     {
+      "term": "Habit stacking",
+      "main": true,
+      "text": "Attaching something new directly to something you do every day anyway. The old routine reminds you of the new one.",
+      "wort": "habit stacking"
+     },
+     {
+      "term": "Grayscale",
+      "text": "A setting that makes the display black and white. Usually found under accessibility.",
+      "wort": "grayscale"
+     },
+     {
+      "term": "Naked adventure",
+      "text": "McRae’s name for an outing without a phone. Clothes stay on.",
+      "wort": "naked adventures"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "Where does a grey screen save hardly any time?",
+      "options": [
+       "Scrolling",
+       "Videos and series",
+       "Browsing"
+      ],
+      "answer": 1
+     },
+     {
+      "q": "Why does McRae leave comics and a guitar everywhere?",
+      "options": [
+       "So that guests have something to do",
+       "Because he wants to sell them",
+       "So that distraction without a phone is easy to reach"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "What does McRae rely on to use his phone less?",
+      "a": "On changed surroundings instead of willpower. The phone becomes less handy and more boring, good things lie within reach."
+     }
+    ]
+   }
+  },
+  {
+   "id": "2027-01-disziplin-umgebung",
+   "kind": "artikel",
+   "created": "2027-01-02",
+   "wish": "wunsch-1798852447339",
+   "topic": "Psychologie",
+   "mood": [
+    "nuetzlich",
+    "nachdenken"
+   ],
+   "subtopic": "Disziplin",
+   "type": "video",
+   "typeLabel": "Video-Essay zu einem Ratgeber",
+   "title": "Disziplin ist keine Charakterfrage, sondern Einrichtung",
+   "source": {
+    "title": "How to Trick Your Brain Into Liking Discipline",
+    "publication": "Psyphoria",
+    "platform": "YouTube",
+    "url": "https://www.youtube.com/watch?v=gJctVD_oMx4",
+    "minutes": 27,
+    "language": "en",
+    "paywall": false
+   },
+   "bullets": [
+    "Warum das Sofa immer näher ist als die Laufschuhe",
+    "Vier Fragen an alles, was du aufschiebst",
+    "Was an der Theorie gut ist und was Ratgeberdeutsch"
+   ],
+   "blurb": "Diszipliniert wirken oft Menschen, die sich gar nicht besonders anstrengen. Sie haben nur ihre Umgebung so gebaut, dass das Richtige bequem ist. Das sagt jedenfalls James Clear, dessen Bestseller dieses Video zusammenfasst. Ein Gedanke, der entlastet, und der an ein paar Stellen ein Fragezeichen verdient.",
+   "explanation": {
+    "minutes": 3,
+    "blocks": [
+     {
+      "t": "h",
+      "text": "Drei Schritte bis zum Sofa"
+     },
+     {
+      "t": "p",
+      "text": "Du hast dir vorgenommen, morgens laufen zu gehen. Der Wecker klingelt. Die Sportsachen liegen zerknüllt ganz unten in der Schublade, die Schuhe sind im Kofferraum, draußen ist es kalt. Das Sofa dagegen ist drei Schritte entfernt, und das Handy hast du schon in der Hand. Wer hier verliert, hält sich gern für schwach. Das Video sagt: Du hast nicht zwischen Gut und Schlecht gewählt, sondern zwischen nah und weit."
+     },
+     {
+      "t": "h",
+      "text": "Ein Gehirn, das sparen will"
+     },
+     {
+      "t": "p",
+      "text": "Die Erklärung beginnt bei unseren Vorfahren. Wer wenig zu essen hat, schont seine Kräfte, nimmt die schnelle Belohnung und denkt nicht an nächstes Jahr. Unser Kopf bevorzugt bis heute oft den bequemen Weg. Lernen, Schreiben und Trainieren kosten jetzt Mühe und zahlen sich später aus. Videos schauen kostet nichts und belohnt sofort. Wer dagegen nur mit Willenskraft antritt, kämpft jeden Tag denselben Kampf, auch an den müden Tagen."
+     },
+     {
+      "t": "h",
+      "text": "Der Raum entscheidet mit"
+     },
+     {
+      "t": "p",
+      "text": "Also lässt man das Kämpfen und räumt um. Das Video beruft sich auf James Clear und seinen Ratgeber „Atomic Habits“, der sich viele Millionen Mal verkauft hat. Sein Lieblingsbeispiel: In einer Kantine stellte man Wasserflaschen an gut sichtbare Plätze, und die Leute tranken mehr Wasser und weniger Limonade. Niemand hatte sie ermahnt. Fachleute nennen so etwas **Entscheidungsarchitektur**: Wie eine Auswahl angeordnet ist, beeinflusst, was wir wählen. Zu Hause heißt das, das Buch liegt auf dem Kopfkissen, und die Laufsachen liegen neben dem Bett."
+     },
+     {
+      "t": "easy",
+      "text": "Ein Supermarkt weiß das längst. Die Schokolade liegt an der Kasse und nicht hinten beim Katzenstreu. Richte deine Wohnung ein, als wärst du dein eigener Filialleiter, aber ein wohlmeinender."
+     },
+     {
+      "t": "h",
+      "text": "Huckepack auf alten Gewohnheiten"
+     },
+     {
+      "t": "p",
+      "text": "Der zweite Kniff ist das **Stapeln**. Eine neue Handlung wird an eine alte gehängt: nach dem Zähneputzen zwei Minuten still sitzen, nach dem Frühstück eine Seite schreiben. Das Alte erinnert an das Neue. Dabei gilt, dass das Neue winzig sein soll, unter zwei Minuten, und genau bestimmt. „Eine Seite lesen“ funktioniert, „mehr lesen“ nicht. Denn am schwersten ist fast immer der Anfang."
+     },
+     {
+      "t": "h",
+      "text": "Vier Fragen statt Schuldgefühle"
+     },
+     {
+      "t": "p",
+      "text": "Wenn du etwas ständig aufschiebst, schlägt das Video vor, nicht dich zu befragen, sondern die Aufgabe. Ist sie sichtbar? Ist sie wenigstens ein bisschen angenehm? Ist der Einstieg leicht? Und hast du am Ende das Gefühl, etwas geschafft zu haben? Das Beispiel dazu ist ein Lernabend. Erst liegt das Material im Rucksack, der Fernseher läuft, und geplant ist eine ganze Stunde. Das endet am Handy. Dann liegt alles offen auf dem Tisch, daneben steht ein gutes Getränk, und geplant sind fünf Minuten. Die Person ist dieselbe."
+     },
+     {
+      "t": "h",
+      "text": "Du musst es nicht lieben"
+     },
+     {
+      "t": "p",
+      "text": "Am sympathischsten ist der Gedanke, dass man Disziplin nicht mögen muss. Viele fleißige Menschen haben morgens genauso wenig Lust. Sie haben nur am Abend vorher dafür gesorgt, dass Anfangen leichter ist als Ausweichen. Und mit jedem kleinen Mal, sagt Clear, stimmst du darüber ab, wer du bist. Aus „Ich will laufen“ wird „Ich bin jemand, der läuft“, und dann trägt das **Selbstbild** die Gewohnheit mit."
+     },
+     {
+      "t": "check",
+      "label": "Einordnung",
+      "text": "Eine Zusammenfassung eines Ratgebers, mit Werbung für eigene E-Books. Das Video behauptet mehr, als die Forschung hergibt: Dass kleine Anstöße in der Umgebung wirken, ist umstritten, eine strenge Auswertung fand nach Abzug geschönter Veröffentlichungen kaum noch einen Effekt. Auch dass Willenskraft sich verbraucht, ließ sich in großen Wiederholungsversuchen nicht bestätigen. „Entscheidungsarchitektur“ stammt nicht von Clear, sondern von Richard Thaler und Cass Sunstein. Und Aufschieben hat oft auch mit Gefühlen zu tun, nicht nur mit Schubladen."
+     }
+    ]
+   },
+   "sum": "Wer diszipliniert wirkt, hat laut diesem Video meist nur eine gute **Umgebung**: Das Richtige liegt nah, das Ablenkende weit weg. Neues hängt man an alte Gewohnheiten (**Stapeln**) und fängt winzig an. Gut am Gedanken ist, dass er von Schuld entlastet. Wie stark solche Anstöße wirken, ist in der Forschung umstritten.",
+   "tell": "In einer Kantine stellte man Wasserflaschen dorthin, wo sie jeder sieht. Die Leute tranken mehr Wasser und weniger Limo, ohne dass jemand ein Wort gesagt hatte. Manchmal ist Disziplin nur eine Frage, was näher steht.",
+   "short": [
+    "Zwei Menschen wollen morgens laufen. Eine läuft, die andere bleibt liegen. Natürlich hat die eine mehr Disziplin. Oder liegt es an etwas, das am Abend vorher passiert ist?",
+    "Bei der einen stehen die Schuhe neben dem Bett, und an der Ecke wartet eine Freundin. Bei der anderen sind die Schuhe im Auto, und das Handy liegt auf dem Kissen.",
+    "Beide hatten gleich wenig Lust. Das Gehirn nimmt gern den kürzeren Weg, und der führte einmal nach draußen und einmal aufs Sofa. Man kann also die Wege umbauen statt sich selbst."
+   ],
+   "watch": "Eher nicht. In 27 Minuten wiederholt sich vieles, unterlegt mit ruhigen Bildern und einer feierlichen Stimme. Alles Wesentliche steht hier, auch die Zweifel, die das Video nicht erwähnt.",
+   "moments": [
+    {
+     "at": 432,
+     "text": "Warum das Sofa gewinnt"
+    },
+    {
+     "at": 665,
+     "text": "Gewohnheiten stapeln"
+    },
+    {
+     "at": 969,
+     "text": "Die vier Regeln"
+    },
+    {
+     "at": 1206,
+     "text": "Man muss Disziplin nicht mögen"
+    }
+   ],
+   "terms": [
+    {
+     "term": "Entscheidungsarchitektur",
+     "main": true,
+     "text": "Wie eine Auswahl angeordnet ist, beeinflusst, was wir nehmen. Der Apfel auf Augenhöhe gewinnt gegen den im unteren Fach."
+    },
+    {
+     "term": "Reibung",
+     "text": "Alles, was eine Handlung umständlicher macht. Weniger Reibung für das Gute, mehr für das, was man lassen will.",
+     "wort": "Anfangen leichter ist als Ausweichen"
+    },
+    {
+     "term": "Selbstbild",
+     "text": "Wofür man sich selbst hält. Passt eine Gewohnheit dazu, bleibt sie eher."
+    }
+   ],
+   "quiz": [
+    {
+     "q": "Was bewirkten die Wasserflaschen in der Kantine?",
+     "options": [
+      "Die Leute tranken mehr Wasser",
+      "Die Leute beschwerten sich",
+      "Gar nichts"
+     ],
+     "answer": 0
+    },
+    {
+     "q": "Was rät das Video beim Aufschieben?",
+     "options": [
+      "Sich selbst bestrafen",
+      "Mehr Motivationsvideos schauen",
+      "Die Aufgabe sichtbar, angenehm, leicht und befriedigend machen"
+     ],
+     "answer": 2
+    }
+   ],
+   "review": [
+    {
+     "q": "Was bedeutet Entscheidungsarchitektur?",
+     "a": "Die Art, wie Möglichkeiten angeordnet sind, beeinflusst unsere Wahl. Was nah und sichtbar ist, wird eher genommen."
+    }
+   ],
+   "related": [
+    "2027-01-gehirndschungel",
+    "2027-01-aufschieber"
+   ],
+   "flags": [],
+   "art": "zahnrad",
+   "en": {
+    "typeLabel": "Video essay on a self-help book",
+    "bullets": [
+     "Why the sofa is always closer than the running shoes",
+     "Four questions for everything you put off",
+     "What is good about the theory and what is self-help talk"
+    ],
+    "blurb": "People who seem disciplined are often not trying especially hard. They have simply arranged their surroundings so that the right thing is easy. So says James Clear, at any rate, whose bestseller this video sums up. It is a thought that takes a weight off you and deserves a question mark in a few places.",
+    "explanation": {
+     "minutes": 3,
+     "blocks": [
+      {
+       "t": "h",
+       "text": "Three steps to the sofa"
+      },
+      {
+       "t": "p",
+       "text": "You have decided to go running in the mornings. The alarm rings. Your sports clothes are crumpled at the bottom of the drawer, the shoes are in the boot of the car, it is cold outside. The sofa, on the other hand, is three steps away, and the phone is already in your hand. Whoever loses here tends to think they are weak. The video says: you did not choose between good and bad but between near and far."
+      },
+      {
+       "t": "h",
+       "text": "A brain that wants to save"
+      },
+      {
+       "t": "p",
+       "text": "The explanation starts with our ancestors. If you have little to eat, you spare your strength, take the quick reward and don’t think about next year. To this day our head often prefers the comfortable route. Studying, writing and training cost effort now and pay off later. Watching videos costs nothing and rewards at once. Anyone who takes this on with willpower alone fights the same fight every day, including the tired ones."
+      },
+      {
+       "t": "h",
+       "text": "The room has a say"
+      },
+      {
+       "t": "p",
+       "text": "So you stop fighting and rearrange. The video draws on James Clear and his self-help book “Atomic Habits”, which has sold many millions of copies. His favourite example: a cafeteria put water bottles in clearly visible places, and people drank more water and less soda. Nobody had told them to. Experts call this **choice architecture**: the way options are arranged influences what we pick. At home that means the book lies on the pillow and the running clothes lie next to the bed."
+      },
+      {
+       "t": "easy",
+       "text": "A supermarket has long known this. The chocolate is at the till and not at the back by the cat litter. Furnish your home as if you were your own store manager, only a well-meaning one."
+      },
+      {
+       "t": "h",
+       "text": "Piggybacking on old habits"
+      },
+      {
+       "t": "p",
+       "text": "The second trick is **stacking**. A new action is attached to an old one: two minutes of sitting still after brushing your teeth, one page of writing after breakfast. The old reminds you of the new. The new thing should be tiny, under two minutes, and precisely defined. “Read a page” works, “read more” does not. Because the hardest part is almost always the start."
+      },
+      {
+       "t": "h",
+       "text": "Four questions instead of guilt"
+      },
+      {
+       "t": "p",
+       "text": "If you keep putting something off, the video suggests questioning the task, not yourself. Is it visible? Is it at least a little pleasant? Is it easy to begin? And do you feel at the end that you have achieved something? The example is an evening of studying. At first the material is in the backpack, the television is on, and a whole hour is planned. That ends on the phone. Then everything lies open on the table with a nice drink beside it, and five minutes are planned. The person is the same."
+      },
+      {
+       "t": "h",
+       "text": "You don’t have to love it"
+      },
+      {
+       "t": "p",
+       "text": "The most likeable thought is that you need not enjoy discipline. Many hard-working people feel just as little like it in the morning. They simply made sure the evening before that starting is easier than dodging. And each small time, says Clear, you cast a vote on who you are. “I want to run” becomes “I am someone who runs”, and then your **self-image** helps to carry the habit."
+      },
+      {
+       "t": "check",
+       "label": "In context",
+       "text": "A summary of a self-help book, with advertising for the channel’s own e-books. The video claims more than research supports: whether small nudges in our surroundings work is disputed, and one strict analysis found hardly any effect left once it had corrected for flattering publications. That willpower gets used up could not be confirmed in large repeat experiments either. “Choice architecture” does not come from Clear but from Richard Thaler and Cass Sunstein. And procrastination often has to do with feelings as well, not only with drawers."
+      }
+     ]
+    },
+    "sum": "People who seem disciplined mostly just have good **surroundings**, this video says: the right thing is near, the distraction far away. You attach new things to old habits (**stacking**) and start tiny. The good part is that it frees us from guilt. How strongly such nudges work is disputed among researchers.",
+    "tell": "A cafeteria put water bottles where everyone could see them. People drank more water and less soda without anyone saying a word. Sometimes discipline is just a question of what stands closer.",
+    "short": [
+     "Two people want to run in the mornings. One runs, the other stays in bed. Clearly one has more discipline. Or is it down to something that happened the evening before?",
+     "One has her shoes beside the bed and a friend waiting at the corner. The other has her shoes in the car and her phone on the pillow.",
+     "Both felt equally little like it. The brain likes the shorter route, and one led outdoors while the other led to the sofa. So you can rebuild the routes instead of yourself."
+    ],
+    "watch": "Probably not. Much is repeated in 27 minutes, over calm pictures and a solemn voice. Everything essential is here, including the doubts the video does not mention.",
+    "moments": [
+     {
+      "at": 432,
+      "text": "Why the sofa wins"
+     },
+     {
+      "at": 665,
+      "text": "Stacking habits"
+     },
+     {
+      "at": 969,
+      "text": "The four rules"
+     },
+     {
+      "at": 1206,
+      "text": "You don’t have to like discipline"
+     }
+    ],
+    "terms": [
+     {
+      "term": "Choice architecture",
+      "main": true,
+      "text": "How options are arranged influences what we take. The apple at eye level beats the one on the bottom shelf.",
+      "wort": "choice architecture"
+     },
+     {
+      "term": "Friction",
+      "text": "Everything that makes an action more awkward. Less friction for the good, more for what you want to give up.",
+      "wort": "starting is easier than dodging"
+     },
+     {
+      "term": "Self-image",
+      "text": "What you take yourself to be. A habit that fits it is more likely to stay.",
+      "wort": "self-image"
+     }
+    ],
+    "quiz": [
+     {
+      "q": "What did the water bottles in the cafeteria achieve?",
+      "options": [
+       "People drank more water",
+       "People complained",
+       "Nothing at all"
+      ],
+      "answer": 0
+     },
+     {
+      "q": "What does the video advise when you procrastinate?",
+      "options": [
+       "Punish yourself",
+       "Watch more motivational videos",
+       "Make the task visible, pleasant, easy and satisfying"
+      ],
+      "answer": 2
+     }
+    ],
+    "review": [
+     {
+      "q": "What does choice architecture mean?",
+      "a": "The way options are arranged influences our choice. What is near and visible is more likely to be taken."
+     }
+    ]
+   }
+  }
+ ]
+}
