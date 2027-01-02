@@ -5,6 +5,7 @@ import { einstellungen, setze } from './einstellungen.js';
 import { enthaelt, oeffneKartenblatt, suchtext, trifftGenau } from './kartenliste.js';
 import { datenZu, istEigen, istGelesen, lesungenVon } from './nutzerdaten.js';
 import { istVideo } from './original.js';
+import { baueStaffelliste } from './staffelansicht.js';
 import { erfuellteWuensche, neueWuensche } from './wuensche.js';
 import { oeffneWunschfeld } from './wunschfeld.js';
 import { baueZeile } from './zeile.js';
@@ -34,6 +35,7 @@ export function baueBibliothek() {
   const kopf = baue('div', { class: 'sortierung' }, anzahl, auswahl);
   const filter = baue('div', { class: 'filter', role: 'group', 'aria-label': 'Nach Thema filtern' });
   const liste = baue('div', { class: 'liste' });
+  const staffeln = baue('div', {});
   const wunschkachel = baueNeu('lupe', 'Will ich wissen', '', oeffneWunschfeld);
   suche.addEventListener('input', zeichne);
   auswahl.addEventListener('change', () => {
@@ -45,6 +47,7 @@ export function baueBibliothek() {
     const wartend = neueWuensche(karten).length;
     const sindDa = erfuellteWuensche(karten).some(({ karte }) => !istGelesen(datenZu(karte.id)));
     wunschkachel.querySelector('small').textContent = wartend === 0 ? (sindDa ? 'Deine Karten sind da' : 'Thema, Wort, Person oder Videolink') : wartend === 1 ? '1 Wunsch noch nicht verschickt' : `${wartend} Wünsche noch nicht verschickt`;
+    staffeln.replaceChildren(...[baueStaffelliste(zeichne)].filter(Boolean));
     const gelesene = karten.filter((karte) => istGelesen(datenZu(karte.id)));
     const themen = [...new Set(gelesene.map((karte) => karte.topic))].sort((a, b) => a.localeCompare(b, 'de'));
     const mitEigenen = gelesene.some((karte) => istEigen(datenZu(karte.id)));
@@ -79,7 +82,7 @@ export function baueBibliothek() {
   return {
     element: baue('div', {}, baue('div', { class: 'neues' },
       wunschkachel,
-      baueNeu('notiz', 'Eigener Eintrag', 'Deine Notizen zu Video oder Buch', () => oeffneEintrag(null, oeffneKartenblatt))), suche, filter, kopf, liste),
+      baueNeu('notiz', 'Eigener Eintrag', 'Deine Notizen zu Video oder Buch', () => oeffneEintrag(null, oeffneKartenblatt))), staffeln, suche, filter, kopf, liste),
     zeige(neueKarten, neuesThema) {
       karten = neueKarten;
       if (neuesThema !== undefined) {

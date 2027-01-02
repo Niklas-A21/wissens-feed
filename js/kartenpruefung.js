@@ -4,11 +4,11 @@
 // der App darauf verlassen, dass alles da ist und den richtigen Typ hat.
 
 const ARTEN = ['artikel', 'wissen'];
-const LISTEN = ['cards', 'facts', 'times', 'claims', 'estimates', 'words'];
+const LISTEN = ['cards', 'facts', 'times', 'claims', 'estimates', 'words', 'series'];
 
-export const leeresErgebnis = (fehler = []) => ({ karten: [], fakten: [], zeitpunkte: [], raetsel: [], woerter: [], fehler });
+export const leeresErgebnis = (fehler = []) => ({ karten: [], fakten: [], zeitpunkte: [], raetsel: [], woerter: [], staffeln: [], fehler });
 
-// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, raetsel, woerter, fehler } zurück.
+// Nimmt den Inhalt einer Datei, gibt { karten, fakten, zeitpunkte, raetsel, woerter, staffeln, fehler } zurück.
 export function pruefeDatei(daten) {
   if (!istObjekt(daten) || daten.format !== 'wissensfeed') {
     return leeresErgebnis(['Das ist keine Wissens-Feed-Datei.']);
@@ -35,7 +35,7 @@ export function pruefeDatei(daten) {
     karten: sammle(daten.cards, 'Karte', pruefeKarte), fakten: sammle(daten.facts, 'Fakt', pruefeFakt),
     zeitpunkte: sammle(daten.times, 'Zeitpunkt', pruefeZeitpunkt),
     raetsel: [...sammle(daten.claims, 'Behauptung', pruefeBehauptung), ...sammle(daten.estimates, 'Schätzfrage', pruefeZahl)],
-    woerter: sammle(daten.words, 'Wort', pruefeWort), fehler,
+    woerter: sammle(daten.words, 'Wort', pruefeWort), staffeln: sammle(daten.series, 'Staffel', pruefeStaffel), fehler,
   };
 }
 
@@ -109,6 +109,25 @@ function pruefeWort(roh) {
   return { eintrag, probleme };
 }
 
+// Eine Staffel: Titel, die ids ihrer Folgen in der richtigen Reihenfolge und der Abschluss in fünf Sätzen.
+function pruefeStaffel(roh) {
+  if (!istObjekt(roh)) return { probleme: ['kein gültiger Eintrag'] };
+  const probleme = [];
+  const text = (wert, feld) => {
+    if (typeof wert === 'string' && wert.trim()) return wert.trim();
+    probleme.push(`„${feld}“ fehlt oder ist kein Text`);
+  };
+  const texte = (wert, feld) => {
+    if (Array.isArray(wert) && wert.length > 0) return wert.map((eintrag, i) => text(eintrag, `${feld} ${i + 1}`));
+    probleme.push(`„${feld}“ fehlt`);
+  };
+  const eintrag = {
+    id: text(roh.id, 'id'), topic: text(roh.topic, 'topic'), title: text(roh.title, 'title'), blurb: text(roh.blurb, 'blurb'),
+    art: typeof roh.art === 'string' ? roh.art : '', episodes: texte(roh.episodes, 'episodes'), finale: texte(roh.finale, 'finale'),
+  };
+  return { eintrag, probleme };
+}
+
 function pruefeKarte(roh) {
   const probleme = [];
   if (!istObjekt(roh)) return { probleme: ['kein gültiger Eintrag'] };
@@ -165,6 +184,16 @@ function pruefeKarte(roh) {
     return { at: wert?.at, text: text(wert?.text, feld) };
   };
 
+  // Die Folge einer Staffel: Nummer, was bisher geschah und die Frage, mit der es weitergeht.
+  const folge = (wert) => {
+    if (!Number.isInteger(wert.part) || wert.part < 1) probleme.push('„series.part“ ist keine Nummer');
+    return { id: text(wert.id, 'series.id'), part: wert.part, recap: typeof wert.recap === 'string' ? wert.recap.trim() : '', teaser: typeof wert.teaser === 'string' ? wert.teaser.trim() : '' };
+  };
+  const weitereQuelle = (wert, feld) => {
+    if (!istWebadresse(wert?.url)) probleme.push(`„${feld}“ hat keine gültige Webadresse`);
+    return { title: text(wert?.title, feld), url: wert?.url };
+  };
+
   const quizfrage = (wert, feld) => {
     const options = liste(wert?.options, `${feld} options`, text, 2);
     if (!Number.isInteger(wert?.answer) || !options?.[wert.answer]) {
@@ -211,6 +240,8 @@ function pruefeKarte(roh) {
     flags: liste(roh.flags, 'flags', text),
     art: typeof roh.art === 'string' ? roh.art : '', // Name eines Motivs, freiwillig
     mood: Array.isArray(roh.mood) ? roh.mood.filter((stimmung) => typeof stimmung === 'string') : [], // Für „Worauf hast du Lust?“, freiwillig
+    series: istObjekt(roh.series) ? folge(roh.series) : null, // Nur bei Folgen einer Staffel
+    sources: liste(roh.sources, 'sources', weitereQuelle), // Weitere Quellen, freiwillig
     en: istObjekt(roh.en) ? texte(roh.en, 'en.') : null, // Englische Fassung, freiwillig
   };
   return { eintrag: karte, probleme: [...new Set(probleme)] };

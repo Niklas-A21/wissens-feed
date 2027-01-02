@@ -5,6 +5,7 @@ import { kenntMotiv } from './motive.js';
 import { datenZu, istEigen, istGelesen, merkeZurKarte } from './nutzerdaten.js';
 import { speichereRaetsel } from './raetsel.js';
 import { liesAlle, speichere } from './speicher.js';
+import { speichereStaffeln } from './staffeln.js';
 import { legeWiederholungenAn } from './wiederholungen.js';
 import { speichereWoerter } from './woerter.js';
 import { speichereZeitpunkte } from './zeitpunkte.js';
@@ -35,10 +36,11 @@ export async function ladeKartenVonDerSeite() {
   await speichereZeitpunkte(ergebnisse.flatMap((ergebnis) => ergebnis.zeitpunkte));
   await speichereRaetsel(ergebnisse.flatMap((ergebnis) => ergebnis.raetsel));
   await speichereWoerter(ergebnisse.flatMap((ergebnis) => ergebnis.woerter));
+  await speichereStaffeln(ergebnisse.flatMap((ergebnis) => ergebnis.staffeln));
   return ergebnisse.flatMap((ergebnis, i) => ergebnis.fehler.map((text) => `${dateien[i]}: ${text}`));
 }
 
-// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, raetsel, woerter, fehler } zurück.
+// Für den Import von Hand. Gibt { karten, fakten, zeitpunkte, raetsel, woerter, staffeln, fehler } zurück.
 export async function uebernimmDatei(daten) {
   const ergebnis = pruefeDatei(daten);
   const vorhandene = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
@@ -52,6 +54,7 @@ export async function uebernimmDatei(daten) {
   await speichereZeitpunkte(ergebnis.zeitpunkte);
   await speichereRaetsel(ergebnis.raetsel);
   await speichereWoerter(ergebnis.woerter);
+  await speichereStaffeln(ergebnis.staffeln);
   return ergebnis;
 }
 

@@ -8,6 +8,8 @@ import { datenZu, merkeZurKarte } from './nutzerdaten.js';
 import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, hatArtikel, istVideo } from './original.js';
 import { baueSorte } from './sorte.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
+import { staffelZu } from './staffeln.js';
+import { baueFolgenbalken, folgenname } from './staffelteile.js';
 import { faerbe } from './themen.js';
 import { dauerText } from './video.js';
 import { baueVorschau } from './vorschau.js';
@@ -48,11 +50,12 @@ function baueVorderseite(karte, texte, anlass) {
   return baue('div', { class: 'seite vorne' },
     baue('div', { class: 'bild' }, motivFuer(karte), istVideo(karte) && baueVorschau(karte.source.url)),
     baue('header', { class: 'kopf' },
-      istVideo(karte) ? baueSorte('abspielen', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
+      karte.series ? baueSorte('staffel', folgenname(karte), staffelZu(karte)?.title, karte.topic) : istVideo(karte) ? baueSorte('abspielen', 'Video', karte.topic, karte.subtopic) : baueSorte('artikel', 'Artikel', karte.topic, karte.subtopic),
       hatEnglisch(karte) && baueSprachknopf(karte)),
     baue('div', { class: 'karte-text', lang: texte.sprache },
       anlass && baue('p', { class: 'anlass', lang: 'de' }, anlass),
-      baue('p', { class: 'art' }, texte.typeLabel, karte.source && ` · ${karte.source.publication}`),
+      staffelZu(karte) && baueFolgenbalken(staffelZu(karte), karte),
+      baue('p', { class: 'art' }, texte.typeLabel, karte.source && !karte.series && ` · ${karte.source.publication}`),
       baue('h2', { lang: texte.titelSprache }, texte.titel),
       texte.untertitel && baue('p', { class: 'untertitel' }, texte.untertitel),
       baue('ul', { class: 'punkte' }, ...texte.bullets.map((punkt) => baue('li', {}, punkt))),
@@ -66,8 +69,8 @@ function baueVorderseite(karte, texte, anlass) {
 function baueRueckseite(karte, texte) {
   const { minutes } = texte.explanation;
   // Bei einem Video steht hier die Wahl: lesen oder ansehen.
-  const erklaerung = baue('button', { type: 'button', class: 'gross', klick: () => oeffneLeseansicht(karte) }, `${istVideo(karte) && hatArtikel(karte) ? 'Erklärung lesen' : 'Ausführlich erklärt'}${minutes ? ` · ${minutes} Min` : ''}`);
-  const original = hatArtikel(karte) ? baueOriginalLink(karte) : karte.source && baueQuellenlink(karte);
+  const erklaerung = baue('button', { type: 'button', class: 'gross', klick: () => oeffneLeseansicht(karte) }, `${karte.series ? 'Folge lesen' : istVideo(karte) && hatArtikel(karte) ? 'Erklärung lesen' : 'Ausführlich erklärt'}${minutes ? ` · ${minutes} Min` : ''}`);
+  const original = hatArtikel(karte) ? baueOriginalLink(karte) : karte.source && !karte.series && baueQuellenlink(karte);
   // Hast du die Erklärung schon gelesen und das Original aufgehoben, ist jetzt das Original dran.
   const { spaeter, erklaerungGelesen } = datenZu(karte.id);
   const wege = original && spaeter && erklaerungGelesen ? [original, erklaerung] : [erklaerung, original];
@@ -94,8 +97,8 @@ function baueRueckseite(karte, texte) {
 
 function chips(karte) {
   return [
-    karte.source?.minutes && `${dauerText(karte.source.minutes)} ${istVideo(karte) ? 'Video' : 'Original'}`,
-    karte.explanation.minutes && `${karte.explanation.minutes} Min Erklärung`,
+    !karte.series && karte.source?.minutes && `${dauerText(karte.source.minutes)} ${istVideo(karte) ? 'Video' : 'Original'}`,
+    karte.explanation.minutes && `${karte.explanation.minutes} Min ${karte.series ? 'lesen' : 'Erklärung'}`,
     karte.source?.paywall && 'Paywall',
     ...karte.flags.map((hinweis) => (Object.hasOwn(HINWEISE, hinweis) ? HINWEISE[hinweis] : hinweis)),
   ].filter(Boolean);

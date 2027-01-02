@@ -1,0 +1,914 @@
+{
+  "format": "wissensfeed",
+  "version": 1,
+  "cards": [
+    {
+      "id": "staffel-geld-1-stein",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "subtopic": "Geld",
+      "type": "staffel",
+      "typeLabel": "Wahre Geschichte",
+      "series": {
+        "id": "staffel-geld",
+        "part": 1,
+        "recap": "",
+        "teaser": "Dein Kontostand ist also ein Eintrag, dem alle glauben. Aber wer hat ihn eigentlich gemacht? Und was passiert, wenn in einem Zug jemand einen Witz über die falsche Bank macht?"
+      },
+      "source": {
+        "language": "de",
+        "paywall": false,
+        "title": "Münze des Monats: Steingeld von Yap",
+        "publication": "Universität Münster",
+        "platform": "Universität Münster",
+        "url": "https://www.uni-muenster.de/Numismatik/muenzedesmonats/archiv_2021/05.html",
+        "minutes": 6
+      },
+      "explanation": {
+        "minutes": 4,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Ein Vermögen, das keiner gesehen hat"
+          },
+          {
+            "t": "p",
+            "text": "Auf der Pazifikinsel Yap lebte eine Familie, an deren Reichtum niemand zweifelte. Nur gesehen hatte ihn keiner, nicht einmal die Familie selbst. Er bestand aus einer riesigen runden Steinscheibe mit einem Loch in der Mitte, und die lag seit zwei oder drei Generationen auf dem Grund des Meeres. In einem Sturm, so wird erzählt, war sie kurz vor der Insel vom Boot gerutscht. Die Mannschaft kam ohne den Stein nach Hause, berichtete davon, und das Dorf beschloss: Er zählt trotzdem."
+          },
+          {
+            "t": "p",
+            "text": "Das klingt verrückt. Denkt man es aber zu Ende, ist es ziemlich genau das, was auf deinem Konto passiert."
+          },
+          {
+            "t": "h",
+            "text": "Bezahlen, ohne etwas zu bewegen"
+          },
+          {
+            "t": "p",
+            "text": "Die Scheiben heißen **Rai**. Das Gestein dafür gibt es auf Yap nicht. Junge Männer fuhren deshalb mehrere hundert Kilometer über das Meer nach Palau, brachen die Scheiben dort aus dem Fels und brachten sie auf Bambusflößen heim. So eine Reise konnte länger als ein Jahr dauern, und manchmal kam jemand dabei ums Leben. Kleine Steine waren so groß wie ein Handteller, die größten maßen fast vier Meter und wogen mehrere Tonnen."
+          },
+          {
+            "t": "p",
+            "text": "Wer so einen Brocken ausgab, ließ ihn einfach liegen. Das ganze Dorf wusste ja, wem er gehörte, und ab heute gehörte er eben jemand anderem. Bezahlt wurde im Kopf. Für den Alltag war das nichts, aber für alles Große: Land, Häuser, Boote, die Hilfe eines anderen Dorfes oder den Frieden nach einem Streit. Was ein Stein wert war, hing von Größe und Form ab und auch von der Geschichte, die man über ihn erzählte."
+          },
+          {
+            "t": "h",
+            "text": "Drei Buchstaben, und du bist ärmer"
+          },
+          {
+            "t": "p",
+            "text": "Ab 1899 gehörte Yap zum deutschen Kolonialreich. Die Verwaltung verlangte Steuern und neue Straßen. Wer nicht mitmachte, dem wurden die Steine gepfändet. Weggetragen hat sie niemand. Die Beamten schrieben nur „K. B. A.“ darauf, kurz für Kaiserliches Bezirksamt. Der Stein lag da wie am Tag zuvor, und trotzdem war sein Besitzer jetzt ärmer. Verändert hatte sich nur, was alle darüber dachten."
+          },
+          {
+            "t": "h",
+            "text": "Ein Schiffbrüchiger macht die Steine billig"
+          },
+          {
+            "t": "p",
+            "text": "Man kann so ein System auch aus dem Gleichgewicht bringen. 1871 strandete der Amerikaner David O’Keefe auf Yap und wurde dort gesund gepflegt. Er besorgte sich ein größeres Schiff und fuhr die Männer fortan schnell und sicher nach Palau. Bezahlen ließ er sich mit getrocknetem Kokosfleisch, und er wurde damit ungeheuer reich. Für Yap bedeutete das etwa 150 zusätzliche Steine im Jahr. Mehr Steine, aber nicht mehr Land und nicht mehr Häuser: Jeder einzelne Stein war weniger wert. Das ist **Inflation**. Die alten, unter Lebensgefahr geholten Scheiben blieben übrigens angesehener als die neuen."
+          },
+          {
+            "t": "h",
+            "text": "Was Geld können muss"
+          },
+          {
+            "t": "p",
+            "text": "Geld hat drei Aufgaben. Man bezahlt damit, man vergleicht damit Preise, und man hebt damit etwas für später auf. Woraus es besteht, ist fast egal, solange alle mitmachen. Ein Fünfziger ist ein Stück bedrucktes Papier, und niemand ist verpflichtet, dir dafür Gold zu geben. Solches Geld heißt **Fiatgeld**, vom lateinischen Wort für „es werde“. Und dein Kontostand ist nicht einmal Papier, sondern ein Eintrag in einem Verzeichnis. Kaufst du im Netz ein Paar Schuhe, trägt niemand etwas von einer Bank zur anderen. Es ändern sich nur ein paar Zahlen. Das Dorf hatte dafür sein Gedächtnis, wir haben Computer."
+          },
+          {
+            "t": "easy",
+            "text": "Denk an einen Abend in der Kneipe, an dem einer auf dem Bierdeckel mitschreibt, wer was schuldet. Solange alle dem Deckel glauben, muss kein Schein über den Tisch gehen. Verschwindet er, geht der Streit los. Geld ist so ein Bierdeckel, nur für sehr viele Leute."
+          },
+          {
+            "t": "h",
+            "text": "Und die Hühner gegen Schuhe?"
+          },
+          {
+            "t": "p",
+            "text": "Vielleicht kennst du die andere Geschichte: Erst tauschte man Hühner gegen Schuhe, das war umständlich, also erfand man das Geld. So ähnlich stellte es sich schon der Ökonom Adam Smith im 18. Jahrhundert vor. Völkerkundler haben aber bis heute keine Gesellschaft gefunden, die allein vom Tauschen lebte. Unter Nachbarn merkte man sich eher, wer wem noch etwas schuldig war. Vielleicht stand am Anfang also gar kein Ding, sondern das Merken."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Der versunkene Stein ist mündlich überliefert, nachprüfen kann ihn niemand. Auch ob die Scheiben wirklich Geld waren oder eher kostbare Geschenke, ist umstritten. Ökonomen erzählen gern von Yap, weil die Insel so gut zu ihren Ideen passt, und lassen dabei manches weg. Woher Geld ursprünglich kommt, ist ebenfalls nicht geklärt. Die Steine gibt es noch, bezahlt wird auf Yap heute mit Dollar."
+          }
+        ]
+      },
+      "flags": [],
+      "related": [],
+      "title": "Der Stein auf dem Meeresgrund",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "art": "schiff",
+      "sources": [
+        {
+          "title": "NPR: The Island of Stone Money (Englisch)",
+          "url": "https://www.npr.org/sections/money/2011/02/15/131934618/The-island-of-stone-money"
+        },
+        {
+          "title": "Wikipedia: Rai stones (Englisch)",
+          "url": "https://en.wikipedia.org/wiki/Rai_stones"
+        },
+        {
+          "title": "Wikipedia: Barter, zum Tauschhandel (Englisch)",
+          "url": "https://en.wikipedia.org/wiki/Barter"
+        },
+        {
+          "title": "Wikipedia: Geld",
+          "url": "https://de.wikipedia.org/wiki/Geld"
+        }
+      ],
+      "bullets": [
+        "Eine reiche Familie, deren Vermögen niemand je gesehen hat",
+        "Warum ein bisschen Farbe jemanden arm machen konnte",
+        "Was dein Kontostand damit zu tun hat"
+      ],
+      "blurb": "Auf einer Insel im Pazifik galt eine Familie als steinreich, im wahrsten Sinn. Ihr Stein lag allerdings seit Generationen im Meer. Wieso war er trotzdem etwas wert? Die Antwort erklärt, was Geld eigentlich ist, auch das auf deinem Konto.",
+      "sum": "Geld muss weder glänzen noch von Hand zu Hand gehen. Auf Yap wechselten tonnenschwere **Rai** nur im Gedächtnis den Besitzer. Auch unser **Fiatgeld** gilt allein, weil alle es anerkennen, und dein Kontostand ist ein Eintrag in einem Verzeichnis. Kommt viel Geld dazu, aber nicht mehr Ware, verliert es an Wert: **Inflation**.",
+      "tell": "Auf der Insel Yap bezahlte man mit tonnenschweren Steinscheiben. Eine davon ist beim Transport im Meer versunken, und die Familie galt trotzdem über Generationen als reich. Alle wussten ja, dass der Stein da unten liegt und wem er gehört.",
+      "short": [
+        "Auf einer kleinen Insel im Pazifik gilt eine Familie als besonders reich. Ihr Vermögen hat aber noch nie jemand gesehen, nicht einmal die Familie selbst. Woher wissen dann alle davon?",
+        "Dort bezahlt man mit Steinscheiben, manche schwerer als ein Auto. Wer eine ausgibt, lässt sie liegen. Das ganze Dorf merkt sich einfach, dass sie jetzt jemand anderem gehört.",
+        "Geld ist also gar kein Ding. Es ist ein Eintrag, dem alle glauben, im Gedächtnis eines Dorfes oder im Computer deiner Bank. Ob man ihn anfassen kann, spielt keine Rolle."
+      ],
+      "terms": [
+        {
+          "term": "Fiatgeld",
+          "main": true,
+          "text": "Geld ohne eigenen Wert, das niemand in Gold eintauschen muss. Es gilt, weil ein Staat es dazu erklärt und alle es annehmen. Euro und Dollar gehören dazu."
+        },
+        {
+          "term": "Rai",
+          "text": "Das Steingeld der Insel Yap: runde Scheiben mit Loch, bis zu vier Meter groß. Große Stücke wechselten den Besitzer, ohne bewegt zu werden."
+        },
+        {
+          "term": "Inflation",
+          "text": "Das Geld verliert an Wert, die Preise steigen also allgemein und nicht nur bei einzelnen Waren. Wörtlich heißt es „Aufblähung“."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was passierte, wenn auf Yap ein großer Stein den Besitzer wechselte?",
+          "options": [
+            "Er wurde feierlich ins andere Dorf gerollt",
+            "Er blieb liegen, und alle merkten es sich",
+            "Er bekam ein neues Loch"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Warum verloren die Steine durch O’Keefe an Wert?",
+          "options": [
+            "Es kamen viel mehr davon auf die Insel",
+            "Er fälschte sie",
+            "Er verbot sie"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum war der Stein auf dem Meeresgrund noch etwas wert?",
+          "a": "Weil alle wussten und anerkannten, wem er gehört. Geld ist ein Eintrag, dem alle glauben, nicht das Ding selbst."
+        }
+      ]
+    },
+    {
+      "id": "staffel-geld-2-witz",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "subtopic": "Geld",
+      "type": "staffel",
+      "typeLabel": "Wahre Geschichte",
+      "series": {
+        "id": "staffel-geld",
+        "part": 2,
+        "recap": "Auf der Insel Yap blieb eine Familie reich, obwohl ihr Steingeld auf dem Meeresgrund lag. Alle wussten, wem der Stein gehört, und das genügte: Geld ist ein Eintrag, dem alle glauben.",
+        "teaser": "Banken machen Geld, indem sie Kredite geben. Und wenn ein Staat Geld braucht und es sich einfach drucken lässt? In Deutschland ist das passiert. Am Ende kostete ein Brot 201 Milliarden Mark."
+      },
+      "source": {
+        "language": "de",
+        "paywall": false,
+        "title": "Wie entsteht Geld? Teil II: Buchgeld",
+        "publication": "Deutsche Bundesbank",
+        "platform": "Deutsche Bundesbank",
+        "url": "https://www.bundesbank.de/de/service/schule-und-bildung/erklaerfilme/wie-entsteht-geld-teil-ii-buchgeld-613628",
+        "minutes": 4
+      },
+      "explanation": {
+        "minutes": 4,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Das ist doch gefährlich"
+          },
+          {
+            "t": "p",
+            "text": "Japan, 8. Dezember 1973. Drei Schülerinnen sitzen in der Bahn und reden darüber, was nach der Schule kommt. Eine hat eine Stelle bei der Toyokawa Shinkin, einer kleinen Bank in der Gegend. Das ist doch gefährlich, ziehen die anderen sie auf. Gemeint sind Bankräuber. Das Mädchen nimmt den Witz ernst und fragt abends eine Verwandte, ob die Bank gefährlich sei."
+          },
+          {
+            "t": "p",
+            "text": "Die Verwandte fragt die nächste, und über einen Schönheitssalon kommt die Frage in Umlauf. Nach drei Tagen ist aus ihr eine Aussage geworden: Die Bank ist in Gefahr. Dann leiht sich jemand in einer Reinigung das Telefon und lässt 1,2 Millionen Yen abheben, für eine ganz normale Rechnung. Die Frau des Inhabers hört mit. Jetzt ist für sie alles klar. Sie holt ihr eigenes Geld und warnt die anderen. Am Ende ziehen die Kunden rund zwei Milliarden Yen ab, von einer Bank, der gar nichts fehlte."
+          },
+          {
+            "t": "h",
+            "text": "Dein Geld wartet nicht im Tresor"
+          },
+          {
+            "t": "p",
+            "text": "Warum ist so ein Ansturm überhaupt ein Problem? Weil im Tresor kein Stapel mit deinem Namen liegt. Was auf dem Konto steht, heißt **Buchgeld**. Es ist ein Versprechen der Bank: Willst du Scheine oder möchtest du jemanden bezahlen, dann erledigen wir das. Im Euroraum gibt es viel mehr Buchgeld als Scheine und Münzen. Wollten alle gleichzeitig Bargeld, könnte das kaum eine Bank erfüllen."
+          },
+          {
+            "t": "h",
+            "text": "Geld auf Knopfdruck"
+          },
+          {
+            "t": "p",
+            "text": "Und woher kommt das Buchgeld? Viele stellen es sich so vor: Oma bringt ihr Erspartes zur Bank, und die verleiht es an den Nachbarn weiter. Die Bundesbank nennt das einen weitverbreiteten Irrtum. Angenommen, Herr Müller braucht einen Kredit für ein Auto. Sagt die Bank ja, schreibt sie ihm den Betrag auf seinem Konto gut. Sie nimmt ihn niemandem weg. In diesem Moment gibt es mehr Geld als vorher. Herr Müller überweist es dem Autohändler, und dort liegt es nun auf dem Konto wie jedes andere auch."
+          },
+          {
+            "t": "p",
+            "text": "Das nennt man **Geldschöpfung**. Ihre Kehrseite wird oft vergessen: Mit jeder Rate, die Herr Müller zurückzahlt, verschwindet das Geld wieder. Ein großer Teil von dem, womit wir bezahlen, ist also das Gegenstück zu den Schulden von irgendwem."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir eine Garderobe vor, die Marken nicht nur für abgegebene Mäntel ausgibt, sondern auch auf Kredit. Im ganzen Viertel nimmt man die Marken wie Geld an. Das klappt wunderbar, solange nicht alle am selben Abend einen Mantel dafür wollen."
+          },
+          {
+            "t": "h",
+            "text": "Warum Banken nicht einfach immer weitermachen"
+          },
+          {
+            "t": "p",
+            "text": "Es klingt nach einer Lizenz zum Gelddrucken, hat aber Grenzen. Zahlt ein Kunde nicht zurück, trägt die Bank den Verlust. Landet sein Geld bei einer anderen Bank, muss sie sich oft selbst welches besorgen, und das kostet Zinsen. Dazu kommen die Regeln der Aufsicht. Und es muss überhaupt jemanden geben, der sich etwas leihen will."
+          },
+          {
+            "t": "h",
+            "text": "Wenn eine falsche Geschichte wahr wird"
+          },
+          {
+            "t": "p",
+            "text": "Eine Bank verleiht auf lange Zeit, zum Beispiel für ein Haus, und verspricht dir trotzdem, dass du jederzeit an dein Geld kommst. Genau das macht sie nützlich, und genau das macht sie verletzlich. Die Ökonomen Douglas Diamond und Philip Dybvig zeigten 1983, dass schon ein Gerücht genügt. Selbst wer es nicht glaubt, stellt sich besser an, falls die anderen es glauben. Dann fehlt das Geld wirklich, und die Bank kann zusammenbrechen. Das ist ein **Bankansturm**. Für ihre Forschung bekamen die beiden 2022 zusammen mit Ben Bernanke den Wirtschaftsnobelpreis."
+          },
+          {
+            "t": "p",
+            "text": "Das Gegenmittel ist fast ein Zaubertrick: Der Staat sorgt dafür, dass die Guthaben geschützt sind. Weil dann niemand mehr rennen muss, wird der Schutz im besten Fall nie gebraucht. In Deutschland gilt er für bis zu 100 000 Euro pro Person und Bank."
+          },
+          {
+            "t": "h",
+            "text": "Eine Mauer aus Scheinen"
+          },
+          {
+            "t": "p",
+            "text": "In Toyokawa half am Ende das Zeigen. Die japanische Zentralbank schickte Bargeld, und die Bank stapelte es vor dem Tresor auf, einen Meter hoch und fünf Meter breit. Die Polizei verfolgte das Gerücht zurück, von Station zu Station, bis in den Zug. Nach einigen Tagen war es vorbei. Eine Absicherung für Sparer gab es in Japan übrigens längst. Es hatte sich nur nicht herumgesprochen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Der Fall ist berühmt, weil sich der Weg eines Gerüchts selten so genau nachzeichnen lässt. Dass Banken beim Verleihen neues Geld schaffen, ist keine Verschwörungstheorie, die Bundesbank erklärt es selbst so. Gestritten wird darüber, ob das gut ist. Manche wollen den Banken diese Möglichkeit nehmen, die Bundesbank bezweifelt, dass sich das lohnt. Auch der Schutz der Guthaben hat eine Schattenseite: Er kann Banken zu mehr Risiko verleiten."
+          }
+        ]
+      },
+      "flags": [],
+      "related": [],
+      "title": "Ein Witz im Zug, und alle wollen ihr Geld",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "art": "zug",
+      "sources": [
+        {
+          "title": "Wikipedia: Toyokawa Shinkin Bank incident (Englisch)",
+          "url": "https://en.wikipedia.org/wiki/Toyokawa_Shinkin_Bank_incident"
+        },
+        {
+          "title": "Bundesbank: Wie Geld entsteht",
+          "url": "https://www.bundesbank.de/de/aufgaben/themen/wie-geld-entsteht-665288"
+        },
+        {
+          "title": "Nobelpreis 2022: Banken in Finanzkrisen (Englisch)",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/"
+        },
+        {
+          "title": "Wikipedia: Einlagensicherung",
+          "url": "https://de.wikipedia.org/wiki/Einlagensicherung"
+        }
+      ],
+      "bullets": [
+        "Wie drei Schülerinnen aus Versehen eine Bank ins Wanken brachten",
+        "Woher das Geld auf deinem Konto kommt",
+        "Ein Versprechen, das wirkt, weil es keiner braucht"
+      ],
+      "blurb": "Drei Schülerinnen albern in der Bahn herum. Eine Woche später stehen Tausende vor einer Bank und wollen ihr Geld zurück, sofort. Dabei war die Bank kerngesund. Warum reicht ein Gerücht, um eine Bank umzuwerfen? Weil das Geld auf dem Konto ganz anders entsteht, als die meisten denken.",
+      "sum": "Das meiste Geld ist **Buchgeld**, und es entsteht, wenn Banken Kredite vergeben: **Geldschöpfung**. Beim Zurückzahlen verschwindet es wieder. Weil Banken lange verleihen, aber jederzeitige Auszahlung versprechen, kann schon ein Gerücht einen **Bankansturm** auslösen. Dagegen hilft ein Schutz, der die Angst nimmt.",
+      "tell": "1973 machten japanische Schülerinnen im Zug einen Witz darüber, dass die Arbeit in einer Bank gefährlich sei, wegen der Räuber. Eine Woche später hatten die Kunden rund zwei Milliarden Yen abgehoben, weil sie dachten, die Bank sei pleite. Die Polizei hat das Gerücht bis in den Zug zurückverfolgt.",
+      "short": [
+        "Drei Schülerinnen machen in der Bahn einen Witz über eine kleine Bank. Eine Woche später stehen dort die Menschen Schlange und wollen ihr Erspartes. Dabei geht es der Bank gut. Oder nicht?",
+        "Das Problem: Auf dem Konto liegt kein Bargeld, nur ein Versprechen. Banken schaffen solches Geld sogar selbst, indem sie beim Kredit einfach einen Betrag gutschreiben.",
+        "Solange alle dem Versprechen trauen, funktioniert es wunderbar. Wollen aber alle gleichzeitig Scheine sehen, kann auch eine gesunde Bank umfallen. Das falsche Gerücht macht sich selbst wahr."
+      ],
+      "terms": [
+        {
+          "term": "Geldschöpfung",
+          "main": true,
+          "text": "Neues Geld entsteht, vor allem wenn Banken Kredite vergeben und den Betrag gutschreiben. Mit der Rückzahlung verschwindet es wieder."
+        },
+        {
+          "term": "Buchgeld",
+          "text": "Geld, das nur als Guthaben auf Konten steht. Davon gibt es viel mehr als Scheine und Münzen."
+        },
+        {
+          "term": "Bankansturm",
+          "text": "Viele Kunden wollen gleichzeitig ihr Geld, aus Angst, sonst leer auszugehen. Auf Englisch „bank run“. Das kann auch eine gesunde Bank umwerfen."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Woher nimmt die Bank das Geld für einen Kredit?",
+          "options": [
+            "Sie nimmt es vom Konto eines anderen Kunden",
+            "Sie holt es aus dem Tresor",
+            "Sie schreibt es gut, und es entsteht dabei neu"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum schützt eine Garantie der Guthaben vor einem Bankansturm?",
+          "options": [
+            "Weil niemand mehr zur Bank rennen muss",
+            "Weil man dann nichts mehr abheben darf",
+            "Weil die Bank mehr Filialen bekommt"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Wie kann ein falsches Gerücht eine gesunde Bank umwerfen?",
+          "a": "Die Bank hat ihr Geld lange verliehen. Wollen aus Angst alle gleichzeitig Auszahlung, reicht es nicht, und das Gerücht wird wahr."
+        }
+      ]
+    },
+    {
+      "id": "staffel-geld-3-brot",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "subtopic": "Geld",
+      "type": "staffel",
+      "typeLabel": "Wahre Geschichte",
+      "series": {
+        "id": "staffel-geld",
+        "part": 3,
+        "recap": "Geld ist ein Eintrag, dem alle glauben. Den meisten davon schaffen Banken, wenn sie Kredite vergeben. Ein Witz im Zug reichte, um eine gesunde Bank in Japan ins Wanken zu bringen, weil plötzlich alle gleichzeitig ihr Geld wollten.",
+        "teaser": "Zu viel Geld macht Geld kaputt. Aber wer passt heute darauf auf? In den USA hat es einer versucht, mit einem einzigen Hebel. Zum Dank schickte man ihm Särge."
+      },
+      "source": {
+        "language": "de",
+        "paywall": false,
+        "title": "Hyperinflation in Deutschland 1923",
+        "publication": "Deutscher Bundestag",
+        "platform": "Deutscher Bundestag",
+        "url": "https://www.bundestag.de/parlament/geschichte/100-jahre-weimar/hyperinflation-970722",
+        "minutes": 5
+      },
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Mit dem Leiterwagen zum Zahltag"
+          },
+          {
+            "t": "p",
+            "text": "Deutschland, Herbst 1923. In vielen Betrieben gibt es den Lohn nicht mehr am Monatsende und auch nicht am Freitag, sondern jeden Tag, oft schon in der Mittagspause. Vor den Toren warten Leute mit Leiterwagen, denn das Geld kommt säckeweise. Dann muss es schnell gehen. Wer bis zum Nachmittag wartet, bekommt dafür womöglich nur noch halb so viel."
+          },
+          {
+            "t": "p",
+            "text": "Im Restaurant kann sich die Rechnung verdoppeln, während man noch isst. Pfarrer halten nach dem Gottesdienst statt des Klingelbeutels einen Wäschekorb hin. Ein Brot kostet im Januar 250 Mark, im August 69 000 und im November 201 Milliarden."
+          },
+          {
+            "t": "h",
+            "text": "Ein Krieg auf Pump"
+          },
+          {
+            "t": "p",
+            "text": "Angefangen hatte es neun Jahre vorher. Kurz nach Beginn des Ersten Weltkriegs schaffte die Regierung die Pflicht ab, Geldscheine auf Wunsch in Gold umzutauschen. Das machte es leichter, Schulden aufzunehmen. Den Krieg bezahlte sie nämlich kaum mit Steuern, sondern mit geliehenem Geld, viel davon von den eigenen Bürgern. Der Plan: Am Ende zahlt der Verlierer."
+          },
+          {
+            "t": "p",
+            "text": "Der Verlierer war dann Deutschland selbst. Zu den alten Schulden kamen die Forderungen der Sieger, dazu Millionen heimkehrende Soldaten und die Versorgung der Verwundeten. Die Einnahmen reichten nicht. Also lieh sich der Staat weiter Geld, bei der **Reichsbank**, und die ließ immer mehr Scheine drucken."
+          },
+          {
+            "t": "h",
+            "text": "Wenn keiner mehr warten will"
+          },
+          {
+            "t": "p",
+            "text": "Mehr Scheine allein erklären den Absturz aber nicht. Entscheidend war, was die Menschen erwarteten. Im Sommer 1922 platzte die Hoffnung auf Kredite aus dem Ausland, und Außenminister Walther Rathenau wurde ermordet. Viele verloren das Vertrauen, dass die Mark sich je wieder erholt. Wer Mark besaß, wollte sie loswerden. Je schneller alle ihr Geld ausgaben, desto schneller stiegen die Preise, und desto eiliger hatten es wieder alle."
+          },
+          {
+            "t": "p",
+            "text": "Im Januar 1923 besetzten Frankreich und Belgien das Ruhrgebiet. Die Regierung rief zum Streik auf und bezahlte die Löhne weiter, mit frisch gedrucktem Geld. Im Herbst liefen 1783 Druckmaschinen Tag und Nacht und kamen trotzdem nicht hinterher. Der größte Schein lautete auf 100 Billionen Mark. Steigen die Preise in einem Monat um mindestens die Hälfte, spricht man von **Hyperinflation**."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir eine Party vor, auf der es für jede Getränkemarke ein Bier gibt. Jemand verteilt heimlich immer mehr Marken, aber im Kühlschrank steht nicht eine Flasche mehr. Sobald die Ersten es merken, rennen alle zur Theke. Ab da zählt nur noch, wer schneller ist."
+          },
+          {
+            "t": "h",
+            "text": "Die einen verlieren alles, die anderen ihre Schulden"
+          },
+          {
+            "t": "p",
+            "text": "Wer ein Leben lang gespart hatte, konnte sich davon am Ende nicht einmal mehr ein Brot kaufen. Wer dagegen Schulden hatte, war fein raus. Eine Mark blieb vor dem Gesetz eine Mark, also zahlte man den Kredit für ein Haus mit beinahe wertlosen Scheinen zurück. Der Unternehmer Hugo Stinnes lieh sich auf diese Weise ein ganzes Firmenreich zusammen."
+          },
+          {
+            "t": "p",
+            "text": "Der größte Gewinner war der Staat selbst. Seine Kriegsschulden von 164 Milliarden Mark waren am Ende noch 16,4 Pfennig wert. Bezahlt hatten den Krieg damit die eigenen Sparer."
+          },
+          {
+            "t": "h",
+            "text": "Zwölf Nullen weniger"
+          },
+          {
+            "t": "p",
+            "text": "Am 15. November 1923 kam neues Geld, die **Rentenmark**. Eine davon ersetzte eine Billion alte Mark. Das Brot für 201 Milliarden kostete umgerechnet also rund 20 Pfennig. Als Sicherheit diente eine Art Hypothek auf den Besitz der deutschen Wirtschaft. Abholen konnte man sich davon nichts. Aber die Menschen glaubten daran, und der Staat hielt sich zurück: Er sparte hart, erhöhte Steuern und entließ rund 400 000 Beschäftigte. Schon im Dezember lagen wieder Lebensmittel in den Läden. Die Bauern verkauften ihre Ernte, weil sie dem Geld wieder trauten. Yap lässt grüßen."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Oft heißt es, die Besetzung des Ruhrgebiets habe die Hyperinflation ausgelöst. Der Wirtschaftshistoriker Carl-Ludwig Holtfrerich widerspricht: Nach der üblichen Messlatte begann sie schon im Juli 1922, und die andere Erzählung passte der damaligen Politik gut ins Bild. Auch mit 1933 wird sie gern direkt verbunden. Dazwischen lagen aber zehn Jahre und eine zweite schwere Krise mit ganz anderen Problemen."
+          }
+        ]
+      },
+      "flags": [],
+      "related": [],
+      "title": "Als ein Brot 201 Milliarden kostete",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "art": "ballon",
+      "sources": [
+        {
+          "title": "Deutsches Historisches Museum: Die Inflation 1923",
+          "url": "https://www.dhm.de/lemo/kapitel/weimarer-republik/innenpolitik/inflation-1923.html"
+        },
+        {
+          "title": "Planet Wissen: Die Hyperinflation von 1923",
+          "url": "https://www.planet-wissen.de/geschichte/deutsche_geschichte/weimarer_republik/pwiediehyperinflationvon100.html"
+        },
+        {
+          "title": "Wirtschaftsdienst: Die große Inflation in Deutschland 1914 bis 1923",
+          "url": "https://www.wirtschaftsdienst.eu/inhalt/jahr/2023/heft/2/beitrag/die-grosse-inflation-in-deutschland-1914-bis-1923.html"
+        }
+      ],
+      "bullets": [
+        "Lohn in der Mittagspause, abgeholt mit dem Leiterwagen",
+        "Wer 1923 über Nacht seine Schulden loswurde",
+        "Wie man zwölf Nullen streicht, und alle machen mit"
+      ],
+      "blurb": "Im Herbst 1923 holen Arbeiter ihren Lohn mit dem Leiterwagen ab und rennen sofort zum Laden. Am Nachmittag ist das Geld nur noch die Hälfte wert. Wie konnte das passieren, wer hat daran verdient, und warum war der Spuk in wenigen Wochen vorbei?",
+      "sum": "Der Staat bezahlte den Krieg mit Schulden und ließ danach immer mehr Geld drucken. Als das Vertrauen kippte, wollte jeder seine Mark loswerden, und aus Inflation wurde **Hyperinflation**. Sparer verloren alles, Schuldner gewannen. Gestoppt hat sie die **Rentenmark**, hinter der vor allem neues Vertrauen und ein sparsamer Staat standen.",
+      "tell": "Im November 1923 kostete ein Brot in Deutschland 201 Milliarden Mark. Der größte Gewinner war der Staat: Seine gesamten Kriegsschulden von 164 Milliarden Mark waren am Ende noch gut 16 Pfennig wert.",
+      "short": [
+        "Herbst 1923: Arbeiter holen ihren Lohn mit dem Leiterwagen ab und rennen sofort zum Laden. Warum haben sie es so eilig?",
+        "Bis zum Nachmittag kann das Geld die Hälfte seines Werts verlieren. Weil das alle wissen, gibt es jeder sofort aus, und genau das treibt die Preise noch schneller hoch.",
+        "Gestoppt wurde das mit neuen Scheinen, zwölf Nullen weniger und einem Staat, der aufhörte, sich Geld drucken zu lassen. Geheilt war es, als die Leute dem Geld wieder glaubten."
+      ],
+      "terms": [
+        {
+          "term": "Hyperinflation",
+          "main": true,
+          "text": "Die Preise steigen so schnell, dass Geld kaum noch taugt. Übliche Messlatte: mindestens 50 Prozent in einem einzigen Monat."
+        },
+        {
+          "term": "Rentenmark",
+          "text": "Das neue Geld vom November 1923. Eine Rentenmark ersetzte eine Billion alte Mark und beendete die Hyperinflation."
+        },
+        {
+          "term": "Reichsbank",
+          "text": "Die Zentralbank des Deutschen Reichs. Sie lieh dem Staat nach 1914 immer mehr Geld und ließ dafür Scheine drucken."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Wer gehörte 1923 zu den Gewinnern?",
+          "options": [
+            "Wer hohe Schulden hatte",
+            "Wer viel gespart hatte",
+            "Wer vom Lohn lebte"
+          ],
+          "answer": 0
+        },
+        {
+          "q": "Was hat die Hyperinflation beendet?",
+          "options": [
+            "Ein Goldfund im Ruhrgebiet",
+            "Neues Geld, dem man traute, und ein Staat, der sparte",
+            "Ein Verbot, die Preise zu erhöhen"
+          ],
+          "answer": 1
+        }
+      ],
+      "review": [
+        {
+          "q": "Warum gewinnen Schuldner bei hoher Inflation?",
+          "a": "Der Betrag der Schulden bleibt gleich, aber das Geld wird weniger wert. Man zahlt also mit Scheinen zurück, für die man kaum noch etwas bekommt."
+        }
+      ]
+    },
+    {
+      "id": "staffel-geld-4-schluessel",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "subtopic": "Geld",
+      "type": "staffel",
+      "typeLabel": "Wahre Geschichte",
+      "series": {
+        "id": "staffel-geld",
+        "part": 4,
+        "recap": "1923 lieh sich der deutsche Staat immer mehr frisch gedrucktes Geld, bis niemand mehr an die Mark glaubte. Ein Brot kostete 201 Milliarden. Erst neues Geld und ein sparsamer Staat brachten das Vertrauen zurück.",
+        "teaser": "Ein Eintrag, dem alle glauben. Banken, die Geld verleihen. Ein Hebel, der alles teurer oder billiger macht. 2008 trafen diese drei an einem Fluss in Florida aufeinander, in einem Haus mit selbst verlegtem Kirschholzboden."
+      },
+      "source": {
+        "language": "de",
+        "paywall": false,
+        "title": "Wir haben die Leitzinsen gesenkt. Was bedeutet das für Sie?",
+        "publication": "Europäische Zentralbank",
+        "platform": "Europäische Zentralbank",
+        "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/html/interest-rates-changes.de.html",
+        "minutes": 4
+      },
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Post für die Zentralbank"
+          },
+          {
+            "t": "p",
+            "text": "Anfang der achtziger Jahre bekommt die amerikanische Zentralbank seltsame Sendungen. Autohändler schicken Särge, darin liegen die Schlüssel der Wagen, die sie nicht loswerden. Baufirmen schicken Holzbalken, die keiner mehr braucht. Bauern fahren mit Traktoren um das Gebäude. Dazu kommen Briefe von Menschen, die jahrelang für ein Haus gespart haben und es sich nun doch nicht leisten können."
+          },
+          {
+            "t": "p",
+            "text": "Gemeint ist vor allem einer: Paul Volcker, der Chef. Er hat den Kredit so teuer gemacht wie nie zuvor. Und das war kein Versehen."
+          },
+          {
+            "t": "h",
+            "text": "Ein Samstagabend im Oktober"
+          },
+          {
+            "t": "p",
+            "text": "Als Volcker im August 1979 anfängt, steigen die Preise in den USA seit Jahren, und zwar immer schneller, 1980 schließlich um mehr als 13 Prozent im Jahr. Die Menschen haben sich daran gewöhnt, und das macht es schlimmer. Wer mit höheren Preisen rechnet, verlangt mehr Lohn. Wer mehr Lohn zahlt, erhöht die Preise."
+          },
+          {
+            "t": "p",
+            "text": "Am 6. Oktober 1979, einem Samstagabend, ruft Volcker überraschend die Presse zusammen. Die Zentralbank werde das Geld von jetzt an knapp halten, auch wenn die Zinsen dadurch kräftig steigen. Ende 1980 stehen sie bei 20 Prozent."
+          },
+          {
+            "t": "h",
+            "text": "Der eine Hebel"
+          },
+          {
+            "t": "p",
+            "text": "Eine **Zentralbank** ist die Bank der Banken. Für den Euro ist das die Europäische Zentralbank in Frankfurt. Was dein Kredit kostet, legt sie nicht fest. Sie bestimmt aber, was Banken zahlen, wenn sie sich bei ihr Geld leihen, und was sie bekommen, wenn sie dort welches über Nacht liegen lassen. Das sind die **Leitzinsen**, und daran richten sich die Banken aus."
+          },
+          {
+            "t": "p",
+            "text": "Wer sich 10 000 Euro zu 5 Prozent leiht, zahlt 500 Euro Zinsen im Jahr. Bei 20 Prozent wären es 2000. Dann lässt man das neue Auto bleiben, und die Firma baut die neue Halle eben später. Es wird weniger Geld verliehen, also entsteht auch weniger neues. Weniger Käufer bedeuten, dass die Händler nicht mehr so leicht aufschlagen können. Die Preise steigen langsamer."
+          },
+          {
+            "t": "easy",
+            "text": "Die Zentralbank sitzt wie am Regler einer alten Dusche. Ist das Wasser zu heiß, dreht sie zurück, und erst einmal passiert nichts. Wer ungeduldig weiterdreht, steht plötzlich im Eiswasser. Die Kunst ist, früh genug zu drehen und dann auszuhalten, dass es dauert."
+          },
+          {
+            "t": "h",
+            "text": "Der Preis"
+          },
+          {
+            "t": "p",
+            "text": "Umsonst war das nicht. Die USA rutschten in eine schwere Krise. Ende 1982 suchten 10,8 Prozent vergeblich Arbeit, und im Parlament drohte ein Abgeordneter damit, Volcker des Amtes zu entheben. Der machte weiter. 1983 stiegen die Preise nur noch um 3,7 Prozent."
+          },
+          {
+            "t": "p",
+            "text": "Dass er das durchhalten konnte, hat einen Grund: Eine Zentralbank soll von der Regierung unabhängig sein. Wer bald gewählt werden will, mag billige Kredite lieber als teure. Was passieren kann, wenn sich ein Staat sein Geld einfach besorgt, hast du beim Brot von 1923 gesehen."
+          },
+          {
+            "t": "h",
+            "text": "Warum schon das Reden wirkt"
+          },
+          {
+            "t": "p",
+            "text": "Am meisten bewegt eine Zentralbank im Kopf. Wenn alle überzeugt sind, dass die Preise im nächsten Jahr kaum steigen, verlangen sie auch keinen großen Aufschlag, und dann steigen die Preise tatsächlich kaum. Fachleute nennen das **Inflationserwartung**. Deshalb nennt die Europäische Zentralbank ihr Ziel so oft und so öffentlich: 2 Prozent im Jahr. Warum nicht null? Ein kleiner Abstand hält die Wirtschaft von fallenden Preisen fern, bei denen jeder nur noch abwartet."
+          },
+          {
+            "t": "p",
+            "text": "Zuletzt war der Hebel 2022 dran. Energie und Lebensmittel wurden viel teurer, und die Bank hob die Zinsen von Juli 2022 bis September 2023 an, danach senkte sie sie wieder. Hast du in der Zeit plötzlich wieder Zinsen auf dein Erspartes bekommen, dann war das der Grund."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Volcker gilt heute vielen als Held, weil die Inflation tatsächlich verschwand. Das Urteil hängt aber davon ab, wen man fragt: Den Preis zahlten vor allem Menschen, die ihre Arbeit verloren. Außerdem hilft der Hebel nur begrenzt, wenn Öl oder Gas knapp sind, denn höhere Zinsen fördern kein Gas. Wie schnell und wie stark man an ihm ziehen soll, ist unter Ökonomen jedes Mal umstritten."
+          }
+        ]
+      },
+      "flags": [],
+      "related": [],
+      "title": "Särge voller Autoschlüssel",
+      "mood": [
+        "staunen",
+        "nachdenken"
+      ],
+      "art": "auto",
+      "sources": [
+        {
+          "title": "Federal Reserve History: Volckers Kampf gegen die Inflation (Englisch)",
+          "url": "https://www.federalreservehistory.org/essays/anti-inflation-measures"
+        },
+        {
+          "title": "Europäische Zentralbank: Warum sind stabile Preise wichtig?",
+          "url": "https://www.ecb.europa.eu/ecb-and-you/explainers/tell-me-more/html/stableprices.de.html"
+        },
+        {
+          "title": "PBS: Was Paul Volcker hinterlassen hat (Englisch)",
+          "url": "https://www.pbs.org/newshour/economy/making-sense/column-paul-volckers-legacy-helped-shape-an-independent-federal-reserve"
+        },
+        {
+          "title": "Federal Reserve History: The Great Inflation (Englisch)",
+          "url": "https://www.federalreservehistory.org/essays/great-inflation"
+        },
+        {
+          "title": "Wikipedia: Paul Volcker",
+          "url": "https://de.wikipedia.org/wiki/Paul_Volcker"
+        }
+      ],
+      "bullets": [
+        "Was Autohändler der Zentralbank mit der Post schickten",
+        "Was die Zentralbank mit deinem Kredit zu tun hat",
+        "Warum es wirkt, schon bevor etwas passiert"
+      ],
+      "blurb": "Autohändler schicken Särge voller Schlüssel, Bauern fahren mit Traktoren vor. Ihr Zorn gilt einem Mann, der 1979 die Zinsen in die Höhe treibt, mit voller Absicht. Warum tut jemand so etwas? Und wie kommt eine Entscheidung im Sitzungssaal bei deinem Sparkonto an?",
+      "sum": "Eine **Zentralbank** legt die **Leitzinsen** fest und macht Kredite damit teurer oder billiger. Teure Kredite bremsen Käufe, neue Schulden und schließlich die Preise. Paul Volcker hat das in den USA mit 20 Prozent durchgezogen, um den Preis einer schweren Krise. Mindestens so wichtig ist, dass alle glauben, sie meint es ernst.",
+      "tell": "Anfang der achtziger Jahre trieb der Chef der amerikanischen Zentralbank die Zinsen auf 20 Prozent, um die Inflation zu stoppen. Autohändler schickten aus Protest Särge mit den Schlüsseln unverkaufter Wagen, und Bauern fuhren mit Traktoren vor.",
+      "short": [
+        "Autohändler schicken der amerikanischen Zentralbank Särge. Darin liegen die Schlüssel von Wagen, die keiner mehr kauft. Was hat eine Bank damit zu tun?",
+        "Ihr Chef hat die Zinsen absichtlich auf 20 Prozent getrieben. Kaum jemand kann sich noch einen Kredit leisten, und genau das ist der Plan. Denn die Preise laufen seit Jahren davon.",
+        "Teure Kredite bremsen Käufe, und dann steigen auch die Preise langsamer. Es hat funktioniert, aber Millionen waren ohne Arbeit. Derselbe Hebel bestimmt heute mit, was dein Sparkonto abwirft."
+      ],
+      "terms": [
+        {
+          "term": "Leitzinsen",
+          "main": true,
+          "text": "Die Zinsen, zu denen sich Banken bei der Zentralbank Geld leihen oder dort welches anlegen. Kredite und Sparkonten richten sich danach."
+        },
+        {
+          "term": "Zentralbank",
+          "text": "Die Bank der Banken. Sie gibt das Geld eines Landes oder Währungsraums heraus und soll es stabil halten. Für den Euro: die EZB in Frankfurt."
+        },
+        {
+          "term": "Inflationserwartung",
+          "text": "Wie stark die Preise nach Meinung der Leute steigen werden. Sie macht sich teilweise selbst wahr, über Löhne und Preise."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Was passiert, wenn die Zentralbank die Leitzinsen erhöht?",
+          "options": [
+            "Kredite werden billiger, und alle kaufen mehr",
+            "Die Preise werden gesetzlich festgelegt",
+            "Kredite werden teurer, und es wird weniger gekauft"
+          ],
+          "answer": 2
+        },
+        {
+          "q": "Warum soll eine Zentralbank unabhängig von der Regierung sein?",
+          "options": [
+            "Damit sie auch unbeliebte Entscheidungen durchhält",
+            "Damit sie mehr verdient",
+            "Damit sie niemandem etwas sagen muss"
+          ],
+          "answer": 0
+        }
+      ],
+      "review": [
+        {
+          "q": "Wie bremsen höhere Leitzinsen die Inflation?",
+          "a": "Kredite werden teurer, es wird weniger gekauft und weniger neues Geld verliehen. Händler können die Preise dann nicht mehr so leicht erhöhen."
+        }
+      ]
+    },
+    {
+      "id": "staffel-geld-5-haus",
+      "kind": "artikel",
+      "created": "2027-01-02",
+      "topic": "Gesellschaft",
+      "subtopic": "Geld",
+      "type": "staffel",
+      "typeLabel": "Wahre Geschichte",
+      "series": {
+        "id": "staffel-geld",
+        "part": 5,
+        "recap": "Geld ist ein Eintrag, dem alle glauben. Banken schaffen es mit Krediten, und ein Gerücht kann sie umwerfen. Zu viel davon ruiniert es, wie 1923. Deshalb gibt es Zentralbanken, die mit den Leitzinsen bremsen oder Gas geben.",
+        "teaser": ""
+      },
+      "source": {
+        "language": "de",
+        "paywall": false,
+        "title": "Börse: Finanzkrise 2008",
+        "publication": "Planet Wissen",
+        "platform": "Planet Wissen",
+        "url": "https://www.planet-wissen.de/gesellschaft/wirtschaft/boerse/pwiefinanzkrise100.html",
+        "minutes": 6
+      },
+      "explanation": {
+        "minutes": 3,
+        "blocks": [
+          {
+            "t": "h",
+            "text": "Das Dach hinter den Bäumen"
+          },
+          {
+            "t": "p",
+            "text": "Will Nezam Juman sein altes Haus sehen, geht er ans Ufer und schaut um die Flussbiegung. Hinter ein paar Bäumen ist noch das Dach zu erkennen. 2001 war er nach Fort Myers in Florida gezogen, weil man es dort zu etwas bringen konnte. Er vermittelte Hauskredite und baute selbst: Treppen aus Bambus, Böden aus Kirschholz, die er eigenhändig verlegte. Das Geld dafür kam aus einem Kredit auf ein Haus, dessen Wert immer weiter stieg."
+          },
+          {
+            "t": "h",
+            "text": "Häuser im Lostopf"
+          },
+          {
+            "t": "p",
+            "text": "Die Gegend war wie im Rausch. Wohnungen in Hochhäusern, die es noch gar nicht gab, wurden verlost, so viele wollten eine haben. Ein Professor erzählte von Studierenden, die kellnerten und trotzdem Kredite bekamen, um Häuser weiterzuverkaufen. Solange die Preise stiegen, ging das gut: Wer nicht zahlen konnte, verkaufte mit Gewinn oder nahm einen neuen Kredit auf das teurer gewordene Haus."
+          },
+          {
+            "t": "p",
+            "text": "Hier steckt alles drin, was du schon kennst. Die Zinsen waren lange niedrig gewesen, Kredit war also billig. Mit jedem Kredit kam neues Geld in Umlauf, und das trieb die Hauspreise weiter hoch. Und alle glaubten, dass es so bleibt. So etwas nennt man eine **Spekulationsblase**."
+          },
+          {
+            "t": "h",
+            "text": "Pakete, in die keiner schaute"
+          },
+          {
+            "t": "p",
+            "text": "Früher behielt eine Bank den Kredit und sah sich den Kunden genau an. Jetzt verkaufte sie ihn weiter. Tausende Hauskredite wurden zu Wertpapieren gebündelt, zerlegt, neu gemischt und in alle Welt verkauft. Diese **Verbriefung** sollte das Risiko verteilen. Prüfer gaben vielen Paketen die Bestnote. Am Ende wusste kaum noch jemand, was er da eigentlich besaß. In manchen steckten **Ninja-Kredite**, so hießen Darlehen an Leute ohne Einkommen, ohne Arbeit und ohne Vermögen."
+          },
+          {
+            "t": "easy",
+            "text": "Stell dir eine Kiste Eier vor, auf der „geprüft“ steht. Eines ist faul, aber du weißt nicht, welches. Das allein wäre halb so wild. Aber jetzt kauft dir niemand mehr eine Kiste ab, auch die guten nicht. So ging es den Banken mit ihren Paketen."
+          },
+          {
+            "t": "h",
+            "text": "Und dann dreht es sich um"
+          },
+          {
+            "t": "p",
+            "text": "Die Zentralbank hob die Leitzinsen an. Bei vielen Krediten stiegen damit die Raten, und die ersten konnten nicht mehr zahlen. Ab 2006 fielen die Hauspreise, im Landesschnitt um rund 30 Prozent. Juman brach das Einkommen weg, denn Hauskredite wollte nun niemand mehr. Drei Raten konnte er nicht zahlen. Das Gericht im Bezirk erledigte die Fälle im Sekundentakt. Jeder zehnte Hausbesitzer dort verlor sein Zuhause, 2014 auch er."
+          },
+          {
+            "t": "h",
+            "text": "Der Bankansturm, den man nicht sah"
+          },
+          {
+            "t": "p",
+            "text": "In New York saß Lehman Brothers auf solchen Paketen. Auf 31 Dollar Besitz kam bei dieser Bank nur ein Dollar eigenes Geld. Da reicht ein Verlust von gut drei Prozent, und es ist nichts mehr übrig. Am 15. September 2008 meldete sie Insolvenz an. Schlange stand niemand. Diesmal liefen die Banken selbst davon: Keine traute mehr der anderen, und keine lieh der anderen noch Geld. Im Grunde war es der Witz aus dem Zug, nur dass das Gerücht diesmal einen wahren Kern hatte."
+          },
+          {
+            "t": "h",
+            "text": "Was sie aus den alten Geschichten gelernt hatten"
+          },
+          {
+            "t": "p",
+            "text": "Chef der amerikanischen Zentralbank war Ben Bernanke. Ausgerechnet er hatte als Forscher gezeigt, dass die Bankenpleiten der dreißiger Jahre die damalige Krise erst richtig schlimm gemacht hatten. Also wurde gerettet: Der Leitzins fiel fast auf null, die Regierung stellte 700 Milliarden Dollar bereit. In Deutschland waren es fast 500 Milliarden Euro, und die Regierung versprach, für die Ersparnisse zu garantieren. Der alte Trick: Wer sicher ist, muss nicht rennen."
+          },
+          {
+            "t": "p",
+            "text": "Die Banken überlebten zum größten Teil. Trotzdem war in den USA im Herbst 2009 jeder Zehnte ohne Arbeit. Juman und seine Frau blieben in Fort Myers, in einem kleinen Haus am selben Fluss. Sie verwalteten eine Zeit lang Häuser, die andere verloren hatten. Zehn Jahre nach der Krise hatten sich die Preise dort mehr als verdreifacht, und an den Straßen warben wieder Fahnen für neue Häuser, manchmal ganz ohne Anzahlung."
+          },
+          {
+            "t": "check",
+            "label": "Einordnung",
+            "text": "Eine einzelne Ursache gibt es nicht. Niedrige Zinsen, leichtfertige Kredite, falsche Bestnoten, hohe Boni und zu wenig Aufsicht kamen zusammen, und wie schwer jedes davon wiegt, ist bis heute umstritten. Umstritten ist auch die Rettung: Sie hat wohl Schlimmeres verhindert, half aber Banken, die vorher gut verdient hatten, während viele Hausbesitzer leer ausgingen. Diese Folge erzählt von einer Region und einem Menschen, anderswo lief es anders."
+          }
+        ]
+      },
+      "flags": [],
+      "related": [],
+      "title": "Das Traumhaus am Fluss",
+      "mood": [
+        "nachdenken"
+      ],
+      "art": "huette",
+      "sources": [
+        {
+          "title": "WRAL: How America’s foreclosure capital came back from the dead (Englisch)",
+          "url": "https://www.wral.com/how-america-s-foreclosure-capital-came-back-from-the-dead/17768251/"
+        },
+        {
+          "title": "NPR: Lee County, Florida, 2008 (Englisch)",
+          "url": "https://www.npr.org/2008/04/28/89990594/lee-county-fla-suffers-foreclosure-glut"
+        },
+        {
+          "title": "Federal Reserve History: The Great Recession (Englisch)",
+          "url": "https://www.federalreservehistory.org/essays/great-recession-of-200709"
+        },
+        {
+          "title": "Wikipedia: Bankruptcy of Lehman Brothers (Englisch)",
+          "url": "https://en.wikipedia.org/wiki/Bankruptcy_of_Lehman_Brothers"
+        },
+        {
+          "title": "Nobelpreis 2022: Banken in Finanzkrisen (Englisch)",
+          "url": "https://www.nobelprize.org/prizes/economic-sciences/2022/popular-information/"
+        },
+        {
+          "title": "Wikipedia: Einlagensicherung",
+          "url": "https://de.wikipedia.org/wiki/Einlagensicherung"
+        }
+      ],
+      "bullets": [
+        "Wohnungen, die verlost wurden, bevor es sie gab",
+        "Wie ein Haus in Florida eine Bank in New York umwarf",
+        "Die ganze Staffel in fünf Sätzen"
+      ],
+      "blurb": "Ein Mann in Florida vermittelt Hauskredite und baut sich selbst ein Traumhaus. Ein paar Jahre später sieht er davon nur noch das Dach, von der anderen Seite der Flussbiegung. Wie aus vielen solchen Häusern eine Weltkrise wurde, verstehst du jetzt fast von allein.",
+      "sum": "Billige Kredite trieben in den USA die Hauspreise hoch, bis eine **Spekulationsblase** entstand. Durch **Verbriefung** wanderten riskante Kredite unbemerkt in Banken auf der ganzen Welt. Als die Preise fielen, traute keine Bank mehr der anderen. Zentralbanken und Staaten stoppten den Ansturm mit sehr viel Geld und Garantien.",
+      "tell": "Vor der Finanzkrise wurden in Florida Wohnungen verlost, die noch gar nicht gebaut waren, und kellnernde Studierende bekamen Hauskredite. Solche Kredite steckten später in Paketen mit Bestnote bei Banken auf der ganzen Welt, und kaum jemand wusste noch, was er da besaß.",
+      "short": [
+        "In Florida werden Wohnungen verlost, die es noch gar nicht gibt. So viele wollen eine kaufen. Ein paar Jahre später steht die ganze Gegend voller leerer Häuser. Was ist passiert?",
+        "Fast jeder bekam einen Kredit, und die Banken verkauften ihn sofort weiter, gut verpackt und mit Bestnote. Dann fielen die Hauspreise, und keiner wusste, in welchem Paket die faulen Kredite stecken.",
+        "Da traute keine Bank mehr der anderen. Es war ein Ansturm wie in Toyokawa, nur ohne Schlange und auf der ganzen Welt. Gestoppt hat ihn das Versprechen der Staaten, einzuspringen."
+      ],
+      "terms": [
+        {
+          "term": "Spekulationsblase",
+          "main": true,
+          "text": "Preise steigen, weil alle erwarten, dass sie weiter steigen, und nicht, weil die Sache mehr wert ist. Glaubt das keiner mehr, fallen sie schnell."
+        },
+        {
+          "term": "Verbriefung",
+          "text": "Viele Kredite werden zu einem Wertpapier gebündelt und weiterverkauft. Das Risiko verteilt sich, ist aber auch schwerer zu erkennen."
+        },
+        {
+          "term": "Ninja-Kredite",
+          "text": "Kredite an Menschen ohne Einkommen, Arbeit und Vermögen, auf Englisch: no income, no job, no assets."
+        }
+      ],
+      "quiz": [
+        {
+          "q": "Warum traute 2008 keine Bank mehr der anderen?",
+          "options": [
+            "Weil Bargeld verboten wurde",
+            "Weil keine wusste, wer auf faulen Krediten saß",
+            "Weil alle Banken im selben Haus saßen"
+          ],
+          "answer": 1
+        },
+        {
+          "q": "Was haben Toyokawa 1973 und die Finanzkrise 2008 gemeinsam?",
+          "options": [
+            "Beide begannen mit einem Banküberfall",
+            "In beiden Fällen wurde neues Geld eingeführt",
+            "In beiden Fällen wollten plötzlich alle ihr Geld zurück"
+          ],
+          "answer": 2
+        }
+      ],
+      "review": [
+        {
+          "q": "Wie wurden aus Hauskrediten in Florida Probleme für Banken auf der ganzen Welt?",
+          "a": "Die Kredite wurden gebündelt und als Wertpapiere weltweit verkauft. Als viele nicht zurückgezahlt wurden, wusste niemand, wer wie viel davon besaß."
+        }
+      ]
+    }
+  ],
+  "series": [
+    {
+      "id": "staffel-geld",
+      "title": "Wie Geld funktioniert",
+      "topic": "Gesellschaft",
+      "art": "muenze",
+      "blurb": "Ein Stein im Meer, ein Witz im Zug, ein Brot für Milliarden. Fünf wahre Geschichten, und am Ende verstehst du, was Geld ist, wer es macht und warum es manchmal kaputtgeht.",
+      "episodes": [
+        "staffel-geld-1-stein",
+        "staffel-geld-2-witz",
+        "staffel-geld-3-brot",
+        "staffel-geld-4-schluessel",
+        "staffel-geld-5-haus"
+      ],
+      "finale": [
+        "Geld ist ein Eintrag, dem alle glauben, ob als Stein auf dem Meeresgrund oder als Zahl auf deinem Konto.",
+        "Das meiste davon entsteht, wenn Banken Kredite vergeben, und es verschwindet wieder, wenn die zurückgezahlt werden.",
+        "Wächst das Geld viel schneller als das, was man dafür kaufen kann, und geht das Vertrauen verloren, kostet ein Brot am Ende 201 Milliarden.",
+        "Damit das nicht passiert, macht eine Zentralbank Kredite teurer oder billiger, und am besten wirkt sie, wenn alle ihr glauben.",
+        "Kippt das Vertrauen trotzdem, rennen alle gleichzeitig los, 1973 in Toyokawa wie 2008 in der ganzen Welt, und dann hilft vor allem ein Versprechen, das stark genug ist."
+      ]
+    }
+  ]
+}

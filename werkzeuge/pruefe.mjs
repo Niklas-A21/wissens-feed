@@ -21,6 +21,7 @@ const fakten = [];
 const zeitpunkte = [];
 const raetsel = []; // Behauptungen und Zahlen zum Schätzen
 const ausdruecke = []; // Wörter und Redewendungen
+const staffeln = [];
 for (const name of namen) {
   const ergebnis = pruefeDatei(await lies(name));
   ergebnis.fehler.forEach((fehler) => melde(name, fehler));
@@ -28,6 +29,7 @@ for (const name of namen) {
   fakten.push(...ergebnis.fakten.map((fakt) => ({ ...fakt, datei: name })));
   zeitpunkte.push(...ergebnis.zeitpunkte.map((punkt) => ({ ...punkt, datei: name })));
   raetsel.push(...ergebnis.raetsel.map((eintrag) => ({ ...eintrag, datei: name })));
+  staffeln.push(...ergebnis.staffeln.map((staffel) => ({ ...staffel, datei: name })));
   ausdruecke.push(...ergebnis.woerter.map((wort) => ({ ...wort, datei: name })));
 }
 
@@ -38,7 +40,7 @@ function doppelte(liste, was, wert) {
     gesehen.add(wert(eintrag));
   }
 }
-doppelte([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke], 'Die id', ({ id }) => id);
+doppelte([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke, ...staffeln], 'Die id', ({ id }) => id);
 // Ein langes Video darf für denselben Wunsch mehrere Karten tragen, sonst kommt jede Quelle nur einmal vor.
 const quelleVon = ({ id, wish, source }) => (videoVon(source.url) ? `${videoVon(source.url)}${wish && ` ${id}`}` : source.url.replace(/[?#].*$/, '').replace(/\/$/, ''));
 doppelte(karten.filter(({ source }) => source), 'Den Artikel', quelleVon);
@@ -96,6 +98,26 @@ for (const karte of karten) {
     if (texte.terms.some((begriff) => !begriff.text)) sage(`ein Begriff ${sprache} hat keine Erklärung`);
   }
 }
+// Staffeln: Die Folgen müssen da sein, in der richtigen Reihenfolge stehen und aufeinander verweisen.
+for (const { id, topic, title, blurb, art, episodes, finale } of staffeln) {
+  const sage = (was) => melde(id, was);
+  if (!Object.hasOwn(THEMEN, topic)) sage(`das Thema „${topic}“ hat keine Farbe`);
+  if (!MOTIVNAMEN.includes(art)) sage(`das Bild „${art}“ gibt es nicht`);
+  if (title.length > 40 || woerter(blurb) > 45) sage('Titel (40 Zeichen) oder „blurb“ (45 Wörter) ist zu lang für die Einladung');
+  if (episodes.length < 4 || episodes.length > 6) sage('eine Staffel hat vier bis sechs Folgen');
+  if (finale.length !== 5 || finale.some((satz) => woerter(satz) > 35)) sage('„finale“ braucht genau fünf Sätze mit höchstens 35 Wörtern');
+  episodes.forEach((folge, i) => {
+    const karte = karten.find((eine) => eine.id === folge);
+    if (!karte) return sage(`die Folge „${folge}“ gibt es nicht`);
+    const letzte = i === episodes.length - 1;
+    if (karte.series?.id !== id || karte.series.part !== i + 1) melde(folge, `„series“ muss auf ${id} und Folge ${i + 1} zeigen`);
+    else if (Boolean(karte.series.recap) !== i > 0 || woerter(karte.series.recap) > 65) melde(folge, '„series.recap“ braucht jede Folge ab der zweiten, höchstens 65 Wörter');
+    else if (Boolean(karte.series.teaser) === letzte || woerter(karte.series.teaser) > 55) melde(folge, '„series.teaser“ braucht jede Folge außer der letzten, höchstens 55 Wörter');
+    if (karte.sources.length === 0) melde(folge, 'eine Folge braucht weitere Quellen in „sources“');
+  });
+}
+for (const karte of karten) if (karte.series && !staffeln.some(({ id }) => id === karte.series.id)) melde(karte.id, `die Staffel „${karte.series.id}“ gibt es nicht`);
+
 for (const fakt of fakten) {
   if (!Object.hasOwn(THEMEN, fakt.topic)) melde(fakt.id, `das Thema „${fakt.topic}“ hat keine Farbe`);
   if (fakt.art && !MOTIVNAMEN.includes(fakt.art)) melde(fakt.id, `das Bild „${fakt.art}“ gibt es nicht`);
@@ -133,7 +155,7 @@ for (const { id, kind, topic, word, meaning, example, origin } of ausdruecke) {
 
 const datei = process.argv[process.argv.indexOf('--links') + 1];
 if (process.argv.includes('--links')) {
-  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).map(({ source }) => source.url))];
+  const adressen = [...new Set([...karten, ...fakten, ...zeitpunkte, ...raetsel, ...ausdruecke].filter((eintrag) => eintrag.datei === datei).flatMap(({ source, sources = [] }) => [source, ...sources].map(({ url }) => url)))];
   if (adressen.length === 0) melde(datei, 'enthält keine Links');
   const pruefeLink = async (adresse) => {
     // Ein gelöschtes Video antwortet trotzdem mit 200, nur diese Abfrage verrät es.
@@ -145,6 +167,6 @@ if (process.argv.includes('--links')) {
   while (adressen.length > 0) await Promise.all(adressen.splice(0, 3).map(pruefeLink));
 }
 
-console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${raetsel.length} Rätsel, ${ausdruecke.length} Wörter, ${probleme.length} Probleme`);
+console.log(`${karten.length} Karten, ${fakten.length} Fakten, ${zeitpunkte.length} Zeitpunkte, ${raetsel.length} Rätsel, ${ausdruecke.length} Wörter, ${staffeln.length === 1 ? '1 Staffel' : `${staffeln.length} Staffeln`}, ${probleme.length} Probleme`);
 probleme.forEach((problem) => console.log(`- ${problem}`));
 if (probleme.length > 0) process.exitCode = 1;

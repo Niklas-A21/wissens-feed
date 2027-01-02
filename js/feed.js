@@ -26,6 +26,8 @@ import { lies, speichere } from './speicher.js';
 import { istTagesspielOffen } from './spiel.js';
 import { baueSpielseite } from './spielen.js';
 import { texteVon } from './sprache.js';
+import { baueEinladung } from './staffelansicht.js';
+import { holeStaffel, istBegonnen, lassRuhen, setzeFolgen, waehleStaffelplatz } from './staffeln.js';
 import { faerbeStatusleiste } from './statusleiste.js';
 import { faerbe } from './themen.js';
 import { fuerDieRunde, gleicheAb, holeWiederholung, inhaltVon, istPlakat, mitgenommene, uebergangen } from './wiederholungen.js';
@@ -40,7 +42,7 @@ const fortschritt = document.querySelector('#fortschritt');
 
 // Beim Öffnen der App beginnt eine frische Runde mit einer anderen ersten Karte. Nur wer gerade einen
 // Originalartikel offen hatte, kommt an derselben Stelle wieder heraus. Dafür wird die Runde gespeichert.
-// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "raetsel", "wuensche" oder "spiel", id, anlass, ids }]), position,
+// Felder: plaetze ([{ typ: "karte", "frage", "fakten", "wort", "raetsel", "staffel", "wuensche" oder "spiel", id, anlass, ids }]), position,
 // gezeigt (ids), umgedreht (ids der Karten, die du in dieser Runde umgedreht hast), fertig, gemischt (false nach „Worauf hast du Lust?“)
 let runde = null;
 let nachId = new Map(); // Alle Karten, nach id
@@ -78,7 +80,7 @@ export async function uebernimmNeueKarten() {
   await merkeKarten();
   if (istPause()) return fuelleRuheseite(feed.lastElementChild, feed.children.length === 1);
   const geaendert = runde.plaetze.some(({ id }) => JSON.stringify(vorher.get(id)) !== JSON.stringify(nachId.get(id)));
-  const getauscht = vorher.size > 0 && tauscheNeueEin([...nachId.values()].filter(({ id }) => !vorher.has(id) && !istEigen(datenZu(id))));
+  const getauscht = vorher.size > 0 && tauscheNeueEin([...nachId.values()].filter(({ id }) => !vorher.has(id) && darfInDieMischung(nachId.get(id))));
   if (geaendert || getauscht) zeichneNeu();
 }
 
@@ -99,6 +101,7 @@ function tauscheNeueEin(neue) {
 async function merkeKarten() {
   nachId = new Map((await alleKarten()).map((karte) => [karte.id, karte]));
   setzeKarten([...nachId.values()]);
+  setzeFolgen([...nachId.values()]);
   gleicheAb([...nachId.values()]);
 }
 
@@ -107,13 +110,15 @@ const gibtEs = ({ typ, id, ids }) => {
   if (['spiel', 'wuensche'].includes(typ)) return true;
   if (typ === 'wort') return Boolean(holeWort(id));
   if (typ === 'raetsel') return Boolean(holeRaetsel(id));
+  if (typ === 'staffel') return Boolean(holeStaffel(id));
   if (typ === 'karte') return nachId.has(id);
   const frage = holeWiederholung(id);
   return Boolean(frage && inhaltVon(frage, nachId.get(frage.karte)));
 };
 
-// Deine eigenen Einträge kennst du schon.
-const wahlkarten = () => [...nachId.values()].filter(({ id }) => !istEigen(datenZu(id)));
+// Deine eigenen Einträge kennst du schon, und die Folgen einer Staffel kommen der Reihe nach. Gelesene dürfen wiederkommen.
+const darfInDieMischung = ({ id, series }) => !istEigen(datenZu(id)) && (!series || istGelesen(datenZu(id)));
+const wahlkarten = () => [...nachId.values()].filter(darfInDieMischung);
 
 function gewichte() {
   const profil = berechneProfil([...nachId.values()]);
@@ -166,6 +171,10 @@ async function neueRunde(lust = null) {
     zeigeSeiten([baueRuheseite(true)]);
     return;
   }
+
+  // Höchstens ein Platz für eine Staffel: die nächste Folge oder eine Einladung. Wer nach Laune wählt, bekommt genau das.
+  const staffelplatz = lust ? null : waehleStaffelplatz();
+  if (staffelplatz) plaetze.splice(Math.min(staffelplatz.typ === 'staffel' ? 2 : 1, plaetze.length), 0, staffelplatz);
 
   // Haben sich Wünsche angesammelt, die noch nicht bei Claude waren? Ein Hinweis, dann ein paar Tage Ruhe.
   if (erinnerungFaellig([...nachId.values()])) plaetze.splice(Math.min(3, plaetze.length), 0, { typ: 'wuensche', id: 'wuensche' });
@@ -237,6 +246,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
   }
   if (typ === 'spiel') return baueSpielseite();
   if (typ === 'wuensche') return baueErinnerung();
+  if (typ === 'staffel') return baueEinladung(holeStaffel(id), weiter);
   if (typ === 'raetsel') return baueRaetselkarte(id);
   if (typ === 'wort') {
     const seite = baueWortseite(id, () => gleichWeiter(seite));
@@ -262,7 +272,7 @@ function bauePlatz({ typ, id, anlass, ids }, umgedreht = false) {
 function zeichneNeu() {
   if (istPause()) return;
   runde.plaetze.forEach((platz, i) => {
-    if (platz.typ !== 'karte' && platz.typ !== 'spiel') return;
+    if (!['karte', 'spiel', 'staffel'].includes(platz.typ)) return;
     const alt = feed.children[i];
     const neu = bauePlatz(platz, alt.querySelector('.dreher')?.classList.contains('umgedreht'));
     neu.classList.toggle('aktiv', alt.classList.contains('aktiv'));
@@ -324,10 +334,11 @@ function seiteErreicht(position) {
 const istUmgedreht = (id) => Boolean(runde.umgedreht?.includes(id));
 
 function merkeGesehen({ typ, id }) {
-  if (!['karte', 'wort', 'frage'].includes(typ) || runde.gezeigt.includes(id)) return;
+  if (!['karte', 'wort', 'frage', 'staffel'].includes(typ) || runde.gezeigt.includes(id)) return;
   runde.gezeigt.push(id);
   if (typ === 'wort') sichere(merkeGezeigt(id));
   else if (typ === 'frage') uebergangen(id);
+  else if (typ === 'staffel') !istBegonnen(holeStaffel(id)) && sichere(lassRuhen(holeStaffel(id), 'uebergangen'));
   else {
     const { zuletztGezeigt = 0, vorbei = 0 } = datenZu(id);
     // Wer die App oft öffnet, wischt dieselbe Karte mehrmals weg. Das zählt nur einmal am Tag.
@@ -380,7 +391,7 @@ function fuelleRuheseite(seite, amAnfang) {
     !amAnfang && baueMitgenommenes(),
     !amAnfang && baueVorbeiknopf(),
     baueLesetipp(),
-    nachId.size > 0 && baueZeitwahl([...nachId.values()]),
+    nachId.size > 0 && baueZeitwahl([...nachId.values()].filter(({ id, series }) => !series || istGelesen(datenZu(id)))),
     // Eine neue Runde beginnt nur, wenn du das hier antippst.
     auswahl.length > 0 && baue('div', { class: 'nebeneinander' },
       baue('button', { type: 'button', class: amAnfang ? 'gross voll' : 'gross', klick: () => sichere(neueRunde()) }, nochmal ? 'Nochmal ansehen' : 'Neue Runde'),

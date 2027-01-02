@@ -57,7 +57,7 @@ export function baueVorleser(rolle, beimEnde) {
     knopf.replaceChildren(symbol(lauf ? 'pause' : 'hoeren'));
     knopf.setAttribute('aria-label', lauf ? 'Vorlesen anhalten' : 'Vorlesen');
   };
-  const teile = () => [...rolle.querySelectorAll('h1, .lese-text :is(h2, h3, p, li), .kuerze > :is(h2, .kuerze-text), .erzaehlen > :not(button)')];
+  const teile = () => [...rolle.querySelectorAll('h1, .bisher > *, .lese-text :is(h2, h3, p, li), .kuerze > :is(h2, .kuerze-text), .erzaehlen > :not(button)')];
   const istZuSehen = (element) => {
     const rahmen = rolle.getBoundingClientRect();
     const { top, bottom } = element.getBoundingClientRect();

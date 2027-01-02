@@ -50,6 +50,15 @@ Aufbau genau wie in den vorhandenen Dateien, am besten `inhalte/2026-12-runde-2.
 - Englische Artikel: `en` enthält dieselben Texte auf Englisch, gleich aufgebaut, mit natürlichem britischem Englisch.
 - Sprache: „du“, klar, warm, konkret. Keine Gedankenstriche, keine Werbesprache, keine Gendersternchen.
 
+## Staffeln schreiben
+
+Eine Staffel erzählt ein großes Thema in vier bis sechs Folgen mit einem echten Ende. Vorlage: `inhalte/2027-01-02-staffel-geld.json`. In den Wochenläufen nur schreiben, wenn ein Wunsch ausdrücklich nach einer Staffel oder nach einem großen Überblick fragt, und dann höchstens eine.
+
+- Jede Folge ist eine normale Karte und folgt allen Regeln für Karten. Dazu kommen `series` (`id`, `part`, `recap`, `teaser`) und `sources` mit mindestens einer weiteren Quelle. `source` ist eine deutsche Hauptquelle, weil die Folge nur auf Deutsch erscheint.
+- Jede Folge beginnt mit einer wahren Geschichte und erklärt daran eine Sache. Sie muss auch allein interessant sein. Spätere Folgen greifen Figuren und Bilder aus früheren wieder auf.
+- `recap`: was man wissen muss, um wieder drin zu sein, höchstens 65 Wörter, ab Folge zwei. `teaser`: die offene Frage, mit der es weitergeht, höchstens 55 Wörter, in der letzten Folge nicht.
+- Die letzte Folge bringt alles zusammen. Die Staffel selbst steht in `series` auf oberster Ebene: `id`, `title`, `topic`, `art`, `blurb`, `episodes` (die ids in der richtigen Reihenfolge) und `finale`, die ganze Staffel in genau fünf Sätzen zum Weitererzählen.
+
 ## Karten zu Videos
 
 Der Nutzer schickt den Link zu einem YouTube-Video und will danach wählen können: die Erklärung lesen oder das Video ansehen. Vorlage: `inhalte/2027-01-02-video.json`.

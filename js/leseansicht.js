@@ -12,6 +12,7 @@ import { baueNotizfeld } from './notiz.js';
 import { datenZu, istEigen, istGelesen, merkeLesung } from './nutzerdaten.js';
 import { baueOriginalLink, baueQuellenlink, baueSpaeterKnopf, baueVideostellen, hatArtikel, istVideo } from './original.js';
 import { baueSprachknopf, hatEnglisch, texteVon } from './sprache.js';
+import { baueFolgenende, baueQuellen, baueRueckblende, folgenname } from './staffelteile.js';
 import { baueBewertung } from './sterne.js';
 import { baueErzaehlbox } from './teilen.js';
 import { faerbe } from './themen.js';
@@ -62,6 +63,11 @@ export function oeffneLeseansicht(karte) {
     schliesse();
     oeffneLeseansicht(andere);
   };
+  // Am Ende einer Folge gleich in die nächste: Die gerade gelesene zählt dann als gelesen.
+  const naechsteFolge = (folge) => {
+    merkeGelesen(karte);
+    wechsleZu(folge);
+  };
   const fertig = () => {
     merkeGelesen(karte);
     schliesse();
@@ -74,7 +80,7 @@ export function oeffneLeseansicht(karte) {
     kopf.replaceChildren(
       baue('button', { type: 'button', class: 'zurueck', klick: schliesse }, symbol('zurueck'), 'Zurück'),
       ...[hatEnglisch(karte) && baueSprachknopf(karte), vorleser?.knopf, hatArtikel(karte) && baueSpaeterKnopf(karte, 'kopf-spaeter')].filter(Boolean));
-    zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse });
+    zeichneInhalt(karte, texte, rolle, { wechsleZu, naechsteFolge, fertig, schliesse });
   };
   zeichne();
 
@@ -134,7 +140,7 @@ function zeigeFertigknopf(rolle, karte) {
     : 'Erst damit oder mit deinen Sternen zählt es als gelesen. Gehst du einfach zurück, kommt die Karte später nochmal vorbei.';
 }
 
-function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
+function zeichneInhalt(karte, texte, rolle, { wechsleZu, naechsteFolge, fertig, schliesse }) {
   const daten = datenZu(karte.id);
   const eigen = istEigen(daten);
   const text = baue('div', { class: 'lese-text', lang: texte.sprache }, ...texte.explanation.blocks.map(baueBlock));
@@ -144,10 +150,11 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
   rolle.replaceChildren(
     baue('div', { class: 'bild' }, motivFuer(karte, 'YMid')),
     baue('article', { class: 'lese-spalte' },
-      baue('p', { class: 'lese-art' }, `${karte.topic} · ${texte.typeLabel}${istGewuenscht(karte.wish) ? ' · Dein Wunsch' : ''}`),
+      baue('p', { class: 'lese-art' }, `${karte.series ? folgenname(karte) : karte.topic} · ${texte.typeLabel}${istGewuenscht(karte.wish) ? ' · Dein Wunsch' : ''}`),
       baue('h1', { lang: texte.titelSprache }, texte.titel),
       texte.untertitel && baue('p', { class: 'lese-untertitel', lang: texte.sprache }, texte.untertitel),
-      baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
+      baue('p', { class: 'leise' }, eigen ? herkunftVon(karte) : karte.series ? 'Selbst geschrieben nach mehreren Quellen, sie stehen am Ende.' : karte.source ? `Erklärung in eigenen Worten zu einem ${istVideo(karte) ? 'Video von' : 'Artikel aus'} ${karte.source.publication}` : ''),
+      karte.series && baueRueckblende(karte),
       text,
       baueKuerze(karte),
       texte.tell && baueErzaehlbox(texte, karte, 'h2'),
@@ -158,6 +165,8 @@ function zeichneInhalt(karte, texte, rolle, { wechsleZu, fertig, schliesse }) {
         }),
         baue('button', { type: 'button', class: 'gross voll', 'data-fertig': '', klick: fertig }),
         baue('p', { class: 'leise', 'data-fertig-hinweis': '' })),
+      karte.series && baueFolgenende(karte, naechsteFolge),
+      karte.series && baueQuellen(karte),
       hatArtikel(karte) && baue('section', { class: 'lese-teil original-kasten' },
         baue('h2', {}, istVideo(karte) ? 'Lohnt sich das Video noch?' : 'Neugierig aufs Original?'),
         istVideo(karte) && baueOriginalLink(karte, 'vorschaulink', [baueVorschau(karte.source.url, { abspielen: true })]),

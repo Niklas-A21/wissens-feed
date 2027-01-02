@@ -16,6 +16,7 @@ import { bitteUmDauerhaftenSpeicher } from './speicher.js';
 import { ladeSpiele } from './spiel.js';
 import { ladeRaetsel } from './raetsel.js';
 import { starteSpielen } from './spielen.js';
+import { ladeStaffeln } from './staffeln.js';
 import { starteUebertragung } from './uebertragung.js';
 import { ladeWiederholungen } from './wiederholungen.js';
 import { starteWissen } from './wissen.js';
@@ -33,7 +34,7 @@ zeigeBereich('entdecken');
 
 try {
   bitteUmDauerhaftenSpeicher();
-  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeWoerter(), ladeZeitpunkte(), ladeRaetsel(), ladeSpiele(), ladeZeiten()]);
+  await Promise.all([ladeEinstellungen(), ladeNutzerdaten(), ladeFakten(), ladeMarkierungen(), ladeWiederholungen(), ladeWuensche(), ladeWoerter(), ladeZeitpunkte(), ladeRaetsel(), ladeSpiele(), ladeZeiten(), ladeStaffeln()]);
   starteZeitmessung();
   const neueKarten = ladeKartenVonDerSeite();
   // Sind schon Karten gespeichert, geht es sofort los. Neue kommen dann in die nächste Runde.

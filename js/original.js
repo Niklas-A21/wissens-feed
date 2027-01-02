@@ -14,8 +14,8 @@ const meldeAenderung = (id) => document.dispatchEvent(new CustomEvent('kartensta
 
 export const istVideo = ({ source }) => source?.platform === 'YouTube';
 
-// Eigene Einträge haben keinen Artikel zum Aufheben, nur einen Link zum Video oder zur Seite.
-export const hatArtikel = (karte) => Boolean(karte.source) && karte.kind !== 'wissen';
+// Eigene Einträge haben keinen Artikel zum Aufheben, nur einen Link zum Video oder zur Seite. Folgen einer Staffel haben mehrere Quellen.
+export const hatArtikel = (karte) => Boolean(karte.source) && karte.kind !== 'wissen' && !karte.series;
 
 export function baueQuellenlink({ source }, klasse = 'gross') {
   return baue('a', { class: klasse, href: source.url, target: '_blank', rel: 'noopener noreferrer' }, source.publication === 'YouTube' ? 'Video ansehen' : `Zu ${source.publication}`, symbol('extern'));

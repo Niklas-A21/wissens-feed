@@ -12,6 +12,7 @@ import { baueHimmel } from './stat-himmel.js';
 import { baueLeseuhr } from './stat-leseuhr.js';
 import { baueRinge } from './stat-ringe.js';
 import { baueSanduhr } from './stat-sanduhr.js';
+import { baueStaffelliste } from './staffelansicht.js';
 import { alsZahl, zeigeSterne } from './sterne.js';
 import { alleWiederholungen } from './wiederholungen.js';
 import { alleWoerter, istBehalten, standVon } from './woerter.js';
@@ -40,6 +41,7 @@ export function baueStatistik(karten, beimThema) {
   return [
     abschnitt('', 'Jede Woche kommt Neues dazu. Die Ringe dürfen also auch mal zurückgehen.', baueUebersicht(karten)),
     gelesene.length > 0 && baueKennzahlen(gelesene, lesungen),
+    baueStaffeln(),
     abschnitt('Deine Themen', '', baueThemen(karten, lesungen, beimThema)),
     zeitstand().gesamt >= 60 ? abschnitt('Deine Zeit', `Gemessen seit ${datum(zeitstand().seit)}, nur in der App und nur, wenn du sie wirklich benutzt.`, baueSanduhr())
       : abschnitt('Deine Zeit', 'Ab jetzt misst die App, wie viel Zeit du mit Lesen, Entdecken und Spielen verbringst. Nach der ersten Minute steht hier eine Sanduhr. Die Zahlen bleiben auf deinem Gerät.'),
@@ -50,6 +52,11 @@ export function baueStatistik(karten, beimThema) {
     lesungen.length > 0 && abschnitt('Wie oft du gelesen hast', '', baueSaeulen(proMonat(lesungen))),
     baueOefter(gelesene),
   ].filter(Boolean);
+}
+
+function baueStaffeln() {
+  const liste = baueStaffelliste(undefined, true);
+  return liste && abschnitt(liste.children.length === 1 ? 'Deine Staffel' : 'Deine Staffeln', '', liste);
 }
 
 const datum = (tag) => new Date(`${tag}T12:00`).toLocaleDateString('de-DE', { day: 'numeric', month: 'long' });
